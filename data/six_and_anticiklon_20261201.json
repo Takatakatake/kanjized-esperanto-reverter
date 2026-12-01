@@ -1,0 +1,105 @@
+{
+  "revision": "six-and-anticiklon-20261201",
+  "changes": {
+    "kriptomeri": {
+      "old": "木ᴷᴿᴵ",
+      "current": "杉ᴷ"
+    },
+    "kubeb": {
+      "old": "木ᴷᴱ",
+      "current": "椒ᴷ"
+    },
+    "bagatel": {
+      "old": "琐",
+      "current": "小事"
+    },
+    "ciklon": {
+      "old": "旋ᶜ",
+      "current": "气旋"
+    },
+    "kairin": {
+      "old": "鸟ᴷᴺ",
+      "current": "鸭ᴷᴬ"
+    },
+    "haliaet": {
+      "old": "鸟ᴴᴸ",
+      "current": "海雕"
+    },
+    "anticiklon": {
+      "old": "抗ᴬ旋ᶜ",
+      "current": "抗ᴬ气旋"
+    }
+  },
+  "group_counts": {
+    "小事": [
+      0,
+      1
+    ],
+    "抗ᴬ旋ᶜ": [
+      1,
+      0
+    ],
+    "抗ᴬ气旋": [
+      0,
+      1
+    ],
+    "旋": [
+      7,
+      6
+    ],
+    "木": [
+      255,
+      253
+    ],
+    "杉": [
+      2,
+      3
+    ],
+    "椒": [
+      2,
+      3
+    ],
+    "气旋": [
+      0,
+      1
+    ],
+    "海雕": [
+      0,
+      1
+    ],
+    "琐": [
+      1,
+      0
+    ],
+    "鸟": [
+      140,
+      138
+    ],
+    "鸭": [
+      4,
+      5
+    ]
+  },
+  "safe_reverse_aliases": {
+    "木ᴷᴿᴵ": "kriptomeri",
+    "木ᴷᴱ": "kubeb",
+    "琐": "bagatel",
+    "旋ᶜ": "ciklon",
+    "鸟ᴷᴺ": "kairin",
+    "鸟ᴴᴸ": "haliaet",
+    "抗ᴬ旋ᶜ": "anticiklon"
+  },
+  "canonical_sidecar_sha256": "86e1c0f56edfcb4d4d23dc3d2b379e8b89ef5eb9ce700e76d71c3d740e0a52b5",
+  "baseline_monaco_sha256": "007bd1d370fdc42b13ca8ecc23ca303486fe1aa458b6bbc08226114438498e3a",
+  "current_monaco_sha256": "1956a2cdd18508557e938252f9ec981871de11c8f8e767d617b0e624af95f31f",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10633,
+  "group_count_documentation_changes": 405,
+  "prior_displayed_group_counts": {},
+  "rationale": "Apply six approved assignments and the associated anticiklon spelling. Preserve prior readings, boundaries, and the fixed legacy edition.",
+  "canonical_source": {
+    "repository": "esperanto-kanji-project-revision-20261016",
+    "commit": "443deb1eba45c6ec3684c71e57ddc24f8be4fd05",
+    "path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv"
+  }
+}

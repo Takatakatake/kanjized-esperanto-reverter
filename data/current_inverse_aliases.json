@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "mushrooms-49-20261201",
-  "current_csv_sha256": "8e32ed937a972c7eb78a54dcfe96de9c086f3760b2e56a9a4f816f95008508cf",
+  "dictionary_revision": "six-and-anticiklon-20261201",
+  "current_csv_sha256": "e259098f8dda0791ec5403773a9f0c6c8d365bb634625d9a12ea56ce8f88b25f",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

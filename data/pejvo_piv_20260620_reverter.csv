@@ -1013,7 +1013,8 @@ teĥnik,技ᵀᴴ̂,0,teĥnik,4338
 teknikologi,技学ᴸᴳ,0,teknikologi,10085
 antigen,抗ᴬ原ᴳ,0,antigen,8797
 antinomi,抗ᴬ律ᴺ,0,antinomi,8802
-anticiklon,抗ᴬ旋ᶜ,0,anticiklon,8794
+anticiklon,抗ᴬ旋ᶜ,0,anticiklon,reverse-alias:20261201
+anticiklon,抗ᴬ气旋,0,anticiklon,8794
 antikorpuskl,抗ᴬ粒ᴷ,0,antikorpuskl,8800
 antipartikl,抗ᴬ粒ᴾ,0,antipartikl,8799
 antiseps,抗ᴬ腐ˢ,0,antiseps,10227
@@ -1092,7 +1093,7 @@ kombret,木ᴷᴼᴹ,0,kombret,542
 kopaifer,木ᴷᴼᴾ,0,kopaifer,575
 kratag,木ᴷᴿᴬ,0,kratag,387
 krescenti,木ᴷᴿᴱ,0,krescenti,601
-kriptomeri,木ᴷᴿᴵ,0,kriptomeri,631
+kriptomeri,木ᴷᴿᴵ,0,kriptomeri,reverse-alias:20261201
 kaŭri,木ᴷᵁ̆,0,kau^ri,491
 kebraĉ,木ᴷᶜ̂,0,kebrac^,514
 ksilografi,木ᴷ志ᴳ,0,ksilografi,9541
@@ -2524,7 +2525,7 @@ kupres,木ᴷˢ,0,kupres,reverse-alias:20261128
 kvasi,木ᴷᴬ,0,kvasi,494
 kobe,木ᴷᴮ,0,kobe,475
 kad,木ᴷᴰ,0,kad,470
-kubeb,木ᴷᴱ,0,kubeb,492
+kubeb,木ᴷᴱ,0,kubeb,reverse-alias:20261201
 kanang,木ᴷᴳ,0,kanang,511
 koril,木ᴷᴵ,0,koril,411
 kajeput,木ᴷᴶ,0,kajeput,537
@@ -4300,7 +4301,7 @@ guf,鸟ᴳᶠ,0,guf,1141
 hipsipet,鸟ᴴˢ,0,hipsipet,1156
 ĥaradri,鸟ᴴ̂,0,h^aradri,1152
 himantopod,鸟ᴴᴰ,0,himantopod,1137
-haliaet,鸟ᴴᴸ,0,haliaet,1112
+haliaet,鸟ᴴᴸ,0,haliaet,reverse-alias:20261201
 hematop,鸟ᴴᴹ,0,hematop,1113
 himantop,鸟ᴴᴺ,0,himantop,1123
 jabiru,鸟ᴶᴮ,0,jabiru,1091
@@ -4312,7 +4313,7 @@ karadri,鸟ᴷᴵ,0,karadri,1103
 kokotraŭst,鸟ᴷᴷ,0,kokotrau^st,1132
 kalidr,鸟ᴷᴸ,0,kalidr,1093
 kormoran,鸟ᴷᴹ,0,kormoran,1154
-kairin,鸟ᴷᴺ,0,kairin,1092
+kairin,鸟ᴷᴺ,0,kairin,reverse-alias:20261201
 kondor,鸟ᴷᴼ,0,kondor,1150
 krek,鸟ᴷᴿ,0,krek,1055
 kiti,鸟ᴷᵀ,0,kiti,1054
@@ -4384,6 +4385,7 @@ kuku,鸣ᴷᵁ,0,kuku,4957
 ĉirp,鸣ᶜ̂,0,c^irp,4951
 kornik,鸦ᴷᴺ,0,kornik,5735
 teba,鸦片ᵀ,0,teba,6498
+kairin,鸭ᴷᴬ,0,kairin,1092
 kerkedul,鸭ᴷᴿ,0,kerkedul,4191
 kakatu,鹦ᴷᴷ,0,kakatu,5272
 psitak,鹦ᴾˢ,0,psitak,7616
@@ -5649,6 +5651,7 @@ baldaŭ,将ᴮ,0,baldaŭ,662
 general,将ᴳ,0,general,663
 dign,尊ᴰ,0,dign,2168
 minuskl,小ᴹ,0,minuskl,183
+bagatel,小事,0,bagatel,4941
 trumpet,小号,0,trumpet,5962
 cerebel,小脑,0,cerebel,8220
 uvul,小舌,0,uvul,8324
@@ -6142,7 +6145,7 @@ spiral,旋ˢ,0,spiral,6112
 piruet,旋ᴾ,0,piruet,6117
 rotaci,旋ᴿ,0,rotaci,6113
 turb,旋ᵀ,0,turb,6114
-ciklon,旋ᶜ,0,ciklon,6116
+ciklon,旋ᶜ,0,ciklon,reverse-alias:20261201
 giromagnet,旋磁,0,giromagnet,9236
 kalistegi,旋花,0,kalistegi,7323
 etn,族ᴱ,0,etn,889
@@ -6270,6 +6273,7 @@ variete,杂耍,0,variete,6926
 suveren,权ˢ,0,suveren,1319
 aŭtoritat,权ᴬ,0,aŭtoritat,1318
 prerogativ,权ᴾ,0,prerogativ,1320
+kriptomeri,杉ᴷ,0,kriptomeri,631
 statur,材ˢ,0,statur,4025
 juniper,杜松,0,juniper,7424
 azale,杜鹃,0,azale,8553
@@ -6448,6 +6452,7 @@ kriptogam,植ᴷ,0,kriptogam,3166
 fit,植ᶠ,0,fit,3165
 vegetal,植ⱽ,0,vegetal,3164
 flaŭr,植相,0,flau^r,8576
+kubeb,椒ᴷ,0,kubeb,492
 oval,椭圆,0,oval,5889
 kopr,椰干,0,kopr,8438
 sinoptik,概ˢ,0,sinoptik,4701
@@ -6542,6 +6547,7 @@ veter,气ⱽ,0,veter,1412
 klimat,气候,0,klimat,5714
 aeroplan,气划,0,aeroplan,8732
 aerostat,气态,0,aerostat,8733
+ciklon,气旋,0,ciklon,6116
 trake,气管,0,trake,6627
 emfizem,气肿,0,emfizem,7550
 hidrid,氢化,0,hidrid,7576
@@ -6646,6 +6652,7 @@ promontor,海角,0,promontor,8562
 delfen,海豚,0,delfen,8241
 rosmar,海象,0,rosmar,6536
 fok,海豹,0,fok,6535
+haliaet,海雕,0,haliaet,1112
 infiltr,浸ᴵ,0,infiltr,4425
 macer,浸ᴹ,0,macer,4422
 perkol,浸ᴾ,0,perkol,4424
@@ -10000,7 +10007,7 @@ vitr,玻,0,vitr,2113
 perl,珠,0,perl,5281
 pilk,球,0,pilk,3151
 prav,理,0,prav,2072
-bagatel,琐,0,bagatel,4941
+bagatel,琐,0,bagatel,reverse-alias:20261201
 pian,琴,0,pian,5283
 melon,瓜,0,melon,5229
 klap,瓣,0,klap,6032
