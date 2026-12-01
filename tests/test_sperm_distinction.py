@@ -30,7 +30,7 @@ def test_complete_snapshot_and_approved_scope():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  oldrows=list(csv.DictReader(io.StringIO(app.PRE_SPERM_DISTINCTION_20261018_CSV.read_text(encoding='utf-8'))))
  newrows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))))
- assert len(oldrows)==10670 and len(newrows)==10894
+ assert len(oldrows)==10670 and len(newrows)==10901
  previous_other_rows, current_other_rows = rows_outside_verified_changes(oldrows, newrows, NOV28_CHANGES, '20261128')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_CHANGES, '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_ELEVEN, '20261129')
@@ -57,7 +57,7 @@ def test_aliases_reject_conflicts_and_current_source_is_pinned():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  rows=current_rows_from_all_json(data)
  assert len(data['items'])==source['current_item_count']==10640
- assert len(rows)==source['current_csv_count']==10894
+ assert len(rows)==source['current_csv_count']==10901
  assert [(r['kanji'],r['esperanto']) for r in rows if r['kanji']=='精ˢ']==[('精ˢ','silf')]
  assert '精ˢ' not in source['reverse_only_aliases']
  assert [r['body'] for r in data['items'] if r['sourceRoot']=='spermatozo']==['精子ˢᶻ']
