@@ -1,0 +1,156 @@
+{
+  "revision": "teleskop-pumik-eleven-20261129",
+  "changes": {
+    "teleskop": {
+      "old": "镜ᵀ",
+      "current": "远镜ˢᴷ"
+    },
+    "kiang": {
+      "old": "兽ᴷ",
+      "current": "驴ᴷ"
+    },
+    "stratus": {
+      "old": "层ˢ",
+      "current": "层云"
+    },
+    "balot": {
+      "old": "票ᴮᴬ",
+      "current": "投票"
+    },
+    "bantam": {
+      "old": "鸟ᴮᴺ",
+      "current": "鸡ᴮ"
+    },
+    "vanes": {
+      "old": "虫ⱽᴺ",
+      "current": "蝶ⱽ"
+    },
+    "pumik": {
+      "old": "磨ᴾᴹ",
+      "current": "浮石"
+    },
+    "kilometr": {
+      "old": "千ᴷ",
+      "current": "千ᴷᴵ米"
+    },
+    "milimetr": {
+      "old": "毫ᴹᴹ",
+      "current": "毫米"
+    },
+    "pinastr": {
+      "old": "木ᴾᴿ",
+      "current": "松ᴾˢ"
+    },
+    "pipistrel": {
+      "old": "兽ᴾᴾ",
+      "current": "蝠ᴾ"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      65,
+      63
+    ],
+    "千": [
+      3,
+      2
+    ],
+    "千ᴷᴵ米": [
+      0,
+      1
+    ],
+    "层": [
+      4,
+      3
+    ],
+    "层云": [
+      0,
+      1
+    ],
+    "投票": [
+      0,
+      1
+    ],
+    "木": [
+      257,
+      256
+    ],
+    "松": [
+      7,
+      8
+    ],
+    "毫": [
+      2,
+      1
+    ],
+    "毫米": [
+      0,
+      1
+    ],
+    "浮石": [
+      0,
+      1
+    ],
+    "磨": [
+      5,
+      4
+    ],
+    "票": [
+      3,
+      2
+    ],
+    "虫": [
+      104,
+      103
+    ],
+    "蝠": [
+      4,
+      5
+    ],
+    "蝶": [
+      7,
+      8
+    ],
+    "远镜ˢᴷ": [
+      0,
+      1
+    ],
+    "镜": [
+      9,
+      8
+    ],
+    "驴": [
+      1,
+      2
+    ],
+    "鸟": [
+      141,
+      140
+    ],
+    "鸡": [
+      2,
+      3
+    ]
+  },
+  "safe_reverse_aliases": {
+    "镜ᵀ": "teleskop",
+    "兽ᴷ": "kiang",
+    "层ˢ": "stratus",
+    "票ᴮᴬ": "balot",
+    "鸟ᴮᴺ": "bantam",
+    "虫ⱽᴺ": "vanes",
+    "磨ᴾᴹ": "pumik",
+    "千ᴷ": "kilometr",
+    "毫ᴹᴹ": "milimetr",
+    "木ᴾᴿ": "pinastr",
+    "兽ᴾᴾ": "pipistrel"
+  },
+  "canonical_sidecar_sha256": "d71d8594dec5ff019c75f9894cf1068020bce52150fb3b0922fc9b2f32366a99",
+  "baseline_monaco_sha256": "919936fb5942a449ffdcd1f5ea34eff43c0b4ff4390f1251559efde203198ea0",
+  "current_monaco_sha256": "074ab2d7ce1a5acf8a701f74c80ba82958b4c9197e1460cd22c0aeb70be9ae55",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10629,
+  "group_count_documentation_changes": 603,
+  "prior_displayed_group_counts": {},
+  "rationale": "Use the familiar components for telescope and metric length units, show the cloud, vote and pumice meanings, and share the appropriate animal and pine groups. Preserve the established reading of all eleven earlier spellings and the existing fabl assignment."
+}

@@ -1,0 +1,213 @@
+"""Approved framework/reed changes; fixed legacy and identifier ownership."""
+import csv,hashlib,io,json
+import pandas as pd
+import pytest
+import esperanto_converter as app
+from html_source_recovery import recover_standard_html
+
+CURRENT='pejvo-piv-20260620';OLD='pre-las-20261017'
+CHANGES={'armatur':('配筋','骨架'),'arund':('草ᴬᴰ','苇ᴬ'),'donak':('草ᴰᴷ','苇ᴰ'),'androzac':('草ᴬᶜ','草ᴬᴰ'),'armoraci':('草ᴬᴿᴹ','草ᴬᶜ'),'diktamn':('草ᴰᵀ','草ᴰᴷ')}
+SUFFIXES=('', 'o','oj','on','ojn','a','aj','an','ajn','e','i','as','is','os','us','u','ado','ita','intajn','igi','ĉjo')
+CONTROLS={'暴躁':'brusk','云杉':'pice','躁':'nervoz','苇':'kan','苇ᶠ':'fragmit'}
+
+def index(source):
+    return app.build_mapping_index_cached(app.effective_mapping_records(source,app.load_dictionary_source(source)))
+
+@pytest.mark.parametrize('source',(CURRENT,OLD))
+def test_six_roots_all_endings_and_preserved_neighbours(source):
+    mapping=index(source)
+    for root,pair in CHANGES.items():
+        body=pair[source==CURRENT]
+        for suffix in SUFFIXES:
+            for ending in (suffix,suffix.upper()):
+                assert app.convert_kanji_esperanto_to_alphabet(body+ending,mapping)==root+suffix
+    for body,root in CONTROLS.items():
+        for suffix in SUFFIXES:
+            assert app.convert_kanji_esperanto_to_alphabet(body+suffix,mapping)==root+suffix
+
+@pytest.mark.parametrize('source',(CURRENT,OLD))
+def test_complete_identifiers_and_preserved_spacing(source):
+    mapping=index(source)
+    flat={key:owner for bucket in mapping.by_length.values() for key,owner in bucket.items()}
+    for root,pair in CHANGES.items():
+        body=pair[source==CURRENT]
+        if not body.startswith(('草','苇')):continue
+        for char in sorted(app._IDENTIFIER_CONTINUATION_CHARS):
+            key=body+char;text=key+'o';actual=app.convert_kanji_esperanto_to_alphabet(text,mapping)
+            if key in flat:assert actual==flat[key]+'o'
+            else:assert not actual.startswith(root),(text,actual)
+    body='苇ᴬ' if source==CURRENT else '草ᴬᴰ'
+    assert app.convert_kanji_esperanto_to_alphabet('  '+body+'o\n\t'+body+'as & <x>  ',mapping)=='  arundo\n\tarundas & <x>  '
+
+def test_no_intermediate_profile_or_ambiguous_old_spelling_aliases():
+    assert app.dictionary_options()==[CURRENT,OLD] and len(app.DICTIONARY_SOURCES)==8
+    provenance=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
+    records=app.effective_mapping_records(CURRENT,app.load_dictionary_source(CURRENT))
+    new_bodies={pair[1] for pair in CHANGES.values()}
+    for root,(old,new) in CHANGES.items():
+        if old not in new_bodies:assert not [r for r in records if r[1]==old]
+        assert {r[0] for r in records if r[1]==new}=={root}
+        assert old not in provenance['reverse_only_aliases'] and new not in provenance['reverse_only_aliases']
+        assert old not in app.CURRENT_INVERSE_ALIAS_PAIRS and new not in app.CURRENT_INVERSE_ALIAS_PAIRS
+        assert app.convert_kanji_esperanto_to_alphabet(old+'o',index(OLD))==root+'o'
+    for body,old_owner,new_owner in [('草ᴬᴰ','arund','androzac'),('草ᴬᶜ','androzac','armoraci'),('草ᴰᴷ','donak','diktamn')]:
+        assert app.convert_kanji_esperanto_to_alphabet(body+'o',index(OLD))==old_owner+'o'
+        assert app.convert_kanji_esperanto_to_alphabet(body+'o',index(CURRENT))==new_owner+'o'
+
+def test_current_manifest_downloads_and_group_descriptions():
+    source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
+    path=app.ROOT/source['armatur_reeds_manifest'];manifest=json.loads(path.read_bytes())
+    assert source['revision']=='mushrooms-49-20261201'
+    assert manifest['revision']=='2026-10-25-armatur-reeds'
+    assert manifest['changes']=={r:list(v) for r,v in CHANGES.items()}
+    assert manifest['safe_reverse_aliases']=={}
+    assert manifest['ownership_transfers']=={'草ᴬᴰ':['arund','androzac'],'草ᴬᶜ':['androzac','armoraci'],'草ᴰᴷ':['donak','diktamn']}
+    assert manifest['user_adopted_roots']==['armatur','arund','donak']
+    assert manifest['identifier_propagated_roots']==['androzac','armoraci','diktamn']
+    assert manifest['current_item_count']==manifest['baseline_item_count']==10640
+    assert manifest['assignment_unchanged_item_count']==10634
+    assert hashlib.sha256(path.read_bytes()).hexdigest()==source['armatur_reeds_manifest_sha256']
+    monaco=json.loads((app.ROOT/'data/monaco_source_20261017.json').read_bytes())
+    items={row['sourceRoot']:row for row in monaco['items']}
+    latest=json.loads((app.ROOT/source['adopted_20261101_manifest']).read_bytes())
+    plant_path = app.ROOT / source['halofit_deodar_20261120_manifest']
+    assert hashlib.sha256(plant_path.read_bytes()).hexdigest() == source['halofit_deodar_20261120_manifest_sha256']
+    plants = json.loads(plant_path.read_bytes())
+    six_path = app.ROOT / source['six_roots_20261121_manifest']
+    assert hashlib.sha256(six_path.read_bytes()).hexdigest() == source['six_roots_20261121_manifest_sha256']
+    six = json.loads(six_path.read_bytes())
+    shared_path = app.ROOT / source['pumili_labrusk_dafodil_kontralt_20261128_manifest']
+    shared_bytes = shared_path.read_bytes()
+    assert hashlib.sha256(shared_bytes).hexdigest() == source['pumili_labrusk_dafodil_kontralt_20261128_manifest_sha256']
+    shared = json.loads(shared_bytes)
+    assert shared['group_counts']['草'] == [379, 377]
+    assert set(manifest['documentation_only_changes']) & shared['changes'].keys() == {'labrusk', 'dafodil'}
+    reviewed_path = app.ROOT / source['gosipi_kupres_desmod_stakis_legend_20261128_manifest']
+    reviewed_bytes = reviewed_path.read_bytes()
+    assert hashlib.sha256(reviewed_bytes).hexdigest() == source['gosipi_kupres_desmod_stakis_legend_20261128_manifest_sha256']
+    reviewed = json.loads(reviewed_bytes)
+    new_plant_ids = {'gosipi': ('棉', 'g'), 'stakis': ('水苏', 'ss')}
+    assert set(manifest['documentation_only_changes']) & reviewed['changes'].keys() == new_plant_ids.keys()
+    later_path = app.ROOT / source['tazet_makaon_turbot_uter_pirus_eklezi_20261128_manifest']
+    later_bytes = later_path.read_bytes()
+    assert hashlib.sha256(later_bytes).hexdigest() == source['tazet_makaon_turbot_uter_pirus_eklezi_20261128_manifest_sha256']
+    later = json.loads(later_bytes)
+    assert set(manifest['documentation_only_changes']) & later['changes'].keys() == {'tazet'}
+    newest_path = app.ROOT / source['karcin_ekv_pecaj_elektrod_20261129_manifest']
+    newest_bytes = newest_path.read_bytes()
+    assert hashlib.sha256(newest_bytes).hexdigest() == source['karcin_ekv_pecaj_elektrod_20261129_manifest_sha256']
+    newest = json.loads(newest_bytes)
+    assert set(manifest['documentation_only_changes']) & newest['changes'].keys() == {'pecaj'}
+    eleven_path = app.ROOT / source['teleskop_pumik_eleven_20261129_manifest']
+    eleven_bytes = eleven_path.read_bytes()
+    assert hashlib.sha256(eleven_bytes).hexdigest() == source['teleskop_pumik_eleven_20261129_manifest_sha256']
+    eleven = json.loads(eleven_bytes)
+    assert set(manifest['documentation_only_changes']).isdisjoint(eleven['changes'])
+    three_path = app.ROOT / source['centimetr_mikoriz_ding_20261129_manifest']
+    three_bytes = three_path.read_bytes()
+    assert hashlib.sha256(three_bytes).hexdigest() == source['centimetr_mikoriz_ding_20261129_manifest_sha256']
+    three = json.loads(three_bytes)
+    assert set(manifest['documentation_only_changes']).isdisjoint(three['changes'])
+    eight_path = app.ROOT / source['rose_bat_pine_eight_20261129_manifest']
+    eight_bytes = eight_path.read_bytes()
+    assert hashlib.sha256(eight_bytes).hexdigest() == source['rose_bat_pine_eight_20261129_manifest_sha256']
+    eight = json.loads(eight_bytes)
+    assert set(manifest['documentation_only_changes']) & eight['changes'].keys() == {'eglanteri'}
+    moth_path = app.ROOT / source['instinkt_moth_eleven_20261129_manifest']
+    moth_bytes = moth_path.read_bytes()
+    assert hashlib.sha256(moth_bytes).hexdigest() == source['instinkt_moth_eleven_20261129_manifest_sha256']
+    moth = json.loads(moth_bytes)
+    assert set(manifest['documentation_only_changes']) & moth['changes'].keys() == {'martagon', 'dioskore'}
+    mushroom_path = app.ROOT / source['mushrooms_49_20261201_manifest']
+    mushroom_bytes = mushroom_path.read_bytes()
+    assert hashlib.sha256(mushroom_bytes).hexdigest() == source['mushrooms_49_20261201_manifest_sha256']
+    mushroom = json.loads(mushroom_bytes)
+    assert set(manifest['documentation_only_changes']).isdisjoint(mushroom['changes'])
+    for root in manifest['documentation_only_changes']:
+        expected = latest['expected_target_items'].get(root, manifest['expected_target_items'][root])
+        if root in plants['expected_target_items']:
+            expected = plants['expected_target_items'][root]
+        expected_doc = expected['documentation']
+        if root not in plants['changes'] and expected['kanji'] in plants['group_counts']:
+            before, after = plants['group_counts'][expected['kanji']]
+            old_count_line = f'\nグループ数: {before}\n'
+            assert old_count_line in expected_doc
+            expected_doc = expected_doc.replace(old_count_line, f'\nグループ数: {after}\n')
+        if root in six['changes']:
+            expected = six['expected_target_items'][root]
+            expected_doc = expected['documentation']
+        elif expected['kanji'] in six['group_counts']:
+            before, after = six['group_counts'][expected['kanji']]
+            count_line = f'\nグループ数: {before}\n'
+            assert count_line in expected_doc
+            expected_doc = expected_doc.replace(count_line, f'\nグループ数: {after}\n')
+        if root in shared['changes']:
+            assert expected['body'] == shared['changes'][root]['old']
+            expected = shared['expected_target_items'][root]
+            assert expected['body'] == shared['changes'][root]['current']
+            expected_doc = expected['documentation']
+        elif expected['kanji'] in shared['group_counts']:
+            before, after = shared['group_counts'][expected['kanji']]
+            count_line = f'\nグループ数: {before}\n'
+            assert count_line in expected_doc
+            expected_doc = expected_doc.replace(count_line, f'\nグループ数: {after}\n')
+        body = expected['body']
+        before_kanji = expected['kanji']
+        for update, identifiers in ((reviewed, new_plant_ids), (later, {'tazet': ('水仙', 't')}),
+                                   (newest, {'pecaj': ('白菜', 'なし')}), (eleven, {}), (three, {}), (eight, {'eglanteri': ('玫', 'e')}), (moth, {'martagon': ('百合', 'm'), 'dioskore': ('薯', 'd')}), (mushroom, {})):
+            if root in identifiers:
+                assert body == update['changes'][root]['old']
+                body = update['changes'][root]['current']
+                after_kanji, identifier = identifiers[root]
+                fields = dict(line.split(': ', 1) for line in expected_doc.splitlines())
+                assert fields['最終形'] == update['changes'][root]['old'] and fields['漢字'] == before_kanji
+                assert fields['グループ数'] == str(update['group_counts'][before_kanji][0])
+                fields.update({'最終形': body, '漢字': after_kanji, '識別子': identifier,
+                               'グループ数': str(update['group_counts'][after_kanji][1])})
+                if identifier == 'なし':
+                    fields['基本形'] = 'yes'
+                expected_doc = '\n'.join(f'{name}: {value}' for name, value in fields.items())
+                before_kanji = after_kanji
+            elif before_kanji in update['group_counts']:
+                before, after = update['group_counts'][before_kanji]
+                count_line = f'\nグループ数: {before}\n'
+                assert count_line in expected_doc
+                expected_doc = expected_doc.replace(count_line, f'\nグループ数: {after}\n')
+        row = next(row for row in monaco['items'] if row['sourceRoot']==root and row['body']==body)
+        assert row['documentation'] == expected_doc
+    for body,root in CONTROLS.items():assert items[root]['body']==body
+    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==10894
+    for root,(_,new) in CHANGES.items():assert [r['kanji'] for r in rows if r['source_root']==root]==[new]
+    full,two=app.edition_download_data(CURRENT)
+    assert hashlib.sha256(full).hexdigest()==source['current_csv_sha256']
+    assert hashlib.sha256(two).hexdigest()==source['current_snippet_csv_sha256']
+    assert app.build_mapping_index(app.read_assignment_csv(io.BytesIO(full)))==app.build_mapping_index(app.read_assignment_csv(io.BytesIO(two)))
+    legacy,legacy_two=app.edition_download_data(OLD)
+    assert hashlib.sha256(legacy).hexdigest()==app.EDITION_POLICY['fixed_csv_sha256']
+    assert hashlib.sha256(legacy_two).hexdigest()==app.EDITION_POLICY['fixed_two_column_sha256']
+
+def test_shared_composition_is_not_falsely_claimed_unique():
+    # The new whole-root key takes priority over ost+rak; source segmentation is unchanged.
+    for suffix in SUFFIXES:
+        assert app.convert_kanji_esperanto_to_alphabet('骨架'+suffix,index(OLD))=='ostrak'+suffix
+        assert app.convert_kanji_esperanto_to_alphabet('骨架'+suffix,index(CURRENT))=='armatur'+suffix
+
+@pytest.mark.parametrize('edition',('current','legacy'))
+@pytest.mark.parametrize('mode',('kanji','annotation'))
+def test_standard_html_keeps_original_spelling_meanings_and_protected_text(edition,mode):
+    annotations={'armatur':'骨組み・補強部材・接極子・極板','arund':'ダンチク属','donak':'ダンチク','androzac':'トチナイソウ属','armoraci':'セイヨウワサビ','diktamn':'ハクセン属'}
+    pieces=[]
+    for root,pair in CHANGES.items():
+        body=pair[edition=='current']
+        pieces.append((f'<ruby>{body}<rt>{root}</rt></ruby>' if mode=='kanji' else f'<ruby>{root}<rt>{annotations[root]}</rt></ruby>')+'o')
+    content='  '+' '.join(pieces)+'<br>\n\tbruska piceo nervoza &lt;保護&gt; &amp;  '
+    source=f'<!-- assignment-edition:{edition} signature:abcdef created-utc:2026-10-25T12:00:00Z -->\n<!DOCTYPE html>\n<html lang="ja"><head><meta charset="UTF-8"></head><body>\n<p class="text-M_M">\n{content}</p></body></html>'
+    result=recover_standard_html(source,mode)
+    assert result['text']=='  '+' '.join(r+'o' for r in CHANGES)+'\n\tbruska piceo nervoza <保護> &  '
+    assert result['assignment_edition']==edition and result['ruby_count']==6
+
+def test_custom_assignment_is_not_replaced_by_bundled_profile():
+    frame=pd.DataFrame([('custom','草ᴬᴰ','0')],columns=['esperanto','kanji','priority'])
+    records=app.effective_mapping_records('custom',frame)
+    assert records==app.dataframe_to_mapping_records(frame)
+    assert app.convert_kanji_esperanto_to_alphabet('草ᴬᴰo',app.build_mapping_index_cached(records))=='customo'

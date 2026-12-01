@@ -1,0 +1,25 @@
+"""Verify exact dictionary rows and their restoration aliases between snapshots."""
+
+
+from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
+
+
+def rows_outside_verified_changes(oldrows, newrows, cases, date):
+    roots = {root for root, _, _, _ in cases}
+    old_targets = [row for row in oldrows if row['source_root'] in roots]
+    new_targets = [row for row in newrows if row['source_root'] in roots]
+    old_by_root = {row['source_root']: row for row in old_targets}
+    assert len(old_targets) == len(roots)
+    assert set(old_by_root) == roots
+    expected = {}
+    for root, earlier, current, _ in cases:
+        row = old_by_root[root]
+        assert (row['kanji'], row['esperanto']) == (earlier, to_unicode_esperanto_root(root))
+        expected[current] = dict(row, kanji=current)
+        expected[earlier] = dict(row, source_line='reverse-alias:' + date)
+    assert len(new_targets) == len(expected) == 2 * len(roots)
+    assert {row['kanji']: row for row in new_targets} == expected
+    return (
+        [row for row in oldrows if row['source_root'] not in roots],
+        [row for row in newrows if row['source_root'] not in roots],
+    )

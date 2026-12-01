@@ -1,0 +1,1844 @@
+{
+  "schema": 1,
+  "revision": "mushrooms-49-20261201",
+  "integrated_repository": "esperanto-kanji-project-revision-20261016",
+  "monaco_all_path": "kanji-esperanto-monaco/all.json",
+  "monaco_all_sha256": "007bd1d370fdc42b13ca8ecc23ca303486fe1aa458b6bbc08226114438498e3a",
+  "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
+  "canonical_sidecar_sha256": "3d3b6da22ce082d8d3b6ba2f326b403e39c30c7b62428eebc09d6914b9ec0e80",
+  "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
+  "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
+  "assignment_changes": {
+    "las": {
+      "old": "留",
+      "current": "放"
+    },
+    "emancip": {
+      "old": "放",
+      "current": "放ᴱ"
+    },
+    "ananas": {
+      "old": "菠萝",
+      "current": "菠"
+    },
+    "jakv": {
+      "old": "菠萝蜜",
+      "current": "菠蜜"
+    },
+    "prioritat": {
+      "old": null,
+      "current": "优先"
+    },
+    "strut": {
+      "old": "鸵鸟",
+      "current": "鸵"
+    },
+    "sinergi": {
+      "old": "协同作用",
+      "current": "协同"
+    },
+    "oliv": {
+      "old": "橄榄",
+      "current": "榄"
+    },
+    "stafilokok": {
+      "old": "葡萄球菌",
+      "current": "葡球菌"
+    },
+    "psitak": {
+      "old": "鹦鹉",
+      "current": "鹦ᴾˢ"
+    },
+    "uv": {
+      "old": "葡萄",
+      "current": "葡ᵁ"
+    },
+    "limon": {
+      "old": "柠檬",
+      "current": "柠"
+    },
+    "limonad": {
+      "old": "柠檬水",
+      "current": "柠水"
+    },
+    "uve": {
+      "old": "葡萄膜",
+      "current": "葡膜"
+    },
+    "uveit": {
+      "old": "葡萄膜炎ᵀ",
+      "current": "葡膜炎ᵀ"
+    },
+    "observatori": {
+      "old": "天文台",
+      "current": "观台"
+    },
+    "risort": {
+      "old": "弹簧",
+      "current": "簧"
+    },
+    "anc^": {
+      "old": "簧",
+      "current": "簧ᴬ"
+    },
+    "lantern": {
+      "old": "灯笼",
+      "current": "灯ᴸᴺ"
+    },
+    "lubrik": {
+      "old": "润滑",
+      "current": "滑ᴸ"
+    },
+    "protez": {
+      "old": "假肢",
+      "current": "假体"
+    },
+    "ranc": {
+      "old": "哈喇",
+      "current": "酸败"
+    },
+    "krep": {
+      "old": "皱绸",
+      "current": "皱布"
+    },
+    "difrakt": {
+      "old": "衍射",
+      "current": "绕射"
+    },
+    "mortez": {
+      "old": "卯眼",
+      "current": "卯"
+    },
+    "meger": {
+      "old": "悍妇",
+      "current": "恶女"
+    },
+    "sutur": {
+      "old": "缝合",
+      "current": "缝ˢᴿ"
+    },
+    "fraj": {
+      "old": "鱼卵",
+      "current": "卵ᶠ"
+    },
+    "nostalgi": {
+      "old": "怀旧",
+      "current": "怀ᴺ"
+    },
+    "onk": {
+      "old": "肿瘤",
+      "current": "瘤ᴼ"
+    },
+    "fortres": {
+      "old": "堡垒",
+      "current": "堡ᶠᴿ"
+    },
+    "onkogen": {
+      "old": "肿瘤生ᴳ",
+      "current": "瘤ᴼ生ᴳ"
+    },
+    "onkologi": {
+      "old": "肿瘤学ᴸᴳ",
+      "current": "瘤ᴼ学ᴸᴳ"
+    },
+    "satir": {
+      "old": "讽刺",
+      "current": "讽"
+    },
+    "karikatur": {
+      "old": "讽",
+      "current": "讽ᴷ"
+    },
+    "sarkasm": {
+      "old": "讽ˢ",
+      "current": "讽ˢᴿ"
+    },
+    "spermat": {
+      "old": "精ˢ",
+      "current": "精子"
+    },
+    "spermati": {
+      "old": "精ˢᴵ",
+      "current": "精子ˢᴵ"
+    },
+    "silf": {
+      "old": "精ˢᴸ",
+      "current": "精ˢ"
+    },
+    "spermatocit": {
+      "old": "精ˢ胞ᶜᴵ",
+      "current": "精子胞ᶜᴵ"
+    },
+    "spermatofit": {
+      "old": "精ˢ植ᶠ",
+      "current": "精子植ᶠ"
+    },
+    "spermatogenez": {
+      "old": "精ˢ源ᴳ",
+      "current": "精子源ᴳ"
+    },
+    "spermatozo": {
+      "old": null,
+      "current": "精子ˢᶻ"
+    },
+    "greft": {
+      "old": "嫁接",
+      "current": "移植"
+    },
+    "dot": {
+      "old": "嫁妆",
+      "current": "妆"
+    },
+    "tualet": {
+      "old": "妆",
+      "current": "妆ᵀ"
+    },
+    "bedaŭr": {
+      "old": "憾",
+      "current": "惜ᴮ"
+    },
+    "raŭk": {
+      "old": "沙哑",
+      "current": "哑ᴿ"
+    },
+    "buf": {
+      "old": "蛤蟆",
+      "current": "蟆"
+    },
+    "lofi": {
+      "old": "蛤蟆鱼",
+      "current": "蟆鱼"
+    },
+    "aŭtomat": {
+      "old": "动ᴬ",
+      "current": "自动"
+    },
+    "au^tomaci": {
+      "old": "动ᴬᶜ",
+      "current": "自动ᴬᶜ"
+    },
+    "mikrob": {
+      "old": "细菌",
+      "current": "微生物"
+    },
+    "mikrobicid": {
+      "old": "细菌杀",
+      "current": "微生物杀"
+    },
+    "mikrobologi": {
+      "old": "细菌学ᴸᴳ",
+      "current": "微生物学ᴸᴳ"
+    },
+    "diafragm": {
+      "old": "光圈",
+      "current": "隔膜"
+    },
+    "tril": {
+      "old": "颤歌",
+      "current": "颤音"
+    },
+    "sfinks": {
+      "old": "狮面",
+      "current": "人面狮"
+    },
+    "alcion": {
+      "old": "翠鸟",
+      "current": "鸟ᴬᴸ"
+    },
+    "alced": {
+      "old": "鸟ᴬᴸ",
+      "current": "鸟ᴬᴰ"
+    },
+    "anksi": {
+      "old": "忧虑",
+      "current": "忧ᴬᴷ"
+    },
+    "ŝtip": {
+      "old": "圆木",
+      "current": "木块"
+    },
+    "pensi": {
+      "old": "养老",
+      "current": "年金"
+    },
+    "sankci": {
+      "old": "制裁",
+      "current": "裁ˢ"
+    },
+    "almenaŭ": {
+      "old": "至ᴬ",
+      "current": "至少"
+    },
+    "forniks": {
+      "old": "脑弓",
+      "current": "拱ᶠ"
+    },
+    "karen": {
+      "old": "龙骨ᴷᴿ",
+      "current": "船底"
+    },
+    "naŭz": {
+      "old": "呕",
+      "current": "恶心"
+    },
+    "armatur": {
+      "old": "配筋",
+      "current": "骨架"
+    },
+    "arund": {
+      "old": "草ᴬᴰ",
+      "current": "苇ᴬ"
+    },
+    "donak": {
+      "old": "草ᴰᴷ",
+      "current": "苇ᴰ"
+    },
+    "androzac": {
+      "old": "草ᴬᶜ",
+      "current": "草ᴬᴰ"
+    },
+    "armoraci": {
+      "old": "草ᴬᴿᴹ",
+      "current": "草ᴬᶜ"
+    },
+    "diktamn": {
+      "old": "草ᴰᵀ",
+      "current": "草ᴰᴷ"
+    },
+    "letargi": {
+      "old": "嗜睡",
+      "current": "昏睡"
+    },
+    "madz": {
+      "old": "钉头锤",
+      "current": "棍ᴹ"
+    },
+    "tribord": {
+      "old": "右边",
+      "current": "船右"
+    },
+    "s^malc": {
+      "old": "猪油",
+      "current": "脂ˢ̂"
+    },
+    "sfeg": {
+      "old": "虫ˢ",
+      "current": "蜂ˢ"
+    },
+    "simuli": {
+      "old": "虫ˢᴹ",
+      "current": "虫ˢ"
+    },
+    "klarion": {
+      "old": "嘹",
+      "current": "军号"
+    },
+    "sozi": {
+      "old": "替身",
+      "current": "肖ˢ"
+    },
+    "fobi": {
+      "old": "症",
+      "current": "怕ᶠ"
+    },
+    "fob": {
+      "old": "怕ᶠ",
+      "current": "怕ᶠᴼ"
+    },
+    "simptom": {
+      "old": "症ˢ",
+      "current": "症"
+    },
+    "agorafobi": {
+      "old": "场ᴬ症",
+      "current": "场ᴬ怕ᶠ"
+    },
+    "hidrofobi": {
+      "old": "水ᴴ症",
+      "current": "水ᴴ怕ᶠ"
+    },
+    "ksenofobi": {
+      "old": "外ᴷˢ症",
+      "current": "外ᴷˢ怕ᶠ"
+    },
+    "hidrofob": {
+      "old": "水ᴴ怕ᶠ",
+      "current": "水ᴴ怕ᶠᴼ"
+    },
+    "ksenofob": {
+      "old": "外ᴷˢ怕ᶠ",
+      "current": "外ᴷˢ怕ᶠᴼ"
+    },
+    "simptomologi": {
+      "old": "症ˢ学ᴸᴳ",
+      "current": "症学ᴸᴳ"
+    },
+    "stal": {
+      "old": "马棚",
+      "current": "畜棚"
+    },
+    "fuz": {
+      "old": "信管",
+      "current": "燃ᶠᶻ"
+    },
+    "ligatur": {
+      "old": "结扎",
+      "current": "结ᴸᵀ"
+    },
+    "karot": {
+      "old": "胡萝卜",
+      "current": "参ᴷ"
+    },
+    "panak": {
+      "old": "草ᴾᴺ",
+      "current": "参ᴾ"
+    },
+    "ginseng": {
+      "old": "草ᴳᴳ",
+      "current": "参ᴳ"
+    },
+    "karoten": {
+      "old": "萝卜素",
+      "current": "参ᴷ素"
+    },
+    "instig": {
+      "old": "唆",
+      "current": "促ᴵ"
+    },
+    "elegi": {
+      "old": "挽歌",
+      "current": "哀歌"
+    },
+    "delic": {
+      "old": "珍",
+      "current": "悦ᴰ"
+    },
+    "delekt": {
+      "old": "悦ᴰ",
+      "current": "悦ᴰᴷ"
+    },
+    "pense": {
+      "old": "草ᴾˢ",
+      "current": "草ᴾᴺ"
+    },
+    "psilofit": {
+      "old": "草ᴾᶠ",
+      "current": "草ᴾˢ"
+    },
+    "pasiflor": {
+      "old": "草ᴾᴬˢ",
+      "current": "草ᴾᶠ"
+    },
+    "eu^fori": {
+      "old": "欣快",
+      "current": "快ᴱ"
+    },
+    "sofism": {
+      "old": "诡辩",
+      "current": "伪辩"
+    },
+    "hibisk": {
+      "old": "芙蓉",
+      "current": "芙"
+    },
+    "slum": {
+      "old": "贫窟",
+      "current": "贫区"
+    },
+    "mastik": {
+      "old": "腻子",
+      "current": "胶ᴹ"
+    },
+    "ekspektor": {
+      "old": "咳痰",
+      "current": "咳出"
+    },
+    "kokle": {
+      "old": "耳蜗",
+      "current": "耳螺"
+    },
+    "arbitr": {
+      "old": "擅",
+      "current": "任ᴬᴿ"
+    },
+    "eklektik": {
+      "old": "折衷",
+      "current": "折中"
+    },
+    "kalejdoskop": {
+      "old": "万花筒",
+      "current": "万花镜"
+    },
+    "streb": {
+      "old": "奋",
+      "current": "努ˢ"
+    },
+    "vind": {
+      "old": "裹",
+      "current": "包ⱽ"
+    },
+    "steg": {
+      "old": "撑",
+      "current": "支ˢ"
+    },
+    "fotel": {
+      "old": "扶椅",
+      "current": "肘椅"
+    },
+    "deprim": {
+      "old": "沮丧",
+      "current": "消沉"
+    },
+    "kompuls": {
+      "old": "逼",
+      "current": "迫ᴷ"
+    },
+    "langvor": {
+      "old": "倦",
+      "current": "疲ᴸᴺ"
+    },
+    "setl": {
+      "old": "居",
+      "current": "住ˢ"
+    },
+    "infest": {
+      "old": "患",
+      "current": "侵ᴵᶠ"
+    },
+    "frog": {
+      "old": "辙叉",
+      "current": "轨叉"
+    },
+    "mitoz": {
+      "old": "等分",
+      "current": "丝分"
+    },
+    "kariokinez": {
+      "old": "等分ᴷ",
+      "current": "丝分ᴷ"
+    },
+    "ambl": {
+      "old": "踱",
+      "current": "对侧步"
+    },
+    "spekulativ": {
+      "old": "猜ˢ",
+      "current": "思辨"
+    },
+    "invit": {
+      "old": "邀",
+      "current": "招"
+    },
+    "vermic^el": {
+      "old": "粉丝",
+      "current": "细面"
+    },
+    "pivot": {
+      "old": "旋ᴾ",
+      "current": "轴ᴾ"
+    },
+    "piruet": {
+      "old": "旋ᴾᴿ",
+      "current": "旋ᴾ"
+    },
+    "admir": {
+      "old": "佩",
+      "current": "赏"
+    },
+    "aprez": {
+      "old": "赏",
+      "current": "赏ᴬᴾ"
+    },
+    "inteligent": {
+      "old": "聪",
+      "current": "智ᴵᴳ"
+    },
+    "inund": {
+      "old": "淹",
+      "current": "洪"
+    },
+    "diluv": {
+      "old": "洪",
+      "current": "洪ᴰ"
+    },
+    "masaĝ": {
+      "old": "摩",
+      "current": "揉ᴹ"
+    },
+    "paŭz": {
+      "old": "歇",
+      "current": "停ᴾ"
+    },
+    "gajn": {
+      "old": "赢",
+      "current": "获ᴳ"
+    },
+    "sor": {
+      "old": "腾",
+      "current": "升ˢ"
+    },
+    "sakristi": {
+      "old": "圣器",
+      "current": "圣器室"
+    },
+    "sambuk": {
+      "old": "接骨",
+      "current": "接骨木"
+    },
+    "svarm": {
+      "old": "拥",
+      "current": "群ˢ"
+    },
+    "beton": {
+      "old": "混凝",
+      "current": "混凝土"
+    },
+    "ego": {
+      "old": "吾",
+      "current": "我ᴱ"
+    },
+    "egoist": {
+      "old": "己ᴱ",
+      "current": "我ᴱ家"
+    },
+    "rekrut": {
+      "old": "征募",
+      "current": "新兵"
+    },
+    "grenat": {
+      "old": "石榴",
+      "current": "榴石"
+    },
+    "ŝaŭm": {
+      "old": "沫",
+      "current": "泡"
+    },
+    "ampol": {
+      "old": "泡",
+      "current": "泡ᴬ"
+    },
+    "kvorum": {
+      "old": "足数",
+      "current": "够数"
+    },
+    "desegn": {
+      "old": "绘",
+      "current": "描ᴰ"
+    },
+    "piktur": {
+      "old": "描ᴾᴷ",
+      "current": "绘"
+    },
+    "flan": {
+      "old": "蛋奶",
+      "current": "饼ᶠ"
+    },
+    "aline": {
+      "old": "换行",
+      "current": "段ᴬ"
+    },
+    "ekvator": {
+      "old": "赤",
+      "current": "赤道"
+    },
+    "halofit": {
+      "old": "草ᴴᶠ",
+      "current": "盐ᴴ植ᶠ"
+    },
+    "deodar": {
+      "old": "木ᴰᴰ",
+      "current": "雪松ᴰ"
+    },
+    "duk": {
+      "old": "公爵",
+      "current": "爵ᴰ"
+    },
+    "izatis": {
+      "old": "兽ᴵ",
+      "current": "狐ᴵ"
+    },
+    "mug": {
+      "old": "木ᴹᵁ",
+      "current": "松ᴹ"
+    },
+    "dig": {
+      "old": "拦",
+      "current": "堤"
+    },
+    "g^et": {
+      "old": "堤",
+      "current": "堤ᴳ̂"
+    },
+    "klementin": {
+      "old": "木ᴷᴸᴱ",
+      "current": "橘ᴷ"
+    },
+    "hektar": {
+      "old": "百亩ᴴ",
+      "current": "百亩"
+    },
+    "korsak": {
+      "old": "兽ᴷˢ",
+      "current": "狐ᴷ"
+    },
+    "hematit": {
+      "old": "矿ᴴ",
+      "current": "赤铁矿"
+    },
+    "kolokazi": {
+      "old": "草ᴷᶻ",
+      "current": "芋"
+    },
+    "kolokasi": {
+      "old": "草ᴷᴼᴸ",
+      "current": "芋ᴷˢ"
+    },
+    "orcin": {
+      "old": "兽ᴼᴿ",
+      "current": "虎鲸ᴼᶜ"
+    },
+    "grosulari": {
+      "old": "木ᴳˢ",
+      "current": "醋栗ᴳᴸ"
+    },
+    "unci": {
+      "old": "兽ᵁᶜ",
+      "current": "豹ᵁ"
+    },
+    "fenikopter": {
+      "old": "鸟ᶠᴾ",
+      "current": "火烈鸟ᶠᴱ"
+    },
+    "polen": {
+      "old": "花粉ᴾᴸ",
+      "current": "花粉"
+    },
+    "otari": {
+      "old": "海狮ᴼ",
+      "current": "海狮"
+    },
+    "pakiderm": {
+      "old": "厚皮ᴾᴷ",
+      "current": "厚皮"
+    },
+    "polenolog": {
+      "old": "花粉ᴾᴸ学家",
+      "current": "花粉学家"
+    },
+    "polenologi": {
+      "old": "花粉ᴾᴸ学ᴸᴳ",
+      "current": "花粉学ᴸᴳ"
+    },
+    "polenoz": {
+      "old": "花粉ᴾᴸ症ᴼ",
+      "current": "花粉症ᴼ"
+    },
+    "tripanosom": {
+      "old": "原兽ᵀ",
+      "current": "原兽"
+    },
+    "deism": {
+      "old": "神主义ᴰ",
+      "current": "神主义"
+    },
+    "deist": {
+      "old": "神家ᴰ",
+      "current": "神家"
+    },
+    "dodekaedr": {
+      "old": "十二面ᴱᴰ",
+      "current": "十二面ᴱ"
+    },
+    "kseroftalmi": {
+      "old": "干ᴷ目ᴼᶠᴷ",
+      "current": "干ᴷ目ᴼᶠ"
+    },
+    "metapsiki": {
+      "old": "超ᴹ心ᴾˢᴹ",
+      "current": "超ᴹ心ᴾˢ"
+    },
+    "pedofili": {
+      "old": "童ᴾ爱ᶠᴾ",
+      "current": "童ᴾ爱ᶠ"
+    },
+    "polifoni": {
+      "old": "多ᴾ声ᶠᴼᴾ",
+      "current": "多ᴾ声ᶠᴼ"
+    },
+    "polipodi": {
+      "old": "多ᴾ足ᴾᴼᴾ",
+      "current": "多ᴾ足ᴾᴼ"
+    },
+    "impertinent": {
+      "old": "放肆",
+      "current": "无礼"
+    },
+    "supermarkt": {
+      "old": "市ˢ",
+      "current": "超市"
+    },
+    "manat": {
+      "old": "兽ᴹᴬ",
+      "current": "海牛"
+    },
+    "dugong": {
+      "old": "兽ᴰᴳ",
+      "current": "海牛ᴰ"
+    },
+    "rosmar": {
+      "old": "海豹ᴿ",
+      "current": "海象"
+    },
+    "universitat": {
+      "old": "学ᵁ",
+      "current": "大学"
+    },
+    "boac": {
+      "old": "鹿ᴮ",
+      "current": "驯鹿ᴮ"
+    },
+    "karibu": {
+      "old": "兽ᴷᴿ",
+      "current": "驯鹿ᴷ"
+    },
+    "apotek": {
+      "old": "药ᴬ",
+      "current": "药店"
+    },
+    "banjan": {
+      "old": "木ᴮᴺ",
+      "current": "榕ᴮ"
+    },
+    "koriz": {
+      "old": "炎ᴷᴿ",
+      "current": "鼻炎"
+    },
+    "knot": {
+      "old": "结ᴷᵀ",
+      "current": "节ᴷ"
+    },
+    "farmaci": {
+      "old": "药ᶠᶜ",
+      "current": "药学"
+    },
+    "eksterm": {
+      "old": "歼",
+      "current": "灭ᴱᴷ"
+    },
+    "kari": {
+      "old": "蛀牙",
+      "current": "虫牙"
+    },
+    "karton": {
+      "old": "板ᴷ",
+      "current": "纸板"
+    },
+    "kanin": {
+      "old": "齿ᴷ",
+      "current": "犬齿"
+    },
+    "tanka": {
+      "old": "歌ᵀ",
+      "current": "短歌"
+    },
+    "tenis": {
+      "old": "网ᵀ",
+      "current": "网球"
+    },
+    "antarkt": {
+      "old": "南ᴬ",
+      "current": "反ᴬ极ᴬ"
+    },
+    "strob": {
+      "old": "木ˢᵀ",
+      "current": "松ˢ"
+    },
+    "miceli": {
+      "old": "菌ᴹᴱ",
+      "current": "菌丝体"
+    },
+    "bradip": {
+      "old": "兽ᴮᴿ",
+      "current": "树懒ᴮ"
+    },
+    "robur": {
+      "old": "木ᴿᴮ",
+      "current": "橡ᴿ"
+    },
+    "au^rikulari": {
+      "old": "菌ᴬᵁ̆",
+      "current": "木耳"
+    },
+    "futbal": {
+      "old": "球ᶠ",
+      "current": "足球"
+    },
+    "negund": {
+      "old": "木ᴺᴳ",
+      "current": "枫ᴺ"
+    },
+    "citron": {
+      "old": "果ᶜ",
+      "current": "柠ᶜ"
+    },
+    "pumili": {
+      "old": "木ᴾᴹ",
+      "current": "松ᴾᴹ"
+    },
+    "labrusk": {
+      "old": "草ᴸᴮ",
+      "current": "葡ᴸ"
+    },
+    "dafodil": {
+      "old": "草ᴰᶠ",
+      "current": "水仙ᴰ"
+    },
+    "kontralt": {
+      "old": "女低",
+      "current": "女低音"
+    },
+    "aplaŭd": {
+      "old": "鼓ᴬ",
+      "current": "拍手"
+    },
+    "satelit": {
+      "old": "星ˢᵀ",
+      "current": "卫星"
+    },
+    "licen": {
+      "old": "虫ᴸᶜ",
+      "current": "蝶ᴸᶜ"
+    },
+    "bibliotek": {
+      "old": "库ᴮ",
+      "current": "书库"
+    },
+    "kastane": {
+      "old": "木ᴷᴬˢ",
+      "current": "栗ᴷˢ"
+    },
+    "hipermetrop": {
+      "old": "远ᴴ",
+      "current": "远视"
+    },
+    "kalson": {
+      "old": "裤ᴷ",
+      "current": "内裤"
+    },
+    "streptopeli": {
+      "old": "鸟ˢᴱ",
+      "current": "鸽ˢ"
+    },
+    "malus": {
+      "old": "木ᴹˢ",
+      "current": "苹ᴹ"
+    },
+    "kolibr": {
+      "old": "鸟ᴷᴮ",
+      "current": "蜂鸟"
+    },
+    "unau^": {
+      "old": "兽ᵁ",
+      "current": "树懒ᵁ"
+    },
+    "mebl": {
+      "old": "具ᴹ",
+      "current": "家具"
+    },
+    "gosipi": {
+      "old": "草ᴳˢ",
+      "current": "棉ᴳ"
+    },
+    "kupres": {
+      "old": "木ᴷˢ",
+      "current": "柏ᴷ"
+    },
+    "desmod": {
+      "old": "兽ᴰˢ",
+      "current": "蝠ᴰ"
+    },
+    "stakis": {
+      "old": "草ˢᵀᴬ",
+      "current": "水苏ˢˢ"
+    },
+    "legend": {
+      "old": "传ᴸ",
+      "current": "读须"
+    },
+    "tazet": {
+      "old": "草ᵀᶻ",
+      "current": "水仙ᵀ"
+    },
+    "makaon": {
+      "old": "虫ᴹᴷ",
+      "current": "蝶ᴹ"
+    },
+    "turbot": {
+      "old": "鱼ᵀᴮ",
+      "current": "比目鱼ᵀ"
+    },
+    "uter": {
+      "old": "宫ᵁ",
+      "current": "子宫"
+    },
+    "pirus": {
+      "old": "木ᴾᴵ",
+      "current": "梨ᴾˢ"
+    },
+    "eklezi": {
+      "old": "教ᴱ",
+      "current": "教会"
+    },
+    "uterit": {
+      "old": "宫ᵁ炎ᵀ",
+      "current": "子宫炎ᵀ"
+    },
+    "karcin": {
+      "old": "虾ᴷᶜ",
+      "current": "蟹ᴷᶜ"
+    },
+    "ekv": {
+      "old": "兽ᴱ",
+      "current": "马ᴱ"
+    },
+    "pecaj": {
+      "old": "草ᴾᶜ",
+      "current": "白菜"
+    },
+    "elektrod": {
+      "old": "极ᴱᴸ",
+      "current": "电极"
+    },
+    "teleskop": {
+      "old": "镜ᵀ",
+      "current": "远镜ˢᴷ"
+    },
+    "kiang": {
+      "old": "兽ᴷ",
+      "current": "驴ᴷ"
+    },
+    "stratus": {
+      "old": "层ˢ",
+      "current": "层云"
+    },
+    "balot": {
+      "old": "票ᴮᴬ",
+      "current": "投票"
+    },
+    "bantam": {
+      "old": "鸟ᴮᴺ",
+      "current": "鸡ᴮ"
+    },
+    "vanes": {
+      "old": "虫ⱽᴺ",
+      "current": "蝶ⱽ"
+    },
+    "pumik": {
+      "old": "磨ᴾᴹ",
+      "current": "浮石"
+    },
+    "kilometr": {
+      "old": "千ᴷ",
+      "current": "千ᴷᴵ米"
+    },
+    "milimetr": {
+      "old": "毫ᴹᴹ",
+      "current": "毫米"
+    },
+    "pinastr": {
+      "old": "木ᴾᴿ",
+      "current": "松ᴾˢ"
+    },
+    "pipistrel": {
+      "old": "兽ᴾᴾ",
+      "current": "蝠ᴾ"
+    },
+    "centimetr": {
+      "old": "厘ᶜᴹ",
+      "current": "厘米"
+    },
+    "mikoriz": {
+      "old": "菌ᴹᶻ",
+      "current": "菌根"
+    },
+    "ding": {
+      "old": "兽ᴰ",
+      "current": "犬ᴰᴺ"
+    },
+    "eglanteri": {
+      "old": "草ᴱᴬ",
+      "current": "玫ᴱ"
+    },
+    "ocelot": {
+      "old": "兽ᴼᶜ",
+      "current": "猫ᴼ"
+    },
+    "skvaten": {
+      "old": "鱼ˢⱽ",
+      "current": "鲨ˢᵀ"
+    },
+    "larici": {
+      "old": "木ᴸᴿ",
+      "current": "松ᴸ"
+    },
+    "pterop": {
+      "old": "兽ᴾᵀ",
+      "current": "蝠ᴾᵀ"
+    },
+    "valabi": {
+      "old": "兽ⱽᴸ",
+      "current": "袋鼠ⱽ"
+    },
+    "filatel": {
+      "old": "邮ᶠ",
+      "current": "集邮"
+    },
+    "filateli": {
+      "old": "邮ᶠᴵ",
+      "current": "集邮ᶠᴵ"
+    },
+    "instinkt": {
+      "old": "本",
+      "current": "本能"
+    },
+    "piĵam": {
+      "old": "睡ᴾ",
+      "current": "睡衣"
+    },
+    "molekul": {
+      "old": "分ᴹᴸ",
+      "current": "分子"
+    },
+    "martagon": {
+      "old": "草ᴹᴳ",
+      "current": "百合ᴹ"
+    },
+    "tine": {
+      "old": "虫ᵀ",
+      "current": "蛾ᵀ"
+    },
+    "hospital": {
+      "old": "医ᴴ",
+      "current": "医院"
+    },
+    "dioskore": {
+      "old": "草ᴰᴿ",
+      "current": "薯ᴰ"
+    },
+    "sfing": {
+      "old": "天蛾",
+      "current": "蛾ˢ"
+    },
+    "akeronti": {
+      "old": "虫ᴬᴵ",
+      "current": "蛾ᴬ"
+    },
+    "ah^eronti": {
+      "old": "虫ᴬᴴ̂",
+      "current": "蛾ᴬᴴ̂"
+    },
+    "atropos": {
+      "old": "虫ᴬᴾ",
+      "current": "蛾ᴬᵀ"
+    },
+    "agarik": {
+      "old": "菌ᴬᴳ",
+      "current": "茸"
+    },
+    "macutak": {
+      "old": "菌ᴹᵀ",
+      "current": "松茸"
+    },
+    "amanit": {
+      "old": "鹅膏",
+      "current": "茸ᴬᴹ"
+    },
+    "bolet": {
+      "old": "菇",
+      "current": "茸ᴮ"
+    },
+    "kantarel": {
+      "old": "鸡油菌",
+      "current": "茸ᴷᴺ"
+    },
+    "ŝitak": {
+      "old": "菌ˢ̂",
+      "current": "茸ˢ̂"
+    },
+    "tremel": {
+      "old": "菌ᵀᴹ",
+      "current": "茸ᵀᴹ"
+    },
+    "meruli": {
+      "old": "菌ᴹᴸ",
+      "current": "茸ᴹᴸ"
+    },
+    "kortici": {
+      "old": "菌ᴷᴿ",
+      "current": "茸ᴷᴿ"
+    },
+    "armilari": {
+      "old": "菌ᴬᴿ",
+      "current": "茸ᴬᴿ"
+    },
+    "astre": {
+      "old": "菌ᴬ",
+      "current": "茸ᴬ"
+    },
+    "boviste": {
+      "old": "菌ᴮⱽ",
+      "current": "茸ᴮⱽ"
+    },
+    "entolom": {
+      "old": "菌ᴱᴺ",
+      "current": "茸ᴱᴺ"
+    },
+    "fistulin": {
+      "old": "菌ᶠᵀ",
+      "current": "茸ᶠᵀ"
+    },
+    "foliot": {
+      "old": "菌ᶠᴸ",
+      "current": "茸ᶠᴸ"
+    },
+    "geastr": {
+      "old": "菌ᴳ",
+      "current": "茸ᴳ"
+    },
+    "giromitr": {
+      "old": "菌ᴳᴿ",
+      "current": "茸ᴳᴿ"
+    },
+    "helvel": {
+      "old": "菌ᴴᴸ",
+      "current": "茸ᴴᴸ"
+    },
+    "hidn": {
+      "old": "菌ᴴ",
+      "current": "茸ᴴ"
+    },
+    "hifolom": {
+      "old": "菌ᴴᶠ",
+      "current": "茸ᴴᶠ"
+    },
+    "higrocib": {
+      "old": "菌ᴴᴳ",
+      "current": "茸ᴴᴳ"
+    },
+    "higrofor": {
+      "old": "菌ᴴᴿ",
+      "current": "茸ᴴᴿ"
+    },
+    "inocib": {
+      "old": "菌ᴵ",
+      "current": "茸ᴵ"
+    },
+    "klatr": {
+      "old": "菌ᴷ",
+      "current": "茸ᴷ"
+    },
+    "klavari": {
+      "old": "菌ᴷⱽ",
+      "current": "茸ᴷⱽ"
+    },
+    "klitocib": {
+      "old": "菌ᴷᴸ",
+      "current": "茸ᴷᴸ"
+    },
+    "kolibi": {
+      "old": "菌ᴷᴮ",
+      "current": "茸ᴷᴮ"
+    },
+    "kopren": {
+      "old": "菌ᴷᴾ",
+      "current": "茸ᴷᴾ"
+    },
+    "kortinari": {
+      "old": "菌ᴷᴼ",
+      "current": "茸ᴷᴼ"
+    },
+    "kraterel": {
+      "old": "菌ᴷᵀ",
+      "current": "茸ᴷᵀ"
+    },
+    "lakari": {
+      "old": "菌ᴸ",
+      "current": "茸ᴸ"
+    },
+    "laktari": {
+      "old": "菌ᴸᴿ",
+      "current": "茸ᴸᴿ"
+    },
+    "lepiot": {
+      "old": "菌ᴸᴾ",
+      "current": "茸ᴸᴾ"
+    },
+    "lepist": {
+      "old": "菌ᴸˢ",
+      "current": "茸ᴸˢ"
+    },
+    "likoperd": {
+      "old": "菌ᴸᴷ",
+      "current": "茸ᴸᴷ"
+    },
+    "marasmi": {
+      "old": "菌ᴹˢ",
+      "current": "茸ᴹˢ"
+    },
+    "morkel": {
+      "old": "菌ᴹᴷ",
+      "current": "茸ᴹᴷ"
+    },
+    "paksil": {
+      "old": "菌ᴾᴷ",
+      "current": "茸ᴾᴷ"
+    },
+    "peziz": {
+      "old": "菌ᴾ",
+      "current": "茸ᴾ"
+    },
+    "pleu^rot": {
+      "old": "菌ᴾᵁ̆",
+      "current": "茸ᴾᵁ̆"
+    },
+    "plute": {
+      "old": "菌ᴾᴸ",
+      "current": "茸ᴾᴸ"
+    },
+    "polipor": {
+      "old": "菌ᴾᴾ",
+      "current": "茸ᴾᴾ"
+    },
+    "rusul": {
+      "old": "菌ᴿ",
+      "current": "茸ᴿ"
+    },
+    "strofari": {
+      "old": "菌ˢᵀ",
+      "current": "茸ˢᵀ"
+    },
+    "trikolom": {
+      "old": "菌ᵀᴷ",
+      "current": "茸ᵀᴷ"
+    },
+    "truf": {
+      "old": "菌ᵀ",
+      "current": "茸ᵀ"
+    },
+    "volvariel": {
+      "old": "菌ⱽᴸ",
+      "current": "茸ⱽᴸ"
+    },
+    "c^ampinjon": {
+      "old": "菌ᶜ̂",
+      "current": "茸ᶜ̂"
+    },
+    "micen": {
+      "old": "菌ᴹᴺ",
+      "current": "茸ᴹᴺ"
+    }
+  },
+  "current_csv_sha256": "8e32ed937a972c7eb78a54dcfe96de9c086f3760b2e56a9a4f816f95008508cf",
+  "current_snippet_csv_sha256": "762b990371b30196a7fc6b5ff97bda281cb2fdacf7c0229a5d68d374ced8e750",
+  "bundled_monaco_source": "data/monaco_source_20261017.json",
+  "reverse_only_aliases": {
+    "菠萝": "ananas",
+    "菠萝蜜": "jakv",
+    "鸵鸟": "strut",
+    "协同作用": "sinergi",
+    "橄榄": "oliv",
+    "葡萄球菌": "stafilokok",
+    "鹦鹉": "psitak",
+    "葡萄": "uv",
+    "柠檬": "limon",
+    "柠檬水": "limonad",
+    "葡萄膜": "uve",
+    "葡萄膜炎ᵀ": "uveit",
+    "天文台": "observatori",
+    "弹簧": "risort",
+    "灯笼": "lantern",
+    "润滑": "lubrik",
+    "假肢": "protez",
+    "哈喇": "ranc",
+    "皱绸": "krep",
+    "衍射": "difrakt",
+    "卯眼": "mortez",
+    "悍妇": "meger",
+    "缝合": "sutur",
+    "鱼卵": "fraj",
+    "怀旧": "nostalgi",
+    "肿瘤": "onk",
+    "堡垒": "fortres",
+    "肿瘤生ᴳ": "onkogen",
+    "肿瘤学ᴸᴳ": "onkologi",
+    "讽刺": "satir",
+    "讽ˢ": "sarkasm",
+    "精ˢᴵ": "spermati",
+    "精ˢᴸ": "silf",
+    "精ˢ胞ᶜᴵ": "spermatocit",
+    "精ˢ植ᶠ": "spermatofit",
+    "精ˢ源ᴳ": "spermatogenez",
+    "嫁接": "greft",
+    "嫁妆": "dot",
+    "辙叉": "frog",
+    "等分": "mitoz",
+    "等分ᴷ": "kariokinez",
+    "踱": "ambl",
+    "猜ˢ": "spekulativ",
+    "邀": "invit",
+    "粉丝": "vermiĉel",
+    "旋ᴾᴿ": "piruet",
+    "佩": "admir",
+    "聪": "inteligent",
+    "淹": "inund",
+    "摩": "masaĝ",
+    "歇": "paŭz",
+    "赢": "gajn",
+    "腾": "sor",
+    "圣器": "sakristi",
+    "接骨": "sambuk",
+    "拥": "svarm",
+    "混凝": "beton",
+    "吾": "ego",
+    "己ᴱ": "egoist",
+    "征募": "rekrut",
+    "石榴": "grenat",
+    "沫": "ŝaŭm",
+    "足数": "kvorum",
+    "描ᴾᴷ": "piktur",
+    "蛋奶": "flan",
+    "换行": "aline",
+    "赤": "ekvator",
+    "草ᴴᶠ": "halofit",
+    "木ᴰᴰ": "deodar",
+    "公爵": "duk",
+    "兽ᴵ": "izatis",
+    "木ᴹᵁ": "mug",
+    "拦": "dig",
+    "木ᴷᴸᴱ": "klementin",
+    "公顷": "hektar",
+    "兽ᴷˢ": "korsak",
+    "矿ᴴ": "hematit",
+    "草ᴷᶻ": "kolokazi",
+    "草ᴷᴼᴸ": "kolokasi",
+    "兽ᴼᴿ": "orcin",
+    "木ᴳˢ": "grosulari",
+    "兽ᵁᶜ": "unci",
+    "鸟ᶠᴾ": "fenikopter",
+    "粉ᴾᴺ": "polen",
+    "兽ᴼ": "otari",
+    "兽ᴾᴷ": "pakiderm",
+    "粉ᴾᴺ学家": "polenolog",
+    "粉ᴾᴺ学ᴸᴳ": "polenologi",
+    "粉ᴾᴺ症ᴼ": "polenoz",
+    "海狮ᴼ": "otari",
+    "厚皮ᴾᴷ": "pakiderm",
+    "花粉ᴾᴸ": "polen",
+    "百亩ᴴ": "hektar",
+    "原兽ᵀ": "tripanosom",
+    "神主义ᴰ": "deism",
+    "神家ᴰ": "deist",
+    "十二面ᴱᴰ": "dodekaedr",
+    "干ᴷ目ᴼᶠᴷ": "kseroftalmi",
+    "超ᴹ心ᴾˢᴹ": "metapsiki",
+    "童ᴾ爱ᶠᴾ": "pedofili",
+    "多ᴾ声ᶠᴼᴾ": "polifoni",
+    "多ᴾ足ᴾᴼᴾ": "polipodi",
+    "花粉ᴾᴸ学家": "polenolog",
+    "花粉ᴾᴸ学ᴸᴳ": "polenologi",
+    "花粉ᴾᴸ症ᴼ": "polenoz",
+    "放肆": "impertinent",
+    "市ˢ": "supermarkt",
+    "兽ᴹᴬ": "manat",
+    "兽ᴰᴳ": "dugong",
+    "海豹ᴿ": "rosmar",
+    "学ᵁ": "universitat",
+    "鹿ᴮ": "boac",
+    "兽ᴷᴿ": "karibu",
+    "药ᴬ": "apotek",
+    "木ᴮᴺ": "banjan",
+    "炎ᴷᴿ": "koriz",
+    "结ᴷᵀ": "knot",
+    "药ᶠᶜ": "farmaci",
+    "歼": "eksterm",
+    "蛀牙": "kari",
+    "板ᴷ": "karton",
+    "齿ᴷ": "kanin",
+    "歌ᵀ": "tanka",
+    "网ᵀ": "tenis",
+    "南ᴬ": "antarkt",
+    "木ˢᵀ": "strob",
+    "菌ᴹᴱ": "miceli",
+    "兽ᴮᴿ": "bradip",
+    "木ᴿᴮ": "robur",
+    "菌ᴬᵁ̆": "aŭrikulari",
+    "球ᶠ": "futbal",
+    "木ᴺᴳ": "negund",
+    "果ᶜ": "citron",
+    "木ᴾᴹ": "pumili",
+    "草ᴸᴮ": "labrusk",
+    "草ᴰᶠ": "dafodil",
+    "女低": "kontralt",
+    "鼓ᴬ": "aplaŭd",
+    "星ˢᵀ": "satelit",
+    "虫ᴸᶜ": "licen",
+    "库ᴮ": "bibliotek",
+    "木ᴷᴬˢ": "kastane",
+    "远ᴴ": "hipermetrop",
+    "裤ᴷ": "kalson",
+    "鸟ˢᴱ": "streptopeli",
+    "木ᴹˢ": "malus",
+    "鸟ᴷᴮ": "kolibr",
+    "兽ᵁ": "unaŭ",
+    "具ᴹ": "mebl",
+    "草ᴳˢ": "gosipi",
+    "木ᴷˢ": "kupres",
+    "兽ᴰˢ": "desmod",
+    "草ˢᵀᴬ": "stakis",
+    "传ᴸ": "legend",
+    "草ᵀᶻ": "tazet",
+    "虫ᴹᴷ": "makaon",
+    "鱼ᵀᴮ": "turbot",
+    "宫ᵁ": "uter",
+    "木ᴾᴵ": "pirus",
+    "教ᴱ": "eklezi",
+    "宫ᵁ炎ᵀ": "uterit",
+    "虾ᴷᶜ": "karcin",
+    "兽ᴱ": "ekv",
+    "草ᴾᶜ": "pecaj",
+    "极ᴱᴸ": "elektrod",
+    "镜ᵀ": "teleskop",
+    "兽ᴷ": "kiang",
+    "层ˢ": "stratus",
+    "票ᴮᴬ": "balot",
+    "鸟ᴮᴺ": "bantam",
+    "虫ⱽᴺ": "vanes",
+    "磨ᴾᴹ": "pumik",
+    "千ᴷ": "kilometr",
+    "毫ᴹᴹ": "milimetr",
+    "木ᴾᴿ": "pinastr",
+    "兽ᴾᴾ": "pipistrel",
+    "厘ᶜᴹ": "centimetr",
+    "菌ᴹᶻ": "mikoriz",
+    "兽ᴰ": "ding",
+    "草ᴱᴬ": "eglanteri",
+    "兽ᴼᶜ": "ocelot",
+    "鱼ˢⱽ": "skvaten",
+    "木ᴸᴿ": "larici",
+    "兽ᴾᵀ": "pterop",
+    "兽ⱽᴸ": "valabi",
+    "邮ᶠ": "filatel",
+    "邮ᶠᴵ": "filateli",
+    "本": "instinkt",
+    "睡ᴾ": "piĵam",
+    "分ᴹᴸ": "molekul",
+    "草ᴹᴳ": "martagon",
+    "虫ᵀ": "tine",
+    "医ᴴ": "hospital",
+    "草ᴰᴿ": "dioskore",
+    "天蛾": "sfing",
+    "虫ᴬᴵ": "akeronti",
+    "虫ᴬᴴ̂": "ah^eronti",
+    "虫ᴬᴾ": "atropos",
+    "菌ᴬᴳ": "agarik",
+    "菌ᴹᵀ": "macutak",
+    "鹅膏": "amanit",
+    "菇": "bolet",
+    "鸡油菌": "kantarel",
+    "菌ˢ̂": "ŝitak",
+    "菌ᵀᴹ": "tremel",
+    "菌ᴹᴸ": "meruli",
+    "菌ᴷᴿ": "kortici",
+    "菌ᴬᴿ": "armilari",
+    "菌ᴬ": "astre",
+    "菌ᴮⱽ": "boviste",
+    "菌ᴱᴺ": "entolom",
+    "菌ᶠᵀ": "fistulin",
+    "菌ᶠᴸ": "foliot",
+    "菌ᴳ": "geastr",
+    "菌ᴳᴿ": "giromitr",
+    "菌ᴴᴸ": "helvel",
+    "菌ᴴ": "hidn",
+    "菌ᴴᶠ": "hifolom",
+    "菌ᴴᴳ": "higrocib",
+    "菌ᴴᴿ": "higrofor",
+    "菌ᴵ": "inocib",
+    "菌ᴷ": "klatr",
+    "菌ᴷⱽ": "klavari",
+    "菌ᴷᴸ": "klitocib",
+    "菌ᴷᴮ": "kolibi",
+    "菌ᴷᴾ": "kopren",
+    "菌ᴷᴼ": "kortinari",
+    "菌ᴷᵀ": "kraterel",
+    "菌ᴸ": "lakari",
+    "菌ᴸᴿ": "laktari",
+    "菌ᴸᴾ": "lepiot",
+    "菌ᴸˢ": "lepist",
+    "菌ᴸᴷ": "likoperd",
+    "菌ᴹˢ": "marasmi",
+    "菌ᴹᴷ": "morkel",
+    "菌ᴾᴷ": "paksil",
+    "菌ᴾ": "peziz",
+    "菌ᴾᵁ̆": "pleu^rot",
+    "菌ᴾᴸ": "plute",
+    "菌ᴾᴾ": "polipor",
+    "菌ᴿ": "rusul",
+    "菌ˢᵀ": "strofari",
+    "菌ᵀᴷ": "trikolom",
+    "菌ᵀ": "truf",
+    "菌ⱽᴸ": "volvariel",
+    "菌ᶜ̂": "c^ampinjon",
+    "菌ᴹᴺ": "micen"
+  },
+  "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
+  "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
+  "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
+  "current_item_count": 10640,
+  "current_csv_count": 10894,
+  "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
+  "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
+  "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
+  "four_shared_assignment_manifest_sha256": "b1d1f2781e4131a88499722fc9309ddc783554505f131cd75409d4a84b5b4d75",
+  "uve_assignment_manifest": "data/uve-assignments-20261017.json",
+  "uve_assignment_manifest_sha256": "fc3acc1523d35c94e1955c29ec92ff04684e69c564ca39da4881d5bc4e2244ad",
+  "observatori_assignment_manifest": "data/observatori-assignment-20261017.json",
+  "observatori_assignment_manifest_sha256": "d8b61e22f040212b1619ef1fcaa1a39f58e1735ed92e356a5be094e900b5ecd7",
+  "three_short_assignment_manifest": "data/three-short-assignments-20261017.json",
+  "three_short_assignment_manifest_sha256": "8c681933fa1bc5e4a127da385ff3dbf4bf3adf7ad513291d6f467f80069effe4",
+  "pre_three_short_profile": {
+    "id": "pre-three-short-20261017",
+    "csv": "data/pejvo_piv_pre_three_short_20261017.csv",
+    "snippet_csv": "data/snippet_pre_three_short_20261017.csv",
+    "csv_sha256": "4d32d2eb5331c8d0d90e8d3995b6a27c1e8a108eb09c281c54c598db21cf48fd",
+    "snippet_csv_sha256": "22536c3a1348f2da787fadd86468dc1a8779f520dadff15abc93b7b2b339c30e"
+  },
+  "protez_ranc_assignment_manifest": "data/protez-ranc-assignments-20261017.json",
+  "protez_ranc_assignment_manifest_sha256": "3491328f8d6d1c32534b844731d5ebabd0de4db03c69b9dad0112a9131b206bd",
+  "four_reviewed_assignment_manifest": "data/four-reviewed-assignments-20261017.json",
+  "four_reviewed_assignment_manifest_sha256": "eadc8645b5c049440bf34a45cca975ba6ae394cc2589186af34049ed04217013",
+  "sutur_fraj_assignment_manifest": "data/sutur-fraj-assignments-20261017.json",
+  "sutur_fraj_assignment_manifest_sha256": "19205ad78fbd88208119a3e03ed30bc7104d2e66a542a7646a5c95996c5c4d64",
+  "nostalgi_onk_fortres_assignment_manifest": "data/nostalgi-onk-fortres-assignments-20261017.json",
+  "nostalgi_onk_fortres_assignment_manifest_sha256": "aae9162c2d1b8ce253af1bf6be927f8dbb45752fc9137dd0093f53e2220e06a1",
+  "satir_assignment_manifest": "data/satir-assignment-20261017.json",
+  "satir_assignment_manifest_sha256": "8ad557482504a6e48cf5ef0142e95c3febc3022289bf2fe64a8105fee026b439",
+  "pre_satir_profile": {
+    "id": "pre-satir-20261017",
+    "csv": "data/pejvo_piv_pre_satir_20261017.csv",
+    "snippet_csv": "data/snippet_pre_satir_20261017.csv",
+    "csv_sha256": "ec6d04c11d3bee9fc2063342b73b884c1fc02819a736dc033f5b6e99e320f6c8",
+    "snippet_csv_sha256": "803a60e0b5b7017601378681876b30f15d926d4b2028694f116c009e0f7ec416"
+  },
+  "ownership_transfers": {
+    "讽": {
+      "old": "karikatur",
+      "current": "satir",
+      "old_profile": "pre-satir-20261017"
+    },
+    "精ˢ": {
+      "old": "spermat",
+      "current": "silf",
+      "old_profile": "pre-sperm-distinction-20261018"
+    },
+    "妆": {
+      "old": "tualet",
+      "current": "dot",
+      "old_profile": "pre-dot-greft-20261018"
+    },
+    "鸟ᴬᴸ": {
+      "old": "alced",
+      "current": "alcion",
+      "old_profile": "pre-las-20261017"
+    },
+    "旋ᴾ": {
+      "old": "pivot",
+      "current": "piruet",
+      "old_profile": "pre-las-20261017"
+    },
+    "赏": {
+      "old": "aprez",
+      "current": "admir",
+      "old_profile": "pre-las-20261017"
+    },
+    "洪": {
+      "old": "diluv",
+      "current": "inund",
+      "old_profile": "pre-las-20261017"
+    },
+    "泡": {
+      "old": "ampol",
+      "current": "ŝaŭm",
+      "old_profile": "pre-las-20261017"
+    },
+    "绘": {
+      "old": "desegn",
+      "current": "piktur",
+      "old_profile": "pre-las-20261017"
+    }
+  },
+  "sperm_distinction_manifest": "data/sperm-distinction-20261018.json",
+  "sperm_distinction_manifest_sha256": "3c91b271b07d7ffe7a664887c726239a249b67084a0c2e8b49c202c18a52ce42",
+  "pre_sperm_distinction_profile": {
+    "id": "pre-sperm-distinction-20261018",
+    "csv": "data/pejvo_piv_pre_sperm_distinction_20261018.csv",
+    "snippet_csv": "data/snippet_pre_sperm_distinction_20261018.csv",
+    "csv_sha256": "87e9317a0fc35ef1ae50462002ec8143b129c3e64112f4eda360336796fe50fb",
+    "snippet_csv_sha256": "d9aa07044691264d371b2e526b7167264e3cc41790e8e6bb948ed829997d7ff7"
+  },
+  "dot_greft_manifest": "data/dot-greft-20261018.json",
+  "dot_greft_manifest_sha256": "b343dcaa9eaf1d7e5fb35c57cbca3c63ae8626cd453692ca86f57d2007f0d762",
+  "pre_dot_greft_profile": {
+    "id": "pre-dot-greft-20261018",
+    "csv": "data/pejvo_piv_pre_dot_greft_20261018.csv",
+    "snippet_csv": "data/snippet_pre_dot_greft_20261018.csv",
+    "csv_sha256": "3219d77284ddf21c90b6d33a580ead00a3c38b2628b09ed205883c9255f6bd65",
+    "snippet_csv_sha256": "22ef2de51e53bd19314b6c7f140aa8d82b0914bd71bfdd0b2c943cbc71591f07"
+  },
+  "six_assignments_manifest": "data/six-assignments-20261020.json",
+  "six_assignments_manifest_sha256": "8f413aeb106fe427cdd879841d6c146cfb08c36c99ac918294184db2e6bcdb05",
+  "mikrob_diafragm_manifest": "data/mikrob-diafragm-20261020.json",
+  "mikrob_diafragm_manifest_sha256": "d201d14d588e26f7ad57d378fba3f15e8f40a54d720de7b66206b0d4f9443afc",
+  "tril_sfinks_alcion_manifest": "data/tril-sfinks-alcion-20261021.json",
+  "tril_sfinks_alcion_manifest_sha256": "9e47fecffea19c2c0160a2d6dc13972198af9c62bade63530ff82b9572e334e7",
+  "bird_group_metadata_manifest": "data/bird-group-metadata-20261021.json",
+  "bird_group_metadata_manifest_sha256": "bc15d533f922d7de8d78e4c6135401bb910e1c7c017b60fd3b04ad750ed8120f",
+  "anksi_manifest": "data/anksi-20261024.json",
+  "anksi_manifest_sha256": "ced409391f9e213cc8e95ebaeca4c47853cd1d6e829449a273df8b1f0ba17f5b",
+  "shtip_pensi_sankci_manifest": "data/shtip-pensi-sankci-20261024.json",
+  "shtip_pensi_sankci_manifest_sha256": "8e7406af9d482302f49ade7779c6916fc9e4182a3b986b9f393b04840f9d9e2d",
+  "four_assignments_manifest": "data/four-assignments-20261025.json",
+  "four_assignments_manifest_sha256": "b1e2617a2037e7f1e85ed1f6a9d450443fb62c98c18daf5a26621515e36883a0",
+  "armatur_reeds_manifest": "data/armatur-reeds-20261025.json",
+  "armatur_reeds_manifest_sha256": "351bc4b0060ac10dfd9b5c200bb2d3ac00d6f674a8db8621da4fdf75ea40ce23",
+  "letargi_manifest": "data/letargi-20261025.json",
+  "letargi_manifest_sha256": "4d0ca63cb7e556a1f6e92e304a912e9c47090086253a8a116aaf8ae1a3f40578",
+  "madz_tribord_manifest": "data/madz-tribord-20261025.json",
+  "madz_tribord_manifest_sha256": "148bf6bb51d9d891d532a477a375bb7afe945e2d4e9179ee7972046aeea9245f",
+  "shmalc_sfeg_manifest": "data/shmalc-sfeg-20261025.json",
+  "shmalc_sfeg_manifest_sha256": "3a97022e600ff97e0d770ede395d969fd1f548b88de067fcc76dda76c9733c0e",
+  "klarion_manifest": "data/klarion-20261026.json",
+  "klarion_manifest_sha256": "a84185c93b67245c97653bacb16e2d4b5d8a7c6ce445e0416ac74dd731add63e",
+  "sozi_fobi_manifest": "data/sozi-fobi-20261026.json",
+  "sozi_fobi_manifest_sha256": "d4d9e7b7848d8e069408ee565adbec948d1bf8adbb17703abb505e5b88ec1bbc",
+  "stal_manifest": "data/stal-20261026.json",
+  "stal_manifest_sha256": "b122cec0f7672505fc89ff39a6143d71ff80a53bb13478e776cd482954c79193",
+  "fuz_manifest": "data/fuz-20261029.json",
+  "fuz_manifest_sha256": "e18ea4a3e1aa778f32f38d882736590cae9276797ff422e117e0e352cc36aaf5",
+  "ligatur_manifest": "data/ligatur-20261031.json",
+  "ligatur_manifest_sha256": "033378d2e81c7dfbb80283414f26a173e5dc88d5f58a66236fc6ee5d0a175a37",
+  "adopted_20261101_manifest": "data/adopted-20261101.json",
+  "adopted_20261101_manifest_sha256": "ef0c56dbf959364b897c8e2fa4bdad97caa8ce5d7cce491e6b3137201d74e982",
+  "eufori_sofism_20261102_manifest": "data/eufori-sofism-20261102.json",
+  "eufori_sofism_20261102_manifest_sha256": "045959d1f1dc4de511db1dd3deff50924d8e65de51a8b04d0c104846b91cbc27",
+  "hibisk_20261102_manifest": "data/hibisk-20261102.json",
+  "hibisk_20261102_manifest_sha256": "c01d5890d61099044fd86b6271d16b425b9ec3c0452fdd5722e2a6daa04b8f31",
+  "four_assignments_20261106_manifest": "data/four-assignments-20261106.json",
+  "four_assignments_20261106_manifest_sha256": "e4635ac5920468c1d09c6e17ad12c42a430396d65a6f82a9516e4235c38d9593",
+  "three_assignments_20261107_manifest": "data/three-assignments-20261107.json",
+  "three_assignments_20261107_manifest_sha256": "09305f5a544bdda0f3705fc7d1867f46aa03c700b36a915194d4bb0bd4b5d5ac",
+  "five_assignments_20261107_manifest": "data/five-assignments-20261107.json",
+  "five_assignments_20261107_manifest_sha256": "80691d76507e56962173527ec408c4097ac5a5661719b5cfe3d43a9081f7f808",
+  "three_shared_assignments_20261107_manifest": "data/three-shared-assignments-20261107.json",
+  "three_shared_assignments_20261107_manifest_sha256": "d10388dd6ff9951263c07d297547a1bd8e5bb42dd88e485f580da4048a2828e8",
+  "infest_assignment_20261107_manifest": "data/infest_20261107.json",
+  "infest_assignment_20261107_manifest_sha256": "9434189b97d20bc1c5d52bccb4e798d4d5fc1116b65c7202bb7062b3446f974e",
+  "frog_assignment_20261107_manifest": "data/frog_20261107.json",
+  "frog_assignment_20261107_manifest_sha256": "bdb9c0128a2b776671bb0ebd8b195f9b9380e75181ac55a5d6d94b2186f7e1c1",
+  "mitoz_assignment_20261108_manifest": "data/mitoz_20261108.json",
+  "mitoz_assignment_20261108_manifest_sha256": "7bf02003896ecdd174c9bf5f3823b1c803b79d61ed8ed77cb886d07c5fa9a168",
+  "spekulativ_assignment_20261108_manifest": "data/spekulativ_20261108.json",
+  "spekulativ_assignment_20261108_manifest_sha256": "aca5b3c4e08620115984d6dff8abb5bc52f73073f4b49bea90250129be2aed75",
+  "explicit_sense_assignments_path": "data/explicit_sense_assignments_20261111.json",
+  "explicit_sense_assignments_sha256": "109b04c5a0b7ebd3cd26ac919cd3447e61eca38c21977a6f12957e3020eac4fc",
+  "canonical_explicit_senses_path": "エスペラント語根＿漢字割り当て＿20260630/_explicit_occurrence_senses.json",
+  "invit_nefrit_assignment_20261111_manifest": "data/invit_nefrit_20261111.json",
+  "invit_nefrit_assignment_20261111_manifest_sha256": "a38394bbe277de990324fa17c4460e39c7374da8ba34c2bf41a89d6003447142",
+  "vermicel_pivot_assignment_20261112_manifest": "data/vermicel_pivot_20261112.json",
+  "vermicel_pivot_assignment_20261112_manifest_sha256": "8e1cf420a7e199bf06de5e2c7343b37f6726bb744452d2dc708c360c97495c7b",
+  "admir_assignment_20261113_manifest": "data/admir_20261113.json",
+  "admir_assignment_20261113_manifest_sha256": "ed5bb9d96bf7dc69b8fb75896153919545f58ae397b1a94a8c60cce9c4f46580",
+  "inteligent_assignment_20261113_manifest": "data/inteligent_20261113.json",
+  "inteligent_assignment_20261113_manifest_sha256": "eb903ac67a6e6d97f641d8cbd3f22f6d6756d40c4c581bdace11dffa62204142",
+  "inund_assignment_20261113_manifest": "data/inund_20261113.json",
+  "inund_assignment_20261113_manifest_sha256": "0610e3e0d61207249a4533cc8784d79fe7dd99fa5ad0dee10779c349b55113d0",
+  "masag_pauz_assignment_20261114_manifest": "data/masag_pauz_20261114.json",
+  "masag_pauz_assignment_20261114_manifest_sha256": "23432c6c8bc183c31935bb59ae82c0cca1cd51e4a1336dbdcdec74255abe4511",
+  "gajn_sor_assignment_20261114_manifest": "data/gajn_sor_20261114.json",
+  "gajn_sor_assignment_20261114_manifest_sha256": "b513b2cdbee178feec37ac89d62a3d2d797d09a9a22faf58149853d7e2b3db55",
+  "sakristi_sambuk_svarm_assignment_20261114_manifest": "data/sakristi_sambuk_svarm_20261114.json",
+  "sakristi_sambuk_svarm_assignment_20261114_manifest_sha256": "23fe3ea630430b914befef8b0242057cb1ccf567ba0f6c4784897568210c5f46",
+  "beton_assignment_20261114_manifest": "data/beton_20261114.json",
+  "beton_assignment_20261114_manifest_sha256": "de08e2f858ae00975ab5356e88f421eb38562da75d84ac0235cf1a203bf18a4f",
+  "ego_assignment_20261115_manifest": "data/ego_20261115.json",
+  "ego_assignment_20261115_manifest_sha256": "8375eb7000ab94b6f6105c9ba2b9a99e597c84670ceb1f6e2a492bccca467eb5",
+  "rekrut_assignment_20261115_manifest": "data/rekrut_20261115.json",
+  "rekrut_assignment_20261115_manifest_sha256": "0b09ff9ec517cec8867e14ab4a2f2563f8e429030cd40590dcf644c854778aae",
+  "grenat_assignment_20261115_manifest": "data/grenat_20261115.json",
+  "grenat_assignment_20261115_manifest_sha256": "845f0f766202b7f6d096b960a970cdb15f0c1f6338340ce919d67d348e353db6",
+  "saum_ampol_assignment_20261115_manifest": "data/saum_ampol_20261115.json",
+  "saum_ampol_assignment_20261115_manifest_sha256": "5f8fd5ac15284c4885860bc8b5e5e2ba2c42949db701a6d7e378ad9516c58fbe",
+  "kvorum_assignment_20261115_manifest": "data/kvorum_20261115.json",
+  "kvorum_assignment_20261115_manifest_sha256": "8afec0059ad49551b897c35ae2f52a192472195a1dd14e3084c2f2e98da79d22",
+  "desegn_piktur_assignment_20261116_manifest": "data/desegn_piktur_20261116.json",
+  "desegn_piktur_assignment_20261116_manifest_sha256": "189b45b3a69ca0d4475a73dc64449e84033428039d6b2560d2f46e9895d39533",
+  "flan_assignment_20261118_manifest": "data/flan_20261118.json",
+  "flan_assignment_20261118_manifest_sha256": "5f02e9f5b99714526dce78b909ed8ff3ce9d9f6573965fa6b2b71d01d448485f",
+  "aline_ekvator_20261118_manifest": "data/aline_ekvator_20261118.json",
+  "aline_ekvator_20261118_manifest_sha256": "ada68671e227fef7791f09c2df48e0e62f0ac1354bd43729aa61bd850aa87685",
+  "halofit_deodar_20261120_manifest": "data/halofit_deodar_20261120.json",
+  "halofit_deodar_20261120_manifest_sha256": "ed3873246228b5c96888c43703344077cdcc05629c7f91abcbac7474341dee85",
+  "duk_20261120_manifest": "data/duk_20261120.json",
+  "duk_20261120_manifest_sha256": "e466f314a2dbcd7acf8ce03fd512bcee85cd9e69fe4da805638ced3bfbd865d2",
+  "hektar_dig_20261120_manifest": "data/hektar_dig_20261120.json",
+  "hektar_dig_20261120_manifest_sha256": "5d6a66e85e8baf3d9af0f4c581936db8e093d4eff89fe94a9d0d00a896149e7b",
+  "six_roots_20261121_manifest": "data/six_roots_20261121.json",
+  "six_roots_20261121_manifest_sha256": "15720fa0b94e553eb9e2f27d740f9c079c4399a3e68281a42bc67563bb113517",
+  "unci_fenikopter_20261123_manifest": "data/unci_fenikopter_20261123.json",
+  "unci_fenikopter_20261123_manifest_sha256": "ac457709097eea97b76933360930dc565e265b51756bbcf3fb1e172c14e08d2b",
+  "polen_otari_pakiderm_20261123_manifest": "data/polen_otari_pakiderm_20261123.json",
+  "polen_otari_pakiderm_20261123_manifest_sha256": "f75d9ba5c3a5fcb4009ab8ffd4812f38cfdcd80f3d25cbfd8aaeb9046c1879fb",
+  "singleton_roots_20261123_manifest": "data/singleton_roots_20261123.json",
+  "singleton_roots_20261123_manifest_sha256": "661b0d0f23fc676faa4f35077acee22c3a9510216978aa0e90301a5188dd0dbb",
+  "impertinent_supermarkt_20261123_manifest": "data/impertinent_supermarkt_20261123.json",
+  "impertinent_supermarkt_20261123_manifest_sha256": "0db4281ad4be8953264d5a663e453475a91a8de0e118f1d02c12e4aa4f2df34f",
+  "university_reindeer_20261123_manifest": "data/university_reindeer_20261123.json",
+  "university_reindeer_20261123_manifest_sha256": "78a8a20c8ea17487a003e3e0e48e04921c3acfafa16717ac6d55f04b65333719",
+  "apotek_20261124_manifest": "data/apotek_20261124.json",
+  "apotek_20261124_manifest_sha256": "5cf84547092c5ade1dc67d02798b943682bdf19f30ad7c378d197c956f0b3cd3",
+  "banjan_farmaci_20261124_manifest": "data/banjan_farmaci_20261124.json",
+  "banjan_farmaci_20261124_manifest_sha256": "3b45b68920fbc58f0ffae41628144a0c88e91fd622c5c1a228cb4db4872c1641",
+  "kari_tenis_20261124_manifest": "data/kari_tenis_20261124.json",
+  "kari_tenis_20261124_manifest_sha256": "81c932a2212e6132b1b32bf575fbd1fb46563bb31dc5f7b6a809079620953780",
+  "antarkt_20261125_manifest": "data/antarkt_20261125.json",
+  "antarkt_20261125_manifest_sha256": "55def374f5ca62d327ba0ae36a48fa3bc63554db3909a09b9336196c76269d14",
+  "strob_miceli_bradip_20261125_manifest": "data/strob_miceli_bradip_20261125.json",
+  "strob_miceli_bradip_20261125_manifest_sha256": "1f75e24562e93e82333fc7cb5733a63faf69f5f8b2418c6d2eaa99b3f5c32f2e",
+  "oak_woodear_football_maple_lemon_20261127_manifest": "data/oak_woodear_football_maple_lemon_20261127.json",
+  "oak_woodear_football_maple_lemon_20261127_manifest_sha256": "aaa2d506ee2ab6d8b6bdd9328cc7d91d9731911eee2233bc1f60b1e0ede09789",
+  "pumili_labrusk_dafodil_kontralt_20261128_manifest": "data/pumili_labrusk_dafodil_kontralt_20261128.json",
+  "pumili_labrusk_dafodil_kontralt_20261128_manifest_sha256": "873987e10b5d723d8ed42927b1a40efa5a6ce0bc8a80ad83d5c714b2838dcc85",
+  "aplaud_satelit_licen_20261128_manifest": "data/aplaud_satelit_licen_20261128.json",
+  "aplaud_satelit_licen_20261128_manifest_sha256": "c1b9c6755ee1490e549a976ed46ada0a84431d580e5c06608154e3abe2b67e19",
+  "bibliotek_20261128_manifest": "data/bibliotek_20261128.json",
+  "bibliotek_20261128_manifest_sha256": "f7da9e6ab5a5bd7e72a4b366654148ef70efbe2835ed73175e260ecf8e77f43a",
+  "kastane_hipermetrop_kalson_streptopeli_20261128_manifest": "data/kastane_hipermetrop_kalson_streptopeli_20261128.json",
+  "kastane_hipermetrop_kalson_streptopeli_20261128_manifest_sha256": "117f4d3466d290b77d228534a196b4477b9081471836b9591384e06a24fec6a1",
+  "malus_kolibr_unau_mebl_20261128_manifest": "data/malus_kolibr_unau_mebl_20261128.json",
+  "malus_kolibr_unau_mebl_20261128_manifest_sha256": "cc59558f486830c9bd9f684293b664f31c5e93262321fbe6a1c787a75afdf46d",
+  "gosipi_kupres_desmod_stakis_legend_20261128_manifest": "data/gosipi_kupres_desmod_stakis_legend_20261128.json",
+  "gosipi_kupres_desmod_stakis_legend_20261128_manifest_sha256": "596af27a3f062c7331aea6425d528ee6f07e13d24a74ab398793aa8f80a28d68",
+  "tazet_makaon_turbot_uter_pirus_eklezi_20261128_manifest": "data/tazet_makaon_turbot_uter_pirus_eklezi_20261128.json",
+  "tazet_makaon_turbot_uter_pirus_eklezi_20261128_manifest_sha256": "9d458397e4fc01c76f716b01691fa6b61a8725780ed1c6b2846256fb9a4d052c",
+  "karcin_ekv_pecaj_elektrod_20261129_manifest": "data/karcin_ekv_pecaj_elektrod_20261129.json",
+  "karcin_ekv_pecaj_elektrod_20261129_manifest_sha256": "a8176b1dd6f3593d8043f5d2a4b86381682341179e1ad889af8d237066d26336",
+  "teleskop_pumik_eleven_20261129_manifest": "data/teleskop_pumik_eleven_20261129.json",
+  "teleskop_pumik_eleven_20261129_manifest_sha256": "181942f52dc142caed7e8fc3dbb48ccd4a574d473255599ce86ba28be6556948",
+  "centimetr_mikoriz_ding_20261129_manifest": "data/centimetr_mikoriz_ding_20261129.json",
+  "centimetr_mikoriz_ding_20261129_manifest_sha256": "9fad176ec4537d03aa803c8aa5456f46124eebf482789df12f287f588772fcc2",
+  "rose_bat_pine_eight_20261129_manifest": "data/rose_bat_pine_eight_20261129.json",
+  "rose_bat_pine_eight_20261129_manifest_sha256": "b12f8b5a3b6f23387f409d6ef125895b81bb3634101f7f6a6ebf49f859d5f542",
+  "instinkt_moth_eleven_20261129_manifest": "data/instinkt_moth_eleven_20261129.json",
+  "instinkt_moth_eleven_20261129_manifest_sha256": "4b2dd6f8d34d79f63bad9fb5fb1e289eec0d36aecdd0cfb18013af49a41aa1d7",
+  "mushrooms_49_20261201_manifest": "data/mushrooms_49_20261201.json",
+  "mushrooms_49_20261201_manifest_sha256": "3cfb7c39fb5361c47a93e7722cb1709929a7ec52262139537f63ac285f8044ef"
+}

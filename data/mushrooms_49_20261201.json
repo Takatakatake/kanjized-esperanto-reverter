@@ -1,0 +1,286 @@
+{
+  "revision": "mushrooms-49-20261201",
+  "changes": {
+    "agarik": {
+      "old": "菌ᴬᴳ",
+      "current": "茸"
+    },
+    "macutak": {
+      "old": "菌ᴹᵀ",
+      "current": "松茸"
+    },
+    "amanit": {
+      "old": "鹅膏",
+      "current": "茸ᴬᴹ"
+    },
+    "bolet": {
+      "old": "菇",
+      "current": "茸ᴮ"
+    },
+    "kantarel": {
+      "old": "鸡油菌",
+      "current": "茸ᴷᴺ"
+    },
+    "ŝitak": {
+      "old": "菌ˢ̂",
+      "current": "茸ˢ̂"
+    },
+    "tremel": {
+      "old": "菌ᵀᴹ",
+      "current": "茸ᵀᴹ"
+    },
+    "meruli": {
+      "old": "菌ᴹᴸ",
+      "current": "茸ᴹᴸ"
+    },
+    "kortici": {
+      "old": "菌ᴷᴿ",
+      "current": "茸ᴷᴿ"
+    },
+    "armilari": {
+      "old": "菌ᴬᴿ",
+      "current": "茸ᴬᴿ"
+    },
+    "astre": {
+      "old": "菌ᴬ",
+      "current": "茸ᴬ"
+    },
+    "boviste": {
+      "old": "菌ᴮⱽ",
+      "current": "茸ᴮⱽ"
+    },
+    "entolom": {
+      "old": "菌ᴱᴺ",
+      "current": "茸ᴱᴺ"
+    },
+    "fistulin": {
+      "old": "菌ᶠᵀ",
+      "current": "茸ᶠᵀ"
+    },
+    "foliot": {
+      "old": "菌ᶠᴸ",
+      "current": "茸ᶠᴸ"
+    },
+    "geastr": {
+      "old": "菌ᴳ",
+      "current": "茸ᴳ"
+    },
+    "giromitr": {
+      "old": "菌ᴳᴿ",
+      "current": "茸ᴳᴿ"
+    },
+    "helvel": {
+      "old": "菌ᴴᴸ",
+      "current": "茸ᴴᴸ"
+    },
+    "hidn": {
+      "old": "菌ᴴ",
+      "current": "茸ᴴ"
+    },
+    "hifolom": {
+      "old": "菌ᴴᶠ",
+      "current": "茸ᴴᶠ"
+    },
+    "higrocib": {
+      "old": "菌ᴴᴳ",
+      "current": "茸ᴴᴳ"
+    },
+    "higrofor": {
+      "old": "菌ᴴᴿ",
+      "current": "茸ᴴᴿ"
+    },
+    "inocib": {
+      "old": "菌ᴵ",
+      "current": "茸ᴵ"
+    },
+    "klatr": {
+      "old": "菌ᴷ",
+      "current": "茸ᴷ"
+    },
+    "klavari": {
+      "old": "菌ᴷⱽ",
+      "current": "茸ᴷⱽ"
+    },
+    "klitocib": {
+      "old": "菌ᴷᴸ",
+      "current": "茸ᴷᴸ"
+    },
+    "kolibi": {
+      "old": "菌ᴷᴮ",
+      "current": "茸ᴷᴮ"
+    },
+    "kopren": {
+      "old": "菌ᴷᴾ",
+      "current": "茸ᴷᴾ"
+    },
+    "kortinari": {
+      "old": "菌ᴷᴼ",
+      "current": "茸ᴷᴼ"
+    },
+    "kraterel": {
+      "old": "菌ᴷᵀ",
+      "current": "茸ᴷᵀ"
+    },
+    "lakari": {
+      "old": "菌ᴸ",
+      "current": "茸ᴸ"
+    },
+    "laktari": {
+      "old": "菌ᴸᴿ",
+      "current": "茸ᴸᴿ"
+    },
+    "lepiot": {
+      "old": "菌ᴸᴾ",
+      "current": "茸ᴸᴾ"
+    },
+    "lepist": {
+      "old": "菌ᴸˢ",
+      "current": "茸ᴸˢ"
+    },
+    "likoperd": {
+      "old": "菌ᴸᴷ",
+      "current": "茸ᴸᴷ"
+    },
+    "marasmi": {
+      "old": "菌ᴹˢ",
+      "current": "茸ᴹˢ"
+    },
+    "morkel": {
+      "old": "菌ᴹᴷ",
+      "current": "茸ᴹᴷ"
+    },
+    "paksil": {
+      "old": "菌ᴾᴷ",
+      "current": "茸ᴾᴷ"
+    },
+    "peziz": {
+      "old": "菌ᴾ",
+      "current": "茸ᴾ"
+    },
+    "pleu^rot": {
+      "old": "菌ᴾᵁ̆",
+      "current": "茸ᴾᵁ̆"
+    },
+    "plute": {
+      "old": "菌ᴾᴸ",
+      "current": "茸ᴾᴸ"
+    },
+    "polipor": {
+      "old": "菌ᴾᴾ",
+      "current": "茸ᴾᴾ"
+    },
+    "rusul": {
+      "old": "菌ᴿ",
+      "current": "茸ᴿ"
+    },
+    "strofari": {
+      "old": "菌ˢᵀ",
+      "current": "茸ˢᵀ"
+    },
+    "trikolom": {
+      "old": "菌ᵀᴷ",
+      "current": "茸ᵀᴷ"
+    },
+    "truf": {
+      "old": "菌ᵀ",
+      "current": "茸ᵀ"
+    },
+    "volvariel": {
+      "old": "菌ⱽᴸ",
+      "current": "茸ⱽᴸ"
+    },
+    "c^ampinjon": {
+      "old": "菌ᶜ̂",
+      "current": "茸ᶜ̂"
+    },
+    "micen": {
+      "old": "菌ᴹᴺ",
+      "current": "茸ᴹᴺ"
+    }
+  },
+  "group_counts": {
+    "松茸": [
+      0,
+      1
+    ],
+    "茸": [
+      0,
+      48
+    ],
+    "菇": [
+      1,
+      0
+    ],
+    "菌": [
+      87,
+      41
+    ],
+    "鸡油菌": [
+      1,
+      0
+    ],
+    "鹅膏": [
+      1,
+      0
+    ]
+  },
+  "safe_reverse_aliases": {
+    "菌ᴬᴳ": "agarik",
+    "菌ᴹᵀ": "macutak",
+    "鹅膏": "amanit",
+    "菇": "bolet",
+    "鸡油菌": "kantarel",
+    "菌ˢ̂": "ŝitak",
+    "菌ᵀᴹ": "tremel",
+    "菌ᴹᴸ": "meruli",
+    "菌ᴷᴿ": "kortici",
+    "菌ᴬᴿ": "armilari",
+    "菌ᴬ": "astre",
+    "菌ᴮⱽ": "boviste",
+    "菌ᴱᴺ": "entolom",
+    "菌ᶠᵀ": "fistulin",
+    "菌ᶠᴸ": "foliot",
+    "菌ᴳ": "geastr",
+    "菌ᴳᴿ": "giromitr",
+    "菌ᴴᴸ": "helvel",
+    "菌ᴴ": "hidn",
+    "菌ᴴᶠ": "hifolom",
+    "菌ᴴᴳ": "higrocib",
+    "菌ᴴᴿ": "higrofor",
+    "菌ᴵ": "inocib",
+    "菌ᴷ": "klatr",
+    "菌ᴷⱽ": "klavari",
+    "菌ᴷᴸ": "klitocib",
+    "菌ᴷᴮ": "kolibi",
+    "菌ᴷᴾ": "kopren",
+    "菌ᴷᴼ": "kortinari",
+    "菌ᴷᵀ": "kraterel",
+    "菌ᴸ": "lakari",
+    "菌ᴸᴿ": "laktari",
+    "菌ᴸᴾ": "lepiot",
+    "菌ᴸˢ": "lepist",
+    "菌ᴸᴷ": "likoperd",
+    "菌ᴹˢ": "marasmi",
+    "菌ᴹᴷ": "morkel",
+    "菌ᴾᴷ": "paksil",
+    "菌ᴾ": "peziz",
+    "菌ᴾᵁ̆": "pleu^rot",
+    "菌ᴾᴸ": "plute",
+    "菌ᴾᴾ": "polipor",
+    "菌ᴿ": "rusul",
+    "菌ˢᵀ": "strofari",
+    "菌ᵀᴷ": "trikolom",
+    "菌ᵀ": "truf",
+    "菌ⱽᴸ": "volvariel",
+    "菌ᶜ̂": "c^ampinjon",
+    "菌ᴹᴺ": "micen"
+  },
+  "canonical_sidecar_sha256": "3d3b6da22ce082d8d3b6ba2f326b403e39c30c7b62428eebc09d6914b9ec0e80",
+  "baseline_monaco_sha256": "fbc09c6a43360dfc3fe9aeff336e005f5e20cb204aa51feb0528f89ef800e44e",
+  "current_monaco_sha256": "007bd1d370fdc42b13ca8ecc23ca303486fe1aa458b6bbc08226114438498e3a",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10591,
+  "group_count_documentation_changes": 41,
+  "prior_displayed_group_counts": {},
+  "rationale": "Group the 49 mushroom roots under 茸, keeping agarik unmarked and macutak as 松茸. Preserve 木耳, fung as 菌, the fixed edition and prior spellings."
+}

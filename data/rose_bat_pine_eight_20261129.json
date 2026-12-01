@@ -1,0 +1,105 @@
+{
+  "revision": "rose-bat-pine-eight-20261129",
+  "changes": {
+    "eglanteri": {
+      "old": "草ᴱᴬ",
+      "current": "玫ᴱ"
+    },
+    "ocelot": {
+      "old": "兽ᴼᶜ",
+      "current": "猫ᴼ"
+    },
+    "skvaten": {
+      "old": "鱼ˢⱽ",
+      "current": "鲨ˢᵀ"
+    },
+    "larici": {
+      "old": "木ᴸᴿ",
+      "current": "松ᴸ"
+    },
+    "pterop": {
+      "old": "兽ᴾᵀ",
+      "current": "蝠ᴾᵀ"
+    },
+    "valabi": {
+      "old": "兽ⱽᴸ",
+      "current": "袋鼠ⱽ"
+    },
+    "filatel": {
+      "old": "邮ᶠ",
+      "current": "集邮"
+    },
+    "filateli": {
+      "old": "邮ᶠᴵ",
+      "current": "集邮ᶠᴵ"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      62,
+      59
+    ],
+    "木": [
+      256,
+      255
+    ],
+    "松": [
+      8,
+      9
+    ],
+    "猫": [
+      3,
+      4
+    ],
+    "玫": [
+      1,
+      2
+    ],
+    "草": [
+      373,
+      372
+    ],
+    "蝠": [
+      5,
+      6
+    ],
+    "袋鼠": [
+      2,
+      3
+    ],
+    "邮": [
+      3,
+      1
+    ],
+    "集邮": [
+      0,
+      2
+    ],
+    "鱼": [
+      105,
+      104
+    ],
+    "鲨": [
+      2,
+      3
+    ]
+  },
+  "safe_reverse_aliases": {
+    "草ᴱᴬ": "eglanteri",
+    "兽ᴼᶜ": "ocelot",
+    "鱼ˢⱽ": "skvaten",
+    "木ᴸᴿ": "larici",
+    "兽ᴾᵀ": "pterop",
+    "兽ⱽᴸ": "valabi",
+    "邮ᶠ": "filatel",
+    "邮ᶠᴵ": "filateli"
+  },
+  "canonical_sidecar_sha256": "f176a4b8474483baf921a44cefec79eee96b36c47a4ec7bc61b2998b709f0f62",
+  "baseline_monaco_sha256": "5b4e275305c5fcf80b1a0fa18f0d77609efedd1dc022e3b5d92046e750c300dc",
+  "current_monaco_sha256": "7f4978b3852cd1377068348251f5e9450f09e0d65b5d98efa1f00e0eeae182d3",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10632,
+  "group_count_documentation_changes": 812,
+  "prior_displayed_group_counts": {},
+  "rationale": "Use the rose, domestic and wild cat, shark, pine and bat groups for the identified species and the kangaroo group for wallabies. Collecting stamps gives both philately roots a shared complete expression. Keep the existing priority of 蝠ᴾ and 鲨ˢ, both primary groups and all eight historical identifiers."
+}

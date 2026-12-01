@@ -17,7 +17,6 @@ TOOLS_DIR = Path(__file__).resolve().parent
 ROOT = TOOLS_DIR.parent
 DEFAULT_CSV = ROOT / "data" / "pejvo_piv_20260620_reverter.csv"
 DEFAULT_SNIPPET_CSV = ROOT / "エスペラント語根-漢字対応表_スニペット用最小限.csv"
-DEFAULT_MONACO_ALL = ROOT.parent / "kanji-esperanto-monaco" / "all.json"
 EXPECTED_SAMPLE_OUTPUT = (
     "kiam okcidento renkontas orienton kaj surmetas orientan veston, "
     "unu sola lingvo akiras du aspektojn — ambaŭ belajn —, kaj naskiĝas nova kompreno."
@@ -28,7 +27,9 @@ sys.path.insert(0, str(TOOLS_DIR))
 
 logging.getLogger("streamlit.runtime.caching.cache_data_api").setLevel(logging.ERROR)
 
-from build_reverter_dictionary_from_all_json import rows_from_all_json  # noqa: E402
+from build_reverter_dictionary_from_all_json import current_rows_from_all_json  # noqa: E402
+from dictionary_source import CURRENT_CSV, default_monaco_source, validate_current_source  # noqa: E402
+DEFAULT_MONACO_ALL = default_monaco_source()
 with contextlib.redirect_stderr(io.StringIO()):
     from esperanto_converter import (  # noqa: E402
         build_mapping_index,
@@ -50,7 +51,7 @@ def normalize_row(row: dict) -> dict[str, str]:
 
 def check_csv_sync(monaco_all_path: Path, csv_path: Path) -> list[str]:
     data = json.loads(monaco_all_path.read_text(encoding="utf-8"))
-    expected = [normalize_row(row) for row in rows_from_all_json(data)]
+    expected = [normalize_row(row) for row in current_rows_from_all_json(data)]
     actual = [normalize_row(row) for row in load_csv_rows(csv_path)]
 
     errors: list[str] = []
@@ -72,7 +73,7 @@ def check_no_xsystem_residue(monaco_all_path: Path) -> list[str]:
     data = json.loads(monaco_all_path.read_text(encoding="utf-8"))
     bad = sorted({
         str(row["esperanto"])
-        for row in rows_from_all_json(data)
+        for row in current_rows_from_all_json(data)
         if "x" in str(row["esperanto"]) or "^" in str(row["esperanto"])
     })
     if bad:
@@ -136,6 +137,12 @@ def main() -> int:
     args = parser.parse_args()
 
     errors: list[str] = []
+    if args.csv.resolve() == CURRENT_CSV.resolve():
+        try:
+            validate_current_source(args.monaco_all)
+        except (OSError, ValueError) as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
+            return 1
     if not args.monaco_all.exists():
         errors.append(f"Monaco all.json was not found: {args.monaco_all}")
     if not args.csv.exists():
