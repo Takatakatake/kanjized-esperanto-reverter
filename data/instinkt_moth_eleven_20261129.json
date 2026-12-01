@@ -1,0 +1,128 @@
+{
+  "revision": "instinkt-moth-eleven-20261129",
+  "changes": {
+    "instinkt": {
+      "old": "本",
+      "current": "本能"
+    },
+    "piĵam": {
+      "old": "睡ᴾ",
+      "current": "睡衣"
+    },
+    "molekul": {
+      "old": "分ᴹᴸ",
+      "current": "分子"
+    },
+    "martagon": {
+      "old": "草ᴹᴳ",
+      "current": "百合ᴹ"
+    },
+    "tine": {
+      "old": "虫ᵀ",
+      "current": "蛾ᵀ"
+    },
+    "hospital": {
+      "old": "医ᴴ",
+      "current": "医院"
+    },
+    "dioskore": {
+      "old": "草ᴰᴿ",
+      "current": "薯ᴰ"
+    },
+    "sfing": {
+      "old": "天蛾",
+      "current": "蛾ˢ"
+    },
+    "akeronti": {
+      "old": "虫ᴬᴵ",
+      "current": "蛾ᴬ"
+    },
+    "ah^eronti": {
+      "old": "虫ᴬᴴ̂",
+      "current": "蛾ᴬᴴ̂"
+    },
+    "atropos": {
+      "old": "虫ᴬᴾ",
+      "current": "蛾ᴬᵀ"
+    }
+  },
+  "group_counts": {
+    "分": [
+      8,
+      7
+    ],
+    "分子": [
+      0,
+      1
+    ],
+    "医": [
+      3,
+      2
+    ],
+    "医院": [
+      0,
+      1
+    ],
+    "天蛾": [
+      1,
+      0
+    ],
+    "本": [
+      1,
+      0
+    ],
+    "本能": [
+      0,
+      1
+    ],
+    "百合": [
+      1,
+      2
+    ],
+    "睡": [
+      2,
+      1
+    ],
+    "睡衣": [
+      0,
+      1
+    ],
+    "草": [
+      372,
+      370
+    ],
+    "薯": [
+      2,
+      3
+    ],
+    "虫": [
+      103,
+      99
+    ],
+    "蛾": [
+      3,
+      8
+    ]
+  },
+  "safe_reverse_aliases": {
+    "本": "instinkt",
+    "睡ᴾ": "piĵam",
+    "分ᴹᴸ": "molekul",
+    "草ᴹᴳ": "martagon",
+    "虫ᵀ": "tine",
+    "医ᴴ": "hospital",
+    "草ᴰᴿ": "dioskore",
+    "天蛾": "sfing",
+    "虫ᴬᴵ": "akeronti",
+    "虫ᴬᴴ̂": "ah^eronti",
+    "虫ᴬᴾ": "atropos"
+  },
+  "canonical_sidecar_sha256": "f4cee5550e5e663c3b0d519a48339e4ba377674db046af360157d25d680c659a",
+  "baseline_monaco_sha256": "7f4978b3852cd1377068348251f5e9450f09e0d65b5d98efa1f00e0eeae182d3",
+  "current_monaco_sha256": "fbc09c6a43360dfc3fe9aeff336e005f5e20cb204aa51feb0528f89ef800e44e",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10629,
+  "group_count_documentation_changes": 485,
+  "prior_displayed_group_counts": {},
+  "rationale": "Use Japanese and Chinese names for instinct, pajamas, molecules and hospitals, the yam and lily groups, and the moth group for all five zoological roots. Preserve the unmarked mote owner, all historical readings and the independent chemical sfinglipid assignment."
+}

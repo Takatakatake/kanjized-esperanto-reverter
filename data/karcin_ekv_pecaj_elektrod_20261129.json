@@ -1,0 +1,69 @@
+{
+  "revision": "karcin-ekv-pecaj-elektrod-20261129",
+  "changes": {
+    "karcin": {
+      "old": "虾ᴷᶜ",
+      "current": "蟹ᴷᶜ"
+    },
+    "ekv": {
+      "old": "兽ᴱ",
+      "current": "马ᴱ"
+    },
+    "pecaj": {
+      "old": "草ᴾᶜ",
+      "current": "白菜"
+    },
+    "elektrod": {
+      "old": "极ᴱᴸ",
+      "current": "电极"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      66,
+      65
+    ],
+    "极": [
+      8,
+      7
+    ],
+    "电极": [
+      0,
+      1
+    ],
+    "白菜": [
+      0,
+      1
+    ],
+    "草": [
+      374,
+      373
+    ],
+    "虾": [
+      20,
+      19
+    ],
+    "蟹": [
+      3,
+      4
+    ],
+    "马": [
+      5,
+      6
+    ]
+  },
+  "safe_reverse_aliases": {
+    "虾ᴷᶜ": "karcin",
+    "兽ᴱ": "ekv",
+    "草ᴾᶜ": "pecaj",
+    "极ᴱᴸ": "elektrod"
+  },
+  "canonical_sidecar_sha256": "8fbbaecb06de1507636b3cce464170e5b9c6e0acdf5a58c3f86996d3605bf751",
+  "baseline_monaco_sha256": "f73d46f9b8d885e0171f3d7838f3e5260ade7fb5aae0f78e8be6c50f544f5e1c",
+  "current_monaco_sha256": "919936fb5942a449ffdcd1f5ea34eff43c0b4ff4390f1251559efde203198ea0",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10636,
+  "group_count_documentation_changes": 472,
+  "prior_displayed_group_counts": {},
+  "rationale": "Name the crab genus Carcinus and horse genus Equus with the corresponding animal groups. 白菜 names the cabbage; 片aj preserves the independent pec adjective. 电极 identifies an electrical electrode. Retain 欲ᴬ for apetit and all four earlier reverse spellings."
+}

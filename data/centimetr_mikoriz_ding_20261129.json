@@ -1,0 +1,56 @@
+{
+  "revision": "centimetr-mikoriz-ding-20261129",
+  "changes": {
+    "centimetr": {
+      "old": "厘ᶜᴹ",
+      "current": "厘米"
+    },
+    "mikoriz": {
+      "old": "菌ᴹᶻ",
+      "current": "菌根"
+    },
+    "ding": {
+      "old": "兽ᴰ",
+      "current": "犬ᴰᴺ"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      63,
+      62
+    ],
+    "厘": [
+      2,
+      1
+    ],
+    "厘米": [
+      0,
+      1
+    ],
+    "犬": [
+      11,
+      12
+    ],
+    "菌": [
+      88,
+      87
+    ],
+    "菌根": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "厘ᶜᴹ": "centimetr",
+    "菌ᴹᶻ": "mikoriz",
+    "兽ᴰ": "ding"
+  },
+  "canonical_sidecar_sha256": "fcd17524d1cf931c2d840714ebd27311e7c969646a41e2202bbdb53915f5e68a",
+  "baseline_monaco_sha256": "074ab2d7ce1a5acf8a701f74c80ba82958b4c9197e1460cd22c0aeb70be9ae55",
+  "current_monaco_sha256": "5b4e275305c5fcf80b1a0fa18f0d77609efedd1dc022e3b5d92046e750c300dc",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10637,
+  "group_count_documentation_changes": 161,
+  "prior_displayed_group_counts": {},
+  "rationale": "厘米 unites centi and metr, 菌根 reflects fungal symbiosis with a plant root and its etymology, and 犬 identifies the Australian dingo. Keep 肺ᴾᴵ for pneŭmoni and 肺ᴾᴺ炎ᵀ for pneŭmonit, as well as all three historical spellings."
+}

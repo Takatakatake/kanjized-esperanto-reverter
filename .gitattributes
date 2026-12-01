@@ -1,0 +1,5 @@
+# Dictionary fingerprints and fixed snapshots are byte-exact across platforms.
+/data/*.csv -text
+/data/*.json -text
+/*.csv -text
+/legacy/** -text
