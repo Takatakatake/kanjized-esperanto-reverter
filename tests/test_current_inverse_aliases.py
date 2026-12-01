@@ -14,8 +14,8 @@ import esperanto_converter as app
 
 CURRENT = 'pejvo-piv-20260620'
 OLD = 'pre-las-20261017'
-CURRENT_SHA = '8e32ed937a972c7eb78a54dcfe96de9c086f3760b2e56a9a4f816f95008508cf'
-CURRENT_TWO_SHA = '762b990371b30196a7fc6b5ff97bda281cb2fdacf7c0229a5d68d374ced8e750'
+CURRENT_SHA = 'e259098f8dda0791ec5403773a9f0c6c8d365bb634625d9a12ea56ce8f88b25f'
+CURRENT_TWO_SHA = 'ebb6bb7b7acda42979919cbc2a0791784a4d26a6f7051ee14507a17c17074a7f'
 OLD_EFFECTIVE_SHA = '7401d52cb1a1373d0a4fbc932f1d48dd3c0057eb811057c442e88c281c8f27a6'
 OLD_SUPPLEMENT_SHA = 'a0b0522d50e8568a41540e9a6cc507e1547aea03273756c87ba548bd574363e2'
 SUFFIXES = ('', 'o', 'oj', 'on', 'ojn', 'a', 'aj', 'an', 'ajn', 'e', 'i', 'as', 'is', 'os', 'us', 'u', 'igi', 'igxi', 'A')
@@ -116,10 +116,10 @@ def test_fixed_exports_and_effective_custom_csv_all_key_equivalence():
     raw = app.current_effective_download_data(CURRENT)
     assert raw.startswith(b'esperanto,kanji,priority\r\n')
     custom = app.read_assignment_csv(io.BytesIO(raw))
-    assert len(custom) == 10903 and effective_index('custom', custom) == effective_index(CURRENT)
+    assert len(custom) == 10910 and effective_index('custom', custom) == effective_index(CURRENT)
     meta = app.source_provenance(CURRENT)
-    assert meta['dictionary_filename'] == 'dictionary_new_six-and-anticiklon-20261201_8e32ed937a97.csv'
-    assert meta['snippet_filename'] == 'dictionary_new_six-and-anticiklon-20261201_8e32ed937a97_2col.csv'
+    assert meta['dictionary_filename'] == 'dictionary_new_six-and-anticiklon-20261201_e259098f8dda.csv'
+    assert meta['snippet_filename'] == 'dictionary_new_six-and-anticiklon-20261201_e259098f8dda_2col.csv'
     for field in ('identity', 'label', 'result_filename', 'effective_dictionary_filename'):
         assert meta['inverse_compatibility_revision'] in meta[field]
         assert meta['inverse_compatibility_sha256'][:12] in meta[field]

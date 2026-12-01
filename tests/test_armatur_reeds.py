@@ -123,6 +123,11 @@ def test_current_manifest_downloads_and_group_descriptions():
     assert hashlib.sha256(mushroom_bytes).hexdigest() == source['mushrooms_49_20261201_manifest_sha256']
     mushroom = json.loads(mushroom_bytes)
     assert set(manifest['documentation_only_changes']).isdisjoint(mushroom['changes'])
+    weather_path = app.ROOT / source['six_and_anticiklon_20261201_manifest']
+    weather_bytes = weather_path.read_bytes()
+    assert hashlib.sha256(weather_bytes).hexdigest() == source['six_and_anticiklon_20261201_manifest_sha256']
+    weather = json.loads(weather_bytes)
+    assert set(manifest['documentation_only_changes']).isdisjoint(weather['changes'])
     for root in manifest['documentation_only_changes']:
         expected = latest['expected_target_items'].get(root, manifest['expected_target_items'][root])
         if root in plants['expected_target_items']:
@@ -154,7 +159,7 @@ def test_current_manifest_downloads_and_group_descriptions():
         body = expected['body']
         before_kanji = expected['kanji']
         for update, identifiers in ((reviewed, new_plant_ids), (later, {'tazet': ('水仙', 't')}),
-                                   (newest, {'pecaj': ('白菜', 'なし')}), (eleven, {}), (three, {}), (eight, {'eglanteri': ('玫', 'e')}), (moth, {'martagon': ('百合', 'm'), 'dioskore': ('薯', 'd')}), (mushroom, {})):
+                                   (newest, {'pecaj': ('白菜', 'なし')}), (eleven, {}), (three, {}), (eight, {'eglanteri': ('玫', 'e')}), (moth, {'martagon': ('百合', 'm'), 'dioskore': ('薯', 'd')}), (mushroom, {}), (weather, {})):
             if root in identifiers:
                 assert body == update['changes'][root]['old']
                 body = update['changes'][root]['current']
