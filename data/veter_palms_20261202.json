@@ -1,0 +1,78 @@
+{
+  "revision": "veter-palms-20261202",
+  "changes": {
+    "katokal": {
+      "old": "虫ᴷᵀ",
+      "current": "蛾ᴷ"
+    },
+    "kamerops": {
+      "old": "木ᴷᴬᴹ",
+      "current": "棕ᴷ"
+    },
+    "ele": {
+      "old": "木ᴱᴸ",
+      "current": "油棕"
+    },
+    "veter": {
+      "old": "气ⱽ",
+      "current": "天气"
+    },
+    "stratus": {
+      "old": "层云",
+      "current": "层ˢ"
+    }
+  },
+  "group_counts": {
+    "天气": [
+      0,
+      1
+    ],
+    "层": [
+      3,
+      4
+    ],
+    "层云": [
+      1,
+      0
+    ],
+    "木": [
+      253,
+      251
+    ],
+    "棕": [
+      3,
+      4
+    ],
+    "气": [
+      17,
+      16
+    ],
+    "油棕": [
+      0,
+      1
+    ],
+    "虫": [
+      99,
+      98
+    ],
+    "蛾": [
+      8,
+      9
+    ]
+  },
+  "safe_reverse_aliases": {
+    "虫ᴷᵀ": "katokal",
+    "木ᴷᴬᴹ": "kamerops",
+    "木ᴱᴸ": "ele",
+    "气ⱽ": "veter",
+    "层云": "stratus"
+  },
+  "canonical_sidecar_sha256": "e0b6c555bc29b453b5cd270e906a69b1dca7a561091d8d013fa6ed27404d14a8",
+  "baseline_monaco_sha256": "1956a2cdd18508557e938252f9ec981871de11c8f8e767d617b0e624af95f31f",
+  "current_monaco_sha256": "482872af557efa97b7d33850592db59a675c240171d87a8db7dacf1cca7f66ee",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10635,
+  "group_count_documentation_changes": 379,
+  "prior_displayed_group_counts": {},
+  "rationale": "Use the established forms for weather, oil palms, palms and moths. Restore the form of stratus based on Latin stratus. Keep the independent sky sense, alokazi and the existing compounds."
+}

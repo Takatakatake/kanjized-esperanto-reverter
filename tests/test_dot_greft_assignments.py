@@ -13,6 +13,7 @@ from test_rose_bat_pine_eight_assignments import CASES as NOV29_ROSE
 from test_instinkt_moth_eleven_assignments import CASES as NOV29_MOTH
 from test_mushroom_assignments import CASES as MUSHROOM_CASES
 from test_six_and_anticiklon_assignments import CASES as SIX_CASES
+from test_veter_palms_assignments import CASES as DEC2_CASES
 from build_reverter_dictionary_from_all_json import rows_from_all_json, current_rows_from_all_json
 PROFILE='pre-dot-greft-20261018'
 CHANGES={'greft':('嫁接','移植'),'dot':('嫁妆','妆'),'tualet':('妆','妆ᵀ')}
@@ -28,15 +29,21 @@ def test_full_snapshot_all_keys_and_only_approved_transfer():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  oldrows=list(csv.DictReader(io.StringIO(app.PRE_DOT_GREFT_20261018_CSV.read_text(encoding='utf-8'))))
  newrows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))))
- assert len(oldrows)==10676 and len(newrows)==10901
+ assert len(oldrows)==10676 and len(newrows)==10905
  previous_other_rows, current_other_rows = rows_outside_verified_changes(oldrows, newrows, NOV28_CHANGES, '20261128')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_CHANGES, '20261129')
- previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_ELEVEN, '20261129')
+ previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, [c for c in NOV29_ELEVEN if c[0] != 'stratus'], '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_THREE, '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_ROSE, '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_MOTH, '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, MUSHROOM_CASES, '20261201')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, SIX_CASES, '20261201')
+ previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, [c for c in DEC2_CASES if c[0] != 'stratus'], '20261202')
+ old_stratus = [r for r in previous_other_rows if r['source_root'] == 'stratus']
+ assert len(old_stratus) == 1 and old_stratus[0]['kanji'] == '层ˢ'
+ assert [r for r in current_other_rows if r['source_root'] == 'stratus'] == [old_stratus[0], dict(old_stratus[0], kanji='层云', source_line='reverse-alias:20261202')]
+ previous_other_rows = [r for r in previous_other_rows if r['source_root'] != 'stratus']
+ current_other_rows = [r for r in current_other_rows if r['source_root'] != 'stratus']
  assert [r for r in previous_other_rows if r['source_root'] not in (set(CHANGES)|({'bedaŭr','raŭk','buf','lofi','aŭtomat','au^tomaci'}|({'mikrob','mikrobicid','mikrobologi','diafragm'}|({'tril','sfinks','alcion','alced'}|({'anksi'}|({'ŝtip','pensi','sankci'}|({'almenaŭ','forniks','karen','naŭz'}|({'armatur','arund','donak','androzac','armoraci','diktamn'}|({'letargi'}|({'madz','tribord'}|({'s^malc','sfeg','simuli'}|(({'klarion','stal','fuz','ligatur','eu^fori','sofism','hibisk','slum','mastik','ekspektor','kokle','arbitr','eklektik','kalejdoskop','streb','vind','steg','fotel','deprim','kompuls','langvor','setl','infest','frog','mitoz','kariokinez','ambl','spekulativ','invit','nefrit','vermic^el','pivot','piruet','admir','aprez','inteligent','inund','diluv','masaĝ','paŭz','gajn','sor','sakristi','sambuk','svarm','beton','ego','egoist','rekrut','grenat','ŝaŭm','ampol','kvorum','desegn','piktur','flan','aline','ekvator','halofit','deodar','duk','mug','izatis','klementin','hektar','dig','g^et','ĝet','korsak','hematit','kolokazi','kolokasi','orcin','grosulari','unci','fenikopter','polen','otari','pakiderm','polenolog','polenologi','polenoz','deism','deist','dodekaedr','kseroftalmi','metapsiki','pedofili','polifoni','polipodi','tripanosom','impertinent','supermarkt','manat','dugong','rosmar','universitat','boac','karibu','apotek','banjan','koriz','knot','farmaci','eksterm','kari','karton','kanin','tanka','tenis','antarkt','strob','miceli','bradip','robur','au^rikulari','futbal','negund','citron','pumili','labrusk','dafodil','kontralt','aplaŭd','satelit','licen','bibliotek','kastane','hipermetrop','kalson','streptopeli','malus','kolibr','unau^','mebl','gosipi','kupres','desmod','stakis','legend'}|{'instig', 'karoten', 'psilofit', 'panak', 'pense', 'karot', 'pasiflor', 'ginseng', 'delic', 'delekt', 'elegi'})|{'agorafobi','fob','fobi','hidrofob','hidrofobi','ksenofob','ksenofobi','simptom','simptomologi','sozi'}))))))))))))]==[r for r in current_other_rows if r['source_root'] not in (set(CHANGES)|({'bedaŭr','raŭk','buf','lofi','aŭtomat','au^tomaci'}|({'mikrob','mikrobicid','mikrobologi','diafragm'}|({'tril','sfinks','alcion','alced'}|({'anksi'}|({'ŝtip','pensi','sankci'}|({'almenaŭ','forniks','karen','naŭz'}|({'armatur','arund','donak','androzac','armoraci','diktamn'}|({'letargi'}|({'madz','tribord'}|({'s^malc','sfeg','simuli'}|(({'klarion','stal','fuz','ligatur','eu^fori','sofism','hibisk','slum','mastik','ekspektor','kokle','arbitr','eklektik','kalejdoskop','streb','vind','steg','fotel','deprim','kompuls','langvor','setl','infest','frog','mitoz','kariokinez','ambl','spekulativ','invit','nefrit','vermic^el','pivot','piruet','admir','aprez','inteligent','inund','diluv','masaĝ','paŭz','gajn','sor','sakristi','sambuk','svarm','beton','ego','egoist','rekrut','grenat','ŝaŭm','ampol','kvorum','desegn','piktur','flan','aline','ekvator','halofit','deodar','duk','mug','izatis','klementin','hektar','dig','g^et','ĝet','korsak','hematit','kolokazi','kolokasi','orcin','grosulari','unci','fenikopter','polen','otari','pakiderm','polenolog','polenologi','polenoz','deism','deist','dodekaedr','kseroftalmi','metapsiki','pedofili','polifoni','polipodi','tripanosom','impertinent','supermarkt','manat','dugong','rosmar','universitat','boac','karibu','apotek','banjan','koriz','knot','farmaci','eksterm','kari','karton','kanin','tanka','tenis','antarkt','strob','miceli','bradip','robur','au^rikulari','futbal','negund','citron','pumili','labrusk','dafodil','kontralt','aplaŭd','satelit','licen','bibliotek','kastane','hipermetrop','kalson','streptopeli','malus','kolibr','unau^','mebl','gosipi','kupres','desmod','stakis','legend'}|{'instig', 'karoten', 'psilofit', 'panak', 'pense', 'karot', 'pasiflor', 'ginseng', 'delic', 'delekt', 'elegi'})|{'agorafobi','fob','fobi','hidrofob','hidrofobi','ksenofob','ksenofobi','simptom','simptomologi','sozi'}))))))))))))]
  profile=source['pre_dot_greft_profile'];assert profile['id']==PROFILE
  assert profile['csv_sha256']=='3219d77284ddf21c90b6d33a580ead00a3c38b2628b09ed205883c9255f6bd65'
@@ -60,7 +67,7 @@ def test_aliases_reject_conflicts_and_current_source_is_pinned():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  rows=current_rows_from_all_json(data)
  assert len(data['items'])==source['current_item_count']==10640
- assert len(rows)==source['current_csv_count']==10901
+ assert len(rows)==source['current_csv_count']==10905
  assert [(r['kanji'],r['esperanto']) for r in rows if r['kanji']=='妆']==[('妆','dot')]
  assert '妆' not in source['reverse_only_aliases']
  assert hashlib.sha256((app.ROOT/'data/dot-greft-20261018.json').read_bytes()).hexdigest()==source['dot_greft_manifest_sha256']

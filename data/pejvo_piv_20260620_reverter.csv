@@ -1081,7 +1081,7 @@ gaŭlteri,木ᴳᵁ̆,0,gau^lteri,568
 ksiloste,木ᴷˢᴵ,0,ksiloste,576
 kastane,木ᴷᴬˢ,0,kastane,reverse-alias:20261128
 kalitris,木ᴷᴬᴸ,0,kalitris,571
-kamerops,木ᴷᴬᴹ,0,kamerops,572
+kamerops,木ᴷᴬᴹ,0,kamerops,reverse-alias:20261202
 karagan,木ᴷᴬᴿ,0,karagan,538
 katalp,木ᴷᴬᵀ,0,katalp,513
 kazuaren,木ᴷᴬᶻ,0,kazuaren,574
@@ -2489,7 +2489,7 @@ duri,木ᴰᵁ,0,duri,406
 eskul,木ᴱˢ,0,eskul,425
 eleagn,木ᴱᴬ,0,eleagn,384
 eritroksil,木ᴱᴷ,0,eritroksil,610
-ele,木ᴱᴸ,0,ele,401
+ele,木ᴱᴸ,0,ele,reverse-alias:20261202
 empetr,木ᴱᴹ,0,empetr,445
 eritren,木ᴱᴺ,0,eritren,464
 epakrid,木ᴱᴾ,0,epakrid,463
@@ -3748,7 +3748,7 @@ komatul,虫ᴷᴹ,0,komatul,2599
 kantarid,虫ᴷᴺ,0,kantarid,2681
 kopris,虫ᴷᴾ,0,kopris,2633
 krizomel,虫ᴷᴿ,0,krizomel,2660
-katokal,虫ᴷᵀ,0,katokal,2652
+katokal,虫ᴷᵀ,0,katokal,reverse-alias:20261202
 kokcinel,虫ᴷᶜ,0,kokcinel,2680
 krizop,虫ᴷᶻ,0,krizop,2635
 lumbrik,虫ᴸᴮ,0,lumbrik,2600
@@ -5494,6 +5494,7 @@ astronomi,天ᴬ,0,astronomi,4480
 anĝel,天使,0,anĝel,4192
 aspart,天冬,0,aspart,8490
 nadir,天底,0,nadir,8696
+veter,天气,0,veter,1412
 nandin,天竹,0,nandin,8330
 sfing,天蛾,0,sfing,reverse-alias:20261129
 zenit,天顶,0,zenit,8025
@@ -5668,9 +5669,9 @@ kulas,尾ᴷ,0,kulas,3911
 pis,尿ᴾ,0,pis,4907
 ure,尿素,0,ure,6445
 uretr,尿道,0,uretr,7494
-stratus,层ˢ,0,stratus,reverse-alias:20261129
+stratus,层ˢ,0,stratus,3364
 tavol,层ᵀ,0,tavol,3363
-stratus,层云,0,stratus,3364
+stratus,层云,0,stratus,reverse-alias:20261202
 ametrop,屈光,0,ametrop,8037
 merd,屎ᴹ,0,merd,7389
 genr,属ᴳ,0,genr,2916
@@ -6439,6 +6440,7 @@ tampon,棉塞,0,tampon,6972
 madz,棍ᴹ,0,madz,8031
 basbal,棒球,0,basbal,7213
 arek,棕ᴬ,0,arek,5761
+kamerops,棕ᴷ,0,kamerops,572
 rotang,棕ᴿ,0,rotang,5760
 laŭb,棚ᴸ,0,laŭb,4252
 markez,棚ᴹ,0,markez,4254
@@ -6543,7 +6545,7 @@ odor,气ᴼ,0,odor,1411
 pneŭmat,气ᴾ,0,pneu^mat,1415
 radon,气ᴿ,0,radon,1420
 fluor,气ᶠ,0,fluor,1421
-veter,气ⱽ,0,veter,1412
+veter,气ⱽ,0,veter,reverse-alias:20261202
 klimat,气候,0,klimat,5714
 aeroplan,气划,0,aeroplan,8732
 aerostat,气态,0,aerostat,8733
@@ -6586,6 +6588,7 @@ asfalt,沥青,0,asfalt,6476
 potam,河ᴾ,0,potam,1817
 kastor,河狸,0,kastor,7927
 petrol,油ᴾ,0,petrol,3129
+ele,油棕,0,ele,401
 nap,油菜,0,nap,6807
 domin,治ᴰ,0,domin,1326
 krat,治ᴷ,0,krat,1324
@@ -7835,6 +7838,7 @@ sfing,蛾ˢ,0,sfing,7686
 akeronti,蛾ᴬ,0,akeronti,2663
 bombiks,蛾ᴮ,0,bombiks,7413
 hermini,蛾ᴴ,0,hermini,7412
+katokal,蛾ᴷ,0,katokal,2652
 tine,蛾ᵀ,0,tine,2583
 sfeg,蜂ˢ,0,sfeg,2612
 burd,蜂ᴮ,0,burd,4170
