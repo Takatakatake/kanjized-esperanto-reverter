@@ -1640,6 +1640,7 @@ anemometr,风ᴬ计ᴹ,0,anemometr,8783
 reŭmatism,风湿主义,0,reu^matism,10338
 reŭmatolog,风湿学家,0,reu^matolog,9958
 ezofagit,食管炎ᵀ,0,ezofagit,9122
+cimbopogon,香茅ᶜᴹ,0,cimbopogon,2539
 faeton,马车ᶠᵀ,0,faeton,7479
 ekzorciz,驱魔ᴱᶻ,0,ekzorciz,7080
 empirist,验ᴱᴾ家,0,empirist,9067
@@ -1922,6 +1923,7 @@ tomi,切ᵀᴹ,0,tomi,1839
 tangent,切ᵀᴺ,0,tangent,1842
 skarifik,划ˢᴷ,0,skarifik,2897
 pagaj,划ᴾᴳ,0,pagaj,2896
+spalir,列ˢᴾ,0,spalir,3708
 iniciat,创ᴵᶜ,0,iniciat,2707
 traŭm,创ᵀᴿ,0,trau^m,2709
 konvikt,判ᴷⱽ,0,konvikt,2686
@@ -2930,6 +2932,7 @@ gener,生ᴳᴿ,0,gener,908
 genotip,生ᴳ型,0,genotip,9211
 plazi,生ᴾᴸ,0,plazi,910
 koleopter,甲ᴷᴸ,0,koleopter,6091
+kalosom,甲ᴷᴹ,0,kalosom,2651
 melolont,甲ᴹᴸ,0,melolont,6090
 elektronik,电ᴱᴺ,0,elektronik,3349
 galvanoterapi,电ᴳ疗,0,galvanoterapi,8212
@@ -3094,7 +3097,7 @@ glukozuri,糖ᴳ尿,0,glukozuri,6617
 kand,糖ᴷᴰ,0,kand,2102
 ozid,糖ᴼ子,0,ozid,10454
 sukerat,糖盐ᴬ,0,sukerat,10069
-spalir,系ˢᴾ,0,spalir,3708
+spalir,系ˢᴾ,0,spalir,reverse-alias:20261203
 vegan,素ⱽᴺ,0,vegan,3778
 rizofor,红树ᴿ,0,rizofor,8164
 eritropoezin,红生素,0,eritropoezin,9105
@@ -3504,7 +3507,7 @@ tife,草ᵀᶠ,0,tife,2301
 tazet,草ᵀᶻ,0,tazet,reverse-alias:20261128
 utrikulari,草ᵁᵀ,0,utrikulari,2550
 cerasti,草ᶜˢ,0,cerasti,2410
-cimbopogon,草ᶜᴮ,0,cimbopogon,2539
+cimbopogon,草ᶜᴮ,0,cimbopogon,reverse-alias:20261203
 cinodont,草ᶜᴰ,0,cinodont,2460
 centrant,草ᶜᴱ,0,centrant,2459
 cinoglos,草ᶜᴳ,0,cinoglos,2461
@@ -3743,7 +3746,7 @@ ip,虫ᴵᴾ,0,ip,2604
 ksestobi,虫ᴷˢ,0,ksestobi,2669
 karab,虫ᴷᴮ,0,karab,2614
 koriks,虫ᴷᴷ,0,koriks,2634
-kalosom,虫ᴷᴸ,0,kalosom,2651
+kalosom,虫ᴷᴸ,0,kalosom,reverse-alias:20261203
 komatul,虫ᴷᴹ,0,komatul,2599
 kantarid,虫ᴷᴺ,0,kantarid,2681
 kopris,虫ᴷᴾ,0,kopris,2633

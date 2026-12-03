@@ -1,0 +1,56 @@
+{
+  "revision": "kalosom-cimbopogon-spalir-20261203",
+  "changes": {
+    "kalosom": {
+      "old": "虫ᴷᴸ",
+      "current": "甲ᴷᴹ"
+    },
+    "cimbopogon": {
+      "old": "草ᶜᴮ",
+      "current": "香茅ᶜᴹ"
+    },
+    "spalir": {
+      "old": "系ˢᴾ",
+      "current": "列ˢᴾ"
+    }
+  },
+  "group_counts": {
+    "列": [
+      3,
+      4
+    ],
+    "甲": [
+      7,
+      8
+    ],
+    "系": [
+      4,
+      3
+    ],
+    "草": [
+      370,
+      369
+    ],
+    "虫": [
+      98,
+      97
+    ],
+    "香茅": [
+      1,
+      2
+    ]
+  },
+  "safe_reverse_aliases": {
+    "虫ᴷᴸ": "kalosom",
+    "草ᶜᴮ": "cimbopogon",
+    "系ˢᴾ": "spalir"
+  },
+  "canonical_sidecar_sha256": "1549afd19850cae987628f0f35f5adde7e51e072aeb5a8b97a013cea7921cb93",
+  "baseline_monaco_sha256": "482872af557efa97b7d33850592db59a675c240171d87a8db7dacf1cca7f66ee",
+  "current_monaco_sha256": "fbb5b70ba0882bbaee28adb68d75cda29cc3e539c4d4967107c8ecf8275735fc",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10637,
+  "group_count_documentation_changes": 480,
+  "prior_displayed_group_counts": {},
+  "rationale": "Use the established beetle label for Calosoma and lemongrass label for Cymbopogon. Show the rows of trees or people in spaliro. Prior spellings and the existing citronel, koleopter and vic owners remain readable."
+}

@@ -1,3 +1,7 @@
+## 2026-12-03
+
+新版では 甲ᴷᴹo、香茅ᶜᴹo、列ˢᴾo を kalosomo、cimbopogono、spaliro に戻します。旧表記の 虫ᴷᴸ、草ᶜᴮ、系ˢᴾ でも復元できます。甲ᴷᴸ は koleopter、香茅は citronel、列は vic です。
+
 ## 2026-12-02
 
 新版では 气ⱽ・天气 から veter、油棕 から ele、蛾ᴷ から katokal、棕ᴷ から kamerops に戻ります。層雲は 层ˢ・层云 のどちらからも stratus に戻り、無印の 层 は etaĝ です。

@@ -61,8 +61,8 @@ def test_revision_adds_no_new_owner_transfer_or_third_edition():
         records=app.effective_mapping_records(edition,app.load_dictionary_source(edition))
         assert [tuple(row) for row in records if row[1]=='胞ˢ']==[('sor','胞ˢ','1')]
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
-    assert source['revision']=='veter-palms-20261202'
-    assert source['current_item_count']==10640 and source['current_csv_count']==10905
+    assert source['revision']=='kalosom-cimbopogon-spalir-20261203'
+    assert source['current_item_count']==10640 and source['current_csv_count']==10908
     assert source['reverse_only_aliases']['赢']=='gajn' and source['reverse_only_aliases']['腾']=='sor'
     for body in ('赢','获','获ᴳ','腾','升','升ˢ'):assert body not in source['ownership_transfers']
     assert source['ownership_transfers']['洪']=={'old':'diluv','current':'inund','old_profile':LEGACY}
