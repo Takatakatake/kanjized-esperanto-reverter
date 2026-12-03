@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "veter-palms-20261202",
+  "revision": "kalosom-cimbopogon-spalir-20261203",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "482872af557efa97b7d33850592db59a675c240171d87a8db7dacf1cca7f66ee",
+  "monaco_all_sha256": "fbb5b70ba0882bbaee28adb68d75cda29cc3e539c4d4967107c8ecf8275735fc",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "e0b6c555bc29b453b5cd270e906a69b1dca7a561091d8d013fa6ed27404d14a8",
+  "canonical_sidecar_sha256": "1549afd19850cae987628f0f35f5adde7e51e072aeb5a8b97a013cea7921cb93",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1380,10 +1380,22 @@
     "veter": {
       "old": "气ⱽ",
       "current": "天气"
+    },
+    "kalosom": {
+      "old": "虫ᴷᴸ",
+      "current": "甲ᴷᴹ"
+    },
+    "cimbopogon": {
+      "old": "草ᶜᴮ",
+      "current": "香茅ᶜᴹ"
+    },
+    "spalir": {
+      "old": "系ˢᴾ",
+      "current": "列ˢᴾ"
     }
   },
-  "current_csv_sha256": "6dc508222a4b795f04016994093fc003dd47497c2c22ffee93d5510638b992d0",
-  "current_snippet_csv_sha256": "adbe1379c6e63fe5a4cbd0e43a57485969b9997f5cd8dc720b8b6d1cea77b864",
+  "current_csv_sha256": "f41d574926ad5506d9d85636163e40046cf94644de63ad1c4dd71abdd976d7d1",
+  "current_snippet_csv_sha256": "c45de0ac0fc202c8cc020115fe21754b4815ac0bb55a676f843ddde02963af0e",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1643,13 +1655,16 @@
     "木ᴷᴬᴹ": "kamerops",
     "木ᴱᴸ": "ele",
     "气ⱽ": "veter",
-    "层云": "stratus"
+    "层云": "stratus",
+    "虫ᴷᴸ": "kalosom",
+    "草ᶜᴮ": "cimbopogon",
+    "系ˢᴾ": "spalir"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 10905,
+  "current_csv_count": 10908,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -1900,5 +1915,7 @@
   "six_and_anticiklon_20261201_manifest_sha256": "e522bb30fe7f65f1e585cb32229ce9f3751fc74ddc397d6391eaaeb02c38af73",
   "veter_palms_20261202_manifest": "data/veter_palms_20261202.json",
   "veter_palms_20261202_manifest_sha256": "c00ac83e66e8cbdc181ddfc5c203ff6655fe41bc4f6fd83b09ac7b9129db8b23",
-  "canonical_source_commit": "02c5687b22bbaeb257637dd02c8f2e329359915c"
+  "kalosom_cimbopogon_spalir_20261203_manifest": "data/kalosom_cimbopogon_spalir_20261203.json",
+  "kalosom_cimbopogon_spalir_20261203_manifest_sha256": "e6e510e59d5e13a917f82de9be028b57f54f6fec1c7c2de9aaa6ed33d4d607e9",
+  "canonical_source_commit": "a0608c51b2ca6a928701d46bc1d4220a0a6195c4"
 }
