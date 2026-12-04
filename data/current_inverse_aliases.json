@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "kalosom-cimbopogon-spalir-20261203",
-  "current_csv_sha256": "f41d574926ad5506d9d85636163e40046cf94644de63ad1c4dd71abdd976d7d1",
+  "dictionary_revision": "harpal-spatang-tortrik-20261205",
+  "current_csv_sha256": "2d461e455931982b958431931e0e0d1bd70c2e7ee085dccc773cb306aafa6f34",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

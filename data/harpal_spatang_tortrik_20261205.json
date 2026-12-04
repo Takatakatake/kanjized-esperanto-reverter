@@ -1,0 +1,48 @@
+{
+  "revision": "harpal-spatang-tortrik-20261205",
+  "changes": {
+    "harpal": {
+      "old": "虫ᴴ",
+      "current": "甲ᴴ"
+    },
+    "spatang": {
+      "old": "虫ˢᴾ",
+      "current": "海胆ˢ"
+    },
+    "tortrik": {
+      "old": "虫ᵀᵀ",
+      "current": "蛾ᵀᴿ"
+    }
+  },
+  "group_counts": {
+    "海胆": [
+      2,
+      3
+    ],
+    "甲": [
+      8,
+      9
+    ],
+    "虫": [
+      97,
+      94
+    ],
+    "蛾": [
+      9,
+      10
+    ]
+  },
+  "safe_reverse_aliases": {
+    "虫ᴴ": "harpal",
+    "虫ˢᴾ": "spatang",
+    "虫ᵀᵀ": "tortrik"
+  },
+  "canonical_sidecar_sha256": "08a34362cd8d00862cf3182fb22e0eaffc5c005b28fe750ac53d98e8dab731bc",
+  "baseline_monaco_sha256": "fbb5b70ba0882bbaee28adb68d75cda29cc3e539c4d4967107c8ecf8275735fc",
+  "current_monaco_sha256": "b755c5e497682d8629aee8435ab671deba0bc2c32c742fdcb3a5b822d985e012",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10637,
+  "group_count_documentation_changes": 113,
+  "prior_displayed_group_counts": {},
+  "rationale": "Represent the ground beetle genus Harpalus with 甲, the sea urchin genus Spatangus with 海胆, and the leafroller moth with 蛾. Keep the unmarked readings kiras, ekin and mote and reserve the old spellings for these three roots."
+}

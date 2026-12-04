@@ -2799,6 +2799,7 @@ metri,测ᴹᵀ,0,metri,2030
 ukij,浮世绘,0,ukij,7946
 dugong,海牛ᴰ,0,dugong,1476
 otari,海狮ᴼ,0,otari,reverse-alias:20261123
+spatang,海胆ˢ,0,spatang,2655
 rosmar,海豹ᴿ,0,rosmar,reverse-alias:20261123
 impregn,浸ᴵᴹ,0,impregn,4426
 marin,浸ᴹᴿ,0,marin,4423
@@ -3709,7 +3710,7 @@ tortur,虐ᵀᵀ,0,tortur,4432
 fiktiv,虚ᶠᵀ,0,fiktiv,5631
 virtual,虚ⱽᴿ,0,virtual,5632
 sarkopsil,虫ˢˢ,0,sarkopsil,2682
-spatang,虫ˢᴾ,0,spatang,2655
+spatang,虫ˢᴾ,0,spatang,reverse-alias:20261205
 sarkopt,虫ˢᴿ,0,sarkopt,2653
 saturni,虫ˢᵀ,0,saturni,2654
 afis,虫ᴬˢ,0,afis,2593
@@ -3775,7 +3776,7 @@ trombidi,虫ᵀᴹ,0,trombidi,2658
 tenebri,虫ᵀᴺ,0,tenebri,2656
 tipul,虫ᵀᴾ,0,tipul,2588
 trips,虫ᵀᴿ,0,trips,2622
-tortrik,虫ᵀᵀ,0,tortrik,2643
+tortrik,虫ᵀᵀ,0,tortrik,reverse-alias:20261205
 ĉik,虫ᶜ̂,0,c^ik,2605
 cecidomi,虫ᶜᴰ,0,cecidomi,2664
 cerambik,虫ᶜᴹ,0,cerambik,2659
@@ -3822,6 +3823,7 @@ tegenari,蛛ᵀᴳ,0,tegenari,4211
 tarantul,蛛ᵀᵀ,0,tarantul,4206
 barbarism,蛮主义,0,barbarism,8883
 atropos,蛾ᴬᵀ,0,atropos,2646
+tortrik,蛾ᵀᴿ,0,tortrik,2643
 petazit,蜂斗菜,0,petazit,8458
 silen,蝇子草,0,silen,8308
 ĵiĵicikad,蝉ᴶ̂,0,ĵiĵicikad,5599
@@ -6957,6 +6959,7 @@ idili,田园,0,idili,8162
 atletik,田径,0,atletik,8619
 skarab,甲ˢ,0,skarab,6087
 blend,甲ᴮ,0,blend,6088
+harpal,甲ᴴ,0,harpal,2589
 lagri,甲ᴸ,0,lagri,6089
 metil,甲ᴹ,0,metil,6086
 ferdek,甲板,0,ferdek,6149
@@ -7778,7 +7781,7 @@ blat,虫ᴮ,0,blat,2580
 ditisk,虫ᴰ,0,ditisk,2631
 entom,虫ᴱ,0,entom,2584
 geotrup,虫ᴳ,0,geotrup,2591
-harpal,虫ᴴ,0,harpal,2589
+harpal,虫ᴴ,0,harpal,reverse-alias:20261205
 koral,虫ᴷ,0,koral,2578
 laŭs,虫ᴸ,0,lau^s,2603
 melo,虫ᴹ,0,melo,2610

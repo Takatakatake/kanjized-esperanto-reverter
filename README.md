@@ -1,3 +1,7 @@
+## 2026-12-05
+
+新版は甲ᴴo、海胆ˢo、蛾ᵀᴿoをそれぞれharpalo、spatango、tortrikoに戻します。旧表記の虫ᴴ、虫ˢᴾ、虫ᵀᵀも同じ語根に戻ります。無印の甲、海胆、蛾はそれぞれkiras、ekin、moteです。
+
 ## 2026-12-03
 
 新版では 甲ᴷᴹo、香茅ᶜᴹo、列ˢᴾo を kalosomo、cimbopogono、spaliro に戻します。旧表記の 虫ᴷᴸ、草ᶜᴮ、系ˢᴾ でも復元できます。甲ᴷᴸ は koleopter、香茅は citronel、列は vic です。
