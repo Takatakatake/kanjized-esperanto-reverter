@@ -1,0 +1,90 @@
+{
+  "revision": "beetles-orangutans-temperament-20261205",
+  "changes": {
+    "krizomel": {
+      "old": "虫ᴷᴿ",
+      "current": "叶甲"
+    },
+    "orangutan": {
+      "old": "猴ᴼ",
+      "current": "猩ᴼ"
+    },
+    "orangutang": {
+      "old": "猴ᴼᴳ",
+      "current": "猩ᴼᴳ"
+    },
+    "cetoni": {
+      "old": "虫ᶜᵀ",
+      "current": "甲ᶜ"
+    },
+    "ditisk": {
+      "old": "虫ᴰ",
+      "current": "甲ᴰ"
+    },
+    "dermest": {
+      "old": "虫ᴰᴿ",
+      "current": "甲ᴰᴿ"
+    },
+    "buprest": {
+      "old": "虫ᴮᵀ",
+      "current": "甲ᴮᴿ"
+    },
+    "blapt": {
+      "old": "虫ᴮᴾ",
+      "current": "甲ᴮᴾ"
+    },
+    "temperament": {
+      "old": "禀",
+      "current": "气质"
+    }
+  },
+  "group_counts": {
+    "叶甲": [
+      0,
+      1
+    ],
+    "气质": [
+      0,
+      1
+    ],
+    "猩": [
+      2,
+      4
+    ],
+    "猴": [
+      32,
+      30
+    ],
+    "甲": [
+      9,
+      14
+    ],
+    "禀": [
+      1,
+      0
+    ],
+    "虫": [
+      94,
+      88
+    ]
+  },
+  "safe_reverse_aliases": {
+    "虫ᴷᴿ": "krizomel",
+    "猴ᴼ": "orangutan",
+    "猴ᴼᴳ": "orangutang",
+    "虫ᶜᵀ": "cetoni",
+    "虫ᴰ": "ditisk",
+    "虫ᴰᴿ": "dermest",
+    "虫ᴮᵀ": "buprest",
+    "虫ᴮᴾ": "blapt",
+    "禀": "temperament"
+  },
+  "canonical_sidecar_sha256": "82db39450c8a074864e3b7a1824d171c215a9c4b51e2c781c78c25846f1792d2",
+  "baseline_monaco_sha256": "b755c5e497682d8629aee8435ab671deba0bc2c32c742fdcb3a5b822d985e012",
+  "current_monaco_sha256": "e6b34e86b11459de48a36bdf4ba01bb73171b9519ed1c08f5a12e8d1b1706265",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10631,
+  "group_count_documentation_changes": 129,
+  "prior_displayed_group_counts": {},
+  "rationale": "Use the established beetle and leaf beetle labels, group the orangutan synonyms under 猩 with their existing identifiers, and represent temperament with 气质. Preserve the old readings and unmarked 猩 for goril."
+}

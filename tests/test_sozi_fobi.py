@@ -54,7 +54,7 @@ def test_only_two_visible_editions_and_no_obsolete_aliases():
 def test_manifest_and_downloads():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  path=app.ROOT/source['sozi_fobi_manifest'];manifest=json.loads(path.read_bytes())
- assert source['revision']=='harpal-spatang-tortrik-20261205'
+ assert source['revision']=='beetles-orangutans-temperament-20261205'
  assert manifest['revision']=='2026-10-26-sozi-fobi'
  assert manifest['changes']=={root:list(pair) for root,pair in CHANGES.items()}
  assert manifest['safe_reverse_aliases']=={}
