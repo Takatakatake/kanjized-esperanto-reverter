@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "harpal-spatang-tortrik-20261205",
-  "current_csv_sha256": "2d461e455931982b958431931e0e0d1bd70c2e7ee085dccc773cb306aafa6f34",
+  "dictionary_revision": "beetles-orangutans-temperament-20261205",
+  "current_csv_sha256": "365fbe0cb3936fd9c2a0a52f567852f9be0467031cab1b787a84f868d5ba2bc4",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

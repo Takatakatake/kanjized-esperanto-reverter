@@ -2876,6 +2876,7 @@ koncesi,特许ᴷ,0,koncesi,6175
 ding,犬ᴰᴺ,0,ding,1457
 fanatik,狂ᶠᴺ,0,fanatik,3958
 furioz,狂ᶠᶻ,0,furioz,3955
+orangutang,猩ᴼᴳ,0,orangutang,7733
 ĉimpanz,猩ᶜ̂,0,c^impanz,7312
 skarlatin,猩红热,0,skarlatin,8404
 pekari,猪ᴾᴷ,0,pekari,2757
@@ -2892,7 +2893,7 @@ kaliceb,猴ᴷᶜ,0,kaliceb,7750
 lagotrik,猴ᴸᴳ,0,lagotrik,7754
 makak,猴ᴹᴷ,0,makak,7731
 mandril,猴ᴹᴺ,0,mandril,7751
-orangutang,猴ᴼᴳ,0,orangutang,7733
+orangutang,猴ᴼᴳ,0,orangutang,reverse-alias:20261205
 pitek,猴ᴾᴷ,0,pitek,7761
 parantrop,猴ᴾᴺ,0,parantrop,7757
 presbit,猴ᴾᴿ,0,presbit,7752
@@ -2932,6 +2933,9 @@ bio,生ᴮᴼ,0,bio,907
 gener,生ᴳᴿ,0,gener,908
 genotip,生ᴳ型,0,genotip,9211
 plazi,生ᴾᴸ,0,plazi,910
+blapt,甲ᴮᴾ,0,blapt,2616
+buprest,甲ᴮᴿ,0,buprest,2648
+dermest,甲ᴰᴿ,0,dermest,2650
 koleopter,甲ᴷᴸ,0,koleopter,6091
 kalosom,甲ᴷᴹ,0,kalosom,2651
 melolont,甲ᴹᴸ,0,melolont,6090
@@ -3726,11 +3730,11 @@ antedon,虫ᴬᵀ,0,antedon,2645
 afid,虫ᴬᶠ,0,afid,2582
 alveolin,虫ᴬⱽ,0,alveolin,2662
 bostrik,虫ᴮˢ,0,bostrik,2647
-blapt,虫ᴮᴾ,0,blapt,2616
+blapt,虫ᴮᴾ,0,blapt,reverse-alias:20261205
 brakin,虫ᴮᴿ,0,brakin,2629
-buprest,虫ᴮᵀ,0,buprest,2648
+buprest,虫ᴮᵀ,0,buprest,reverse-alias:20261205
 demodeks,虫ᴰᴹ,0,demodeks,2657
-dermest,虫ᴰᴿ,0,dermest,2650
+dermest,虫ᴰᴿ,0,dermest,reverse-alias:20261205
 difilobotri,虫ᴰᶠ,0,difilobotri,2672
 drozofil,虫ᴰᶻ,0,drozofil,2661
 ekinokok,虫ᴱᴷ,0,ekinokok,2666
@@ -3751,7 +3755,7 @@ kalosom,虫ᴷᴸ,0,kalosom,reverse-alias:20261203
 komatul,虫ᴷᴹ,0,komatul,2599
 kantarid,虫ᴷᴺ,0,kantarid,2681
 kopris,虫ᴷᴾ,0,kopris,2633
-krizomel,虫ᴷᴿ,0,krizomel,2660
+krizomel,虫ᴷᴿ,0,krizomel,reverse-alias:20261205
 katokal,虫ᴷᵀ,0,katokal,reverse-alias:20261202
 kokcinel,虫ᴷᶜ,0,kokcinel,2680
 krizop,虫ᴷᶻ,0,krizop,2635
@@ -3781,7 +3785,7 @@ tortrik,虫ᵀᵀ,0,tortrik,reverse-alias:20261205
 cecidomi,虫ᶜᴰ,0,cecidomi,2664
 cerambik,虫ᶜᴹ,0,cerambik,2659
 cerkari,虫ᶜᴿ,0,cerkari,2649
-cetoni,虫ᶜᵀ,0,cetoni,2630
+cetoni,虫ᶜᵀ,0,cetoni,reverse-alias:20261205
 cicindel,虫ᶜᶜ,0,cicindel,2665
 fasciol,虫ᶠˢ,0,fasciol,2598
 flebotom,虫ᶠᴮ,0,flebotom,2667
@@ -5229,6 +5233,7 @@ anal,史ᴬ,0,anal,1712
 epope,史诗,0,epope,7681
 lob,叶ᴸ,0,lob,2172
 petiol,叶柄,0,petiol,8559
+krizomel,叶甲,0,krizomel,2660
 klorofil,叶绿,0,klorofil,6720
 signal,号ˢ,0,signal,2737
 fanfar,号角,0,fanfar,8195
@@ -6557,6 +6562,7 @@ aerostat,气态,0,aerostat,8733
 ciklon,气旋,0,ciklon,6116
 trake,气管,0,trake,6627
 emfizem,气肿,0,emfizem,7550
+temperament,气质,0,temperament,7844
 hidrid,氢化,0,hidrid,7576
 redoks,氧减,0,redoks,8570
 oksid,氧化,0,oksid,5988
@@ -6869,6 +6875,7 @@ kojot,狼ᴷ,0,kojot,4569
 pred,猎ᴾ,0,pred,2949
 spekulativ,猜ˢ,0,spekulativ,reverse-alias:20261108
 konjekt,猜ᴷ,0,konjekt,3931
+orangutan,猩ᴼ,0,orangutan,7756
 su,猪ˢ,0,su,2760
 apr,猪ᴬ,0,apr,2756
 babirus,猪ᴮ,0,babirus,2758
@@ -6886,7 +6893,7 @@ indri,猴ᴵ,0,indri,7743
 kolob,猴ᴷ,0,kolob,7739
 loris,猴ᴸ,0,loris,7744
 magot,猴ᴹ,0,magot,7745
-orangutan,猴ᴼ,0,orangutan,7756
+orangutan,猴ᴼ,0,orangutan,reverse-alias:20261205
 piteci,猴ᴾ,0,piteci,7749
 resus,猴ᴿ,0,resus,7737
 titi,猴ᵀ,0,titi,7736
@@ -6959,9 +6966,11 @@ idili,田园,0,idili,8162
 atletik,田径,0,atletik,8619
 skarab,甲ˢ,0,skarab,6087
 blend,甲ᴮ,0,blend,6088
+ditisk,甲ᴰ,0,ditisk,2631
 harpal,甲ᴴ,0,harpal,2589
 lagri,甲ᴸ,0,lagri,6089
 metil,甲ᴹ,0,metil,6086
+cetoni,甲ᶜ,0,cetoni,2630
 ferdek,甲板,0,ferdek,6149
 metoksi,甲氧,0,metoksi,8484
 tiroid,甲状,0,tiroid,6262
@@ -7778,7 +7787,7 @@ fikci,虚ᶠ,0,fikci,5630
 simuli,虫ˢ,0,simuli,2638
 akar,虫ᴬ,0,akar,2579
 blat,虫ᴮ,0,blat,2580
-ditisk,虫ᴰ,0,ditisk,2631
+ditisk,虫ᴰ,0,ditisk,reverse-alias:20261205
 entom,虫ᴱ,0,entom,2584
 geotrup,虫ᴳ,0,geotrup,2591
 harpal,虫ᴴ,0,harpal,reverse-alias:20261205
@@ -10137,7 +10146,7 @@ di,神,0,di,2854
 bilet,票,0,bilet,3315
 mes,祭,0,mes,6176
 akcident,祸,0,akcident,3303
-temperament,禀,0,temperament,7844
+temperament,禀,0,temperament,reverse-alias:20261205
 tabu,禁,0,tabu,4887
 zen,禅,0,zen,7851
 beat,福,0,beat,7447

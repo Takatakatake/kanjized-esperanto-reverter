@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "harpal-spatang-tortrik-20261205",
+  "revision": "beetles-orangutans-temperament-20261205",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "b755c5e497682d8629aee8435ab671deba0bc2c32c742fdcb3a5b822d985e012",
+  "monaco_all_sha256": "e6b34e86b11459de48a36bdf4ba01bb73171b9519ed1c08f5a12e8d1b1706265",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "08a34362cd8d00862cf3182fb22e0eaffc5c005b28fe750ac53d98e8dab731bc",
+  "canonical_sidecar_sha256": "82db39450c8a074864e3b7a1824d171c215a9c4b51e2c781c78c25846f1792d2",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1404,10 +1404,46 @@
     "tortrik": {
       "old": "虫ᵀᵀ",
       "current": "蛾ᵀᴿ"
+    },
+    "krizomel": {
+      "old": "虫ᴷᴿ",
+      "current": "叶甲"
+    },
+    "orangutan": {
+      "old": "猴ᴼ",
+      "current": "猩ᴼ"
+    },
+    "orangutang": {
+      "old": "猴ᴼᴳ",
+      "current": "猩ᴼᴳ"
+    },
+    "cetoni": {
+      "old": "虫ᶜᵀ",
+      "current": "甲ᶜ"
+    },
+    "ditisk": {
+      "old": "虫ᴰ",
+      "current": "甲ᴰ"
+    },
+    "dermest": {
+      "old": "虫ᴰᴿ",
+      "current": "甲ᴰᴿ"
+    },
+    "buprest": {
+      "old": "虫ᴮᵀ",
+      "current": "甲ᴮᴿ"
+    },
+    "blapt": {
+      "old": "虫ᴮᴾ",
+      "current": "甲ᴮᴾ"
+    },
+    "temperament": {
+      "old": "禀",
+      "current": "气质"
     }
   },
-  "current_csv_sha256": "2d461e455931982b958431931e0e0d1bd70c2e7ee085dccc773cb306aafa6f34",
-  "current_snippet_csv_sha256": "f1c6a38020987ae4b425849149ef0ef8816138fa74b40efce6afd70ac58a96f1",
+  "current_csv_sha256": "365fbe0cb3936fd9c2a0a52f567852f9be0467031cab1b787a84f868d5ba2bc4",
+  "current_snippet_csv_sha256": "dab6b709dbbe56811a07aa6e76effb505478b534abeab930aff692680ad71e6d",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1673,13 +1709,22 @@
     "系ˢᴾ": "spalir",
     "虫ᴴ": "harpal",
     "虫ˢᴾ": "spatang",
-    "虫ᵀᵀ": "tortrik"
+    "虫ᵀᵀ": "tortrik",
+    "虫ᴷᴿ": "krizomel",
+    "猴ᴼ": "orangutan",
+    "猴ᴼᴳ": "orangutang",
+    "虫ᶜᵀ": "cetoni",
+    "虫ᴰ": "ditisk",
+    "虫ᴰᴿ": "dermest",
+    "虫ᴮᵀ": "buprest",
+    "虫ᴮᴾ": "blapt",
+    "禀": "temperament"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 10911,
+  "current_csv_count": 10920,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -1934,5 +1979,7 @@
   "kalosom_cimbopogon_spalir_20261203_manifest_sha256": "e6e510e59d5e13a917f82de9be028b57f54f6fec1c7c2de9aaa6ed33d4d607e9",
   "harpal_spatang_tortrik_20261205_manifest": "data/harpal_spatang_tortrik_20261205.json",
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
-  "canonical_source_commit": "d7c236e280a5ba2d012e55928b12577fdf79fdeb"
+  "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
+  "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
+  "canonical_source_commit": "68e91543051f6a804b318d3021725944b761c859"
 }
