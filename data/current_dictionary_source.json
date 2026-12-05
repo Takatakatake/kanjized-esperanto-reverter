@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "smilodont-parlament-20261205",
+  "revision": "taksodi-20261205",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "94d566595b27517238c8ac150af9bc4618c117542af58ee95eb9fe424cb0837b",
+  "monaco_all_sha256": "23295def95cae51b5fe49f2b0da3d7d600f56667ad5538f48ee07237bbd14257",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "e20e153da6b764fcf21bd9004375bdd211cebaad66218c98e233c3957617e07b",
+  "canonical_sidecar_sha256": "5bf1b7184a2df2e4fc3666a188dae6c64e8496c586d59675c186b3754efbb072",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1448,10 +1448,14 @@
     "parlament": {
       "old": "议ᴾᴸ",
       "current": "议会"
+    },
+    "taksodi": {
+      "old": "木ᵀᴷ",
+      "current": "杉ᵀ"
     }
   },
-  "current_csv_sha256": "1d0bd3fc253b431644e52d6516a4b5c245c03c363545dae0e0333bb85785257f",
-  "current_snippet_csv_sha256": "922f42979238b271f921d92d27a75dd3ab1826f2679c0fccdb5cc5c5ba429064",
+  "current_csv_sha256": "59d09b6eef0868031e3ba015643b52eb47c45bf3d3f2155881d32c2c6027bd46",
+  "current_snippet_csv_sha256": "70c635295c8bbe9d6fdb0c41f30a738aa3c89a8c7a77196ba5cf023de3959cee",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1728,13 +1732,14 @@
     "虫ᴮᴾ": "blapt",
     "禀": "temperament",
     "兽ˢᴹ": "smilodont",
-    "议ᴾᴸ": "parlament"
+    "议ᴾᴸ": "parlament",
+    "木ᵀᴷ": "taksodi"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 10922,
+  "current_csv_count": 10923,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -1991,7 +1996,9 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "6e64abb0a454bf634c6e008e48b99a3404055d68",
+  "canonical_source_commit": "af8ceaed20659a4ae304772a568222df7cd49ec2",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
-  "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7"
+  "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
+  "taksodi_20261205_manifest": "data/taksodi_20261205.json",
+  "taksodi_20261205_manifest_sha256": "7850b35cd83dd1485a692904921f625cbb3279a95ebf5fd140041ac3894754f0"
 }

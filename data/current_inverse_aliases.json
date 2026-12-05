@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "smilodont-parlament-20261205",
-  "current_csv_sha256": "1d0bd3fc253b431644e52d6516a4b5c245c03c363545dae0e0333bb85785257f",
+  "dictionary_revision": "taksodi-20261205",
+  "current_csv_sha256": "59d09b6eef0868031e3ba015643b52eb47c45bf3d3f2155881d32c2c6027bd46",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
