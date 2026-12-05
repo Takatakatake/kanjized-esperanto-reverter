@@ -1,0 +1,43 @@
+{
+  "revision": "smilodont-parlament-20261205",
+  "changes": {
+    "smilodont": {
+      "old": "兽ˢᴹ",
+      "current": "刃齿虎"
+    },
+    "parlament": {
+      "old": "议ᴾᴸ",
+      "current": "议会"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      59,
+      58
+    ],
+    "刃齿虎": [
+      0,
+      1
+    ],
+    "议": [
+      5,
+      4
+    ],
+    "议会": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "兽ˢᴹ": "smilodont",
+    "议ᴾᴸ": "parlament"
+  },
+  "canonical_sidecar_sha256": "e20e153da6b764fcf21bd9004375bdd211cebaad66218c98e233c3957617e07b",
+  "baseline_monaco_sha256": "6493f117d4631f71e4c940dceaa73f3cd95ea281d4b2364f8a807d22f6ea0eea",
+  "current_monaco_sha256": "94d566595b27517238c8ac150af9bc4618c117542af58ee95eb9fe424cb0837b",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10638,
+  "group_count_documentation_changes": 62,
+  "prior_displayed_group_counts": {},
+  "rationale": "The Chinese Academy of Sciences calls Smilodon 刃齿虎; 虎 identifies an animal and 刃齿 recalls the long upper canines. 议会 identifies the representative body that deliberates and votes. Keep 景ᴾᴺ for panoram and 草ˢⱽ for sensitiv; reserve both earlier forms for reverse conversion."
+}
