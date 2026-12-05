@@ -17,6 +17,7 @@ from test_veter_palms_assignments import CASES as DEC2_CASES
 from test_kalosom_cimbopogon_spalir import CASES as DEC3_CASES
 from test_harpal_spatang_tortrik import CASES as DEC5_CASES
 from test_beetles_orangutans_temperament import CASES as DEC5_NINE_CASES
+from test_smilodont_parlament import CASES as SMILODONT_PARLAMENT_CASES
 from build_reverter_dictionary_from_all_json import rows_from_all_json, current_rows_from_all_json
 PROFILE='pre-sperm-distinction-20261018'
 CHANGES={'spermat':('精ˢ','精子'),'spermati':('精ˢᴵ','精子ˢᴵ'),'silf':('精ˢᴸ','精ˢ'),'spermatocit':('精ˢ胞ᶜᴵ','精子胞ᶜᴵ'),'spermatofit':('精ˢ植ᶠ','精子植ᶠ'),'spermatogenez':('精ˢ源ᴳ','精子源ᴳ'),'spermatozo':(None,'精子ˢᶻ')}
@@ -35,7 +36,7 @@ def test_complete_snapshot_and_approved_scope():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  oldrows=list(csv.DictReader(io.StringIO(app.PRE_SPERM_DISTINCTION_20261018_CSV.read_text(encoding='utf-8'))))
  newrows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))))
- assert len(oldrows)==10670 and len(newrows)==10920
+ assert len(oldrows)==10670 and len(newrows)==10922
  previous_other_rows, current_other_rows = rows_outside_verified_changes(oldrows, newrows, NOV28_CHANGES, '20261128')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_CHANGES, '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, [c for c in NOV29_ELEVEN if c[0] != 'stratus'], '20261129')
@@ -48,6 +49,7 @@ def test_complete_snapshot_and_approved_scope():
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, DEC3_CASES, '20261203')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, DEC5_CASES, '20261205')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, DEC5_NINE_CASES, '20261205')
+ previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, SMILODONT_PARLAMENT_CASES, '20261205')
  old_stratus = [r for r in previous_other_rows if r['source_root'] == 'stratus']
  assert len(old_stratus) == 1 and old_stratus[0]['kanji'] == '层ˢ'
  assert [r for r in current_other_rows if r['source_root'] == 'stratus'] == [old_stratus[0], dict(old_stratus[0], kanji='层云', source_line='reverse-alias:20261202')]
@@ -72,7 +74,7 @@ def test_aliases_reject_conflicts_and_current_source_is_pinned():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  rows=current_rows_from_all_json(data)
  assert len(data['items'])==source['current_item_count']==10640
- assert len(rows)==source['current_csv_count']==10920
+ assert len(rows)==source['current_csv_count']==10922
  assert [(r['kanji'],r['esperanto']) for r in rows if r['kanji']=='精ˢ']==[('精ˢ','silf')]
  assert '精ˢ' not in source['reverse_only_aliases']
  assert [r['body'] for r in data['items'] if r['sourceRoot']=='spermatozo']==['精子ˢᶻ']

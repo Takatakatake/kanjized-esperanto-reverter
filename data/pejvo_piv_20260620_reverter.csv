@@ -1834,7 +1834,7 @@ komun,共ᴷᴹ,0,komun,100
 sinonimik,共名学,0,sinonimik,10013
 framason,共济会,0,framason,6686
 kodeks,典ᴷᴰ,0,kodeks,3785
-smilodont,兽ˢᴹ,0,smilodont,1509
+smilodont,兽ˢᴹ,0,smilodont,reverse-alias:20261205
 agvara,兽ᴬᴳ,0,agvara,1474
 alcelaf,兽ᴬᴸ,0,alcelaf,1491
 armadel,兽ᴬᴿ,0,armadel,1492
@@ -1916,6 +1916,7 @@ prognat,凸ᴾᴳ,0,prognat,5791
 eksport,出ᴱᴷ,0,eksport,49
 emerĝ,出ᴱᴹ,0,emerg^,50
 knokaŭt,击倒ᴷ,0,knokau^t,8218
+smilodont,刃齿虎,0,smilodont,1509
 deci,分ᴰᶜ,0,deci,208
 dividend,分ᴰ须,0,dividend,9025
 molekul,分ᴹᴸ,0,molekul,reverse-alias:20261129
@@ -3870,7 +3871,7 @@ avert,警ᴬⱽ,0,avert,2928
 kogn,认ᴷᴳ,0,kogn,830
 konfes,认ᴷᶠ,0,konfes,828
 konsili,议ᴷᴵ,0,konsili,1230
-parlament,议ᴾᴸ,0,parlament,1231
+parlament,议ᴾᴸ,0,parlament,reverse-alias:20261205
 palavr,议ᴾⱽ,0,palavr,1232
 ĵurnal,记ᴶ̂,0,ĵurnal,1257
 predik,讲ᴾᴰ,0,predik,3798
@@ -7966,6 +7967,7 @@ alien,让ᴬ,0,alien,3639
 konced,让ᴷ,0,konced,3638
 instrukci,训ᴵ,0,instrukci,5395
 propon,议ᴾ,0,propon,1229
+parlament,议会,0,parlament,1231
 kapitol,议堂,0,kapitol,7706
 graf,记ᴳ,0,graf,1259
 not,记ᴺ,0,not,1256
