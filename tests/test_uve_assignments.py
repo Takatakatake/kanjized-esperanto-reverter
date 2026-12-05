@@ -43,7 +43,7 @@ def test_current_manifest_and_only_current_forward_candidates():
     data=json.loads((app.ROOT/'data/monaco_source_20261017.json').read_text(encoding='utf-8'))
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_text(encoding='utf-8'))
     assert len(data['items'])==source['current_item_count']==10640
-    rows=current_rows_from_all_json(data);assert len(rows)==source['current_csv_count']==10923
+    rows=current_rows_from_all_json(data);assert len(rows)==source['current_csv_count']==10924
     for root,(old,new) in CHANGES.items():
         assert [r['body'] for r in data['items'] if r['sourceRoot']==root]==[new]
         assert not [r for r in data['items'] if r['body']==old]

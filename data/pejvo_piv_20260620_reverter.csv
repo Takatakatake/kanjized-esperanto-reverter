@@ -2937,6 +2937,7 @@ plazi,生ᴾᴸ,0,plazi,910
 blapt,甲ᴮᴾ,0,blapt,2616
 buprest,甲ᴮᴿ,0,buprest,2648
 dermest,甲ᴰᴿ,0,dermest,2650
+ksestobi,甲ᴷˢ,0,ksestobi,2669
 koleopter,甲ᴷᴸ,0,koleopter,6091
 kalosom,甲ᴷᴹ,0,kalosom,2651
 melolont,甲ᴹᴸ,0,melolont,6090
@@ -3749,7 +3750,7 @@ gordi,虫ᴳᴿ,0,gordi,2613
 iksod,虫ᴵᴰ,0,iksod,2595
 ikneŭmon,虫ᴵᴷ,0,ikneu^mon,2668
 ip,虫ᴵᴾ,0,ip,2604
-ksestobi,虫ᴷˢ,0,ksestobi,2669
+ksestobi,虫ᴷˢ,0,ksestobi,reverse-alias:20261206
 karab,虫ᴷᴮ,0,karab,2614
 koriks,虫ᴷᴷ,0,koriks,2634
 kalosom,虫ᴷᴸ,0,kalosom,reverse-alias:20261203
