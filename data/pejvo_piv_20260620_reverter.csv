@@ -2606,7 +2606,7 @@ teobrom,木ᵀᴮ,0,teobrom,556
 tamarind,木ᵀᴰ,0,tamarind,629
 tipuan,木ᵀᴵ,0,tipuan,534
 tujops,木ᵀᴶ,0,tujops,535
-taksodi,木ᵀᴷ,0,taksodi,555
+taksodi,木ᵀᴷ,0,taksodi,reverse-alias:20261205
 terminali,木ᵀᴹ,0,terminali,605
 tonk,木ᵀᴺ,0,tonk,486
 telope,木ᵀᴾ,0,telope,533
@@ -6286,6 +6286,7 @@ suveren,权ˢ,0,suveren,1319
 aŭtoritat,权ᴬ,0,aŭtoritat,1318
 prerogativ,权ᴾ,0,prerogativ,1320
 kriptomeri,杉ᴷ,0,kriptomeri,631
+taksodi,杉ᵀ,0,taksodi,555
 statur,材ˢ,0,statur,4025
 juniper,杜松,0,juniper,7424
 azale,杜鹃,0,azale,8553

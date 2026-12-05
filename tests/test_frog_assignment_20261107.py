@@ -47,7 +47,7 @@ def test_downloaded_csv_snippet_and_generation_include_only_reverse_alias():
     source = json.loads((app.ROOT / 'data/current_dictionary_source.json').read_bytes())
     manifest = json.loads((app.ROOT / 'data/frog_20261107.json').read_bytes())
     data = json.loads((app.ROOT / 'data/monaco_source_20261017.json').read_bytes())
-    assert source['revision'] == 'smilodont-parlament-20261205'
+    assert source['revision'] == 'taksodi-20261205'
     assert manifest['revision'] == 'frog-20261107'
     assert source['reverse_only_aliases']['辙叉'] == 'frog'
     assert manifest['safe_reverse_aliases'] == {'辙叉': 'frog'}
@@ -55,7 +55,7 @@ def test_downloaded_csv_snippet_and_generation_include_only_reverse_alias():
     assert app.dictionary_options() == [CURRENT, LEGACY]
     assert [x['body'] for x in data['items'] if x['sourceRoot'] == 'frog'] == ['轨叉']
     rows = current_rows_from_all_json(data)
-    assert len(rows) == source['current_csv_count'] == 10922
+    assert len(rows) == source['current_csv_count'] == 10923
     assert sorted(r['kanji'] for r in rows if r['source_root'] == 'frog') == ['轨叉', '辙叉']
     assert hashlib.sha256(app.PEJVO_PIV_20260620_CSV.read_bytes()).hexdigest() == source['current_csv_sha256']
     snippet = app.ROOT / 'エスペラント語根-漢字対応表_スニペット用最小限.csv'

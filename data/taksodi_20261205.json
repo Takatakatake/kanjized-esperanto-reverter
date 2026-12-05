@@ -1,0 +1,30 @@
+{
+  "revision": "taksodi-20261205",
+  "changes": {
+    "taksodi": {
+      "old": "木ᵀᴷ",
+      "current": "杉ᵀ"
+    }
+  },
+  "group_counts": {
+    "木": [
+      251,
+      250
+    ],
+    "杉": [
+      3,
+      4
+    ]
+  },
+  "safe_reverse_aliases": {
+    "木ᵀᴷ": "taksodi"
+  },
+  "canonical_sidecar_sha256": "5bf1b7184a2df2e4fc3666a188dae6c64e8496c586d59675c186b3754efbb072",
+  "baseline_monaco_sha256": "94d566595b27517238c8ac150af9bc4618c117542af58ee95eb9fe424cb0837b",
+  "current_monaco_sha256": "23295def95cae51b5fe49f2b0da3d7d600f56667ad5538f48ee07237bbd14257",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10639,
+  "group_count_documentation_changes": 253,
+  "prior_displayed_group_counts": {},
+  "rationale": "Taxodium is called 落羽杉属 in Flora of China and ヌマスギ属 in Japanese; 杉 conveys both names, while the identifier preserves 杉 for abi and distinguishes Taxodium from Cryptomeria. Keep the old 木ᵀᴷ reading."
+}
