@@ -1,0 +1,30 @@
+{
+  "revision": "ksestobi-20261206",
+  "changes": {
+    "ksestobi": {
+      "old": "虫ᴷˢ",
+      "current": "甲ᴷˢ"
+    }
+  },
+  "group_counts": {
+    "甲": [
+      14,
+      15
+    ],
+    "虫": [
+      88,
+      87
+    ]
+  },
+  "safe_reverse_aliases": {
+    "虫ᴷˢ": "ksestobi"
+  },
+  "canonical_sidecar_sha256": "a231a41a1658a59d01e8d6762ccbc4b548c5c0d30582102c9968ae7d216810ca",
+  "baseline_monaco_sha256": "23295def95cae51b5fe49f2b0da3d7d600f56667ad5538f48ee07237bbd14257",
+  "current_monaco_sha256": "41706b50e87a2053b461027422ccb678d17da397399e70d0679105d775d158be",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10639,
+  "group_count_documentation_changes": 101,
+  "prior_displayed_group_counts": {},
+  "rationale": "Xestobium is a genus of beetles. The hard front wings recall 甲 and link this root to other beetles. Its marker ᴷˢ is retained, 甲 remains kiras and 虫ᴷˢ is reserved for existing text."
+}
