@@ -375,6 +375,10 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
         ("antifraz", "反ᴬ句", "抗ᴬ句", "20261206"),
         ("hemion", "驴ᴴ", "马ᴴ", "20261206"),
         ("kulan", "驴ᴷᴸ", "马ᴷ", "20261206"),
+        ("biont", "生ᴮᴵ在ᴼ", "生ᴮᴵ将", "20261206"),
+        ("verbezen", "菊ⱽᶻ", "草ⱽᶻ", "20261206"),
+        ("kokcinel", "甲ᴷᴷ", "虫ᴷᶜ", "20261206"),
+        ("izopropil", "异丙", "等丙", "20261206"),
     )
     for root, current_body, old_body, date in aliases:
         current = [row for row in rows if row["source_root"] == root and row["kanji"] == current_body]
@@ -436,6 +440,16 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
                 raise ValueError(f"Conflicting normal-form key {key}")
             rows.append({**base, "kanji": key, "esperanto": root_name + vowels[1:],
                          "source_line": "learner-form:20261123"})
+    # Whole normal spellings consume the learner gloss 基 as part of 丙基.
+    # A plain leading 异 here belongs to fremd; the marked spelling belongs to izo.
+    for key, owner in (("异丙", "izopropil"), ("异", "fremd"), ("丙", "propil"), ("等ᴵ", "izo")):
+        if owners[key]["esperanto"] != owner:
+            raise ValueError(f"Unexpected component owner for {key}")
+    for key, reading in (("异ᴵ丙基", "izopropil"), ("等ᴵ丙基", "izopropil"), ("异丙基", "fremdpropil")):
+        if key in owners:
+            raise ValueError(f"Conflicting learner form {key}")
+        rows.append({"kanji": key, "esperanto": reading, "priority": 0,
+                     "source_root": reading, "source_line": "learner-form:20261206"})
     for sense in senses["senses"]:
         if sense.get("edition") != "current" or sense.get("selection") != "explicit_occurrence":
             raise ValueError("Only explicitly selected current-edition senses are supported")

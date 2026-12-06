@@ -59,18 +59,20 @@ def test_reviewed_prefix_guard_keeps_registered_long_keys_and_other_custom_owner
     assert app.convert_kanji_esperanto_to_alphabet('招魂ᴬo',app.build_mapping_index(frame))=='customo'
 
 def test_current_downloads_include_only_the_distinct_mineral_key():
+    from test_biont_four import without_learner_rows
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     data=json.loads((app.ROOT/'data/monaco_source_20261017.json').read_bytes())
     senses=json.loads((app.ROOT/'data/explicit_sense_assignments_20261111.json').read_bytes())
-    assert source['revision']=='antifraz-three-20261206'
+    assert source['revision']=='biont-four-20261206'
     assert len(data['items'])==source['current_item_count']==10640
     assert [x['body'] for x in data['items'] if x['sourceRoot']=='nefrit']==[MEDICAL]
     ordinary=rows_from_all_json(data)
     current=current_rows_from_all_json(data)
-    assert len(ordinary) + 7 == len(current) == source['current_csv_count']
+    assert len(ordinary) + 10 == len(current) == source['current_csv_count']
     ordinary_keys = {row['kanji'] for row in ordinary}
     extra = [row for row in current if row['kanji'] not in ordinary_keys]
-    assert len(extra) == 7
+    assert len(extra) == 10
+    extra = without_learner_rows(extra)
     learner_forms = {(row['kanji'], row['esperanto']) for row in extra
                      if row['source_line'] == 'learner-form:20261123'}
     assert learner_forms == {
