@@ -660,7 +660,7 @@ kalitrik,草ᴷᴬᴸᴵ,0,kalitrik,2474
 kampanul,草ᴷᴬᴹᴾ,0,kampanul,2252
 klemat,草ᴷᴸᴱᴹ,0,klemat,2233
 partenocis,草ᴾᴬᴿᵀ,0,partenocis,2545
-pulmonari,草ᴾᵁᴸᴹ,0,pulmonari,2531
+pulmonari,草ᴾᵁᴸᴹ,0,pulmonari,reverse-alias:20261206
 rutozid,草ᴿ糖ᴼ子,0,rutozid,10458
 farmakologi,药ᶠ学ᴸᴳ,0,farmakologi,9129
 bakteriologi,菌ᴮ学ᴸᴳ,0,bakteriologi,8881
@@ -894,6 +894,7 @@ etiolog,因ᴱ学家,0,etiolog,9114
 pericikl,围ᴾ环ᶜ,0,pericikl,9827
 pedolog,土ᴾ学家,0,pedolog,9261
 grundologi,土学ᴸᴳ,0,grundologi,9263
+orikteropod,土豚ᴼᴰ,0,orikteropod,1510
 hagiografi,圣ᴴ志ᴳ,0,hagiografi,9265
 hagiograf,圣ᴴ记ᴳ,0,hagiograf,9264
 ikonografi,圣像志ᴳ,0,ikonografi,9379
@@ -1872,10 +1873,10 @@ marmoz,兽ᴹᴿ,0,marmoz,1483
 martes,兽ᴹᵀ,0,martes,1484
 mungot,兽ᴹᵁ,0,mungot,1450
 mazam,兽ᴹᶻ,0,mazam,1469
-orikteropod,兽ᴼᴰ,0,orikteropod,1510
+orikteropod,兽ᴼᴰ,0,orikteropod,reverse-alias:20261206
 okapi,兽ᴼᴷ,0,okapi,1470
 orcin,兽ᴼᴿ,0,orcin,reverse-alias:20261121
-orikterop,兽ᴼᵀ,0,orikterop,1507
+orikterop,兽ᴼᵀ,0,orikterop,reverse-alias:20261206
 ocelot,兽ᴼᶜ,0,ocelot,reverse-alias:20261129
 pakiderm,兽ᴾᴷ,0,pakiderm,reverse-alias:20261123
 pipistrel,兽ᴾᴾ,0,pipistrel,reverse-alias:20261129
@@ -2575,7 +2576,7 @@ mangrov,木ᴹⱽ,0,mangrov,547
 negund,木ᴺᴳ,0,negund,reverse-alias:20261127
 neri,木ᴺᴿ,0,neri,379
 osmant,木ᴼˢ,0,osmant,388
-okrom,木ᴼᴷ,0,okrom,498
+okrom,木ᴼᴷ,0,okrom,reverse-alias:20261206
 oleandr,木ᴼᴸ,0,oleandr,392
 opul,木ᴼᴾ,0,opul,481
 oleastr,木ᴼᵀ,0,oleastr,393
@@ -2663,6 +2664,7 @@ ultramar,极ᵁ海,0,ultramar,10170
 paradize,极乐鸟,0,paradize,8510
 analitik,析ᴬᵀ,0,analitik,4465
 ĝangal,林ᴳ̂,0,g^angal,5439
+sorp,果ˢᴿ,0,sorp,366
 aliz,果ᴬᴸ,0,aliz,1199
 graviol,果ᴳᴸ,0,graviol,1211
 grapfrukt,果ᴳᴿ,0,grapfrukt,1204
@@ -4993,7 +4995,7 @@ amput,切ᴬ,0,amput,1841
 inciz,切ᴵ,0,inciz,1843
 sinkop,切分,0,sinkop,8062
 magazin,刊ᴹ,0,magazin,3700
-linĉ,刑ᴸ,0,linc^,6354
+linĉ,刑ᴸ,0,linc^,reverse-alias:20261206
 strek,划ˢ,0,strek,2895
 haĉ,划ᴴ,0,hac^,2898
 rem,划ᴿ,0,rem,2894
@@ -5388,6 +5390,7 @@ kupol,圆顶,0,kupol,8457
 cirk,圈ᶜ,0,cirk,6084
 sabat,土ˢ,0,sabat,635
 indiĝen,土著,0,indig^en,6640
+orikterop,土豚,0,orikterop,1507
 kaki,土黄,0,kaki,8263
 hagi,圣ᴴ,0,hagi,3219
 kanoniz,圣ᴷ,0,kanoniz,3218
@@ -6245,7 +6248,7 @@ haĝ,朝拜,0,hag^,7817
 semestr,期ˢ,0,semestr,125
 period,期ᴾ,0,period,124
 trimestr,期ᵀ,0,trimestr,126
-sorp,木ˢ,0,sorp,366
+sorp,木ˢ,0,sorp,reverse-alias:20261206
 anon,木ᴬ,0,anon,402
 berberis,木ᴮ,0,berberis,376
 der,木ᴰ,0,der,400
@@ -7186,6 +7189,7 @@ divorc,离婚,0,divorc,7830
 jon,离子,0,jon,6105
 centrifug,离心,0,centrifug,6355
 agrostid,禾ᴬ,0,agrostid,8594
+linĉ,私刑,0,linc^,6354
 alopeci,秃ᴬ,0,alopeci,6448
 vultur,秃鹰,0,vultur,5983
 inokul,种ᴵ,0,inokul,2092
@@ -7460,6 +7464,7 @@ femur,股ᶠ,0,femur,4736
 skapol,肩ˢ,0,skapol,3573
 epolet,肩章,0,epolet,8637
 eduk,育ᴱ,0,eduk,1238
+pulmonari,肺草,0,pulmonari,2531
 nefr,肾ᴺ,0,nefr,5329
 pjel,肾盆,0,pjel,8544
 onk,肿瘤,0,onk,reverse-alias:20261017
@@ -8146,6 +8151,7 @@ detonaci,轰ᴰ,0,detonaci,6588
 sensaci,轰动,0,sensaci,7319
 pivot,轴ᴾ,0,pivot,6111
 trace,轴线,0,trace,7184
+okrom,轻木,0,okrom,498
 frivol,轻浮,0,frivol,6590
 vehikl,载体,0,vehikl,7537
 konsonant,辅ᴷ,0,konsonant,4871

@@ -1,0 +1,90 @@
+{
+  "revision": "sorp-six-20261206",
+  "changes": {
+    "sorp": {
+      "old": "木ˢ",
+      "current": "果ˢᴿ"
+    },
+    "okrom": {
+      "old": "木ᴼᴷ",
+      "current": "轻木"
+    },
+    "orikterop": {
+      "old": "兽ᴼᵀ",
+      "current": "土豚"
+    },
+    "orikteropod": {
+      "old": "兽ᴼᴰ",
+      "current": "土豚ᴼᴰ"
+    },
+    "pulmonari": {
+      "old": "草ᴾᵁᴸᴹ",
+      "current": "肺草"
+    },
+    "linc^": {
+      "old": "刑ᴸ",
+      "current": "私刑"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      58,
+      56
+    ],
+    "刑": [
+      2,
+      1
+    ],
+    "土豚": [
+      0,
+      2
+    ],
+    "木": [
+      250,
+      248
+    ],
+    "果": [
+      23,
+      24
+    ],
+    "私刑": [
+      0,
+      1
+    ],
+    "肺草": [
+      0,
+      1
+    ],
+    "草": [
+      369,
+      368
+    ],
+    "轻木": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "木ˢ": "sorp",
+    "木ᴼᴷ": "okrom",
+    "兽ᴼᵀ": "orikterop",
+    "兽ᴼᴰ": "orikteropod",
+    "草ᴾᵁᴸᴹ": "pulmonari",
+    "刑ᴸ": "linc^"
+  },
+  "canonical_sidecar_sha256": "e72357dd58b22d789c6ebd07f0600998dbe1a69033f2e43540e4ce31c378ec21",
+  "baseline_monaco_sha256": "41706b50e87a2053b461027422ccb678d17da397399e70d0679105d775d158be",
+  "current_monaco_sha256": "95fd6c37198421ee820d2d5d1fb23008d6732d5ab20aa34ce58ef8d64e87d43a",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10634,
+  "group_count_documentation_changes": 696,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "sorp": "The noun designates the fruit of the service tree. 果 groups it with fruits; the added R keeps silikv on 果ˢ.",
+    "okrom": "Balsa is known for its unusually light wood. 轻木 names the plant and recalls that property.",
+    "orikterop": "土豚 is the Chinese name for the aardvark, corresponding to Japanese ツチブタ.",
+    "orikteropod": "Share the aardvark name with orikterop and preserve the longer form’s OD identifier.",
+    "pulmonari": "Lungwort is a plant. 肺 recalls the lung in the name, and 草 identifies the plant.",
+    "linc^": "私刑 captures the central meaning of carrying out punishment outside lawful judicial process."
+  }
+}
