@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "biont-four-20261206",
-  "current_csv_sha256": "9d9b4926bb2b5b2f5aef6d73dd8b9ab08cc52d54c1af8cf7c6a6fdef018f5d55",
+  "dictionary_revision": "geotrup-izo-20261206",
+  "current_csv_sha256": "9c904af419e21f5b6da68a119ef79181b42da4746eedcbfbbc02430c78b7ea8e",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

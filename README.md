@@ -1,5 +1,9 @@
 ## 2026-12-06
 
+新版では甲虫の geotrup を 甲ᴳ、izopropil をほかの izo 系に合わせて 等丙 と書きます。旧表記の 虫ᴳ・异丙、通常変換の 等ᴵ丙基・异ᴵ丙基 も復元できます。固定旧版では 异丙o を fremdpropilo と読みます。
+
+## 2026-12-06
+
 新版は 生ᴮᴵ在ᴼ・菊ⱽᶻ・甲ᴷᴷ・异丙 を biont・verbezen・kokcinel・izopropil に戻します。従来の4表記も復元できます。通常変換の 异ᴵ丙基 と旧 等ᴵ丙基 は izopropil、异丙基 は fremdpropil と読みます。@fremd@@propil@ の出力も短形の 异丙 になるため、新版では一語の izopropil が優先されます。固定旧版ではこの短形を fremdpropil と読みます。
 
 ## 2026-12-06
