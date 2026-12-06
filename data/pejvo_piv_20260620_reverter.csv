@@ -2000,6 +2000,7 @@ naftil,原油基,0,naftil,10447
 karoten,参ᴷ素,0,karoten,7255
 ĝemin,双ᴳ̂,0,g^emin,282
 brig,双帆船,0,brig,7284
+antifraz,反ᴬ句,0,antifraz,8796
 reaktor,反应堆,0,reaktor,6456
 generator,发电ᴳ,0,generator,6189
 variant,变ⱽ在,0,variant,10191
@@ -2330,7 +2331,7 @@ ratifik,批ᴿᴷ,0,ratifik,6891
 teknologi,技ᵀᴸ,0,teknologi,4337
 inhib,抑ᴵᴺ,0,inhib,6490
 antikorp,抗ᴬ体,0,antikorp,8798
-antifraz,抗ᴬ句,0,antifraz,8796
+antifraz,抗ᴬ句,0,antifraz,reverse-alias:20261206
 antipati,抗ᴬ情,0,antipati,8803
 protestant,抗ᴾᴺ,0,protestant,3521
 rezistanc,抗ᴿᴺ,0,rezistanc,3522
@@ -4173,6 +4174,7 @@ hipodrom,马道ᴰ,0,hipodrom,9343
 boac,驯鹿ᴮ,0,boac,4978
 karibu,驯鹿ᴷ,0,karibu,1480
 replik,驳ᴿᴾ,0,replik,5180
+kulan,驴ᴷᴸ,0,kulan,1978
 empiri,验ᴱᴹ,0,empiri,1960
 empir,验ᴱᴾ,0,empir,1961
 mistif,骗ᴹᴵ,0,mistif,3280
@@ -8544,8 +8546,8 @@ citronel,香茅,0,citronel,8556
 lavend,香草,0,lavend,7629
 koriandr,香菜,0,koriandr,8400
 ekv,马ᴱ,0,ekv,1454
-hemion,马ᴴ,0,hemion,1976
-kulan,马ᴷ,0,kulan,1978
+hemion,马ᴴ,0,hemion,reverse-alias:20261206
+kulan,马ᴷ,0,kulan,reverse-alias:20261206
 mul,马ᴹ,0,mul,1975
 onagr,马ᴼ,0,onagr,1977
 karaben,马枪,0,karaben,7889
@@ -8556,6 +8558,7 @@ maneĝ,驯马,0,maneg^,8283
 rangifer,驯鹿,0,rangifer,7853
 ekzorc,驱魔,0,ekzorc,7079
 barĝ,驳ᴮ,0,barg^,5179
+hemion,驴ᴴ,0,hemion,1976
 kiang,驴ᴷ,0,kiang,1468
 rezident,驻官,0,rezident,7869
 alpak,驼ᴬ,0,alpak,5819
