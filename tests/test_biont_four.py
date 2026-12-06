@@ -54,6 +54,12 @@ def test_biont_four_readings_and_downloads(edition):
             '异 丙o': 'fremd propilo', '异o丙o': 'fremdopropilo', '等ᴵ丙o': 'izopropilo',
             '生ᴮᴵ 在ᴼo': 'bi onto', '等ᴵ压ᴮo': 'izobaro', '等ᴵ热ᵀo': 'izotermo',
             '锅ᴿ群o': 'retortaro',
+            '等丙祝禅o': 'izopropilbenzeno', '等丙benzeno': 'izopropilbenzeno',
+            '异丙祝禅o': 'izopropilbenzeno' if edition == CURRENT else 'fremdpropilbenzeno',
+            '异丙benzeno': 'izopropilbenzeno' if edition == CURRENT else 'fremdpropilbenzeno',
+            '做将o': 'faronto', '菊o': 'krizantemo',
+            '生ᴮᴵ在ᴼ学ᴸᴳo': 'biontologio' if edition == CURRENT else 'biontlogio',
+            '甲ᴷᴹo': 'kalosomo' if edition == CURRENT else '甲ᴷᴹo',
         })
         for root, earlier, current, legacy_reading in CASES:
             earlier_reading = to_unicode_esperanto_root(root)
