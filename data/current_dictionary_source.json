@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "ksestobi-20261206",
+  "revision": "sorp-six-20261206",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "41706b50e87a2053b461027422ccb678d17da397399e70d0679105d775d158be",
+  "monaco_all_sha256": "95fd6c37198421ee820d2d5d1fb23008d6732d5ab20aa34ce58ef8d64e87d43a",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "a231a41a1658a59d01e8d6762ccbc4b548c5c0d30582102c9968ae7d216810ca",
+  "canonical_sidecar_sha256": "e72357dd58b22d789c6ebd07f0600998dbe1a69033f2e43540e4ce31c378ec21",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1456,10 +1456,34 @@
     "ksestobi": {
       "old": "虫ᴷˢ",
       "current": "甲ᴷˢ"
+    },
+    "sorp": {
+      "old": "木ˢ",
+      "current": "果ˢᴿ"
+    },
+    "okrom": {
+      "old": "木ᴼᴷ",
+      "current": "轻木"
+    },
+    "orikterop": {
+      "old": "兽ᴼᵀ",
+      "current": "土豚"
+    },
+    "orikteropod": {
+      "old": "兽ᴼᴰ",
+      "current": "土豚ᴼᴰ"
+    },
+    "pulmonari": {
+      "old": "草ᴾᵁᴸᴹ",
+      "current": "肺草"
+    },
+    "linc^": {
+      "old": "刑ᴸ",
+      "current": "私刑"
     }
   },
-  "current_csv_sha256": "6dd01cbcbba3e25679279d8d414bce1bdc3ade6844f8776d0d9d4a1ae914c3c9",
-  "current_snippet_csv_sha256": "4d492092659a67c78368b62594bb34c33addcd68bd1f446d0645bd405157f23d",
+  "current_csv_sha256": "77b5136580eddab2d44dddb4d41d49d3d169ea997d65c32302c4a4367ce9d245",
+  "current_snippet_csv_sha256": "a50a4f5786cdfeba88047b35604c27d3d74ad01f51ebc802672996399af68723",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1738,13 +1762,19 @@
     "兽ˢᴹ": "smilodont",
     "议ᴾᴸ": "parlament",
     "木ᵀᴷ": "taksodi",
-    "虫ᴷˢ": "ksestobi"
+    "虫ᴷˢ": "ksestobi",
+    "木ˢ": "sorp",
+    "木ᴼᴷ": "okrom",
+    "兽ᴼᵀ": "orikterop",
+    "兽ᴼᴰ": "orikteropod",
+    "草ᴾᵁᴸᴹ": "pulmonari",
+    "刑ᴸ": "linc^"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 10924,
+  "current_csv_count": 10930,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2001,11 +2031,13 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "eec9cf4449ad75833f0a04eb7713964785604ca8",
+  "canonical_source_commit": "b1114ec3053d2c82c356df905f2e731a154030f4",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
   "taksodi_20261205_manifest_sha256": "7850b35cd83dd1485a692904921f625cbb3279a95ebf5fd140041ac3894754f0",
   "ksestobi_20261206_manifest": "data/ksestobi_20261206.json",
-  "ksestobi_20261206_manifest_sha256": "b05446be15be8c1eb62f84a23cb783ab3ebe2b31c62c7ba5a09924b5b44d4211"
+  "ksestobi_20261206_manifest_sha256": "b05446be15be8c1eb62f84a23cb783ab3ebe2b31c62c7ba5a09924b5b44d4211",
+  "sorp_six_20261206_manifest": "data/sorp_six_20261206.json",
+  "sorp_six_20261206_manifest_sha256": "90b7a62589a186a2030f0eaaf2e5f8657767d72ae34c670882e04c4c5a651171"
 }
