@@ -508,6 +508,7 @@ fenomenologi,现ᶠ学ᴸᴳ,0,fenomenologi,9132
 globoskop,球ᴳ镜ˢᴷ,0,globoskop,9243
 vathorometr,瓦ⱽ钟计ᴹ,0,vathorometr,10193
 glicerid,甘油ᴳᶜ子,0,glicerid,10431
+biont,生ᴮᴵ在ᴼ,0,biont,8910
 biokemi,生ᴮᴼ化学,0,biokemi,8906
 biomas,生ᴮᴼ团ᴹ,0,biomas,8908
 biotop,生ᴮᴼ境ᵀ,0,biotop,8914
@@ -985,6 +986,7 @@ arĥitektur,建筑ᴬᵀ,0,arh^itektur,6878
 heterozigot,异ᴴ合子,0,heterozigot,9300
 heterogen,异ᴴ生ᴳ,0,heterogen,10269
 heterogamet,异ᴴ配子,0,heterogamet,9297
+izopropil,异ᴵ丙基,0,izopropil,learner-form:20261206
 gravitometr,引ᴳ计ᴹ,0,gravitometr,9258
 elastomer,弹ᴱ链节,0,elastomer,9045
 morfogenez,形ᴹ源ᴳ,0,morfogenez,9690
@@ -1227,7 +1229,7 @@ vatmetr,瓦ⱽ计ᴹ,0,vatmetr,10194
 glicerol,甘油ᴳᴸ,0,glicerol,7149
 glicer,甘油ᴳᶜ,0,glicer,7150
 limet,甜柠ᴸᵀ,0,limet,7963
-biont,生ᴮᴵ将,0,biont,8910
+biont,生ᴮᴵ将,0,biont,reverse-alias:20261206
 bioterapi,生ᴮᴼ疗,0,bioterapi,8913
 fiziolog,生理学家,0,fiziolog,9145
 tire,甲状ᵀᴱ,0,tire,6263
@@ -1297,6 +1299,7 @@ galinul,秧鸡ᴳᵁ,0,galinul,8360
 stereografi,立体志ᴳ,0,stereografi,10049
 alce,立葵ᴬᶜ,0,alce,7914
 pedofili,童ᴾ爱ᶠ,0,pedofili,9820
+izopropil,等ᴵ丙基,0,izopropil,learner-form:20261206
 izoleŭcin,等ᴵ亮ᴸ,0,izoleu^cin,9413
 izoŝunt,等ᴵ分流,0,izos^unt,9421
 izobar,等ᴵ压ᴮ,0,izobar,9407
@@ -2262,6 +2265,7 @@ diferenci,异ᴰᴵ,0,diferenci,1687
 diferencial,异ᴰᴸ,0,diferencial,1685
 ekzotik,异ᴱᴷ,0,ekzotik,1686
 heteropter,异ᴴ翅,0,heteropter,9299
+fremdpropil,异丙基,0,fremdpropil,learner-form:20261206
 abandon,弃ᴬᴰ,0,abandon,4358
 mod,式ᴹᴰ,0,mod,2731
 modal,式ᴹᴸ,0,modal,2734
@@ -2941,6 +2945,7 @@ blapt,甲ᴮᴾ,0,blapt,2616
 buprest,甲ᴮᴿ,0,buprest,2648
 dermest,甲ᴰᴿ,0,dermest,2650
 ksestobi,甲ᴷˢ,0,ksestobi,2669
+kokcinel,甲ᴷᴷ,0,kokcinel,2680
 koleopter,甲ᴷᴸ,0,koleopter,6091
 kalosom,甲ᴷᴹ,0,kalosom,2651
 melolont,甲ᴹᴸ,0,melolont,6090
@@ -3552,7 +3557,7 @@ vakari,草ⱽᴷ,0,vakari,2402
 valerianel,草ⱽᴸ,0,valerianel,2551
 veronik,草ⱽᴺ,0,veronik,2403
 vincetoksik,草ⱽᶜ,0,vincetoksik,2556
-verbezen,草ⱽᶻ,0,verbezen,2505
+verbezen,草ⱽᶻ,0,verbezen,reverse-alias:20261206
 preri,草原ᴾ,0,preri,6786
 razen,草坪ᴿ,0,razen,7623
 vagabond,荡ⱽᴮ,0,vagabond,5408
@@ -3607,6 +3612,7 @@ tragopog,菊ᵀᴾ,0,tragopog,5103
 taraksak,菊ᵀᴿ,0,taraksak,5102
 cinerari,菊ᶜᴺ,0,cinerari,5098
 cirsi,菊ᶜᴿ,0,cirsi,5069
+verbezen,菊ⱽᶻ,0,verbezen,2505
 ŝitak,菌ˢ̂,0,ŝitak,reverse-alias:20261201
 skizofit,菌ˢᴷ,0,skizofit,5487
 sporotrikum,菌ˢᴹ,0,sporotrikum,5568
@@ -3762,7 +3768,7 @@ kantarid,虫ᴷᴺ,0,kantarid,2681
 kopris,虫ᴷᴾ,0,kopris,2633
 krizomel,虫ᴷᴿ,0,krizomel,reverse-alias:20261205
 katokal,虫ᴷᵀ,0,katokal,reverse-alias:20261202
-kokcinel,虫ᴷᶜ,0,kokcinel,2680
+kokcinel,虫ᴷᶜ,0,kokcinel,reverse-alias:20261206
 krizop,虫ᴷᶻ,0,krizop,2635
 lumbrik,虫ᴸᴮ,0,lumbrik,2600
 libel,虫ᴸᴸ,0,libel,2676
@@ -5798,6 +5804,7 @@ diferenc,异ᴰ,0,diferenc,1679
 ekzot,异ᴱ,0,ekzot,1682
 hetero,异ᴴ,0,hetero,1680
 pagan,异ᴾ,0,pagan,1681
+izopropil,异丙,0,izopropil,10279
 ektopi,异位,0,ektopi,7356
 alotrop,异形,0,alotrop,7402
 izomer,异构,0,izomer,7056
@@ -7240,7 +7247,7 @@ pederasti,童色,0,pederasti,8252
 komik,笑ᴷ,0,komik,940
 krajon,笔ᴷ,0,krajon,2704
 izo,等ᴵ,0,izo,2165
-izopropil,等丙,0,izopropil,10279
+izopropil,等丙,0,izopropil,reverse-alias:20261206
 mitoz,等分,0,mitoz,reverse-alias:20261108
 ekvipotencial,等势,0,ekvipotencial,7942
 tenden,筋ᵀ,0,tenden,4629

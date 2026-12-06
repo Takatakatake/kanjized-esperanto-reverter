@@ -1,0 +1,79 @@
+{
+  "revision": "biont-four-20261206",
+  "changes": {
+    "biont": {
+      "old": "生ᴮᴵ将",
+      "current": "生ᴮᴵ在ᴼ"
+    },
+    "verbezen": {
+      "old": "草ⱽᶻ",
+      "current": "菊ⱽᶻ"
+    },
+    "kokcinel": {
+      "old": "虫ᴷᶜ",
+      "current": "甲ᴷᴷ"
+    },
+    "izopropil": {
+      "old": "等丙",
+      "current": "异丙"
+    }
+  },
+  "group_counts": {
+    "异丙": [
+      0,
+      1
+    ],
+    "生ᴮᴵ在ᴼ": [
+      0,
+      1
+    ],
+    "生ᴮᴵ将": [
+      1,
+      0
+    ],
+    "甲": [
+      15,
+      16
+    ],
+    "等丙": [
+      1,
+      0
+    ],
+    "草": [
+      368,
+      367
+    ],
+    "菊": [
+      69,
+      70
+    ],
+    "虫": [
+      87,
+      86
+    ]
+  },
+  "safe_reverse_aliases": {
+    "生ᴮᴵ将": "biont",
+    "草ⱽᶻ": "verbezen",
+    "虫ᴷᶜ": "kokcinel",
+    "等丙": "izopropil"
+  },
+  "canonical_sidecar_sha256": "e05b0d986ac4b20de9fc93bb83c48b5236d33ce50abad09d495a325ffeea1d56",
+  "baseline_monaco_sha256": "67dd871cb5e06d671bd30ba33156e2fd2d675cd94cd8a5931a1463c5b29ba079",
+  "current_monaco_sha256": "282d6b15a39f56a008c9ef9a0329d31d54974a85974237a158032bdcdd441a06",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10636,
+  "group_count_documentation_changes": 537,
+  "prior_displayed_group_counts": {},
+  "normal_reverse_spellings": {
+    "异ᴵ丙基": "izopropil",
+    "等ᴵ丙基": "izopropil",
+    "异丙基": "fremdpropil"
+  },
+  "rationale": {
+    "biont": "生ᴮᴵ在ᴼ marks a living being. The existential ont is distinct from the future participle 将.",
+    "verbezen": "Verbesina belongs to the Asteraceae family. 菊 narrows the broad botanical class 草, with the established VZ identifier.",
+    "kokcinel": "Ladybirds are beetles. 甲 identifies that group, with KK to distinguish this root from existing assignments.",
+    "izopropil": "异丙 follows the chemical spelling of isopropyl. The normal word-scoped 异ᴵ丙基 retains both components, and the short standalone spelling takes priority over adjacent fremd and propil."
+  }
+}

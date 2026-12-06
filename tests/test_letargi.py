@@ -43,7 +43,7 @@ def test_shared_composition_and_two_editions():
 def test_source_manifest_downloads():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     path=app.ROOT/source['letargi_manifest']; manifest=json.loads(path.read_bytes())
-    assert source['revision']=='antifraz-three-20261206'
+    assert source['revision']=='biont-four-20261206'
     assert manifest['revision']=='2026-10-25-letargi'
     assert manifest['changes']=={'letargi':['嗜睡','昏睡']}
     assert manifest['safe_reverse_aliases']==manifest['ownership_transfers']=={}
