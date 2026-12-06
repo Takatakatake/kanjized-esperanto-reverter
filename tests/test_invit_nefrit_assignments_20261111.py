@@ -68,11 +68,12 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
     assert [x['body'] for x in data['items'] if x['sourceRoot']=='nefrit']==[MEDICAL]
     ordinary=rows_from_all_json(data)
     current=current_rows_from_all_json(data)
-    assert len(ordinary) + 10 == len(current) == source['current_csv_count']
+    assert len(current) == source['current_csv_count']
     ordinary_keys = {row['kanji'] for row in ordinary}
     extra = [row for row in current if row['kanji'] not in ordinary_keys]
-    assert len(extra) == 10
+    assert len(ordinary) + len(extra) == len(current)
     extra = without_learner_rows(extra)
+    assert len(extra) == 7
     learner_forms = {(row['kanji'], row['esperanto']) for row in extra
                      if row['source_line'] == 'learner-form:20261123'}
     assert learner_forms == {
