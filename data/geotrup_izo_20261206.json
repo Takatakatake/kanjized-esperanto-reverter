@@ -1,0 +1,52 @@
+{
+  "revision": "geotrup-izo-20261206",
+  "changes": {
+    "geotrup": {
+      "old": "虫ᴳ",
+      "current": "甲ᴳ"
+    },
+    "izopropil": {
+      "old": "异丙",
+      "current": "等丙"
+    }
+  },
+  "group_counts": {
+    "异丙": [
+      1,
+      0
+    ],
+    "甲": [
+      16,
+      17
+    ],
+    "等丙": [
+      0,
+      1
+    ],
+    "虫": [
+      86,
+      85
+    ]
+  },
+  "safe_reverse_aliases": {
+    "虫ᴳ": "geotrup",
+    "异丙": "izopropil"
+  },
+  "canonical_sidecar_sha256": "454ddeee1514c573c511c2c3d5e55d423c7fe4f0ff6ed534fd012ed3458622ae",
+  "baseline_monaco_sha256": "282d6b15a39f56a008c9ef9a0329d31d54974a85974237a158032bdcdd441a06",
+  "current_monaco_sha256": "627ca16f1988260d5304a8fd172be85b056ef8e5dd2b35b17b5c9f1b4b0b746a",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10638,
+  "group_count_documentation_changes": 101,
+  "prior_displayed_group_counts": {},
+  "normal_reverse_spellings": {
+    "异ᴵ丙基": "izopropil",
+    "等ᴵ丙基": "izopropil",
+    "异丙基": "fremdpropil",
+    "等丙基": "egalpropil"
+  },
+  "rationale": {
+    "geotrup": "Geotrupes is a beetle genus. Its 甲ᴳ shares 甲 with the other beetles and keeps unmarked 甲 for kiras.",
+    "izopropil": "The approved chemical spelling uses 等 for izo and the current independent root is 等丙. The learner decomposition retains 等ᴵ/丙/基. Readers can still restore the previous independent and learner spellings."
+  }
+}

@@ -3084,6 +3084,7 @@ izoelektr,等ᴵ电,0,izoelektr,9410
 izometr,等ᴵ米,0,izometr,9415
 izopter,等ᴵ翅,0,izopter,9420
 izoton,等ᴵ调,0,izoton,10280
+egalpropil,等丙基,0,egalpropil,learner-form:20261206
 kariokinez,等分ᴷ,0,kariokinez,reverse-alias:20261108
 muskoloz,筋症ᴼ,0,muskoloz,9693
 komput,算ᴷᴹ,0,komput,1729
@@ -5804,7 +5805,7 @@ diferenc,异ᴰ,0,diferenc,1679
 ekzot,异ᴱ,0,ekzot,1682
 hetero,异ᴴ,0,hetero,1680
 pagan,异ᴾ,0,pagan,1681
-izopropil,异丙,0,izopropil,10279
+izopropil,异丙,0,izopropil,reverse-alias:20261206
 ektopi,异位,0,ektopi,7356
 alotrop,异形,0,alotrop,7402
 izomer,异构,0,izomer,7056
@@ -6982,6 +6983,7 @@ atletik,田径,0,atletik,8619
 skarab,甲ˢ,0,skarab,6087
 blend,甲ᴮ,0,blend,6088
 ditisk,甲ᴰ,0,ditisk,2631
+geotrup,甲ᴳ,0,geotrup,2591
 harpal,甲ᴴ,0,harpal,2589
 lagri,甲ᴸ,0,lagri,6089
 metil,甲ᴹ,0,metil,6086
@@ -7247,7 +7249,7 @@ pederasti,童色,0,pederasti,8252
 komik,笑ᴷ,0,komik,940
 krajon,笔ᴷ,0,krajon,2704
 izo,等ᴵ,0,izo,2165
-izopropil,等丙,0,izopropil,reverse-alias:20261206
+izopropil,等丙,0,izopropil,10279
 mitoz,等分,0,mitoz,reverse-alias:20261108
 ekvipotencial,等势,0,ekvipotencial,7942
 tenden,筋ᵀ,0,tenden,4629
@@ -7806,7 +7808,7 @@ akar,虫ᴬ,0,akar,2579
 blat,虫ᴮ,0,blat,2580
 ditisk,虫ᴰ,0,ditisk,reverse-alias:20261205
 entom,虫ᴱ,0,entom,2584
-geotrup,虫ᴳ,0,geotrup,2591
+geotrup,虫ᴳ,0,geotrup,reverse-alias:20261206
 harpal,虫ᴴ,0,harpal,reverse-alias:20261205
 koral,虫ᴷ,0,koral,2578
 laŭs,虫ᴸ,0,lau^s,2603

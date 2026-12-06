@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "biont-four-20261206",
+  "revision": "geotrup-izo-20261206",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "282d6b15a39f56a008c9ef9a0329d31d54974a85974237a158032bdcdd441a06",
+  "monaco_all_sha256": "627ca16f1988260d5304a8fd172be85b056ef8e5dd2b35b17b5c9f1b4b0b746a",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "e05b0d986ac4b20de9fc93bb83c48b5236d33ce50abad09d495a325ffeea1d56",
+  "canonical_sidecar_sha256": "454ddeee1514c573c511c2c3d5e55d423c7fe4f0ff6ed534fd012ed3458622ae",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1506,12 +1506,16 @@
       "current": "甲ᴷᴷ"
     },
     "izopropil": {
-      "old": "等丙",
-      "current": "异丙"
+      "old": "异丙",
+      "current": "等丙"
+    },
+    "geotrup": {
+      "old": "虫ᴳ",
+      "current": "甲ᴳ"
     }
   },
-  "current_csv_sha256": "9d9b4926bb2b5b2f5aef6d73dd8b9ab08cc52d54c1af8cf7c6a6fdef018f5d55",
-  "current_snippet_csv_sha256": "d8840f4bf97104646128cc14b5422beca6af9122d4b909361311c5144e94421a",
+  "current_csv_sha256": "9c904af419e21f5b6da68a119ef79181b42da4746eedcbfbbc02430c78b7ea8e",
+  "current_snippet_csv_sha256": "6267d340654e9903d3978942af3ef45464c50ddaef9605899cb23c19d45ce34e",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1803,13 +1807,14 @@
     "生ᴮᴵ将": "biont",
     "草ⱽᶻ": "verbezen",
     "虫ᴷᶜ": "kokcinel",
-    "等丙": "izopropil"
+    "虫ᴳ": "geotrup",
+    "异丙": "izopropil"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 10940,
+  "current_csv_count": 10942,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2066,7 +2071,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "a77779717c654927010c93258b49b4e274f98205",
+  "canonical_source_commit": "eea4f38d3ff4e412ae7d39af35108857593bdac0",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -2078,5 +2083,7 @@
   "antifraz_three_20261206_manifest": "data/antifraz_three_20261206.json",
   "antifraz_three_20261206_manifest_sha256": "41c42354b3d06f4d15031d5e288eb885994a9e500da38074a900149eac4ce9f8",
   "biont_four_20261206_manifest": "data/biont_four_20261206.json",
-  "biont_four_20261206_manifest_sha256": "7b93a9607ec09fab7458cc36ac39c99ba6d6d2e6daafeca31d60594179920125"
+  "biont_four_20261206_manifest_sha256": "7b93a9607ec09fab7458cc36ac39c99ba6d6d2e6daafeca31d60594179920125",
+  "geotrup_izo_20261206_manifest": "data/geotrup_izo_20261206.json",
+  "geotrup_izo_20261206_manifest_sha256": "98d14d4f8b3873af213551eef31180e354b7e54f1ecbda7df0b79409099e0b46"
 }

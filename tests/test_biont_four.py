@@ -84,8 +84,8 @@ def test_old_reverse_spelling_only_for_corresponding_dictionary(root, earlier, c
 
 def without_learner_rows(rows):
     entries = [r for r in rows if r['source_line'] == 'learner-form:20261206']
-    assert len(entries) == 3
+    assert len(entries) == 4
     assert {(r['kanji'], r['esperanto']) for r in entries} == {
-        ('异ᴵ丙基', 'izopropil'), ('等ᴵ丙基', 'izopropil'), ('异丙基', 'fremdpropil'),
+        ('异ᴵ丙基', 'izopropil'), ('等ᴵ丙基', 'izopropil'), ('异丙基', 'fremdpropil'), ('等丙基', 'egalpropil'),
     }
     return [r for r in rows if r['source_line'] != 'learner-form:20261206']
