@@ -1,0 +1,52 @@
+{
+  "revision": "antifraz-three-20261206",
+  "changes": {
+    "antifraz": {
+      "old": "抗ᴬ句",
+      "current": "反ᴬ句"
+    },
+    "hemion": {
+      "old": "马ᴴ",
+      "current": "驴ᴴ"
+    },
+    "kulan": {
+      "old": "马ᴷ",
+      "current": "驴ᴷᴸ"
+    }
+  },
+  "group_counts": {
+    "反ᴬ句": [
+      0,
+      1
+    ],
+    "抗ᴬ句": [
+      1,
+      0
+    ],
+    "马": [
+      6,
+      4
+    ],
+    "驴": [
+      2,
+      4
+    ]
+  },
+  "safe_reverse_aliases": {
+    "抗ᴬ句": "antifraz",
+    "马ᴴ": "hemion",
+    "马ᴷ": "kulan"
+  },
+  "canonical_sidecar_sha256": "23be39aa5c88942e8a5aa06cd2ac55c51f809cf9859c6220f0b936822804ebef",
+  "baseline_monaco_sha256": "95fd6c37198421ee820d2d5d1fb23008d6732d5ab20aa34ce58ef8d64e87d43a",
+  "current_monaco_sha256": "67dd871cb5e06d671bd30ba33156e2fd2d675cd94cd8a5931a1463c5b29ba079",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10637,
+  "group_count_documentation_changes": 6,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "antifraz": "The whole root designates antiphrasis. 反ᴬ句 expresses the reversal of meaning in a phrase.",
+    "hemion": "Use the wild ass group and retain the H identifier.",
+    "kulan": "Use the same wild ass group and distinguish kulan from kiang (驴ᴷ) with KL."
+  }
+}
