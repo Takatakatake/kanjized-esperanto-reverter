@@ -1697,6 +1697,7 @@ terciar,三ᵀᶜ,0,terciar,142
 trirem,三划ᴿ,0,trirem,6501
 trisakarid,三蔗子,0,trisakarid,10163
 delt,三角洲,0,delt,6893
+triceratop,三角龙,0,triceratop,6256
 trimer,三链节,0,trimer,10162
 super,上ˢᴾ,0,super,93
 epiteliom,上皮瘤,0,epiteliom,9102
@@ -3808,7 +3809,7 @@ fuzulin,虫ᶠᶻ,0,fuzulin,2644
 vukeri,虫ⱽᴷ,0,vukeri,2639
 vanes,虫ⱽᴺ,0,vanes,reverse-alias:20261129
 astak,虾ᴬˢ,0,astak,5822
-dromi,虾ᴰᴿ,0,dromi,5828
+dromi,虾ᴰᴿ,0,dromi,reverse-alias:20261207
 krangon,虾ᴷᴺ,0,krangon,5837
 kril,虾ᴷᴿ,0,kril,5826
 karcin,虾ᴷᶜ,0,karcin,reverse-alias:20261129
@@ -7901,6 +7902,7 @@ helik,螺ᴴ,0,helik,4390
 limak,螺ᴸ,0,limak,4389
 spiril,螺菌,0,spiril,7258
 lofi,蟆鱼,0,lofi,7597
+dromi,蟹ᴰ,0,dromi,5828
 limul,蟹ᴸ,0,limul,4880
 pagur,蟹ᴾ,0,pagur,4879
 peristalt,蠕ᴾ,0,peristalt,7046
@@ -8743,7 +8745,7 @@ igvan,龙ᴵ,0,igvan,6240
 molok,龙ᴹ,0,molok,6247
 pleziosaŭr,龙ᴾ,0,pleziosau^r,6255
 ramforink,龙ᴿ,0,ramforink,6252
-triceratop,龙ᵀ,0,triceratop,6256
+triceratop,龙ᵀ,0,triceratop,reverse-alias:20261207
 varan,龙ⱽ,0,varan,6239
 tromb,龙卷,0,tromb,6559
 gencian,龙胆,0,gencian,7862

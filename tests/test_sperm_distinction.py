@@ -24,6 +24,7 @@ from test_sorp_six import CASES as SORP_SIX_CASES
 from test_antifraz_three import CASES as ANTIFRAZ_THREE_CASES
 from test_biont_four import CASES as BIONT_FOUR_CASES, without_learner_rows
 from test_geotrup_izo import GEOTRUP_CASES, rows_outside_restored_isopropyl
+from test_dromi_triceratop import DROMI_CASES
 from build_reverter_dictionary_from_all_json import rows_from_all_json, current_rows_from_all_json
 PROFILE='pre-sperm-distinction-20261018'
 CHANGES={'spermat':('精ˢ','精子'),'spermati':('精ˢᴵ','精子ˢᴵ'),'silf':('精ˢᴸ','精ˢ'),'spermatocit':('精ˢ胞ᶜᴵ','精子胞ᶜᴵ'),'spermatofit':('精ˢ植ᶠ','精子植ᶠ'),'spermatogenez':('精ˢ源ᴳ','精子源ᴳ'),'spermatozo':(None,'精子ˢᶻ')}
@@ -42,7 +43,7 @@ def test_complete_snapshot_and_approved_scope():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  oldrows=list(csv.DictReader(io.StringIO(app.PRE_SPERM_DISTINCTION_20261018_CSV.read_text(encoding='utf-8'))))
  newrows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))))
- assert len(oldrows)==10670 and len(newrows)==10942
+ assert len(oldrows)==10670 and len(newrows)==10944
  previous_other_rows, current_other_rows = rows_outside_verified_changes(oldrows, newrows, NOV28_CHANGES, '20261128')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_CHANGES, '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, [c for c in NOV29_ELEVEN if c[0] != 'stratus'], '20261129')
@@ -63,6 +64,7 @@ def test_complete_snapshot_and_approved_scope():
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, without_learner_rows(current_other_rows), [c for c in BIONT_FOUR_CASES if c[0] != 'izopropil'], '20261206')
  previous_other_rows, current_other_rows = rows_outside_restored_isopropyl(previous_other_rows, current_other_rows)
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, GEOTRUP_CASES, '20261206')
+ previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, DROMI_CASES, '20261207')
  old_stratus = [r for r in previous_other_rows if r['source_root'] == 'stratus']
  assert len(old_stratus) == 1 and old_stratus[0]['kanji'] == '层ˢ'
  assert [r for r in current_other_rows if r['source_root'] == 'stratus'] == [old_stratus[0], dict(old_stratus[0], kanji='层云', source_line='reverse-alias:20261202')]
@@ -87,7 +89,7 @@ def test_aliases_reject_conflicts_and_current_source_is_pinned():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  rows=current_rows_from_all_json(data)
  assert len(data['items'])==source['current_item_count']==10640
- assert len(rows)==source['current_csv_count']==10942
+ assert len(rows)==source['current_csv_count']==10944
  assert [(r['kanji'],r['esperanto']) for r in rows if r['kanji']=='精ˢ']==[('精ˢ','silf')]
  assert '精ˢ' not in source['reverse_only_aliases']
  assert [r['body'] for r in data['items'] if r['sourceRoot']=='spermatozo']==['精子ˢᶻ']
