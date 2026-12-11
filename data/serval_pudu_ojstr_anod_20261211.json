@@ -1,0 +1,65 @@
+{
+  "revision": "serval-pudu-ojstr-anod-20261211",
+  "changes": {
+    "serval": {
+      "old": "兽ˢ",
+      "current": "猫ˢ"
+    },
+    "pudu": {
+      "old": "兽ᴾ",
+      "current": "鹿ᴾ"
+    },
+    "ojstr": {
+      "old": "虫ᴼ",
+      "current": "蝇ᴼ"
+    },
+    "anod": {
+      "old": null,
+      "current": "阳ᴬ"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      56,
+      54
+    ],
+    "猫": [
+      4,
+      5
+    ],
+    "虫": [
+      85,
+      84
+    ],
+    "蝇": [
+      2,
+      3
+    ],
+    "阳": [
+      1,
+      2
+    ],
+    "鹿": [
+      4,
+      5
+    ]
+  },
+  "safe_reverse_aliases": {
+    "兽ˢ": "serval",
+    "兽ᴾ": "pudu",
+    "虫ᴼ": "ojstr"
+  },
+  "canonical_sidecar_sha256": "01812d8af7d0af740fc91f29d5cefd5c43dba94c11f8190a411c5d4418ad2f48",
+  "baseline_monaco_sha256": "284fdabc2eeb78124283e9a852534a3bdd0fa8bc9d44ba5772a13a305177880f",
+  "current_monaco_sha256": "a47fbf21fcf2ab18e1977d8424f5a453e0a0d571102eb9b3687c8907d5d43636",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10637,
+  "group_count_documentation_changes": 149,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "serval": "Felidae, an African wild cat.",
+    "pudu": "A small South American deer (family Cervidae).",
+    "ojstr": "Oestrus belongs to the true flies (Diptera).",
+    "anod": "An electrode, antonym of katod; preserve sun as unmarked 阳."
+  }
+}

@@ -63,8 +63,8 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     data=json.loads((app.ROOT/'data/monaco_source_20261017.json').read_bytes())
     senses=json.loads((app.ROOT/'data/explicit_sense_assignments_20261111.json').read_bytes())
-    assert source['revision']=='muskarden-anodont-20261211'
-    assert len(data['items'])==source['current_item_count']==10640
+    assert source['revision']=='serval-pudu-ojstr-anod-20261211'
+    assert len(data['items'])==source['current_item_count']==10641
     assert [x['body'] for x in data['items'] if x['sourceRoot']=='nefrit']==[MEDICAL]
     ordinary=rows_from_all_json(data)
     current=current_rows_from_all_json(data)

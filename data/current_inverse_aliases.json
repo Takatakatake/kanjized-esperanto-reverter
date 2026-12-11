@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "muskarden-anodont-20261211",
-  "current_csv_sha256": "ef1be4e7a0494aa1cd251a440d3205e00b84ea1856c24add9ba369c241da3eac",
+  "dictionary_revision": "serval-pudu-ojstr-anod-20261211",
+  "current_csv_sha256": "ec7dcc4d4db1c21804d77ccee55d584aea2a4848ed04200e58c9a311353eb80b",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

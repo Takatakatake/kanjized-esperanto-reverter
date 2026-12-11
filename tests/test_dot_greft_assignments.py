@@ -26,6 +26,7 @@ from test_biont_four import CASES as BIONT_FOUR_CASES, without_learner_rows
 from test_geotrup_izo import GEOTRUP_CASES, rows_outside_restored_isopropyl
 from test_dromi_triceratop import DROMI_CASES
 from test_muskarden_anodont import MUSSEL_CASES
+from test_serval_pudu_ojstr_anod import ANIMAL_CASES, without_new_anode
 from build_reverter_dictionary_from_all_json import rows_from_all_json, current_rows_from_all_json
 PROFILE='pre-dot-greft-20261018'
 CHANGES={'greft':('嫁接','移植'),'dot':('嫁妆','妆'),'tualet':('妆','妆ᵀ')}
@@ -41,7 +42,7 @@ def test_full_snapshot_all_keys_and_only_approved_transfer():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  oldrows=list(csv.DictReader(io.StringIO(app.PRE_DOT_GREFT_20261018_CSV.read_text(encoding='utf-8'))))
  newrows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))))
- assert len(oldrows)==10676 and len(newrows)==10946
+ assert len(oldrows)==10676 and len(newrows)==10950
  previous_other_rows, current_other_rows = rows_outside_verified_changes(oldrows, newrows, NOV28_CHANGES, '20261128')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_CHANGES, '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, [c for c in NOV29_ELEVEN if c[0] != 'stratus'], '20261129')
@@ -64,6 +65,8 @@ def test_full_snapshot_all_keys_and_only_approved_transfer():
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, GEOTRUP_CASES, '20261206')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, DROMI_CASES, '20261207')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, MUSSEL_CASES, '20261211')
+ previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, ANIMAL_CASES, '20261211')
+ current_other_rows = without_new_anode(previous_other_rows, current_other_rows)
  old_stratus = [r for r in previous_other_rows if r['source_root'] == 'stratus']
  assert len(old_stratus) == 1 and old_stratus[0]['kanji'] == '层ˢ'
  assert [r for r in current_other_rows if r['source_root'] == 'stratus'] == [old_stratus[0], dict(old_stratus[0], kanji='层云', source_line='reverse-alias:20261202')]
@@ -91,8 +94,8 @@ def test_aliases_reject_conflicts_and_current_source_is_pinned():
  data=json.loads((app.ROOT/'data/monaco_source_20261017.json').read_bytes())
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  rows=current_rows_from_all_json(data)
- assert len(data['items'])==source['current_item_count']==10640
- assert len(rows)==source['current_csv_count']==10946
+ assert len(data['items'])==source['current_item_count']==10641
+ assert len(rows)==source['current_csv_count']==10950
  assert [(r['kanji'],r['esperanto']) for r in rows if r['kanji']=='妆']==[('妆','dot')]
  assert '妆' not in source['reverse_only_aliases']
  assert hashlib.sha256((app.ROOT/'data/dot-greft-20261018.json').read_bytes()).hexdigest()==source['dot_greft_manifest_sha256']
