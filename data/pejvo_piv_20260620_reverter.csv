@@ -20,6 +20,7 @@ sinkronoskop,共ˢ时ᴷ镜ˢᴷ,0,sinkronoskop,10012
 refleksologi,反射ᴿˢ学ᴸᴳ,0,refleksologi,9948
 stomatoskopi,口ˢ镜ˢᴷˢᴵ,0,stomatoskopi,10061
 arĥeologi,古ᴬᴴ̂学ᴸᴳ,0,arh^eologi,8828
+paleontologi,古ᴾ在ᴼ学ᴸᴳ,0,paleontologi,8830
 paleolitik,古ᴾ石ᴸᵀ学ᴵ,0,paleolitik,9801
 perikardiit,围ᴾ心ᴷᴰ炎ᵀ,0,perikardiit,9833
 geomorfologi,地ᴳ形ᴹ学ᴸᴳ,0,geomorfologi,9225
@@ -97,7 +98,8 @@ diplopod,双ᴰᴾ足ᴾᴼ,0,diplopod,9015
 arĥeolog,古ᴬᴴ̂学家,0,arh^eolog,8825
 arkeologi,古ᴬᴼ学ᴸᴳ,0,arkeologi,8829
 arkeopterig,古ᴬᴼ翅ᴾᴳ,0,arkeopterig,10231
-paleontologi,古ᴾᴺ学ᴸᴳ,0,paleontologi,8830
+paleontologi,古ᴾᴺ学ᴸᴳ,0,paleontologi,reverse-alias:20261212
+paleontolog,古ᴾ在ᴼ学家,0,paleontolog,8827
 faringoskopi,咽镜ˢᴷᶠᴵ,0,faringoskopi,9127
 tetragram,四ᵀᴬ字ᴳᴹ,0,tetragram,10130
 gramofon,图ᴳᴹ声ᶠᴼ,0,gramofon,10361
@@ -305,7 +307,7 @@ arkeolog,古ᴬᴼ学家,0,arkeolog,8826
 arkaism,古ᴬᴿ主义,0,arkaism,8824
 paleografi,古ᴾᴬ志ᴳ,0,paleografi,9800
 paleograf,古ᴾᴬ记ᴳ,0,paleograf,9799
-paleontolog,古ᴾᴺ学家,0,paleontolog,8827
+paleontolog,古ᴾᴺ学家,0,paleontolog,reverse-alias:20261212
 homonim,同ᴴ名ᴺᴵ,0,homonim,9370
 homofon,同ᴴ声ᶠᴼ,0,homofon,9366
 homologi,同ᴴ学ᴸᴳ,0,homologi,10277
@@ -871,6 +873,8 @@ stomatolog,口ˢ学家,0,stomatolog,10058
 stomatit,口ˢ炎ᵀ,0,stomatit,10057
 palatit,口顶炎ᵀ,0,palatit,9798
 arĥe,古ᴬᴴ̂,0,arh^e,4468
+paleont,古ᴾ在ᴼ,0,paleont,4471
+paleontolog,古学家ᴾ,0,paleontolog,reverse-alias:20261212
 frazeologi,句学ᴸᴳ,0,frazeologi,10263
 epik,史诗ᴱᴷ,0,epik,7682
 homozigot,同ᴴ合子,0,homozigot,9372
@@ -1711,6 +1715,7 @@ orientolog,东学家,0,orientolog,9752
 filigran,丝ᶠᴳ,0,filigran,2977
 filament,丝ᶠᴸ,0,filament,2976
 kariokinez,丝分ᴷ,0,kariokinez,8139
+vukeri,丝虫ⱽ,0,vukeri,2639
 serioz,严ˢᴿ,0,serioz,2809
 strikt,严ˢᵀ,0,strikt,2811
 individual,个ᴵᴸ,0,individual,5674
@@ -2017,7 +2022,8 @@ arkaik,古ᴬᴵ,0,arkaik,4473
 arĥaik,古ᴬᴷ,0,arh^aik,4474
 arkeo,古ᴬᴼ,0,arkeo,4469
 arka,古ᴬᴿ,0,arka,4467
-paleont,古ᴾᴺ,0,paleont,4471
+paleont,古ᴾᴺ,0,paleont,reverse-alias:20261212
+paleontologi,古学ᴾ,0,paleontologi,reverse-alias:20261212
 platform,台ᴾᴸ,0,platform,5166
 peron,台ᴾᴿ,0,peron,5163
 historiografi,史志ᴳ,0,historiografi,9361
@@ -3807,7 +3813,7 @@ filokser,虫ᶠᴷ,0,filokser,2601
 falen,虫ᶠᴸ,0,falen,2618
 frigan,虫ᶠᴿ,0,frigan,2628
 fuzulin,虫ᶠᶻ,0,fuzulin,2644
-vukeri,虫ⱽᴷ,0,vukeri,2639
+vukeri,虫ⱽᴷ,0,vukeri,reverse-alias:20261212
 vanes,虫ⱽᴺ,0,vanes,reverse-alias:20261129
 astak,虾ᴬˢ,0,astak,5822
 dromi,虾ᴰᴿ,0,dromi,reverse-alias:20261207
