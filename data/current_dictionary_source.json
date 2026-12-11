@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "spat-cece-glosin-20261211",
+  "revision": "vukeri-paleont-20261212",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "bd8697af80779c6629acb248862d9d8d394f7fa4593443d59faa2e471219c414",
+  "monaco_all_sha256": "84af5ce22c97b3ad321dce91bc8dfeb733e297b7efabba648f33e780858bcdaf",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "3897adaec85a4921cccd083b1e96fb204ee93cdd017b4be247459d48a08ec33e",
+  "canonical_sidecar_sha256": "cf6c1d537d4fff2693bed1fab088d961b1c498e509b7327a63a6ce7425419b8a",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1556,10 +1556,26 @@
     "s^pat": {
       "old": "耕ˢ̂",
       "current": "锹"
+    },
+    "vukeri": {
+      "old": "虫ⱽᴷ",
+      "current": "丝虫ⱽ"
+    },
+    "paleont": {
+      "old": "古ᴾᴺ",
+      "current": "古ᴾ在ᴼ"
+    },
+    "paleontolog": {
+      "old": "古ᴾᴺ学家",
+      "current": "古ᴾ在ᴼ学家"
+    },
+    "paleontologi": {
+      "old": "古ᴾᴺ学ᴸᴳ",
+      "current": "古ᴾ在ᴼ学ᴸᴳ"
     }
   },
-  "current_csv_sha256": "12856cef2ba1be3faca32b30d813dd3586aeb962ab4107059f1d984e1d1512bd",
-  "current_snippet_csv_sha256": "9b4d73112c942f9f5356d4b091f052ef842a4fc66ca2f0e55819710b0bb462c9",
+  "current_csv_sha256": "820744a37b2f4f39335af40c0aba71e142e1a8596919aa377390d0fcb046567b",
+  "current_snippet_csv_sha256": "585c21e1db6733ad3db1577c15bbef7c59d4871fb460341143694c04d77855a8",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1862,13 +1878,19 @@
     "虫ᴼ": "ojstr",
     "耕ˢ̂": "ŝpat",
     "虫ᶜ": "cece",
-    "虫ᴳᴺ": "glosin"
+    "虫ᴳᴺ": "glosin",
+    "虫ⱽᴷ": "vukeri",
+    "古ᴾᴺ": "paleont",
+    "古ᴾᴺ学家": "paleontolog",
+    "古ᴾᴺ学ᴸᴳ": "paleontologi",
+    "古学ᴾ": "paleontologi",
+    "古学家ᴾ": "paleontolog"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10641,
-  "current_csv_count": 10953,
+  "current_csv_count": 10959,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2125,7 +2147,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "2562063890d7fbd771c7eae46c7edce206709e87",
+  "canonical_source_commit": "9dc25267741f12141879e3fa4dcea33b767c460c",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -2147,5 +2169,7 @@
   "serval_pudu_ojstr_anod_20261211_manifest": "data/serval_pudu_ojstr_anod_20261211.json",
   "serval_pudu_ojstr_anod_20261211_manifest_sha256": "b3dda7f11e7551f6eccf30e608573c89cd0a1d2e8c7f89c161d831b1445fc903",
   "spat_cece_glosin_20261211_manifest": "data/spat_cece_glosin_20261211.json",
-  "spat_cece_glosin_20261211_manifest_sha256": "ab7dc8f30c55334019102a53ed93cb90174b554d6e38b63ec1bbc350d103e7ae"
+  "spat_cece_glosin_20261211_manifest_sha256": "ab7dc8f30c55334019102a53ed93cb90174b554d6e38b63ec1bbc350d103e7ae",
+  "vukeri_paleont_20261212_manifest": "data/vukeri_paleont_20261212.json",
+  "vukeri_paleont_20261212_manifest_sha256": "ed36140fe50514dcead990bb9873815731cfeb8b3766f92e1996217edd390131"
 }
