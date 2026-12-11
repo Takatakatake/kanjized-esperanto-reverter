@@ -1,0 +1,46 @@
+{
+  "revision": "muskarden-anodont-20261211",
+  "changes": {
+    "muskarden": {
+      "old": "鼠ᴹᴿ",
+      "current": "睡鼠ᴹ"
+    },
+    "anodont": {
+      "old": "贝ᴬ",
+      "current": "蚌ᴬ"
+    }
+  },
+  "group_counts": {
+    "睡鼠": [
+      1,
+      2
+    ],
+    "蚌": [
+      3,
+      4
+    ],
+    "贝": [
+      22,
+      21
+    ],
+    "鼠": [
+      38,
+      37
+    ]
+  },
+  "safe_reverse_aliases": {
+    "鼠ᴹᴿ": "muskarden",
+    "贝ᴬ": "anodont"
+  },
+  "canonical_sidecar_sha256": "03aa409c3a41f4fb0759d4184d03a77b3d10295a48dfb2f652e3d7f8e1aff3b3",
+  "baseline_monaco_sha256": "33da96d49d72eb2830667fbaeb5fa0f121a4ffe35975ad6993ca5ff3410d2491",
+  "current_monaco_sha256": "284fdabc2eeb78124283e9a852534a3bdd0fa8bc9d44ba5772a13a305177880f",
+  "current_items": 10640,
+  "unchanged_assignment_count": 10638,
+  "group_count_documentation_changes": 62,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "muskarden": "Muscardinus avellanarius is a dormouse. 睡鼠 is already assigned to glir.",
+    "anodont": "Anodonta is a freshwater mussel genus. The current independent root shares 蚌 with other bivalves."
+  }
+}

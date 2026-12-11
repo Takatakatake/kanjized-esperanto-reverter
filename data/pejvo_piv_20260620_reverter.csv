@@ -2996,6 +2996,7 @@ fizionomi,相ᶠᴺ,0,fizionomi,5327
 provincial,省ᴾᴸ,0,provincial,3556
 provincialism,省主义,0,provincialism,9922
 kobr,眼镜蛇,0,kobr,8306
+muskarden,睡鼠ᴹ,0,muskarden,4622
 vokt,督ⱽᴷ,0,vokt,6509
 celakant,矛尾鱼,0,celakant,8452
 gnoz,知ᴳᶻ,0,gnoz,953
@@ -4437,7 +4438,7 @@ mustel,鼠ᴹˢ,0,mustel,4598
 mikrot,鼠ᴹᴷ,0,mikrot,4615
 mel,鼠ᴹᴸ,0,mel,4592
 marmot,鼠ᴹᴹ,0,marmot,4608
-muskarden,鼠ᴹᴿ,0,muskarden,4622
+muskarden,鼠ᴹᴿ,0,muskarden,reverse-alias:20261211
 miokastor,鼠ᴹᵀ,0,miokastor,4621
 mefit,鼠ᴹᶠ,0,mefit,4595
 oposum,鼠ᴼᴾ,0,oposum,4606
@@ -7843,6 +7844,7 @@ akvafort,蚀刻,0,akvafort,8348
 alteraci,蚀变,0,alteraci,7582
 anofel,蚊ᴬ,0,anofel,4589
 kul,蚊ᴷ,0,kul,4588
+anodont,蚌ᴬ,0,anodont,4862
 lima,蚌ᴸ,0,lima,6812
 mitul,蚌ᴹ,0,mitul,6811
 kari,蛀牙,0,kari,reverse-alias:20261124
@@ -8076,7 +8078,7 @@ jaguar,豹ᴶ,0,jaguar,7077
 leopard,豹ᴸ,0,leopard,7075
 unci,豹ᵁ,0,unci,1463
 skafark,贝ˢ,0,skafark,4867
-anodont,贝ᴬ,0,anodont,4862
+anodont,贝ᴬ,0,anodont,reverse-alias:20261211
 dorid,贝ᴰ,0,dorid,4855
 eledon,贝ᴱ,0,eledon,4858
 gujdak,贝ᴳ,0,gujdak,4859

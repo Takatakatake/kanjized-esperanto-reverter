@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "dromi-triceratop-20261207",
+  "revision": "muskarden-anodont-20261211",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "33da96d49d72eb2830667fbaeb5fa0f121a4ffe35975ad6993ca5ff3410d2491",
+  "monaco_all_sha256": "284fdabc2eeb78124283e9a852534a3bdd0fa8bc9d44ba5772a13a305177880f",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "f78e570adaa0cfefc046280bf3bcc6dc309ba55d7473c9bc7ae89c76de74112c",
+  "canonical_sidecar_sha256": "03aa409c3a41f4fb0759d4184d03a77b3d10295a48dfb2f652e3d7f8e1aff3b3",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1520,10 +1520,18 @@
     "triceratop": {
       "old": "龙ᵀ",
       "current": "三角龙"
+    },
+    "muskarden": {
+      "old": "鼠ᴹᴿ",
+      "current": "睡鼠ᴹ"
+    },
+    "anodont": {
+      "old": "贝ᴬ",
+      "current": "蚌ᴬ"
     }
   },
-  "current_csv_sha256": "f950fb7ac1939a7f1055fc2cae470d430346f606c0f7a2169b09eb10d34e5193",
-  "current_snippet_csv_sha256": "97752d402ad4b8ac243687d0df149f5228677946f7db629733366298cf612c88",
+  "current_csv_sha256": "ef1be4e7a0494aa1cd251a440d3205e00b84ea1856c24add9ba369c241da3eac",
+  "current_snippet_csv_sha256": "05b3d1c9164844cd451f33cb9c6107672e38cbba3f1b4ba87de0cd96966db884",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1818,13 +1826,15 @@
     "虫ᴳ": "geotrup",
     "异丙": "izopropil",
     "虾ᴰᴿ": "dromi",
-    "龙ᵀ": "triceratop"
+    "龙ᵀ": "triceratop",
+    "鼠ᴹᴿ": "muskarden",
+    "贝ᴬ": "anodont"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 10944,
+  "current_csv_count": 10946,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2081,7 +2091,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "ef364cc09d225a920b5df2cbd133e7e0695ce2dd",
+  "canonical_source_commit": "7e05a427b9ed71dad919b01bb8a5b125cb999df4",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -2097,5 +2107,7 @@
   "geotrup_izo_20261206_manifest": "data/geotrup_izo_20261206.json",
   "geotrup_izo_20261206_manifest_sha256": "98d14d4f8b3873af213551eef31180e354b7e54f1ecbda7df0b79409099e0b46",
   "dromi_triceratop_20261207_manifest": "data/dromi_triceratop_20261207.json",
-  "dromi_triceratop_20261207_manifest_sha256": "47c0e8de9b5fb6cfc210686cfd6620f8bf84744e929b327d0c7960ce987a99b1"
+  "dromi_triceratop_20261207_manifest_sha256": "47c0e8de9b5fb6cfc210686cfd6620f8bf84744e929b327d0c7960ce987a99b1",
+  "muskarden_anodont_20261211_manifest": "data/muskarden_anodont_20261211.json",
+  "muskarden_anodont_20261211_manifest_sha256": "4b1ff447c6ad0ec756844991a58c6039e85a725da38b2664d8db315b903f46de"
 }

@@ -50,7 +50,7 @@ def test_only_two_visible_editions_and_no_obsolete_aliases():
 def test_manifest_and_downloads():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  path=app.ROOT/source['shmalc_sfeg_manifest'];manifest=json.loads(path.read_bytes())
- assert source['revision']=='dromi-triceratop-20261207'
+ assert source['revision']=='muskarden-anodont-20261211'
  assert manifest['revision']=='2026-10-25-shmalc-sfeg'
  assert manifest['changes']=={'s^malc':['猪油','脂ˢ̂'],'sfeg':['虫ˢ','蜂ˢ'],'simuli':['虫ˢᴹ','虫ˢ']}
  assert manifest['safe_reverse_aliases']=={}

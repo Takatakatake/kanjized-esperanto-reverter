@@ -49,7 +49,7 @@ def test_only_two_visible_editions_and_no_obsolete_aliases():
 def test_manifest_and_downloads():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  path=app.ROOT/source['fuz_manifest'];manifest=json.loads(path.read_bytes())
- assert source['revision']=='dromi-triceratop-20261207'
+ assert source['revision']=='muskarden-anodont-20261211'
  assert manifest['revision']=='2026-10-29-fuz'
  assert manifest['changes']=={root:list(pair) for root,pair in CHANGES.items()}
  assert manifest['safe_reverse_aliases']=={}
