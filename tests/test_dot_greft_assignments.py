@@ -26,7 +26,7 @@ from test_biont_four import CASES as BIONT_FOUR_CASES, without_learner_rows
 from test_geotrup_izo import GEOTRUP_CASES, rows_outside_restored_isopropyl
 from test_dromi_triceratop import DROMI_CASES
 from test_muskarden_anodont import MUSSEL_CASES
-from test_vukeri_paleont import FILARIAL_FOSSIL_CASES
+from test_vukeri_paleont import ARCHIVED_PALEONT_FORMS, FILARIAL_FOSSIL_CASES
 from test_spat_cece_glosin import FLY_SPADE_CASES
 from test_serval_pudu_ojstr_anod import ANIMAL_CASES, without_new_anode
 from build_reverter_dictionary_from_all_json import rows_from_all_json, current_rows_from_all_json
@@ -69,7 +69,7 @@ def test_full_snapshot_all_keys_and_only_approved_transfer():
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, MUSSEL_CASES, '20261211')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, ANIMAL_CASES, '20261211')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, FLY_SPADE_CASES, '20261211')
- previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, FILARIAL_FOSSIL_CASES, '20261212')
+ previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, FILARIAL_FOSSIL_CASES, '20261212', archived=ARCHIVED_PALEONT_FORMS)
  current_other_rows = without_new_anode(previous_other_rows, current_other_rows)
  old_stratus = [r for r in previous_other_rows if r['source_root'] == 'stratus']
  assert len(old_stratus) == 1 and old_stratus[0]['kanji'] == '层ˢ'
