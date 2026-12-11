@@ -3167,7 +3167,7 @@ gnu,羚ᴳᴺ,0,gnu,7243
 pterig,翅ᴾᴳ,0,pterig,6005
 pterosaŭr,翅爬虫,0,pterosau^r,10457
 revers,翻ᴿⱽ,0,revers,4058
-ŝpat,耕ˢ̂,0,s^pat,3076
+ŝpat,耕ˢ̂,0,s^pat,reverse-alias:20261211
 feder,联ᶠᴱ,0,feder,3620
 federal,联ᶠᴸ,0,federal,3621
 kim,聚伞ᴷ,0,kim,8461
@@ -3757,7 +3757,7 @@ elatr,虫ᴱᵀ,0,elatr,2594
 elafr,虫ᴱᶠ,0,elafr,2617
 geris,虫ᴳˢ,0,geris,2619
 goliat,虫ᴳᴸ,0,goliat,2626
-glosin,虫ᴳᴺ,0,glosin,2632
+glosin,虫ᴳᴺ,0,glosin,reverse-alias:20261211
 gordi,虫ᴳᴿ,0,gordi,2613
 iksod,虫ᴵᴰ,0,iksod,2595
 ikneŭmon,虫ᴵᴷ,0,ikneu^mon,2668
@@ -7820,7 +7820,7 @@ nepa,虫ᴺ,0,nepa,2611
 ojstr,虫ᴼ,0,ojstr,reverse-alias:20261211
 pedik,虫ᴾ,0,pedik,2581
 tine,虫ᵀ,0,tine,reverse-alias:20261129
-cece,虫ᶜ,0,cece,2606
+cece,虫ᶜ,0,cece,reverse-alias:20261211
 ftir,虫ᶠ,0,ftir,2607
 zigen,虫ᶻ,0,zigen,2625
 verm,虫ⱽ,0,verm,2577
@@ -7891,7 +7891,9 @@ enkaŭstik,蜡画,0,enkau^stik,8024
 stencil,蜡纸,0,stencil,8439
 fulgor,蜡蝉,0,fulgor,8471
 sirfed,蝇ˢ,0,sirfed,3850
+glosin,蝇ᴳ,0,glosin,2632
 ojstr,蝇ᴼ,0,ojstr,2587
+cece,蝇ᶜ,0,cece,2606
 kanacikad,蝉ᴷ,0,kanacikad,5597
 mincikad,蝉ᴹ,0,mincikad,5596
 skorpen,蝎鱼,0,skorpen,7969
@@ -10779,6 +10781,7 @@ brok,锦,0,brok,7131
 klav,键,0,klav,4821
 seg,锯,0,seg,4371
 mangan,锰,0,mangan,6016
+ŝpat,锹,0,s^pat,3076
 forĝ,锻,0,forĝ,3950
 pioĉ,镐,0,pioĉ,4150
 pund,镑,0,pund,7618

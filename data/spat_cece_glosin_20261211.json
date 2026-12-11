@@ -1,0 +1,56 @@
+{
+  "revision": "spat-cece-glosin-20261211",
+  "changes": {
+    "s^pat": {
+      "old": "耕ˢ̂",
+      "current": "锹"
+    },
+    "cece": {
+      "old": "虫ᶜ",
+      "current": "蝇ᶜ"
+    },
+    "glosin": {
+      "old": "虫ᴳᴺ",
+      "current": "蝇ᴳ"
+    }
+  },
+  "group_counts": {
+    "耕": [
+      3,
+      2
+    ],
+    "虫": [
+      84,
+      82
+    ],
+    "蝇": [
+      3,
+      5
+    ],
+    "锹": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "耕ˢ̂": "ŝpat",
+    "虫ᶜ": "cece",
+    "虫ᴳᴺ": "glosin"
+  },
+  "canonical_sidecar_sha256": "3897adaec85a4921cccd083b1e96fb204ee93cdd017b4be247459d48a08ec33e",
+  "baseline_monaco_sha256": "a47fbf21fcf2ab18e1977d8424f5a453e0a0d571102eb9b3687c8907d5d43636",
+  "current_monaco_sha256": "bd8697af80779c6629acb248862d9d8d394f7fa4593443d59faa2e471219c414",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10638,
+  "group_count_documentation_changes": 87,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "s^pat": "The spade is a digging tool. The unmarked character denotes the tool while lukan retains the established insect name 锹甲.",
+    "cece": "The common name for the tsetse fly shares 蝇 with the genus Glossina.",
+    "glosin": "Glossina is a genus of flies. 蝇ᴳ distinguishes the scientific term from the common name and keeps the unmarked sign for muŝ."
+  },
+  "retained": {
+    "lukan": "锹甲",
+    "cigared": "烟ᶜ"
+  }
+}
