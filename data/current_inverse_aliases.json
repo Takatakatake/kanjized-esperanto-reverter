@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "vukeri-paleont-20261212",
-  "current_csv_sha256": "820744a37b2f4f39335af40c0aba71e142e1a8596919aa377390d0fcb046567b",
+  "dictionary_revision": "holoste-onkocerk-20261212",
+  "current_csv_sha256": "bad20478d80252635120788dd6494f1bab99f8bf174d23aafe6c6470f66e3d71",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

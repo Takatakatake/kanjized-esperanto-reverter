@@ -1715,6 +1715,7 @@ orientolog,东学家,0,orientolog,9752
 filigran,丝ᶠᴳ,0,filigran,2977
 filament,丝ᶠᴸ,0,filament,2976
 kariokinez,丝分ᴷ,0,kariokinez,8139
+onkocerk,丝虫ᴼ,0,onkocerk,8261
 vukeri,丝虫ⱽ,0,vukeri,2639
 serioz,严ˢᴿ,0,serioz,2809
 strikt,严ˢᵀ,0,strikt,2811
@@ -1828,6 +1829,7 @@ vokoid,元ⱽᴰ,0,vokoid,4918
 fototerapi,光ᶠ疗,0,fototerapi,9177
 fotoĉel,光ᶠ胞,0,fotoc^el,9164
 konkir,克ᴷᴵ,0,konkir,5646
+holoste,全ᴴ骨,0,holoste,8487
 okta,八ᴼᵀ,0,okta,147
 public,公ᴾᶜ,0,public,1957
 heksa,六ᴴᴬ,0,heksa,145
@@ -7086,7 +7088,7 @@ helm,盔ᴴ,0,helm,6164
 disk,盘ᴰ,0,disk,2834
 inventar,盘ᴵ,0,inventar,2836
 plet,盘ᴾ,0,plet,2835
-onkocerk,盘尾,0,onkocerk,8261
+onkocerk,盘尾,0,onkocerk,reverse-alias:20261212
 alianc,盟ᴬ,0,alianc,5350
 kartel,盟ᴷ,0,kartel,5351
 palpebr,目皮,0,palpebr,5262
@@ -7161,7 +7163,7 @@ ciroz,硬ᶜ,0,ciroz,5339
 tekton,硬木,0,tekton,7111
 elitr,硬翅,0,elitr,8520
 duramatr,硬膜,0,duramatr,8647
-holoste,硬骨,0,holoste,8487
+holoste,硬骨,0,holoste,reverse-alias:20261212
 definitiv,确ᴰ,0,definitiv,680
 ja,确ᴶ,0,ja,678
 konfirm,确ᴷ,0,konfirm,677

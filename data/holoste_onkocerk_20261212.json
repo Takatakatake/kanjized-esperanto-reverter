@@ -1,0 +1,58 @@
+{
+  "revision": "holoste-onkocerk-20261212",
+  "changes": {
+    "holoste": {
+      "old": "硬骨",
+      "current": "全ᴴ骨"
+    },
+    "onkocerk": {
+      "old": "盘尾",
+      "current": "丝虫ᴼ"
+    }
+  },
+  "group_counts": {
+    "丝虫": [
+      2,
+      3
+    ],
+    "全ᴴ骨": [
+      0,
+      1
+    ],
+    "盘尾": [
+      1,
+      0
+    ],
+    "硬骨": [
+      1,
+      0
+    ]
+  },
+  "safe_reverse_aliases": {
+    "硬骨": "holoste",
+    "盘尾": "onkocerk"
+  },
+  "canonical_sidecar_sha256": "07d915ebd8ce6799c11d6f78a2494805f48e6c8e667400806021d18e812a3d2c",
+  "baseline_monaco_sha256": "84af5ce22c97b3ad321dce91bc8dfeb733e297b7efabba648f33e780858bcdaf",
+  "current_monaco_sha256": "85996b264cae2b9eab0eb3dbed716a15d4d6421d339c64d6aceb16eada3ceb13",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10639,
+  "group_count_documentation_changes": 2,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "holoste": "Share 全ᴴ with holo and 骨 with ost. Both scientific names derive from the Greek words for whole and bone; 全骨 also identifies the fish group.",
+    "onkocerk": "The threadlike worm can be pictured in 丝虫 as in filari and vukeri. The old genus-specific 盘尾 is harder to visualize."
+  },
+  "retained": {
+    "fragment": "碎ᶠᴳ",
+    "opilion": "盲蛛",
+    "falangi": "蛛ᶠ",
+    "tegment": "顶ᵀ"
+  },
+  "retained_rationale": {
+    "fragment": "碎 and its existing identifier retain the idea of fragments across noun and derived forms.",
+    "opilion": "The Chinese genus name for Opilio is 盲蛛属.",
+    "falangi": "Keep the short present spelling; most harvestmen have eyes.",
+    "tegment": "The existing character covers roofs of vehicles and figurative uses as well as buildings."
+  }
+}

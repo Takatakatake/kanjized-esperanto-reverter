@@ -395,6 +395,8 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
         ("paleont", "古ᴾ在ᴼ", "古ᴾᴺ", "20261212"),
         ("paleontolog", "古ᴾ在ᴼ学家", "古ᴾᴺ学家", "20261212"),
         ("paleontologi", "古ᴾ在ᴼ学ᴸᴳ", "古ᴾᴺ学ᴸᴳ", "20261212"),
+        ("holoste", "全ᴴ骨", "硬骨", "20261212"),
+        ("onkocerk", "丝虫ᴼ", "盘尾", "20261212"),
         ("paleontologi", "古ᴾ在ᴼ学ᴸᴳ", "古学ᴾ", "20261212"),
         ("paleontolog", "古ᴾ在ᴼ学家", "古学家ᴾ", "20261212"),
     )

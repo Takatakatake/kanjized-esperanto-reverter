@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "vukeri-paleont-20261212",
+  "revision": "holoste-onkocerk-20261212",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "84af5ce22c97b3ad321dce91bc8dfeb733e297b7efabba648f33e780858bcdaf",
+  "monaco_all_sha256": "85996b264cae2b9eab0eb3dbed716a15d4d6421d339c64d6aceb16eada3ceb13",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "cf6c1d537d4fff2693bed1fab088d961b1c498e509b7327a63a6ce7425419b8a",
+  "canonical_sidecar_sha256": "07d915ebd8ce6799c11d6f78a2494805f48e6c8e667400806021d18e812a3d2c",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1572,10 +1572,18 @@
     "paleontologi": {
       "old": "古ᴾᴺ学ᴸᴳ",
       "current": "古ᴾ在ᴼ学ᴸᴳ"
+    },
+    "holoste": {
+      "old": "硬骨",
+      "current": "全ᴴ骨"
+    },
+    "onkocerk": {
+      "old": "盘尾",
+      "current": "丝虫ᴼ"
     }
   },
-  "current_csv_sha256": "820744a37b2f4f39335af40c0aba71e142e1a8596919aa377390d0fcb046567b",
-  "current_snippet_csv_sha256": "585c21e1db6733ad3db1577c15bbef7c59d4871fb460341143694c04d77855a8",
+  "current_csv_sha256": "bad20478d80252635120788dd6494f1bab99f8bf174d23aafe6c6470f66e3d71",
+  "current_snippet_csv_sha256": "7674ef50ffa5352cf73bb7fd0c2fca640107252023a310b648061424930b3ead",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1884,13 +1892,15 @@
     "古ᴾᴺ学家": "paleontolog",
     "古ᴾᴺ学ᴸᴳ": "paleontologi",
     "古学ᴾ": "paleontologi",
-    "古学家ᴾ": "paleontolog"
+    "古学家ᴾ": "paleontolog",
+    "硬骨": "holoste",
+    "盘尾": "onkocerk"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10641,
-  "current_csv_count": 10959,
+  "current_csv_count": 10961,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2147,7 +2157,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "9dc25267741f12141879e3fa4dcea33b767c460c",
+  "canonical_source_commit": "83f6afcd23609f2d4f9ad2a44d86d0d360ec6caf",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -2171,5 +2181,7 @@
   "spat_cece_glosin_20261211_manifest": "data/spat_cece_glosin_20261211.json",
   "spat_cece_glosin_20261211_manifest_sha256": "ab7dc8f30c55334019102a53ed93cb90174b554d6e38b63ec1bbc350d103e7ae",
   "vukeri_paleont_20261212_manifest": "data/vukeri_paleont_20261212.json",
-  "vukeri_paleont_20261212_manifest_sha256": "ed36140fe50514dcead990bb9873815731cfeb8b3766f92e1996217edd390131"
+  "vukeri_paleont_20261212_manifest_sha256": "ed36140fe50514dcead990bb9873815731cfeb8b3766f92e1996217edd390131",
+  "holoste_onkocerk_20261212_manifest": "data/holoste_onkocerk_20261212.json",
+  "holoste_onkocerk_20261212_manifest_sha256": "d63a3e8b8bcccebe8d96912d4f3a3d6b1e822003612445e59860b5a148884901"
 }
