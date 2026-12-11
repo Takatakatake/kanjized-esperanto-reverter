@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "muskarden-anodont-20261211",
+  "revision": "serval-pudu-ojstr-anod-20261211",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "284fdabc2eeb78124283e9a852534a3bdd0fa8bc9d44ba5772a13a305177880f",
+  "monaco_all_sha256": "a47fbf21fcf2ab18e1977d8424f5a453e0a0d571102eb9b3687c8907d5d43636",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "03aa409c3a41f4fb0759d4184d03a77b3d10295a48dfb2f652e3d7f8e1aff3b3",
+  "canonical_sidecar_sha256": "01812d8af7d0af740fc91f29d5cefd5c43dba94c11f8190a411c5d4418ad2f48",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1528,10 +1528,26 @@
     "anodont": {
       "old": "贝ᴬ",
       "current": "蚌ᴬ"
+    },
+    "serval": {
+      "old": "兽ˢ",
+      "current": "猫ˢ"
+    },
+    "pudu": {
+      "old": "兽ᴾ",
+      "current": "鹿ᴾ"
+    },
+    "ojstr": {
+      "old": "虫ᴼ",
+      "current": "蝇ᴼ"
+    },
+    "anod": {
+      "old": null,
+      "current": "阳ᴬ"
     }
   },
-  "current_csv_sha256": "ef1be4e7a0494aa1cd251a440d3205e00b84ea1856c24add9ba369c241da3eac",
-  "current_snippet_csv_sha256": "05b3d1c9164844cd451f33cb9c6107672e38cbba3f1b4ba87de0cd96966db884",
+  "current_csv_sha256": "ec7dcc4d4db1c21804d77ccee55d584aea2a4848ed04200e58c9a311353eb80b",
+  "current_snippet_csv_sha256": "afa8cadb2ab1d624f7185f7b7463c60abbd0396b231224709909ddca51ea2b67",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -1828,13 +1844,16 @@
     "虾ᴰᴿ": "dromi",
     "龙ᵀ": "triceratop",
     "鼠ᴹᴿ": "muskarden",
-    "贝ᴬ": "anodont"
+    "贝ᴬ": "anodont",
+    "兽ˢ": "serval",
+    "兽ᴾ": "pudu",
+    "虫ᴼ": "ojstr"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
-  "current_item_count": 10640,
-  "current_csv_count": 10946,
+  "current_item_count": 10641,
+  "current_csv_count": 10950,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2091,7 +2110,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "7e05a427b9ed71dad919b01bb8a5b125cb999df4",
+  "canonical_source_commit": "1b3e11da0d1e1f7a75edaed75d691775032ff49a",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -2109,5 +2128,7 @@
   "dromi_triceratop_20261207_manifest": "data/dromi_triceratop_20261207.json",
   "dromi_triceratop_20261207_manifest_sha256": "47c0e8de9b5fb6cfc210686cfd6620f8bf84744e929b327d0c7960ce987a99b1",
   "muskarden_anodont_20261211_manifest": "data/muskarden_anodont_20261211.json",
-  "muskarden_anodont_20261211_manifest_sha256": "4b1ff447c6ad0ec756844991a58c6039e85a725da38b2664d8db315b903f46de"
+  "muskarden_anodont_20261211_manifest_sha256": "4b1ff447c6ad0ec756844991a58c6039e85a725da38b2664d8db315b903f46de",
+  "serval_pudu_ojstr_anod_20261211_manifest": "data/serval_pudu_ojstr_anod_20261211.json",
+  "serval_pudu_ojstr_anod_20261211_manifest_sha256": "b3dda7f11e7551f6eccf30e608573c89cd0a1d2e8c7f89c161d831b1445fc903"
 }

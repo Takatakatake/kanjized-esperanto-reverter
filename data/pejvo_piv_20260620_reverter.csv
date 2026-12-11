@@ -4887,7 +4887,7 @@ bred,养ᴮ,0,bred,3494
 trofi,养ᵀ,0,trofi,3496
 vart,养ⱽ,0,vart,3495
 aliment,养费,0,aliment,8686
-serval,兽ˢ,0,serval,1487
+serval,兽ˢ,0,serval,reverse-alias:20261211
 animal,兽ᴬ,0,animal,1440
 ding,兽ᴰ,0,ding,reverse-alias:20261129
 ekv,兽ᴱ,0,ekv,reverse-alias:20261129
@@ -4899,7 +4899,7 @@ lutr,兽ᴸ,0,lutr,1442
 mirmekofag,兽ᴹ,0,mirmekofag,1444
 nazu,兽ᴺ,0,nazu,1460
 otari,兽ᴼ,0,otari,reverse-alias:20261123
-pudu,兽ᴾ,0,pudu,1461
+pudu,兽ᴾ,0,pudu,reverse-alias:20261211
 teri,兽ᵀ,0,teri,1456
 unaŭ,兽ᵁ,0,unau^,reverse-alias:20261128
 civetikt,兽ᶜ,0,civetikt,1500
@@ -6898,6 +6898,7 @@ su,猪ˢ,0,su,2760
 apr,猪ᴬ,0,apr,2756
 babirus,猪ᴮ,0,babirus,2758
 fakoĉer,猪ᶠ,0,fakoc^er,2759
+serval,猫ˢ,0,serval,1487
 ocelot,猫ᴼ,0,ocelot,1485
 felis,猫ᶠ,0,felis,1738
 dediĉ,献ᴰ,0,dediĉ,3671
@@ -7816,7 +7817,7 @@ koral,虫ᴷ,0,koral,2578
 laŭs,虫ᴸ,0,lau^s,2603
 melo,虫ᴹ,0,melo,2610
 nepa,虫ᴺ,0,nepa,2611
-ojstr,虫ᴼ,0,ojstr,2587
+ojstr,虫ᴼ,0,ojstr,reverse-alias:20261211
 pedik,虫ᴾ,0,pedik,2581
 tine,虫ᵀ,0,tine,reverse-alias:20261129
 cece,虫ᶜ,0,cece,2606
@@ -7890,6 +7891,7 @@ enkaŭstik,蜡画,0,enkau^stik,8024
 stencil,蜡纸,0,stencil,8439
 fulgor,蜡蝉,0,fulgor,8471
 sirfed,蝇ˢ,0,sirfed,3850
+ojstr,蝇ᴼ,0,ojstr,2587
 kanacikad,蝉ᴷ,0,kanacikad,5597
 mincikad,蝉ᴹ,0,mincikad,5596
 skorpen,蝎鱼,0,skorpen,7969
@@ -8391,6 +8393,7 @@ eskadron,队ᴱ,0,eskadron,4804
 karavan,队ᴷ,0,karavan,4797
 rot,队ᴿ,0,rot,4798
 prevent,防ᴾ,0,prevent,2955
+anod,阳ᴬ,0,anod,10471
 kac,阳具,0,kac,7112
 balkon,阳台,0,balkon,7551
 sunterapi,阳疗,0,sunterapi,10076
@@ -8690,6 +8693,7 @@ pandion,鹰ᴾ,0,pandion,6103
 boac,鹿ᴮ,0,boac,reverse-alias:20261123
 dama,鹿ᴰ,0,dama,4976
 kapreol,鹿ᴷ,0,kapreol,4977
+pudu,鹿ᴾ,0,pudu,1461
 tragol,鹿ᵀ,0,tragol,4979
 ŝam,鹿皮,0,s^am,8175
 spelt,麦ˢ,0,spelt,4081

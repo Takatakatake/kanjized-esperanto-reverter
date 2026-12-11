@@ -385,6 +385,9 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
         ("triceratop", "三角龙", "龙ᵀ", "20261207"),
         ("muskarden", "睡鼠ᴹ", "鼠ᴹᴿ", "20261211"),
         ("anodont", "蚌ᴬ", "贝ᴬ", "20261211"),
+        ("serval", "猫ˢ", "兽ˢ", "20261211"),
+        ("pudu", "鹿ᴾ", "兽ᴾ", "20261211"),
+        ("ojstr", "蝇ᴼ", "虫ᴼ", "20261211"),
     )
     for root, current_body, old_body, date in aliases:
         current = [row for row in rows if row["source_root"] == root and row["kanji"] == current_body]
