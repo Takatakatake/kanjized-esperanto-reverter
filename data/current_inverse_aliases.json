@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "dromi-triceratop-20261207",
-  "current_csv_sha256": "f950fb7ac1939a7f1055fc2cae470d430346f606c0f7a2169b09eb10d34e5193",
+  "dictionary_revision": "muskarden-anodont-20261211",
+  "current_csv_sha256": "ef1be4e7a0494aa1cd251a440d3205e00b84ea1856c24add9ba369c241da3eac",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
