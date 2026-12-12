@@ -1,0 +1,80 @@
+{
+  "revision": "deer-vine-20261212",
+  "changes": {
+    "mazam": {
+      "old": "兽ᴹᶻ",
+      "current": "鹿ᴹ"
+    },
+    "gvemul": {
+      "old": "兽ᴳᴹ",
+      "current": "鹿ᴳ"
+    },
+    "blastocer": {
+      "old": "兽ᴮˢ",
+      "current": "鹿ᴮᴸ"
+    },
+    "barbaden": {
+      "old": "西番莲",
+      "current": "蔓ᴮ"
+    },
+    "dikotom": {
+      "old": "叉ᴰ",
+      "current": "二ᴰᴷ切ᵀᴼ"
+    }
+  },
+  "group_counts": {
+    "二ᴰᴷ切ᵀᴼ": [
+      0,
+      1
+    ],
+    "兽": [
+      54,
+      51
+    ],
+    "叉": [
+      4,
+      3
+    ],
+    "蔓": [
+      2,
+      3
+    ],
+    "西番莲": [
+      1,
+      0
+    ],
+    "鹿": [
+      5,
+      8
+    ]
+  },
+  "safe_reverse_aliases": {
+    "兽ᴹᶻ": "mazam",
+    "兽ᴳᴹ": "gvemul",
+    "兽ᴮˢ": "blastocer",
+    "西番莲": "barbaden",
+    "叉ᴰ": "dikotom"
+  },
+  "canonical_sidecar_sha256": "a4d098694d2837b8cbebd346b4c6572376947d5090feb8fa292428247f5cbc0c",
+  "baseline_monaco_sha256": "781be457c6d0d1a42304987e151f53fe069a062b0b6adeb160caafbff43c403e",
+  "current_monaco_sha256": "04eb3497b590c686edaa5f24603f2a06f8dc37baa27eda860843529ab8f4cc8e",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10636,
+  "group_count_documentation_changes": 61,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "mazam": "Mazama belongs to Cervidae.",
+    "gvemul": "Hippocamelus is an Andean deer genus.",
+    "blastocer": "The marsh deer belongs to Cervidae. Preserve 鹿ᴮ for boac.",
+    "barbaden": "A climbing Passiflora vine. 蔓 matches the habit and avoids the dedicated character 番.",
+    "dikotom": "A single root. 二ᴰᴷ represents diko and 切ᵀᴼ represents tom, dividing into two."
+  },
+  "retained": {
+    "prezident": "统ᴾ",
+    "justic": "义",
+    "kilopod": "千ᴷᴵ足ᴾᴼ",
+    "gasteroste": "刺鱼",
+    "literatur": "文ᴸ",
+    "televid": "视"
+  }
+}
