@@ -33,7 +33,10 @@ def test_edition_and_downloads_restore_whole_roots(edition):
             for ending in ('', 'o', 'ojn', 'a', 'ajn', 'e', 'i', 'as', 'IS', 'os', 'igi', 'isto'):
                 assert app.convert_kanji_esperanto_to_alphabet(key + ending, idx) == root + ending.lower()
         assert app.convert_kanji_esperanto_to_alphabet('驯鹿ᴷᴿo', idx) == 'dres鹿ᴷᴿo'
-        assert app.convert_kanji_esperanto_to_alphabet('驯鹿ᴮᴸo', idx) == 'dres鹿ᴮᴸo'
+        # 鹿ᴮᴸ now denotes blastocer. Only the fixed dictionary still lacks this key.
+        expected = 'dresblastocero' if edition == CURRENT else 'dres鹿ᴮᴸo'
+        assert app.convert_kanji_esperanto_to_alphabet('驯鹿ᴮᴸo', idx) == expected
+        assert app.convert_kanji_esperanto_to_alphabet('驯鹿ᴮᴸᶻo', idx) == 'dres鹿ᴮᴸᶻo'
 
 
 @pytest.mark.parametrize('root,new,old', APPROVED)
