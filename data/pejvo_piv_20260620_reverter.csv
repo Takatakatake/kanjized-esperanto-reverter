@@ -347,6 +347,7 @@ topografi,地ᵀᴾ志ᴳ,0,topografi,10148
 topograf,地ᵀᴾ记ᴳ,0,topograf,9216
 paroĥ,堂区ᴾᴴ̂,0,paroh^,6419
 fonometr,声ᶠᴼ计ᴹ,0,fonometr,9155
+fonograf,声ᶠᴼ记ᴳ,0,fonograf,1354
 ektoderm,外ᴱᴷ皮ᴰ,0,ektoderm,9038
 ekzoterm,外ᴱᶻ热ᵀ,0,ekzoterm,9044
 ekzogen,外ᴱᶻ生ᴳ,0,ekzogen,9043
@@ -1300,6 +1301,7 @@ jodid,碘化ᴵᴰ,0,jodid,9426
 jodometri,碘测ᴹᵀ,0,jodometri,9429
 alkaloid,碱ᴬ似ᴼ,0,alkaloid,8759
 karbonid,碳化ᴵᴰ,0,karbonid,9439
+magnetofon,磁声ᶠᴼ,0,magnetofon,5118
 magnetoskop,磁镜ˢᴷ,0,magnetoskop,9577
 fosfid,磷化ᴵᴰ,0,fosfid,9163
 fosfaturi,磷盐ᴬ尿,0,fosfaturi,9162
@@ -3044,7 +3046,7 @@ karboni,碳ᴷᴵ,0,karboni,4807
 karbur,碳ᴷᴿ,0,karbur,4806
 karbonil,碳基ᴵ,0,karbonil,9440
 karbonat,碳盐ᴬ,0,karbonat,10282
-magnetofon,磁ᴹᶠ,0,magnetofon,5118
+magnetofon,磁ᴹᶠ,0,magnetofon,reverse-alias:20261213
 magnetostring,磁勒ˢ,0,magnetostring,9578
 magnetosfer,磁球ˢ,0,magnetosfer,9576
 magnetometr,磁计ᴹ,0,magnetometr,9574
@@ -5498,7 +5500,7 @@ niĉ,壁凹,0,nic^,7221
 tapet,壁纸,0,tapet,5957
 lacert,壁虎,0,lacert,5854
 licenci,士ᴸ,0,licenci,6151
-fonograf,声ᶠ,0,fonograf,1354
+fonograf,声ᶠ,0,fonograf,reverse-alias:20261213
 voĉ,声ⱽ,0,voĉ,1353
 fonon,声子,0,fonon,9157
 glot,声门,0,glot,7042

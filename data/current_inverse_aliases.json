@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "kredit-trilobit-20261213",
-  "current_csv_sha256": "91fc68bb53c1df54272341ee0408a43c3ed00960e07a51966ddd9d38fe880559",
+  "dictionary_revision": "kredit-audio-20261213",
+  "current_csv_sha256": "274d900955466c86a2fda8b881ec8a4b9656c3a405d8fb711fe6a3e1becd543d",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
