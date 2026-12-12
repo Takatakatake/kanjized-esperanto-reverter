@@ -54,7 +54,7 @@ def test_manifest_and_downloads_preserve_frozen_edition():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     path=app.ROOT/source['three_assignments_20261107_manifest']
     manifest=json.loads(path.read_bytes())
-    assert source['revision']=='holoste-onkocerk-20261212'
+    assert source['revision']=='skafark-20261212'
     assert manifest['revision']=='2026-11-07-three-assignments'
     assert manifest['changes']=={r:list(p) for r,p in CHANGES.items()}
     assert manifest['safe_reverse_aliases']=={}

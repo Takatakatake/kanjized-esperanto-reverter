@@ -1,0 +1,40 @@
+{
+  "revision": "skafark-20261212",
+  "changes": {
+    "skafark": {
+      "old": "贝ˢ",
+      "current": "赤贝"
+    }
+  },
+  "group_counts": {
+    "贝": [
+      21,
+      20
+    ],
+    "赤贝": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "贝ˢ": "skafark"
+  },
+  "canonical_sidecar_sha256": "90d01735c2fc1fd66027d0719bc7fbc4366f1362567d32439594faf10b16d0fa",
+  "baseline_monaco_sha256": "85996b264cae2b9eab0eb3dbed716a15d4d6421d339c64d6aceb16eada3ceb13",
+  "current_monaco_sha256": "781be457c6d0d1a42304987e151f53fe069a062b0b6adeb160caafbff43c403e",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10640,
+  "group_count_documentation_changes": 20,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "skafark": "赤 describes the red blood and orange-red flesh of the bivalve Scapharca broughtonii, known as 赤貝 in Japan and also called 赤贝 in Chinese."
+  },
+  "retained": {
+    "kolesterol": "胆醇",
+    "sterol": "固醇"
+  },
+  "retained_rationale": {
+    "kolesterol": "The two characters already distinguish the cholesterol family and save eight strokes in each occurrence.",
+    "sterol": "固醇 identifies the wider class of sterols and preserves its distinction from alcohol."
+  }
+}
