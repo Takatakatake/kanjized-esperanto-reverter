@@ -3115,7 +3115,7 @@ silf,精ˢᴸ,0,silf,reverse-alias:20261018
 niks,精ᴺᴷ,0,niks,4997
 nimfomani,精ᴺ狂,0,nimfomani,9720
 spermicid,精液杀,0,spermicid,10036
-sakarid,糖ˢᴰ,0,sakarid,2106
+sakarid,糖ˢᴰ,0,sakarid,reverse-alias:20261212
 glik,糖ᴳᴵ,0,glik,2105
 gluk,糖ᴳᴸ,0,gluk,2104
 glucid,糖ᴳᶜ,0,glucid,2107
@@ -5983,7 +5983,8 @@ komet,扫星,0,komet,8246
 troke,扬抑,0,troke,6416
 perturb,扰ᴾ,0,perturb,3010
 pamflet,批文,0,pamflet,8564
-inĝenier,技ᴵ,0,inĝenier,4336
+inĝenier,技ᴵ,0,inĝenier,reverse-alias:20261212
+inĝenier,技师,0,inĝenier,4336
 sordin,抑ˢ,0,sordin,6489
 inhibici,抑ᴵ,0,inhibici,6488
 jamb,抑扬,0,jamb,6295
@@ -7795,6 +7796,7 @@ hirt,蓬ᴴ,0,hirt,6379
 barbaden,蔓ᴮ,0,barbaden,8229
 lian,蔓ᴸ,0,lian,8399
 vink,蔓春,0,vink,7557
+sakarid,蔗子,0,sakarid,2106
 pizang,蕉ᴾ,0,pizang,4946
 ment,薄荷,0,ment,6409
 dioskore,薯ᴰ,0,dioskore,2464

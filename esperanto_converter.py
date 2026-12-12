@@ -550,6 +550,14 @@ def convert_kanji_esperanto_to_alphabet(text: str, mapping: MappingIndex) -> str
             replacement = mapping.by_length[length].get(substring)
             if replacement is None:
                 continue
+            # The new 蔗子 key spells sakar + id. Before a longer 子- stem,
+            # preserve the earlier 蔗 + 子叶 / 子宫 / 子午 boundary. A different
+            # custom owner or an explicit longer match still wins.
+            if (substring == "蔗子" and replacement == "sakarid"
+                    and mapping.by_length.get(1, {}).get("蔗") == "sakar"
+                    and text[end - 1:end + 1] in ("子叶", "子宫", "子午")
+                    and text[end - 1:end + 1] in mapping.by_length[2]):
+                continue
             # Two ordinary stems already carry their terminal i in the surface spelling.
             # Protect @root@is, @root@igi, etc.: before a consonant this i starts
             # the ending. A different custom owner never activates this treatment.

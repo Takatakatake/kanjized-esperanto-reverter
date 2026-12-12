@@ -1,0 +1,56 @@
+{
+  "revision": "engineer-saccharide-20261212",
+  "changes": {
+    "inĝenier": {
+      "old": "技ᴵ",
+      "current": "技师"
+    },
+    "sakarid": {
+      "old": "糖ˢᴰ",
+      "current": "蔗子"
+    }
+  },
+  "group_counts": {
+    "技": [
+      4,
+      3
+    ],
+    "技师": [
+      0,
+      1
+    ],
+    "糖": [
+      9,
+      8
+    ],
+    "蔗子": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "技ᴵ": "inĝenier",
+    "糖ˢᴰ": "sakarid"
+  },
+  "canonical_sidecar_sha256": "e7e3b3ba80442f17bd5f278e88b237902fa19f689ba7985c5d2abd1d24ace507",
+  "baseline_monaco_sha256": "04eb3497b590c686edaa5f24603f2a06f8dc37baa27eda860843529ab8f4cc8e",
+  "current_monaco_sha256": "491a10305aa021ab13981dc1c56e61b4a7771543134889715bd5fefb12deda24",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10639,
+  "group_count_documentation_changes": 11,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "inĝenier": "技 evokes technical skill and 师 the professional. Keep 技 for teknik and 师 for majstr.",
+    "sakarid": "Mirror the learner split sakar/id and the four established saccharides. The -id suffix also names categories of carbohydrates (PIV). Keep 蔗糖ᴼ for sakaroz."
+  },
+  "retained": {
+    "mirakl": "奇ᴹ",
+    "sakar": "蔗",
+    "sakaroz": "蔗糖ᴼ",
+    "id": "子",
+    "monosakarid": "单蔗子",
+    "disakarid": "二ᴰᴵ蔗子",
+    "trisakarid": "三蔗子",
+    "polisakarid": "多ᴾ蔗子"
+  }
+}
