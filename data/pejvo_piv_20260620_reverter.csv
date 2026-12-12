@@ -761,7 +761,8 @@ rinologi,鼻ᴿ学ᴸᴳ,0,rinologi,9961
 rinoskopi,鼻ᴿ镜ˢᴷ,0,rinoskopi,9963
 miriapod,万足ᴾᴼ,0,miriapod,9660
 trisom,三体ˢᴹ,0,trisom,10164
-trilobit,三叶ᴸ受,0,trilobit,10161
+trilobit,三叶ᴸ受,0,trilobit,reverse-alias:20261213
+trilobit,三叶ᴸ虫,0,trilobit,10161
 trikromi,三色ᴷᴵ,0,trikromi,6500
 trigon,三角ᵀᴿ,0,trigon,7355
 aŭtokrati,专制ᴬᴵ,0,au^tokrati,7143
@@ -4802,6 +4803,7 @@ cirkuler,信ᶜ,0,cirkuler,841
 fid,信ᶠ,0,fid,837
 akredit,信任,0,akredit,8406
 kurier,信使,0,kurier,6182
+kredit,信受,0,kredit,5739
 fideikomis,信委,0,fideikomis,7895
 trad,信风,0,trad,7246
 orden,修会,0,orden,6630
@@ -10657,7 +10659,7 @@ devalut,贬,0,devalut,7289
 koher,贯,0,koher,6236
 afiŝ,贴,0,afiŝ,4181
 nobl,贵,0,nobl,4635
-kredit,贷,0,kredit,5739
+kredit,贷,0,kredit,reverse-alias:20261213
 kost,费,0,kost,1235
 gratul,贺,0,gratul,3665
 korupt,贿,0,korupt,6179
