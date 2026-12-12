@@ -403,6 +403,18 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
         ("blastocer", "鹿ᴮᴸ", "兽ᴮˢ", "20261212"),
         ("barbaden", "蔓ᴮ", "西番莲", "20261212"),
         ("dikotom", "二ᴰᴷ切ᵀᴼ", "叉ᴰ", "20261212"),
+        ("tenebri", "甲ᵀ", "虫ᵀᴺ", "20261212"),
+        ("cerambik", "甲ᶜᴿ", "虫ᶜᴹ", "20261212"),
+        ("drozofil", "蝇ᴰ", "虫ᴰᶻ", "20261212"),
+        ("tang", "摇ᵀ", "颠", "20261212"),
+        ("beladon", "茄ᴮ", "颠ᴮ", "20261212"),
+        ("atrop", "茄ᴬᵀ", "颠ᴬ", "20261212"),
+        ("antipartikl", "反ᴬ粒ᴾ", "抗ᴬ粒ᴾ", "20261212"),
+        ("antikorpuskl", "反ᴬ粒ᴷ", "抗ᴬ粒ᴷ", "20261212"),
+        ("antineu^trin", "反ᴬ中微子", "抗ᴬ中微子", "20261212"),
+        ("antitez", "反ᴬ题ᵀᶻ", "抗ᴬ题ᵀᶻ", "20261212"),
+        ("antipod", "反ᴬ足ᴾᴼ", "抗ᴬ足ᴾᴼ", "20261212"),
+        ("antiproton", "反ᴬ质子子ᴼ", "抗ᴬ质子子ᴼ", "20261212"),
         ("inĝenier", "技师", "技ᴵ", "20261212"),
         ("sakarid", "蔗子", "糖ˢᴰ", "20261212"),
         ("paleontologi", "古ᴾ在ᴼ学ᴸᴳ", "古学ᴾ", "20261212"),
@@ -468,6 +480,17 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
                 raise ValueError(f"Conflicting normal-form key {key}")
             rows.append({**base, "kanji": key, "esperanto": root_name + vowels[1:],
                          "source_line": "learner-form:20261123"})
+    # The prefix 反ᴬ is ant on its own. Only these compound spellings use
+    # anti instead. Keep both the normal and explicitly delimited neutron.
+    for key, reading in (
+        ("反ᴬ中ᴺᴱ子ᴼ", "antineŭtron"),
+        ("反ᴬ中子ᴺ", "antineŭtron"),
+        ("反ᴬ质ᴹ", "antimateri"),
+    ):
+        if key in owners:
+            raise ValueError(f"Conflicting learner form {key}")
+        rows.append({"kanji": key, "esperanto": reading, "priority": 0,
+                     "source_root": reading, "source_line": "learner-form:20261212"})
     # Whole normal spellings consume the learner gloss 基 as part of 丙基.
     # A plain leading 异 here belongs to fremd; the marked spelling belongs to izo.
     for key, owner in (("异丙", "izopropil"), ("异", "fremd"), ("丙", "propil"), ("等ᴵ", "izo"), ("等", "egal")):

@@ -16,6 +16,7 @@ diazotat,二ᴰᴵ氮ᴬ盐ᴬ
 diklorid,二ᴰᴵ氯化ᴵᴰ
 disulfid,二ᴰᴵ硫化ᴵᴰ
 sinkronoskop,共ˢ时ᴷ镜ˢᴷ
+antineŭtron,反ᴬ中ᴺᴱ子ᴼ
 refleksologi,反射ᴿˢ学ᴸᴳ
 stomatoskopi,口ˢ镜ˢᴷˢᴵ
 arĥeologi,古ᴬᴴ̂学ᴸᴳ
@@ -95,6 +96,7 @@ kilopod,千ᴷᴵ足ᴾᴼ
 tensiometr,压ᵀ计ᴹᵀᴼ
 diplokok,双ᴰᴾ菌ᴷᴷ
 diplopod,双ᴰᴾ足ᴾᴼ
+antiproton,反ᴬ质子子ᴼ
 arĥeolog,古ᴬᴴ̂学家
 arkeologi,古ᴬᴼ学ᴸᴳ
 arkeopterig,古ᴬᴼ翅ᴾᴳ
@@ -298,6 +300,10 @@ baroskop,压ᴮ镜ˢᴷ
 tensimetri,压ᵀ测ᴹᵀ
 protozo,原ᴾᵀ兽ᶻ
 protokanajl,原ᴾᵀ恶棍
+antineŭtron,反ᴬ中子ᴺ
+antineŭtrin,反ᴬ中微子
+antipod,反ᴬ足ᴾᴼ
+antitez,反ᴬ题ᵀᶻ
 ameboid,变形虫似ᴼ
 ĥameleon,变色龙ᴴ̂
 stomatologi,口ˢ学ᴸᴳ
@@ -866,6 +872,9 @@ protoplasm,原ᴾᵀ浆
 protopter,原ᴾᵀ翅
 antonim,反ᴬ名ᴼ
 antarkt,反ᴬ极ᴬ
+antikorpuskl,反ᴬ粒ᴷ
+antipartikl,反ᴬ粒ᴾ
+antimateri,反ᴬ质ᴹ
 refleks,反射ᴿˢ
 oestrogen,发情生ᴳ
 variometr,变ⱽ计ᴹ
@@ -2958,6 +2967,7 @@ kokcinel,甲ᴷᴷ
 koleopter,甲ᴷᴸ
 kalosom,甲ᴷᴹ
 melolont,甲ᴹᴸ
+cerambik,甲ᶜᴿ
 elektronik,电ᴱᴺ
 galvanoterapi,电ᴳ疗
 elektrovalent,电价ⱽ
@@ -3262,6 +3272,7 @@ skarol,苦菜ˢ
 cikori,苦菜ᶜ
 pomolog,苹学家
 stramoni,茄ˢᵀ
+atrop,茄ᴬᵀ
 hiosciam,茄ᴴᶜ
 melongen,茄ᴹᴸ
 korm,茎叶体
@@ -6086,6 +6097,7 @@ celsius,摄氏
 bask,摆ᴮ
 balanc,摇ᴮ
 lul,摇ᴸ
+tang,摇ᵀ
 vobl,摇ⱽ
 gurd,摇琴
 enukle,摘ᴱ
@@ -7000,6 +7012,7 @@ geotrup,甲ᴳ
 harpal,甲ᴴ
 lagri,甲ᴸ
 metil,甲ᴹ
+tenebri,甲ᵀ
 cetoni,甲ᶜ
 ferdek,甲板
 metoksi,甲氧
@@ -7661,6 +7674,7 @@ asket,苦行
 malus,苹ᴹ
 solan,茄ˢ
 alkekeng,茄ᴬ
+beladon,茄ᴮ
 datur,茄ᴰ
 hiskiam,茄ᴴ
 likopersik,茄ᴸ
@@ -7903,6 +7917,7 @@ enkaŭstik,蜡画
 stencil,蜡纸
 fulgor,蜡蝉
 sirfed,蝇ˢ
+drozofil,蝇ᴰ
 glosin,蝇ᴳ
 ojstr,蝇ᴼ
 cece,蝇ᶜ

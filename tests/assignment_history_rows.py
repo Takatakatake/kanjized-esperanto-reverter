@@ -6,6 +6,14 @@ from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_r
 
 def rows_outside_verified_changes(oldrows, newrows, cases, date, archived=None):
     roots = {root for root, _, _, _ in cases}
+    # The tango noun is an independent, unchanged second row for tang.
+    if "tang" in roots:
+        def tango(row):
+            return row['source_root'] == 'tang' and row['kanji'] == '舞ᵀ'
+        unchanged = list(filter(tango, oldrows))
+        assert len(unchanged) == 1 and list(filter(tango, newrows)) == unchanged
+        oldrows = [r for r in oldrows if not tango(r)]
+        newrows = [r for r in newrows if not tango(r)]
     old_targets = [row for row in oldrows if row['source_root'] in roots]
     new_targets = [row for row in newrows if row['source_root'] in roots]
     old_by_root = {row['source_root']: row for row in old_targets}

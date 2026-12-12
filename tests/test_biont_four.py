@@ -88,4 +88,9 @@ def without_learner_rows(rows):
     assert {(r['kanji'], r['esperanto']) for r in entries} == {
         ('异ᴵ丙基', 'izopropil'), ('等ᴵ丙基', 'izopropil'), ('异丙基', 'fremdpropil'), ('等丙基', 'egalpropil'),
     }
-    return [r for r in rows if r['source_line'] != 'learner-form:20261206']
+    anti = [r for r in rows if r['source_line'] == 'learner-form:20261212']
+    assert len(anti) == 3
+    assert {(r['kanji'], r['esperanto']) for r in anti} == {
+        ('反ᴬ中ᴺᴱ子ᴼ', 'antineŭtron'), ('反ᴬ中子ᴺ', 'antineŭtron'), ('反ᴬ质ᴹ', 'antimateri'),
+    }
+    return [r for r in rows if r['source_line'] not in ('learner-form:20261206', 'learner-form:20261212')]

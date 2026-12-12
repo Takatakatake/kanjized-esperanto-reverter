@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "engineer-saccharide-20261212",
-  "current_csv_sha256": "ddbc5b1dcd870cddc4e90014b842a486df247fdc42e06119d073d4a039e81290",
+  "dictionary_revision": "tang-anti-20261212",
+  "current_csv_sha256": "c0f5aace704d117ffdbc02707d5c0e84b4e1f7e59aa5c7d384c5633a24997a9b",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

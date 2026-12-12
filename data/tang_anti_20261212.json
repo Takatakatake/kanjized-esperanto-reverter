@@ -1,0 +1,169 @@
+{
+  "revision": "tang-anti-20261212",
+  "changes": {
+    "tenebri": {
+      "old": "虫ᵀᴺ",
+      "current": "甲ᵀ"
+    },
+    "cerambik": {
+      "old": "虫ᶜᴹ",
+      "current": "甲ᶜᴿ"
+    },
+    "drozofil": {
+      "old": "虫ᴰᶻ",
+      "current": "蝇ᴰ"
+    },
+    "tang": {
+      "old": "颠",
+      "current": "摇ᵀ"
+    },
+    "beladon": {
+      "old": "颠ᴮ",
+      "current": "茄ᴮ"
+    },
+    "atrop": {
+      "old": "颠ᴬ",
+      "current": "茄ᴬᵀ"
+    },
+    "antipartikl": {
+      "old": "抗ᴬ粒ᴾ",
+      "current": "反ᴬ粒ᴾ"
+    },
+    "antikorpuskl": {
+      "old": "抗ᴬ粒ᴷ",
+      "current": "反ᴬ粒ᴷ"
+    },
+    "antineu^trin": {
+      "old": "抗ᴬ中微子",
+      "current": "反ᴬ中微子"
+    },
+    "antitez": {
+      "old": "抗ᴬ题ᵀᶻ",
+      "current": "反ᴬ题ᵀᶻ"
+    },
+    "antipod": {
+      "old": "抗ᴬ足ᴾᴼ",
+      "current": "反ᴬ足ᴾᴼ"
+    },
+    "antiproton": {
+      "old": "抗ᴬ质子子ᴼ",
+      "current": "反ᴬ质子子ᴼ"
+    }
+  },
+  "group_counts": {
+    "反ᴬ中微子": [
+      0,
+      1
+    ],
+    "反ᴬ粒ᴷ": [
+      0,
+      1
+    ],
+    "反ᴬ粒ᴾ": [
+      0,
+      1
+    ],
+    "反ᴬ质子子ᴼ": [
+      0,
+      1
+    ],
+    "反ᴬ足ᴾᴼ": [
+      0,
+      1
+    ],
+    "反ᴬ题ᵀᶻ": [
+      0,
+      1
+    ],
+    "抗ᴬ中微子": [
+      1,
+      0
+    ],
+    "抗ᴬ粒ᴷ": [
+      1,
+      0
+    ],
+    "抗ᴬ粒ᴾ": [
+      1,
+      0
+    ],
+    "抗ᴬ质子子ᴼ": [
+      1,
+      0
+    ],
+    "抗ᴬ足ᴾᴼ": [
+      1,
+      0
+    ],
+    "抗ᴬ题ᵀᶻ": [
+      1,
+      0
+    ],
+    "摇": [
+      5,
+      6
+    ],
+    "甲": [
+      17,
+      19
+    ],
+    "茄": [
+      12,
+      14
+    ],
+    "虫": [
+      81,
+      78
+    ],
+    "蝇": [
+      5,
+      6
+    ],
+    "颠": [
+      3,
+      0
+    ]
+  },
+  "safe_reverse_aliases": {
+    "虫ᵀᴺ": "tenebri",
+    "虫ᶜᴹ": "cerambik",
+    "虫ᴰᶻ": "drozofil",
+    "颠": "tang",
+    "颠ᴮ": "beladon",
+    "颠ᴬ": "atrop",
+    "抗ᴬ粒ᴾ": "antipartikl",
+    "抗ᴬ粒ᴷ": "antikorpuskl",
+    "抗ᴬ中微子": "antineŭtrin",
+    "抗ᴬ题ᵀᶻ": "antitez",
+    "抗ᴬ足ᴾᴼ": "antipod",
+    "抗ᴬ质子子ᴼ": "antiproton"
+  },
+  "canonical_sidecar_sha256": "dcbfc03ee6af58189a816dfa595371709f7f8088ab516ab919e6e799ee9990c5",
+  "baseline_monaco_sha256": "491a10305aa021ab13981dc1c56e61b4a7771543134889715bd5fefb12deda24",
+  "current_monaco_sha256": "4fae7a12534230e9b7dbb91702a374114f9060c92c384b9959aafdf7afbf657d",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10629,
+  "group_count_documentation_changes": 117,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "tang": "Use 摇 for pitching, while 舞ᵀ remains the tango spelling, including tangojn.",
+    "anti": "Use 反ᴬ for opposition and antiparticles, retaining both 子 in prot/on. Keep independent anti as 抗ᴬ.",
+    "insects": "Use 甲 for the two beetle genera and 蝇 for fruit flies.",
+    "nightshades": "Group Atropa and belladonna under 茄 while reserving 茄ᴬ for alkekeng."
+  },
+  "linked_reverse_forms": {
+    "反ᴬ中ᴺᴱ子ᴼ": "antineu^tron",
+    "反ᴬ中子ᴺ": "antineu^tron",
+    "反ᴬ质ᴹ": "antimateri"
+  },
+  "retained": {
+    "tomat": "茄",
+    "sku": "摇",
+    "alkekeng": "茄ᴬ",
+    "anti": "抗ᴬ",
+    "kiras": "甲",
+    "cetoni": "甲ᶜ",
+    "muŝ": "蝇",
+    "danc": "舞"
+  }
+}
