@@ -347,6 +347,7 @@ topografi,地ᵀᴾ志ᴳ,0,topografi,10148
 topograf,地ᵀᴾ记ᴳ,0,topograf,9216
 paroĥ,堂区ᴾᴴ̂,0,paroh^,6419
 fonometr,声ᶠᴼ计ᴹ,0,fonometr,9155
+fonograf,声ᶠᴼ记ᴳ,0,fonograf,1354
 ektoderm,外ᴱᴷ皮ᴰ,0,ektoderm,9038
 ekzoterm,外ᴱᶻ热ᵀ,0,ekzoterm,9044
 ekzogen,外ᴱᶻ生ᴳ,0,ekzogen,9043
@@ -761,7 +762,8 @@ rinologi,鼻ᴿ学ᴸᴳ,0,rinologi,9961
 rinoskopi,鼻ᴿ镜ˢᴷ,0,rinoskopi,9963
 miriapod,万足ᴾᴼ,0,miriapod,9660
 trisom,三体ˢᴹ,0,trisom,10164
-trilobit,三叶ᴸ受,0,trilobit,10161
+trilobit,三叶ᴸ受,0,trilobit,reverse-alias:20261213
+trilobit,三叶ᴸ虫,0,trilobit,10161
 trikromi,三色ᴷᴵ,0,trikromi,6500
 trigon,三角ᵀᴿ,0,trigon,7355
 aŭtokrati,专制ᴬᴵ,0,au^tokrati,7143
@@ -1299,6 +1301,7 @@ jodid,碘化ᴵᴰ,0,jodid,9426
 jodometri,碘测ᴹᵀ,0,jodometri,9429
 alkaloid,碱ᴬ似ᴼ,0,alkaloid,8759
 karbonid,碳化ᴵᴰ,0,karbonid,9439
+magnetofon,磁声ᶠᴼ,0,magnetofon,5118
 magnetoskop,磁镜ˢᴷ,0,magnetoskop,9577
 fosfid,磷化ᴵᴰ,0,fosfid,9163
 fosfaturi,磷盐ᴬ尿,0,fosfaturi,9162
@@ -3043,7 +3046,7 @@ karboni,碳ᴷᴵ,0,karboni,4807
 karbur,碳ᴷᴿ,0,karbur,4806
 karbonil,碳基ᴵ,0,karbonil,9440
 karbonat,碳盐ᴬ,0,karbonat,10282
-magnetofon,磁ᴹᶠ,0,magnetofon,5118
+magnetofon,磁ᴹᶠ,0,magnetofon,reverse-alias:20261213
 magnetostring,磁勒ˢ,0,magnetostring,9578
 magnetosfer,磁球ˢ,0,magnetosfer,9576
 magnetometr,磁计ᴹ,0,magnetometr,9574
@@ -4802,6 +4805,7 @@ cirkuler,信ᶜ,0,cirkuler,841
 fid,信ᶠ,0,fid,837
 akredit,信任,0,akredit,8406
 kurier,信使,0,kurier,6182
+kredit,信受,0,kredit,5739
 fideikomis,信委,0,fideikomis,7895
 trad,信风,0,trad,7246
 orden,修会,0,orden,6630
@@ -5496,7 +5500,7 @@ niĉ,壁凹,0,nic^,7221
 tapet,壁纸,0,tapet,5957
 lacert,壁虎,0,lacert,5854
 licenci,士ᴸ,0,licenci,6151
-fonograf,声ᶠ,0,fonograf,1354
+fonograf,声ᶠ,0,fonograf,reverse-alias:20261213
 voĉ,声ⱽ,0,voĉ,1353
 fonon,声子,0,fonon,9157
 glot,声门,0,glot,7042
@@ -10657,7 +10661,7 @@ devalut,贬,0,devalut,7289
 koher,贯,0,koher,6236
 afiŝ,贴,0,afiŝ,4181
 nobl,贵,0,nobl,4635
-kredit,贷,0,kredit,5739
+kredit,贷,0,kredit,reverse-alias:20261213
 kost,费,0,kost,1235
 gratul,贺,0,gratul,3665
 korupt,贿,0,korupt,6179

@@ -1,0 +1,58 @@
+{
+  "revision": "kredit-audio-20261213",
+  "changes": {
+    "fonograf": {
+      "old": "声ᶠ",
+      "current": "声ᶠᴼ记ᴳ"
+    },
+    "magnetofon": {
+      "old": "磁ᴹᶠ",
+      "current": "磁声ᶠᴼ"
+    }
+  },
+  "group_counts": {
+    "声": [
+      4,
+      3
+    ],
+    "声ᶠᴼ记ᴳ": [
+      0,
+      1
+    ],
+    "磁": [
+      2,
+      1
+    ],
+    "磁声ᶠᴼ": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "声ᶠ": "fonograf",
+    "磁ᴹᶠ": "magnetofon"
+  },
+  "canonical_sidecar_sha256": "4d4a297ac244073474481ef71f68c793062c8f4b27097b0da7d807bf2ecee56f",
+  "baseline_monaco_sha256": "ddc226f312ebd1013a065770a2aac56c48772e956e1e18368797476e8e3b9d69",
+  "current_monaco_sha256": "a06c860d5d2a43ed6b195a6d18a4efe6657fcc8aa0e17bcad3df01dc8e97e3b6",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10639,
+  "group_count_documentation_changes": 4,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "fonograf": "Show sound and recording with 声ᶠᴼ and 记ᴳ. Keep the linking o in regular 声ᶠᴼo记ᴳo and use 声ᶠᴼ记ᴳo when explicitly selected.",
+    "magnetofon": "Show magnetism and sound with 磁 and 声ᶠᴼ. Keep the linking o in regular 磁o声ᶠᴼo and use 磁声ᶠᴼo when explicitly selected."
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "son": "声",
+    "sonor": "响",
+    "magnet": "磁",
+    "graf": "记ᴳ",
+    "prunt": "借",
+    "kredit": "信受",
+    "trilobit": "三叶ᴸ虫",
+    "mikrokredit": "微信受",
+    "diskredit": "散信受"
+  }
+}

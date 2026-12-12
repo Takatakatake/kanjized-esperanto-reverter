@@ -1,0 +1,58 @@
+{
+  "revision": "kredit-trilobit-20261213",
+  "changes": {
+    "kredit": {
+      "old": "贷",
+      "current": "信受"
+    },
+    "trilobit": {
+      "old": "三叶ᴸ受",
+      "current": "三叶ᴸ虫"
+    }
+  },
+  "group_counts": {
+    "三叶ᴸ受": [
+      1,
+      0
+    ],
+    "三叶ᴸ虫": [
+      0,
+      1
+    ],
+    "信受": [
+      0,
+      1
+    ],
+    "贷": [
+      1,
+      0
+    ]
+  },
+  "safe_reverse_aliases": {
+    "贷": "kredit",
+    "三叶ᴸ受": "trilobit"
+  },
+  "canonical_sidecar_sha256": "64632d17da8273adec99060bacfda2684b5919c1de8a19c8bd17e591cbfa5cf8",
+  "baseline_monaco_sha256": "4fae7a12534230e9b7dbb91702a374114f9060c92c384b9959aafdf7afbf657d",
+  "current_monaco_sha256": "ddc226f312ebd1013a065770a2aac56c48772e956e1e18368797476e8e3b9d69",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10639,
+  "group_count_documentation_changes": 0,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "kredit": "Use 信受 to show the link with credit and trust, consistent with mikrokredit and diskredit. Keep the older 贷 as an inverse alias and reserve 借 for prunt.",
+    "trilobit": "Keep 三 and 叶ᴸ for three lobes and use 虫 as in the established name for trilobites. Preserve 三叶ᴸ受 for old text."
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "kred": "信",
+    "it": "受",
+    "prunt": "借",
+    "akredit": "信任",
+    "mikrokredit": "微信受",
+    "diskredit": "散信受",
+    "lob": "叶ᴸ",
+    "insekt": "虫",
+    "tri": "三"
+  }
+}
