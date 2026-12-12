@@ -77,6 +77,7 @@ bimetalism,二ᴮ金ᴹ主义,0,bimetalism,8901
 disom,二ᴰᴵ体ˢᴹ,0,disom,9020
 digram,二ᴰᴵ字ᴳᴹ,0,digram,9004
 dipod,二ᴰᴵ足ᴾᴼ,0,dipod,10244
+dikotom,二ᴰᴷ切ᵀᴼ,0,dikotom,2999
 nefoskop,云ᴺᶠ镜ˢᴷ,0,nefoskop,9697
 antropomorfism,人ᴬ形ᴹ主义,0,antropomorfism,8814
 fototropism,光ᶠ向ᵀ主义,0,fototropism,9180
@@ -1850,7 +1851,7 @@ smilodont,兽ˢᴹ,0,smilodont,reverse-alias:20261205
 agvara,兽ᴬᴳ,0,agvara,1474
 alcelaf,兽ᴬᴸ,0,alcelaf,1491
 armadel,兽ᴬᴿ,0,armadel,1492
-blastocer,兽ᴮˢ,0,blastocer,1505
+blastocer,兽ᴮˢ,0,blastocer,reverse-alias:20261212
 besti,兽ᴮᴵ,0,besti,1464
 boselaf,兽ᴮᴸ,0,boselaf,1493
 bradip,兽ᴮᴿ,0,bradip,reverse-alias:20261125
@@ -1861,7 +1862,7 @@ dugong,兽ᴰᴳ,0,dugong,reverse-alias:20261123
 dazipod,兽ᴰᶻ,0,dazipod,1490
 ekidn,兽ᴱᴰ,0,ekidn,1466
 galeopitek,兽ᴳᴸ,0,galeopitek,1453
-gvemul,兽ᴳᴹ,0,gvemul,1478
+gvemul,兽ᴳᴹ,0,gvemul,reverse-alias:20261212
 genot,兽ᴳᴺ,0,genot,1448
 gvanak,兽ᴳⱽ,0,gvanak,1477
 ĥironekt,兽ᴴ̂,0,h^ironekt,1515
@@ -1883,7 +1884,7 @@ monodelf,兽ᴹᴺ,0,monodelf,1503
 marmoz,兽ᴹᴿ,0,marmoz,1483
 martes,兽ᴹᵀ,0,martes,1484
 mungot,兽ᴹᵁ,0,mungot,1450
-mazam,兽ᴹᶻ,0,mazam,1469
+mazam,兽ᴹᶻ,0,mazam,reverse-alias:20261212
 orikteropod,兽ᴼᴰ,0,orikteropod,reverse-alias:20261206
 okapi,兽ᴼᴷ,0,okapi,1470
 orcin,兽ᴼᴿ,0,orcin,reverse-alias:20261121
@@ -3880,7 +3881,7 @@ valabi,袋鼠ⱽ,0,valabi,1488
 tajlor,裁ᵀᴿ,0,tajlor,4413
 kliv,裂ᴷᴸ,0,kliv,2861
 bistr,褐ᴮˢ,0,bistr,2142
-barbaden,西番莲,0,barbaden,8229
+barbaden,西番莲,0,barbaden,reverse-alias:20261212
 reglament,规ᴿᴹ,0,reglament,3198
 regulator,规具ᴬ,0,regulator,9950
 televizi,视ᵀᶻ,0,televizi,3815
@@ -4421,6 +4422,7 @@ kairin,鸭ᴷᴬ,0,kairin,1092
 kerkedul,鸭ᴷᴿ,0,kerkedul,4191
 kakatu,鹦ᴷᴷ,0,kakatu,5272
 psitak,鹦ᴾˢ,0,psitak,7616
+blastocer,鹿ᴮᴸ,0,blastocer,1505
 narkotik,麻ᴺᴷ,0,narkotik,6519
 narkoz,麻ᴺᶻ,0,narkoz,6520
 efedrin,麻黄碱,0,efedrin,7890
@@ -5205,7 +5207,7 @@ karot,参ᴷ,0,karot,3982
 panak,参ᴾ,0,panak,2328
 referenc,参ᴿ,0,referenc,5177
 bifid,叉ᴮ,0,bifid,2998
-dikotom,叉ᴰ,0,dikotom,2999
+dikotom,叉ᴰ,0,dikotom,reverse-alias:20261212
 harpun,叉ᴴ,0,harpun,2997
 dual,双ᴰ,0,dual,281
 ĝemel,双胎,0,ĝemel,5640
@@ -7790,6 +7792,7 @@ lazur,蓝ᴸ,0,lazur,1518
 vajd,蓝ⱽ,0,vajd,1519
 cejan,蓝菊,0,cejan,8097
 hirt,蓬ᴴ,0,hirt,6379
+barbaden,蔓ᴮ,0,barbaden,8229
 lian,蔓ᴸ,0,lian,8399
 vink,蔓春,0,vink,7557
 pizang,蕉ᴾ,0,pizang,4946
@@ -8703,7 +8706,9 @@ niz,鹰ᴺ,0,niz,6099
 pandion,鹰ᴾ,0,pandion,6103
 boac,鹿ᴮ,0,boac,reverse-alias:20261123
 dama,鹿ᴰ,0,dama,4976
+gvemul,鹿ᴳ,0,gvemul,1478
 kapreol,鹿ᴷ,0,kapreol,4977
+mazam,鹿ᴹ,0,mazam,1469
 pudu,鹿ᴾ,0,pudu,1461
 tragol,鹿ᵀ,0,tragol,4979
 ŝam,鹿皮,0,s^am,8175
