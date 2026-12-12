@@ -8089,7 +8089,7 @@ gepard,豹ᴳ,0,gepard,7076
 jaguar,豹ᴶ,0,jaguar,7077
 leopard,豹ᴸ,0,leopard,7075
 unci,豹ᵁ,0,unci,1463
-skafark,贝ˢ,0,skafark,4867
+skafark,贝ˢ,0,skafark,reverse-alias:20261212
 anodont,贝ᴬ,0,anodont,reverse-alias:20261211
 dorid,贝ᴰ,0,dorid,4855
 eledon,贝ᴱ,0,eledon,4858
@@ -8133,6 +8133,7 @@ aprob,赞ᴬ,0,aprob,1752
 konsent,赞ᴷ,0,konsent,1753
 ovaci,赞ᴼ,0,ovaci,1755
 ruf,赤褐,0,ruf,8158
+skafark,赤贝,0,skafark,4867
 ekvator,赤道,0,ekvator,5619
 kontraband,走私,0,kontraband,7057
 meta,超ᴹ,0,meta,6002
