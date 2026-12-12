@@ -17,6 +17,7 @@ diazotat,二ᴰᴵ氮ᴬ盐ᴬ,0,diazotat,9002
 diklorid,二ᴰᴵ氯化ᴵᴰ,0,diklorid,9005
 disulfid,二ᴰᴵ硫化ᴵᴰ,0,disulfid,9021
 sinkronoskop,共ˢ时ᴷ镜ˢᴷ,0,sinkronoskop,10012
+antineŭtron,反ᴬ中ᴺᴱ子ᴼ,0,antineŭtron,learner-form:20261212
 refleksologi,反射ᴿˢ学ᴸᴳ,0,refleksologi,9948
 stomatoskopi,口ˢ镜ˢᴷˢᴵ,0,stomatoskopi,10061
 arĥeologi,古ᴬᴴ̂学ᴸᴳ,0,arh^eologi,8828
@@ -96,6 +97,7 @@ kilopod,千ᴷᴵ足ᴾᴼ,0,kilopod,9462
 tensiometr,压ᵀ计ᴹᵀᴼ,0,tensiometr,7995
 diplokok,双ᴰᴾ菌ᴷᴷ,0,diplokok,9013
 diplopod,双ᴰᴾ足ᴾᴼ,0,diplopod,9015
+antiproton,反ᴬ质子子ᴼ,0,antiproton,10370
 arĥeolog,古ᴬᴴ̂学家,0,arh^eolog,8825
 arkeologi,古ᴬᴼ学ᴸᴳ,0,arkeologi,8829
 arkeopterig,古ᴬᴼ翅ᴾᴳ,0,arkeopterig,10231
@@ -136,7 +138,7 @@ psikopat,心ᴾˢ病ᴾᴬ,0,psikopat,9447
 sensometri,感ˢˢ测ᴹᵀ,0,sensometri,9996
 tonsilektomi,扁桃ᵀ除ᴱᴷ,0,tonsilektomi,10146
 antheli,抗ᴬᴺ日ᴴᴱ,0,antheli,10420
-antiproton,抗ᴬ质子子ᴼ,0,antiproton,10370
+antiproton,抗ᴬ质子子ᴼ,0,antiproton,reverse-alias:20261212
 fotolitografi,拍石ᴸᵀ志ᴳ,0,fotolitografi,9170
 politologi,政ᴾᴼ学ᴸᴳ,0,politologi,9903
 neoplazi,新ᴺᴱ生ᴾᴸ,0,neoplazi,9706
@@ -299,6 +301,10 @@ baroskop,压ᴮ镜ˢᴷ,0,baroskop,8885
 tensimetri,压ᵀ测ᴹᵀ,0,tensimetri,10097
 protozo,原ᴾᵀ兽ᶻ,0,protozo,7470
 protokanajl,原ᴾᵀ恶棍,0,protokanajl,9917
+antineŭtron,反ᴬ中子ᴺ,0,antineŭtron,learner-form:20261212
+antineŭtrin,反ᴬ中微子,0,antineu^trin,8801
+antipod,反ᴬ足ᴾᴼ,0,antipod,10226
+antitez,反ᴬ题ᵀᶻ,0,antitez,8805
 ameboid,变形虫似ᴼ,0,ameboid,8776
 ĥameleon,变色龙ᴴ̂,0,h^ameleon,7843
 stomatologi,口ˢ学ᴸᴳ,0,stomatologi,10059
@@ -397,12 +403,12 @@ prestidigitator,戏法员ᴬᵀ,0,prestidigitator,9910
 polemologi,战ᴾ学ᴸᴳ,0,polemologi,9886
 tonsilit,扁桃ᵀ炎ᵀ,0,tonsilit,10147
 amplifikator,扩ᴬᴷ具ᴬ,0,amplifikator,8777
-antineŭtrin,抗ᴬ中微子,0,antineu^trin,8801
+antineŭtrin,抗ᴬ中微子,0,antineu^trin,reverse-alias:20261212
 antifon,抗ᴬ声ᶠᴼ,0,antifon,8795
 antitoksin,抗ᴬ毒ᵀᴺ,0,antitoksin,8806
 antistrof,抗ᴬ节ˢᵀ,0,antistrof,8804
-antipod,抗ᴬ足ᴾᴼ,0,antipod,10226
-antitez,抗ᴬ题ᵀᶻ,0,antitez,8805
+antipod,抗ᴬ足ᴾᴼ,0,antipod,reverse-alias:20261212
+antitez,抗ᴬ题ᵀᶻ,0,antitez,reverse-alias:20261212
 refraktometr,折ᴿᶠ计ᴹ,0,refraktometr,9949
 bazidimikot,担子菌ᴹᴵ,0,bazidimikot,8889
 bazidimicet,担子菌ᴹᶜ,0,bazidimicet,8888
@@ -867,6 +873,9 @@ protoplasm,原ᴾᵀ浆,0,protoplasm,9918
 protopter,原ᴾᵀ翅,0,protopter,9919
 antonim,反ᴬ名ᴼ,0,antonim,8807
 antarkt,反ᴬ极ᴬ,0,antarkt,3270
+antikorpuskl,反ᴬ粒ᴷ,0,antikorpuskl,8800
+antipartikl,反ᴬ粒ᴾ,0,antipartikl,8799
+antimateri,反ᴬ质ᴹ,0,antimateri,learner-form:20261212
 refleks,反射ᴿˢ,0,refleks,5918
 oestrogen,发情生ᴳ,0,oestrogen,10451
 variometr,变ⱽ计ᴹ,0,variometr,10192
@@ -1023,8 +1032,8 @@ antigen,抗ᴬ原ᴳ,0,antigen,8797
 antinomi,抗ᴬ律ᴺ,0,antinomi,8802
 anticiklon,抗ᴬ旋ᶜ,0,anticiklon,reverse-alias:20261201
 anticiklon,抗ᴬ气旋,0,anticiklon,8794
-antikorpuskl,抗ᴬ粒ᴷ,0,antikorpuskl,8800
-antipartikl,抗ᴬ粒ᴾ,0,antipartikl,8799
+antikorpuskl,抗ᴬ粒ᴷ,0,antikorpuskl,reverse-alias:20261212
+antipartikl,抗ᴬ粒ᴾ,0,antipartikl,reverse-alias:20261212
 antiseps,抗ᴬ腐ˢ,0,antiseps,10227
 referat,报ᴿᶠ被,0,referat,9947
 krampf,抽筋ᴷᴾ,0,krampf,6375
@@ -2959,6 +2968,7 @@ kokcinel,甲ᴷᴷ,0,kokcinel,2680
 koleopter,甲ᴷᴸ,0,koleopter,6091
 kalosom,甲ᴷᴹ,0,kalosom,2651
 melolont,甲ᴹᴸ,0,melolont,6090
+cerambik,甲ᶜᴿ,0,cerambik,2659
 elektronik,电ᴱᴺ,0,elektronik,3349
 galvanoterapi,电ᴳ疗,0,galvanoterapi,8212
 elektrovalent,电价ⱽ,0,elektrovalent,9055
@@ -3263,6 +3273,7 @@ skarol,苦菜ˢ,0,skarol,7483
 cikori,苦菜ᶜ,0,cikori,7482
 pomolog,苹学家,0,pomolog,9906
 stramoni,茄ˢᵀ,0,stramoni,5391
+atrop,茄ᴬᵀ,0,atrop,7436
 hiosciam,茄ᴴᶜ,0,hiosciam,5390
 melongen,茄ᴹᴸ,0,melongen,5392
 korm,茎叶体,0,korm,8096
@@ -3759,7 +3770,7 @@ buprest,虫ᴮᵀ,0,buprest,reverse-alias:20261205
 demodeks,虫ᴰᴹ,0,demodeks,2657
 dermest,虫ᴰᴿ,0,dermest,reverse-alias:20261205
 difilobotri,虫ᴰᶠ,0,difilobotri,2672
-drozofil,虫ᴰᶻ,0,drozofil,2661
+drozofil,虫ᴰᶻ,0,drozofil,reverse-alias:20261212
 ekinokok,虫ᴱᴷ,0,ekinokok,2666
 elater,虫ᴱᴸ,0,elater,2590
 elatr,虫ᴱᵀ,0,elatr,2594
@@ -3800,13 +3811,13 @@ piral,虫ᴾᴿ,0,piral,2621
 taban,虫ᵀᴮ,0,taban,2586
 trogi,虫ᵀᴳ,0,trogi,2623
 trombidi,虫ᵀᴹ,0,trombidi,2658
-tenebri,虫ᵀᴺ,0,tenebri,2656
+tenebri,虫ᵀᴺ,0,tenebri,reverse-alias:20261212
 tipul,虫ᵀᴾ,0,tipul,2588
 trips,虫ᵀᴿ,0,trips,2622
 tortrik,虫ᵀᵀ,0,tortrik,reverse-alias:20261205
 ĉik,虫ᶜ̂,0,c^ik,2605
 cecidomi,虫ᶜᴰ,0,cecidomi,2664
-cerambik,虫ᶜᴹ,0,cerambik,2659
+cerambik,虫ᶜᴹ,0,cerambik,reverse-alias:20261212
 cerkari,虫ᶜᴿ,0,cerkari,2649
 cetoni,虫ᶜᵀ,0,cetoni,reverse-alias:20261205
 cicindel,虫ᶜᶜ,0,cicindel,2665
@@ -6087,6 +6098,7 @@ celsius,摄氏,0,celsius,7652
 bask,摆ᴮ,0,bask,5576
 balanc,摇ᴮ,0,balanc,4233
 lul,摇ᴸ,0,lul,4232
+tang,摇ᵀ,0,tang,7434
 vobl,摇ⱽ,0,vobl,4235
 gurd,摇琴,0,gurd,7514
 enukle,摘ᴱ,0,enukle,6835
@@ -7001,6 +7013,7 @@ geotrup,甲ᴳ,0,geotrup,2591
 harpal,甲ᴴ,0,harpal,2589
 lagri,甲ᴸ,0,lagri,6089
 metil,甲ᴹ,0,metil,6086
+tenebri,甲ᵀ,0,tenebri,2656
 cetoni,甲ᶜ,0,cetoni,2630
 ferdek,甲板,0,ferdek,6149
 metoksi,甲氧,0,metoksi,8484
@@ -7662,6 +7675,7 @@ asket,苦行,0,asket,8035
 malus,苹ᴹ,0,malus,496
 solan,茄ˢ,0,solan,5383
 alkekeng,茄ᴬ,0,alkekeng,5389
+beladon,茄ᴮ,0,beladon,7435
 datur,茄ᴰ,0,datur,5384
 hiskiam,茄ᴴ,0,hiskiam,5388
 likopersik,茄ᴸ,0,likopersik,5393
@@ -7904,6 +7918,7 @@ enkaŭstik,蜡画,0,enkau^stik,8024
 stencil,蜡纸,0,stencil,8439
 fulgor,蜡蝉,0,fulgor,8471
 sirfed,蝇ˢ,0,sirfed,3850
+drozofil,蝇ᴰ,0,drozofil,2661
 glosin,蝇ᴳ,0,glosin,2632
 ojstr,蝇ᴼ,0,ojstr,2587
 cece,蝇ᶜ,0,cece,2606
@@ -8533,8 +8548,8 @@ kokolit,颗石,0,kokolit,8379
 problem,题ᴾ,0,problem,3585
 farb,颜ᶠ,0,farb,1403
 kvot,额ᴷ,0,kvot,3838
-atrop,颠ᴬ,0,atrop,7436
-beladon,颠ᴮ,0,beladon,7435
+atrop,颠ᴬ,0,atrop,reverse-alias:20261212
+beladon,颠ᴮ,0,beladon,reverse-alias:20261212
 tril,颤音,0,tril,8571
 stil,风ˢ,0,stil,1390
 anem,风ᴬ,0,anem,1393
@@ -10885,7 +10900,7 @@ glum,颖,0,glum,8091
 tem,题,0,tem,3583
 vizaĝ,颜,0,vizaĝ,1402
 frunt,额,0,frunt,3837
-tang,颠,0,tang,7434
+tang,颠,0,tang,reverse-alias:20261212
 trem,颤,0,trem,3276
 vent,风,0,vent,1389
 flirt,飘,0,flirt,4304
