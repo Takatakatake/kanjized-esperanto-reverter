@@ -2477,7 +2477,7 @@ sorbus,木ˢᴮ,0,sorbus,530
 sapind,木ˢᴰ,0,sapind,529
 semekarp,木ˢᴱ,0,semekarp,588
 stirak,木ˢᴵ,0,stirak,389
-sekvojadendr,木ˢᴶ,0,sekvojadendr,618
+sekvojadendr,木ˢᴶ,0,sekvojadendr,reverse-alias:20261213
 skin,木ˢᴷ,0,skin,485
 sterkuli,木ˢᴸ,0,sterkuli,589
 simarub,木ˢᴹ,0,simarub,451
@@ -3204,6 +3204,7 @@ ceterak,羊齿ᶜ,0,ceterak,6324
 rea,美洲鸵,0,rea,8041
 gnu,羚ᴳᴺ,0,gnu,7243
 pterig,翅ᴾᴳ,0,pterig,6005
+pterodaktil,翅指ᴰ,0,pterodaktil,6259
 pterosaŭr,翅爬虫,0,pterosau^r,10457
 revers,翻ᴿⱽ,0,revers,4058
 ŝpat,耕ˢ̂,0,s^pat,reverse-alias:20261211
@@ -4502,7 +4503,7 @@ akonti,龙ᴬᴷ,0,akonti,6248
 angvis,龙ᴬᴺ,0,angvis,6243
 apatosaŭr,龙ᴬᴾ,0,apatosau^r,6251
 mozasaŭr,龙ᴹᶻ,0,mozasau^r,6250
-pterodaktil,龙ᴾᴰ,0,pterodaktil,6259
+pterodaktil,龙ᴾᴰ,0,pterodaktil,reverse-alias:20261213
 pteranodont,龙ᴾᵀ,0,pteranodont,6258
 drakocefal,龙头ᶜ,0,drakocefal,9032
 agav,龙舌兰,0,agav,6688
@@ -5770,6 +5771,7 @@ kolos,巨ᴷ,0,kolos,163
 megalo,巨ᴹ,0,megalo,165
 titan,巨ᵀ,0,titan,164
 ciklop,巨ᶜ,0,ciklop,166
+sekvojadendr,巨杉,0,sekvojadendr,618
 piton,巨蛇,0,piton,7934
 mamut,巨象,0,mamut,7964
 sklerot,巩膜,0,sklerot,8272

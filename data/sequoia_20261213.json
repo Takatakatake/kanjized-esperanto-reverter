@@ -1,0 +1,65 @@
+{
+  "revision": "sequoia-20261213",
+  "changes": {
+    "sekvojadendr": {
+      "old": "木ˢᴶ",
+      "current": "巨杉"
+    },
+    "pterodaktil": {
+      "old": "龙ᴾᴰ",
+      "current": "翅指ᴰ"
+    }
+  },
+  "group_counts": {
+    "巨杉": [
+      0,
+      1
+    ],
+    "木": [
+      246,
+      245
+    ],
+    "翅指ᴰ": [
+      0,
+      1
+    ],
+    "龙": [
+      22,
+      21
+    ]
+  },
+  "safe_reverse_aliases": {
+    "木ˢᴶ": "sekvojadendr",
+    "龙ᴾᴰ": "pterodaktil"
+  },
+  "canonical_sidecar_sha256": "d1b37d802f9d8f75765892f8a74720dfe3f70c86b32a9b9492a6d86b3a1869e6",
+  "baseline_monaco_sha256": "7cca126e1daacc7d24c55067e9ab3277b51a376e9f6de18ae95d0de38395c7b1",
+  "current_monaco_sha256": "e6773921b269c412b243f0daee498f7c5e331b2f7fe985742e9c07f8de0540ab",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10639,
+  "group_count_documentation_changes": 266,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "sekvojadendr": "セコイアデンドロン属。中国での属名「巨杉属」と代表種の名「巨杉」を手がかりに、木のなかでも際立つ大きさを「巨」、スギを思わせる針葉樹を「杉」で示す。4画から11画に増えるが、両字を共用できる。",
+    "pterodaktil": "プテロダクティルス属。翼を表す「翅」と、翼を支える長い指を表す「指ᴰ」で、ギリシア語の翼と指に対応する二要素を示す。「龙」5画から19画に増えるが、通常の pter/o/daktil/o と独立指定で同じ意味が読める。指ᴰ は daktilograf と daktiloskopi でも使う。",
+    "embaras": "困惑や当惑を表す「窘」を保ち、チェスのステイルメイトを指す pat の別義「困」と読みを区別する。",
+    "kondiĉ": "前提や条件を一件の事柄と捉えて「件」を残す。「条件」は日中とも明快だが、条を加える意味が薄く、6画から13画に増える。"
+  },
+  "linked_reverse_forms": {
+    "枣": "daktil",
+    "指ᴰ记ᴳ": "daktilograf",
+    "指ᴰ镜ˢᴷ": "daktiloskopi"
+  },
+  "retained": {
+    "embaras": "窘",
+    "kondiĉ": "件",
+    "anas": "鸭",
+    "id": "子",
+    "eg": "巨",
+    "abi": "杉",
+    "pter": "翅",
+    "daktil": "枣",
+    "daktilograf": "指ᴰ记ᴳ",
+    "daktiloskopi": "指ᴰ镜ˢᴷ"
+  }
+}
