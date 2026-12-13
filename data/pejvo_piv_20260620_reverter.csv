@@ -83,6 +83,7 @@ nefoskop,云ᴺᶠ镜ˢᴷ,0,nefoskop,9697
 antropomorfism,人ᴬ形ᴹ主义,0,antropomorfism,8814
 fototropism,光ᶠ向ᵀ主义,0,fototropism,9180
 panteism,全ᴾ神ᵀ主义,0,panteism,9807
+sinonimik,共ˢ名ᴼ学ᴵ,0,sinonimik,10013
 zoogeografi,兽ᶻ地ᴳ志ᴳ,0,zoogeografi,10212
 endomorfi,内ᴱᴰ形ᴹᴵ,0,endomorfi,9078
 endokard,内ᴱᴰ心ᴷᴬ,0,endokard,9075
@@ -107,6 +108,7 @@ faringoskopi,咽镜ˢᴷᶠᴵ,0,faringoskopi,9127
 tetragram,四ᵀᴬ字ᴳᴹ,0,tetragram,10130
 gramofon,图ᴳᴹ声ᶠᴼ,0,gramofon,10361
 geotropism,地ᴳ向ᵀ主义,0,geotropism,9231
+geotermik,地ᴳ热ᵀ学ᴵ,0,geotermik,9230
 topologi,地ᵀᴾ学ᴸᴳ,0,topologi,9222
 fonogram,声ᶠᴼ字ᴳᴹ,0,fonogram,9152
 fonologi,声ᶠᴼ学ᴸᴳ,0,fonologi,9153
@@ -206,6 +208,7 @@ briofit,苔ᴮ植ᶠᴮᴼ,0,briofit,8925
 klematid,草ᴷᴸᴱᴹᴬ,0,klematid,2255
 micetologi,菌ᴹᶜ学ᴸᴳ,0,micetologi,8880
 hematopod,血ᴴᵀ足ᴾᴼ,0,hematopod,9287
+epigrafik,表ᴱ记ᴳ学ᴵ,0,epigrafik,10253
 skizomicet,裂ˢᶻ菌ᴹᶜ,0,skizomicet,10019
 demonstrativ,证ᴰᴹ被能ᴵ,0,demonstrativ,8980
 spektroskopi,谱镜ˢᴷˢᴵ,0,spektroskopi,10030
@@ -1055,6 +1058,7 @@ vibrafon,振声ᶠᴼ,0,vibrafon,10198
 metakarpe,掌骨ᴹᴱ,0,metakarpe,8444
 celsi,摄氏ᶜᴱ,0,celsi,7653
 bronkit,支ᴮ炎ᵀ,0,bronkit,8927
+kladik,支ᴷ学ᴵ,0,kladik,8043
 kladogenez,支ᴷ源ᴳ,0,kladogenez,9466
 falĉator,收割具ᴬ,0,falc^ator,9125
 politikologi,政学ᴸᴳ,0,politikologi,9904
@@ -1865,7 +1869,7 @@ ofri,兰ᴼᶠ,0,ofri,6995
 cipripedi,兰ᶜᴾ,0,cipripedi,7004
 sinost,共ˢ骨,0,sinost,10464
 komun,共ᴷᴹ,0,komun,100
-sinonimik,共名学,0,sinonimik,10013
+sinonimik,共名学,0,sinonimik,reverse-alias:20261213
 framason,共济会,0,framason,6686
 kodeks,典ᴷᴰ,0,kodeks,3785
 smilodont,兽ˢᴹ,0,smilodont,reverse-alias:20261205
@@ -1885,7 +1889,7 @@ ekidn,兽ᴱᴰ,0,ekidn,1466
 galeopitek,兽ᴳᴸ,0,galeopitek,1453
 gvemul,兽ᴳᴹ,0,gvemul,reverse-alias:20261212
 genot,兽ᴳᴺ,0,genot,1448
-gvanak,兽ᴳⱽ,0,gvanak,1477
+gvanak,兽ᴳⱽ,0,gvanak,reverse-alias:20261213
 ĥironekt,兽ᴴ̂,0,h^ironekt,1515
 hien,兽ᴴᴱ,0,hien,1445
 haliker,兽ᴴᴸ,0,haliker,1494
@@ -1896,7 +1900,7 @@ kaguang,兽ᴷᴳ,0,kaguang,1496
 koal,兽ᴷᴸ,0,koal,1446
 karibu,兽ᴷᴿ,0,karibu,reverse-alias:20261123
 kironekt,兽ᴷᵀ,0,kironekt,1501
-ljam,兽ᴸᴶ,0,ljam,1459
+ljam,兽ᴸᴶ,0,ljam,reverse-alias:20261213
 lutreol,兽ᴸᴸ,0,lutreol,1497
 marsupial,兽ᴹˢ,0,marsupial,1452
 manat,兽ᴹᴬ,0,manat,reverse-alias:20261123
@@ -1923,7 +1927,7 @@ falanger,兽ᶠᴸ,0,falanger,1499
 zibet,兽ᶻᴮ,0,zibet,1473
 zoologi,兽ᶻᴸ,0,zoologi,1441
 valabi,兽ⱽᴸ,0,valabi,reverse-alias:20261129
-venad,兽ⱽᴺ,0,venad,1472
+venad,兽ⱽᴺ,0,venad,reverse-alias:20261213
 endo,内ᴱᴰ,0,endo,111
 imanent,内ᴵᴹ,0,imanent,113
 intra,内ᴵᴿ,0,intra,114
@@ -2125,7 +2129,7 @@ geoteknik,地ᴳ技,0,geoteknik,9229
 geopolitik,地ᴳ政,0,geopolitik,9226
 teren,地ᵀᴺ,0,teren,966
 topo,地ᵀᴾ,0,topo,968
-geotermik,地热学,0,geotermik,9230
+geotermik,地热学,0,geotermik,reverse-alias:20261213
 miogal,地鼠ᴹ,0,miogal,6824
 aren,场ᴬᴿ,0,aren,3511
 fortik,坚ᶠᵀ,0,fortik,2989
@@ -2595,7 +2599,7 @@ lavsoni,木ᴸⱽ,0,lavsoni,544
 malus,木ᴹˢ,0,malus,reverse-alias:20261128
 manilkar,木ᴹᴬ,0,manilkar,578
 maduk,木ᴹᴰ,0,maduk,495
-metroksil,木ᴹᴱ,0,metroksil,603
+metroksil,木ᴹᴱ,0,metroksil,reverse-alias:20261213
 magnoli,木ᴹᴳ,0,magnoli,374
 mahagon,木ᴹᴴ,0,mahagon,625
 miristik,木ᴹᴵ,0,miristik,580
@@ -2663,7 +2667,7 @@ cezalpini,木ᶜᶻ,0,cezalpini,598
 fraksen,木ᶠˢ,0,fraksen,390
 foradendr,木ᶠᴰ,0,foradendr,599
 frangol,木ᶠᴳ,0,frangol,391
-fenik,木ᶠᴺ,0,fenik,412
+fenik,木ᶠᴺ,0,fenik,reverse-alias:20261213
 forsiti,木ᶠᴼ,0,forsiti,626
 fortunel,木ᶠᴿ,0,fortunel,567
 fatsi,木ᶠᵀ,0,fatsi,380
@@ -3151,6 +3155,7 @@ ozid,糖ᴼ子,0,ozid,10454
 sukerat,糖盐ᴬ,0,sukerat,10069
 spalir,系ˢᴾ,0,spalir,reverse-alias:20261203
 vegan,素ⱽᴺ,0,vegan,3778
+akumulator,累具ᴬ,0,akumulator,8472
 rizofor,红树ᴿ,0,rizofor,8164
 eritropoezin,红生素,0,eritropoezin,9105
 fibrit,纤炎ᵀ,0,fibrit,10406
@@ -3901,7 +3906,7 @@ esprim,表ᴱˢ,0,esprim,3358
 ekspresion,表ᴱᴷ,0,ekspresion,3361
 etat,表ᴱᵀ,0,etat,3359
 epicentr,表ᴱ央,0,epicentr,9089
-epigrafik,表记学,0,epigrafik,10253
+epigrafik,表记学,0,epigrafik,reverse-alias:20261213
 kakeksi,衰ᴷᴷ,0,kakeksi,6659
 kanguru,袋鼠ᴷ,0,kanguru,7699
 valabi,袋鼠ⱽ,0,valabi,1488
@@ -4387,7 +4392,7 @@ lagopod,鸟ᴸᴰ,0,lagopod,1120
 lagop,鸟ᴸᴳ,0,lagop,1074
 lokustel,鸟ᴸᴷ,0,lokustel,1124
 limoz,鸟ᴸᴹ,0,limoz,1075
-lori,鸟ᴸᴿ,0,lori,1057
+lori,鸟ᴸᴿ,0,lori,reverse-alias:20261213
 litorn,鸟ᴸᵀ,0,litorn,1095
 marabu,鸟ᴹᴮ,0,marabu,1039
 merl,鸟ᴹᴱ,0,merl,1032
@@ -4395,7 +4400,7 @@ mergul,鸟ᴹᴳ,0,mergul,1148
 melopsitak,鸟ᴹᴸ,0,melopsitak,reverse-alias:20261213
 menur,鸟ᴹᴺ,0,menur,1034
 merop,鸟ᴹᴾ,0,merop,1035
-merĝ,鸟ᴹᴿ,0,merg^,1058
+merĝ,鸟ᴹᴿ,0,merg^,reverse-alias:20261213
 motacil,鸟ᴹᵀ,0,motacil,1031
 nikte,鸟ᴺᴷ,0,nikte,1077
 numeni,鸟ᴺᴹ,0,numeni,1096
@@ -6133,7 +6138,7 @@ steg,支ˢ,0,steg,8251
 bronk,支ᴮ,0,bronk,2919
 klad,支ᴷ,0,klad,2920
 fili,支ᶠ,0,fili,2918
-kladik,支学,0,kladik,8043
+kladik,支学,0,kladik,reverse-alias:20261213
 adopt,收ᴬ,0,adopt,937
 ferl,收ᶠ,0,ferl,938
 falĉ,收割,0,falĉ,5763
@@ -6512,7 +6517,9 @@ madz,棍ᴹ,0,madz,8031
 basbal,棒球,0,basbal,7213
 arek,棕ᴬ,0,arek,5761
 kamerops,棕ᴷ,0,kamerops,572
+metroksil,棕ᴹ,0,metroksil,603
 rotang,棕ᴿ,0,rotang,5760
+fenik,棕ᶠ,0,fenik,412
 laŭb,棚ᴸ,0,laŭb,4252
 markez,棚ᴹ,0,markez,4254
 pergol,棚ᴾ,0,pergol,4256
@@ -7825,7 +7832,7 @@ uv,葡萄,0,uv,reverse-alias:20261017
 kalabas,葫芦,0,kalabas,6813
 askalon,葱ᴬ,0,askalon,4969
 pore,葱ᴾ,0,pore,4971
-akumulator,蓄电,0,akumulator,8472
+akumulator,蓄电,0,akumulator,reverse-alias:20261213
 indig,蓝ᴵ,0,indig,1517
 lazur,蓝ᴸ,0,lazur,1518
 vajd,蓝ⱽ,0,vajd,1519
@@ -8636,6 +8643,8 @@ hemion,驴ᴴ,0,hemion,1976
 kiang,驴ᴷ,0,kiang,1468
 rezident,驻官,0,rezident,7869
 alpak,驼ᴬ,0,alpak,5819
+gvanak,驼ᴳ,0,gvanak,1477
+ljam,驼ᴸ,0,ljam,1459
 alk,驼鹿,0,alk,8064
 stir,驾ˢ,0,stir,4383
 koĉer,驾ᴷ,0,koc^er,4384
@@ -8732,6 +8741,7 @@ frugileg,鸦ᶠ,0,frugileg,5737
 opi,鸦片,0,opi,6497
 somateri,鸭ˢ,0,somateri,1128
 klangul,鸭ᴷ,0,klangul,4190
+merĝ,鸭ᴹ,0,merg^,1058
 tadorn,鸭ᵀ,0,tadorn,1101
 fuligul,鸭ᶠ,0,fuligul,4189
 strut,鸵鸟,0,strut,reverse-alias:20261017
@@ -8744,6 +8754,7 @@ amanit,鹅膏,0,amanit,reverse-alias:20261201
 kazuar,鹤鸵,0,kazuar,8491
 ara,鹦ᴬ,0,ara,5273
 konur,鹦ᴷ,0,konur,5271
+lori,鹦ᴸ,0,lori,1057
 melopsitak,鹦ᴹ,0,melopsitak,1133
 naŭtil,鹦螺,0,nau^til,8135
 psitak,鹦鹉,0,psitak,reverse-alias:20261017
@@ -8760,6 +8771,7 @@ kapreol,鹿ᴷ,0,kapreol,4977
 mazam,鹿ᴹ,0,mazam,1469
 pudu,鹿ᴾ,0,pudu,1461
 tragol,鹿ᵀ,0,tragol,4979
+venad,鹿ⱽ,0,venad,1472
 ŝam,鹿皮,0,s^am,8175
 spelt,麦ˢ,0,spelt,4081
 agropir,麦ᴬ,0,agropir,4082
