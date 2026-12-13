@@ -4989,7 +4989,8 @@ tiar,冠ᵀ,0,tiar,4511
 egret,冠羽,0,egret,8018
 kraks,冠鸡,0,kraks,8577
 ileks,冬青,0,ileks,8042
-glaĉer,冰川,0,glac^er,7145
+glaĉer,冰川,0,glac^er,reverse-alias:20261213
+glaĉer,冰河,0,glac^er,7145
 spurt,冲ˢ,0,spurt,4839
 elan,冲ᴱ,0,elan,4838
 konflikt,冲ᴷ,0,konflikt,4837

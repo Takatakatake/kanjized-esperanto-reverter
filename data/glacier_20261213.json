@@ -1,0 +1,72 @@
+{
+  "revision": "glacier-20261213",
+  "changes": {
+    "glac^er": {
+      "old": "冰川",
+      "current": "冰河"
+    }
+  },
+  "group_counts": {
+    "冰川": [
+      1,
+      0
+    ],
+    "冰河": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "冰川": "glaĉer"
+  },
+  "canonical_sidecar_sha256": "b282c902e4c9cd5582244325b5ee9f48d3b8ba10f4c9dd20d8b3304ee9d5c396",
+  "baseline_monaco_sha256": "3245454de2317fc9e5f75bf9b87b7ce180fa27fc161dc44584c4e1aa48da33a7",
+  "current_monaco_sha256": "7cca126e1daacc7d24c55067e9ab3277b51a376e9f6de18ae95d0de38395c7b1",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10640,
+  "group_count_documentation_changes": 0,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "glac^er": "氷河。降り積もった雪が氷の塊になり、ゆっくり流れる姿を表す。日本語の「氷河」と結び付き、冰は glaci の氷、河は river の川をそのまま使える。中国語で一般的な「冰川」から替えると9画から14画に増えるが、「川」を使う独立語根が1件から0件になり、覚える字を一つ減らせる。"
+  },
+  "linked_reverse_forms": {
+    "驼ᴳ": "gvanak",
+    "驼ᴸ": "ljam",
+    "鹿ⱽ": "venad",
+    "鸭ᴹ": "merg^",
+    "累具ᴬ": "akumulator",
+    "棕ᶠ": "fenik",
+    "棕ᴹ": "metroksil",
+    "鹦ᴸ": "lori",
+    "地ᴳ热ᵀ学ᴵ": "geotermik",
+    "表ᴱ记ᴳ学ᴵ": "epigrafik",
+    "共ˢ名ᴼ学ᴵ": "sinonimik",
+    "支ᴷ学ᴵ": "kladik",
+    "冠ᴷᴸ": "kalot",
+    "极ᴾ": "polus",
+    "谷": "val"
+  },
+  "retained": {
+    "gvanak": "驼ᴳ",
+    "ljam": "驼ᴸ",
+    "venad": "鹿ⱽ",
+    "merg^": "鸭ᴹ",
+    "akumulator": "累具ᴬ",
+    "fenik": "棕ᶠ",
+    "metroksil": "棕ᴹ",
+    "lori": "鹦ᴸ",
+    "geotermik": "地ᴳ热ᵀ学ᴵ",
+    "epigrafik": "表ᴱ记ᴳ学ᴵ",
+    "sinonimik": "共ˢ名ᴼ学ᴵ",
+    "kladik": "支ᴷ学ᴵ",
+    "glaci": "冰",
+    "river": "河",
+    "kalot": "冠ᴷᴸ",
+    "polus": "极ᴾ",
+    "val": "谷",
+    "anas": "鸭",
+    "geo": "地ᴳ",
+    "ven": "来",
+    "ad": "行"
+  }
+}
