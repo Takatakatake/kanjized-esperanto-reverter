@@ -1,0 +1,79 @@
+{
+  "revision": "termometr-20261213",
+  "changes": {
+    "termometr": {
+      "old": "计ᵀ",
+      "current": "热ᵀ计ᴹ"
+    },
+    "safran": {
+      "old": "藏红花",
+      "current": "西红花"
+    },
+    "fonetik": {
+      "old": "音ᶠ",
+      "current": "音ᶠᴼ学ᴵ"
+    }
+  },
+  "group_counts": {
+    "热ᵀ计ᴹ": [
+      0,
+      1
+    ],
+    "藏红花": [
+      1,
+      0
+    ],
+    "西红花": [
+      0,
+      1
+    ],
+    "计": [
+      2,
+      1
+    ],
+    "音": [
+      4,
+      3
+    ],
+    "音ᶠᴼ学ᴵ": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "计ᵀ": "termometr",
+    "藏红花": "safran",
+    "音ᶠ": "fonetik"
+  },
+  "canonical_sidecar_sha256": "5a8d50da4a890cdb01717b17b58c26e07c16d4e0053015a9be30212b94ddf6ba",
+  "baseline_monaco_sha256": "ec1bf7208667482d9f023a1720b22fc7ff9b8f50a810fb20e5dfb427a373712e",
+  "current_monaco_sha256": "6c47708f74dcb646843b4ed20fe57a100b84fd43794b5752cecf2c1727f66676",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10638,
+  "group_count_documentation_changes": 4,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "termometr": "Combine the heat reading 热ᵀ of term with the instrument reading 计ᴹ of metr. The regular term/o/metr/o still has its connecting o. Keep the measurement unit 米 for metr.",
+    "safran": "Use the established Chinese name 西红花 for saffron and retain the older 藏红花 as a reverse alias. Keep 红花 distinct.",
+    "fonetik": "Combine 音ᶠᴼ (fonet) and 学ᴵ (ik) to show the study of speech sounds while preserving the existing annotations.",
+    "kambi": "Keep 汇ᴷ distinct from trat (汇). The existing form also covers promeskambio without restricting it to a bill of exchange."
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "kambi": "汇ᴷ",
+    "trat": "汇",
+    "term": "热ᵀ",
+    "temperatur": "温",
+    "metr": "米",
+    "statistik": "计",
+    "fonet": "音ᶠᴼ",
+    "prononc": "音",
+    "ik": "学ᴵ",
+    "lern": "学",
+    "okcident": "西",
+    "flor": "花",
+    "ruĝ": "红",
+    "kaŝ": "藏",
+    "trikromi": "三色ᴷᴵ"
+  }
+}

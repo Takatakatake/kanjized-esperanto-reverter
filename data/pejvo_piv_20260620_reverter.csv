@@ -744,6 +744,7 @@ seismograf,震ˢᴱ记ᴳ,0,seismograf,9984
 sismologi,震ˢ学ᴸᴳ,0,sismologi,9987
 cianofit,青植ᶠᶜᴼ,0,cianofit,8950
 fonetism,音ᶠᴼ主义,0,fonetism,9150
+fonetik,音ᶠᴼ学ᴵ,0,fonetik,3802
 anemogram,风ᴬ图ᴳᴹ,0,anemogram,8782
 anemometri,风ᴬ测ᴹᵀ,0,anemometri,8784
 reŭmatologi,风湿学ᴸᴳ,0,reu^matologi,9959
@@ -1228,6 +1229,7 @@ termogenez,热ᵀ源ᴳ,0,termogenez,10114
 termogen,热ᵀ生ᴳ,0,termogen,10113
 termosifon,热ᵀ虹吸,0,termosifon,10125
 termoregulig,热ᵀ规使,0,termoregulig,10122
+termometr,热ᵀ计ᴹ,0,termometr,5219
 termograf,热ᵀ记ᴳ,0,termograf,10115
 termokupl,热ᵀ连ᴷ,0,termokupl,10117
 termostatik,热ᵀ静ˢ,0,termostatik,10128
@@ -3743,7 +3745,7 @@ ampelopraz,葱ᴬᴹ,0,ampelopraz,4974
 sakarat,蔗盐ᴬ,0,sakarat,9971
 sakaroz,蔗糖ᴼ,0,sakaroz,10386
 sakarometr,蔗计ᴹ,0,sakarometr,9972
-safran,藏红花,0,safran,7589
+safran,藏红花,0,safran,reverse-alias:20261213
 spirogir,藻ˢᴾ,0,spirogir,5445
 klamidomonad,藻ᴷᴰ,0,klamidomonad,5462
 klorel,藻ᴷᴸ,0,klorel,5455
@@ -3903,6 +3905,7 @@ tajlor,裁ᵀᴿ,0,tajlor,4413
 kliv,裂ᴷᴸ,0,kliv,2861
 bistr,褐ᴮˢ,0,bistr,2142
 barbaden,西番莲,0,barbaden,reverse-alias:20261212
+safran,西红花,0,safran,7589
 reglament,规ᴿᴹ,0,reglament,3198
 regulator,规具ᴬ,0,regulator,9950
 televizi,视ᵀᶻ,0,televizi,3815
@@ -8030,7 +8033,7 @@ trole,触轮,0,trole,6872
 vot,誓ⱽ,0,vot,4345
 alarm,警ᴬ,0,alarm,2927
 siren,警笛,0,siren,7454
-termometr,计ᵀ,0,termometr,5219
+termometr,计ᵀ,0,termometr,reverse-alias:20261213
 abon,订ᴬ,0,abon,3109
 agnosk,认ᴬ,0,agnosk,829
 alien,让ᴬ,0,alien,3639
@@ -8533,7 +8536,7 @@ knut,鞭ᴷ,0,knut,5415
 flagel,鞭ᶠ,0,flagel,5416
 verben,鞭草,0,verben,7956
 akustik,音ᴬ,0,akustik,3804
-fonetik,音ᶠ,0,fonetik,3802
+fonetik,音ᶠ,0,fonetik,reverse-alias:20261213
 fonem,音位,0,fonem,8512
 tembr,音色,0,tembr,8661
 asonanc,韵ᴬ,0,asonanc,5341

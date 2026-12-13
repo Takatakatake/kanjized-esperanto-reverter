@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "latir-20261213",
-  "current_csv_sha256": "0809b624702b2e5adeb1db24429b7b8781737baa9b58bafc94e0d49d171fe0f8",
+  "dictionary_revision": "termometr-20261213",
+  "current_csv_sha256": "a5a622c790d47ae0f200bc3325ab685fd812e4e4a1367ded97a14fa5e0f0bbe0",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
