@@ -510,6 +510,7 @@ alĥemi,炼金ᴬᴴ̂,0,alh^emi,8527
 termologi,热ᵀ学ᴸᴳ,0,termologi,10118
 termometri,热ᵀ测ᴹᵀ,0,termometri,10119
 termoelektron,热ᵀ电子ᴼ,0,termoelektron,10110
+termoreguligil,热ᵀ规使具,0,termoreguligil,10123
 termorelajs,热ᵀ转ᴿᴸ,0,termorelajs,10124
 termoskop,热ᵀ镜ˢᴷ,0,termoskop,10126
 filologi,爱ᶠ学ᴸᴳ,0,filologi,10365
@@ -1233,7 +1234,7 @@ termometr,热ᵀ计ᴹ,0,termometr,5219
 termograf,热ᵀ记ᴳ,0,termograf,10115
 termokupl,热ᵀ连ᴷ,0,termokupl,10117
 termostatik,热ᵀ静ˢ,0,termostatik,10128
-termoreguligil,热规使具,0,termoreguligil,10123
+termoreguligil,热规使具,0,termoreguligil,reverse-alias:20261213
 demagogi,煽动ᴰᴵ,0,demagogi,7689
 saŭriski,爬虫坐骨,0,sau^riski,10462
 filolog,爱ᶠ学家,0,filolog,9141
@@ -2979,8 +2980,10 @@ karab,甲ᴷᴮ,0,karab,2614
 kokcinel,甲ᴷᴷ,0,kokcinel,2680
 koleopter,甲ᴷᴸ,0,koleopter,6091
 kalosom,甲ᴷᴹ,0,kalosom,2651
+kopris,甲ᴷᴾ,0,kopris,2633
 melolont,甲ᴹᴸ,0,melolont,6090
 cerambik,甲ᶜᴿ,0,cerambik,2659
+cicindel,甲ᶜᶜ,0,cicindel,2665
 elektronik,电ᴱᴺ,0,elektronik,3349
 galvanoterapi,电ᴳ疗,0,galvanoterapi,8212
 elektrovalent,电价ⱽ,0,elektrovalent,9055
@@ -3762,7 +3765,7 @@ virtual,虚ⱽᴿ,0,virtual,5632
 sarkopsil,虫ˢˢ,0,sarkopsil,2682
 spatang,虫ˢᴾ,0,spatang,reverse-alias:20261205
 sarkopt,虫ˢᴿ,0,sarkopt,2653
-saturni,虫ˢᵀ,0,saturni,2654
+saturni,虫ˢᵀ,0,saturni,reverse-alias:20261213
 afis,虫ᴬˢ,0,afis,2593
 afrodit,虫ᴬᴰ,0,afrodit,2641
 anelid,虫ᴬᴱ,0,anelid,2596
@@ -3800,7 +3803,7 @@ koriks,虫ᴷᴷ,0,koriks,2634
 kalosom,虫ᴷᴸ,0,kalosom,reverse-alias:20261203
 komatul,虫ᴷᴹ,0,komatul,2599
 kantarid,虫ᴷᴺ,0,kantarid,2681
-kopris,虫ᴷᴾ,0,kopris,2633
+kopris,虫ᴷᴾ,0,kopris,reverse-alias:20261213
 krizomel,虫ᴷᴿ,0,krizomel,reverse-alias:20261205
 katokal,虫ᴷᵀ,0,katokal,reverse-alias:20261202
 kokcinel,虫ᴷᶜ,0,kokcinel,reverse-alias:20261206
@@ -3815,7 +3818,7 @@ makaon,虫ᴹᴷ,0,makaon,reverse-alias:20261128
 mant,虫ᴹᴺ,0,mant,2675
 mirmeleon,虫ᴹᴿ,0,mirmeleon,2602
 nere,虫ᴺᴱ,0,nere,2674
-nekrofor,虫ᴺᴷ,0,nekrofor,2670
+nekrofor,虫ᴺᴷ,0,nekrofor,reverse-alias:20261213
 nereid,虫ᴺᴿ,0,nereid,2637
 notonekt,虫ᴺᵀ,0,notonekt,2671
 oksiur,虫ᴼᴷ,0,oksiur,2627
@@ -3832,11 +3835,11 @@ cecidomi,虫ᶜᴰ,0,cecidomi,2664
 cerambik,虫ᶜᴹ,0,cerambik,reverse-alias:20261212
 cerkari,虫ᶜᴿ,0,cerkari,2649
 cetoni,虫ᶜᵀ,0,cetoni,reverse-alias:20261205
-cicindel,虫ᶜᶜ,0,cicindel,2665
+cicindel,虫ᶜᶜ,0,cicindel,reverse-alias:20261213
 fasciol,虫ᶠˢ,0,fasciol,2598
 flebotom,虫ᶠᴮ,0,flebotom,2667
 filokser,虫ᶠᴷ,0,filokser,2601
-falen,虫ᶠᴸ,0,falen,2618
+falen,虫ᶠᴸ,0,falen,reverse-alias:20261213
 frigan,虫ᶠᴿ,0,frigan,2628
 fuzulin,虫ᶠᶻ,0,fuzulin,2644
 vukeri,虫ⱽᴷ,0,vukeri,reverse-alias:20261212
@@ -3872,6 +3875,7 @@ avikulari,蛛ᴬⱽ,0,avikulari,4213
 tegenari,蛛ᵀᴳ,0,tegenari,4211
 tarantul,蛛ᵀᵀ,0,tarantul,4206
 barbarism,蛮主义,0,barbarism,8883
+saturni,蛾ˢᵀ,0,saturni,2654
 atropos,蛾ᴬᵀ,0,atropos,2646
 tortrik,蛾ᵀᴿ,0,tortrik,2643
 petazit,蜂斗菜,0,petazit,8458
@@ -4256,7 +4260,7 @@ surmulet,鱼ˢᵀ,0,surmulet,1642
 sturg,鱼ˢᵁ,0,sturg,1651
 skvaten,鱼ˢⱽ,0,skvaten,reverse-alias:20261129
 aland,鱼ᴬᴰ,0,aland,1649
-akantias,鱼ᴬᴷ,0,akantias,1637
+akantias,鱼ᴬᴷ,0,akantias,reverse-alias:20261213
 aloz,鱼ᴬᴸ,0,aloz,1574
 acipenser,鱼ᴬᴾ,0,acipenser,1643
 anarik,鱼ᴬᴿ,0,anarik,1620
@@ -4325,7 +4329,7 @@ streptopeli,鸟ˢᴱ,0,streptopeli,reverse-alias:20261128
 sit,鸟ˢᴵ,0,sit,1046
 sterkorari,鸟ˢᴷ,0,sterkorari,1136
 sul,鸟ˢᴸ,0,sul,1050
-somateri,鸟ˢᴹ,0,somateri,1128
+somateri,鸟ˢᴹ,0,somateri,reverse-alias:20261213
 serpentari,鸟ˢᴺ,0,serpentari,1135
 sirapt,鸟ˢᴾ,0,sirapt,1100
 serin,鸟ˢᴿ,0,serin,1080
@@ -4388,7 +4392,7 @@ litorn,鸟ᴸᵀ,0,litorn,1095
 marabu,鸟ᴹᴮ,0,marabu,1039
 merl,鸟ᴹᴱ,0,merl,1032
 mergul,鸟ᴹᴳ,0,mergul,1148
-melopsitak,鸟ᴹᴸ,0,melopsitak,1133
+melopsitak,鸟ᴹᴸ,0,melopsitak,reverse-alias:20261213
 menur,鸟ᴹᴺ,0,menur,1034
 merop,鸟ᴹᴾ,0,merop,1035
 merĝ,鸟ᴹᴿ,0,merg^,1058
@@ -4417,7 +4421,7 @@ ploce,鸟ᴾᶜ,0,ploce,1064
 pufin,鸟ᴾᶠ,0,pufin,1079
 pluvi,鸟ᴾⱽ,0,pluvi,1060
 tanagr,鸟ᵀᴬ,0,tanagr,1149
-tadorn,鸟ᵀᴰ,0,tadorn,1101
+tadorn,鸟ᵀᴰ,0,tadorn,reverse-alias:20261213
 tangar,鸟ᵀᴳ,0,tangar,1102
 tinunkol,鸟ᵀᴷ,0,tinunkol,1129
 tinam,鸟ᵀᴺ,0,tinam,1061
@@ -7032,6 +7036,7 @@ geotrup,甲ᴳ,0,geotrup,2591
 harpal,甲ᴴ,0,harpal,2589
 lagri,甲ᴸ,0,lagri,6089
 metil,甲ᴹ,0,metil,6086
+nekrofor,甲ᴺ,0,nekrofor,2670
 tenebri,甲ᵀ,0,tenebri,2656
 cetoni,甲ᶜ,0,cetoni,2630
 ferdek,甲板,0,ferdek,6149
@@ -7868,7 +7873,7 @@ pedik,虫ᴾ,0,pedik,2581
 tine,虫ᵀ,0,tine,reverse-alias:20261129
 cece,虫ᶜ,0,cece,reverse-alias:20261211
 ftir,虫ᶠ,0,ftir,2607
-zigen,虫ᶻ,0,zigen,2625
+zigen,虫ᶻ,0,zigen,reverse-alias:20261213
 verm,虫ⱽ,0,verm,2577
 apendic,虫垂,0,apendic,6942
 insekticid,虫杀,0,insekticid,9394
@@ -7924,6 +7929,8 @@ bombiks,蛾ᴮ,0,bombiks,7413
 hermini,蛾ᴴ,0,hermini,7412
 katokal,蛾ᴷ,0,katokal,2652
 tine,蛾ᵀ,0,tine,2583
+falen,蛾ᶠ,0,falen,2618
+zigen,蛾ᶻ,0,zigen,2625
 sfeg,蜂ˢ,0,sfeg,2612
 burd,蜂ᴮ,0,burd,4170
 krabr,蜂ᴷ,0,krabr,4168
@@ -8678,6 +8685,7 @@ torped,鱼雷,0,torped,6543
 iktiosaŭr,鱼龙,0,iktiosau^r,7805
 ciprin,鲤ᶜ,0,ciprin,5842
 skval,鲨ˢ,0,skval,5197
+akantias,鲨ᴬ,0,akantias,1637
 lamn,鲨ᴸ,0,lamn,1600
 ŝagrin,鲨皮,0,s^agrin,7270
 kaĉalot,鲸ᴷ,0,kac^alot,4491
@@ -8722,7 +8730,9 @@ lar,鸥ᴸ,0,lar,5127
 moned,鸦ᴹ,0,moned,5736
 frugileg,鸦ᶠ,0,frugileg,5737
 opi,鸦片,0,opi,6497
+somateri,鸭ˢ,0,somateri,1128
 klangul,鸭ᴷ,0,klangul,4190
+tadorn,鸭ᵀ,0,tadorn,1101
 fuligul,鸭ᶠ,0,fuligul,4189
 strut,鸵鸟,0,strut,reverse-alias:20261017
 streptopeli,鸽ˢ,0,streptopeli,1139
@@ -8734,6 +8744,7 @@ amanit,鹅膏,0,amanit,reverse-alias:20261201
 kazuar,鹤鸵,0,kazuar,8491
 ara,鹦ᴬ,0,ara,5273
 konur,鹦ᴷ,0,konur,5271
+melopsitak,鹦ᴹ,0,melopsitak,1133
 naŭtil,鹦螺,0,nau^til,8135
 psitak,鹦鹉,0,psitak,reverse-alias:20261017
 akcipitr,鹰ᴬ,0,akcipitr,6101

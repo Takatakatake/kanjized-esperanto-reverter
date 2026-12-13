@@ -1,0 +1,147 @@
+{
+  "revision": "regul-20261213",
+  "changes": {
+    "tadorn": {
+      "old": "鸟ᵀᴰ",
+      "current": "鸭ᵀ"
+    },
+    "somateri": {
+      "old": "鸟ˢᴹ",
+      "current": "鸭ˢ"
+    },
+    "melopsitak": {
+      "old": "鸟ᴹᴸ",
+      "current": "鹦ᴹ"
+    },
+    "akantias": {
+      "old": "鱼ᴬᴷ",
+      "current": "鲨ᴬ"
+    },
+    "falen": {
+      "old": "虫ᶠᴸ",
+      "current": "蛾ᶠ"
+    },
+    "zigen": {
+      "old": "虫ᶻ",
+      "current": "蛾ᶻ"
+    },
+    "kopris": {
+      "old": "虫ᴷᴾ",
+      "current": "甲ᴷᴾ"
+    },
+    "saturni": {
+      "old": "虫ˢᵀ",
+      "current": "蛾ˢᵀ"
+    },
+    "cicindel": {
+      "old": "虫ᶜᶜ",
+      "current": "甲ᶜᶜ"
+    },
+    "nekrofor": {
+      "old": "虫ᴺᴷ",
+      "current": "甲ᴺ"
+    },
+    "termoreguligil": {
+      "old": "热规使具",
+      "current": "热ᵀ规使具"
+    }
+  },
+  "group_counts": {
+    "热ᵀ规使具": [
+      0,
+      1
+    ],
+    "热规使具": [
+      1,
+      0
+    ],
+    "甲": [
+      22,
+      25
+    ],
+    "虫": [
+      75,
+      69
+    ],
+    "蛾": [
+      10,
+      13
+    ],
+    "鱼": [
+      103,
+      102
+    ],
+    "鲨": [
+      4,
+      5
+    ],
+    "鸟": [
+      138,
+      135
+    ],
+    "鸭": [
+      5,
+      7
+    ],
+    "鹦": [
+      5,
+      6
+    ]
+  },
+  "safe_reverse_aliases": {
+    "鸟ᵀᴰ": "tadorn",
+    "鸟ˢᴹ": "somateri",
+    "鸟ᴹᴸ": "melopsitak",
+    "鱼ᴬᴷ": "akantias",
+    "虫ᶠᴸ": "falen",
+    "虫ᶻ": "zigen",
+    "虫ᴷᴾ": "kopris",
+    "虫ˢᵀ": "saturni",
+    "虫ᶜᶜ": "cicindel",
+    "虫ᴺᴷ": "nekrofor",
+    "热规使具": "termoreguligil"
+  },
+  "canonical_sidecar_sha256": "c7338043686f6c66c778a076f5df86bf4c45f54ed5b59cc6ec2a742c3057f5ad",
+  "baseline_monaco_sha256": "6c47708f74dcb646843b4ed20fe57a100b84fd43794b5752cecf2c1727f66676",
+  "current_monaco_sha256": "b3c191d35b328ec5093910192f6b83b641efaafa16026b9b7f81b02c5c63acc5",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10630,
+  "group_count_documentation_changes": 352,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "termoreguligil": "自動温度調節器。この系列で「热ᵀ」は温度を表す term。「规」が調整の基準、「使」がそうさせる働き、「具」がそのための器具。英語の thermoregulator とも対応する。4字すべてを残し、hejt＝热〈加熱する〉と区別する。",
+    "cicindel": "ハンミョウ属 Cicindela。「虫」は昆虫全般。「甲」なら硬い前ばねを持つ甲虫類を想起できる。英語 tiger beetle の虎は足さず、中国語の虎甲にもある「甲」を採る。",
+    "kopris": "ダイコクコガネ属 Copris。コガネムシの仲間。PIVと現代の標本では科の扱いに違いがある。両方で一致するコウチュウ目の「甲」にとどめるのが堅い。",
+    "nekrofor": "モンシデムシ属 Nicrophorus。PIVの旧綴りは Necrophorus。英語の burying beetle に当たる。生態を直訳するよりも「甲」で同類を示す方が短く、上付きも1字減る。",
+    "tadorn": "ツクシガモ属 Tadorna。「鸟」からカモの「鸭」に絞る。日本語のツクシガモ、英語の shelduck と結び付く。「鸭」の中にも「鸟」が残る。5画増と引き換えに上付きが短くなる。",
+    "akantias": "ツノザメ属のサメ Squalus acanthias。PIVで ŝarko の一種。中国語でサメを指す「鲨」は下に「鱼」を含む。skval＝鲨ˢ と属・種を結ぶ。7画増えるため、短さなら現行にも利点がある。",
+    "somateri": "ホンケワタガモ Somateria mollissima。PIVでは molanaso を参照する。英語 common eider。海にすむカモを「鸭」とする。上付きは1字に短縮できる。",
+    "saturni": "ヤママユガ科 Saturnia 属。PIVの大きな目玉模様を持つガ。土星や目玉だけを手掛かりにするより「蛾」が直接的。sfing＝蛾ˢ の読みを守れる。",
+    "falen": "シャクガ科のガの総称。PIVの旧属名 Phalaena と現在の科名 Geometridae を混同しない。英語 geometer moth。虫偏を残し、チョウとの区別ができる。",
+    "zigen": "マダラガ科 Zygaena 属。代表種は昼に飛ぶ。PIVの papilioj という語だけで蝶にせず、属まで見ると「蛾」が合う。",
+    "melopsitak": "セキセイインコ属 Melopsittacus。PIVの papageto。中国語の虎皮鹦鹉の「鹦」を papag と共用できる。「鸟」が下に残る。16画になるため、漢字に不慣れな読者には「鸟」も有利。"
+  },
+  "linked_reverse_forms": {
+    "热ᵀ规使": "termoregulig",
+    "蛾ˢ": "sfing",
+    "热ᵀ计ᴹ": "termometr"
+  },
+  "retained": {
+    "anas": "鸭",
+    "bird": "鸟",
+    "fiŝ": "鱼",
+    "hejt": "热",
+    "ig": "使",
+    "il": "具",
+    "insekt": "虫",
+    "kiras": "甲",
+    "mote": "蛾",
+    "papag": "鹦",
+    "regul": "规",
+    "ŝark": "鲨",
+    "term": "热ᵀ",
+    "termoregulig": "热ᵀ规使",
+    "sfing": "蛾ˢ",
+    "termometr": "热ᵀ计ᴹ"
+  }
+}
