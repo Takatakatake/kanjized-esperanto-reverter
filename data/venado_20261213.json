@@ -1,0 +1,210 @@
+{
+  "revision": "venado-20261213",
+  "changes": {
+    "fenik": {
+      "old": "木ᶠᴺ",
+      "current": "棕ᶠ"
+    },
+    "metroksil": {
+      "old": "木ᴹᴱ",
+      "current": "棕ᴹ"
+    },
+    "lori": {
+      "old": "鸟ᴸᴿ",
+      "current": "鹦ᴸ"
+    },
+    "merg^": {
+      "old": "鸟ᴹᴿ",
+      "current": "鸭ᴹ"
+    },
+    "ljam": {
+      "old": "兽ᴸᴶ",
+      "current": "驼ᴸ"
+    },
+    "venad": {
+      "old": "兽ⱽᴺ",
+      "current": "鹿ⱽ"
+    },
+    "gvanak": {
+      "old": "兽ᴳⱽ",
+      "current": "驼ᴳ"
+    },
+    "kladik": {
+      "old": "支学",
+      "current": "支ᴷ学ᴵ"
+    },
+    "akumulator": {
+      "old": "蓄电",
+      "current": "累具ᴬ"
+    },
+    "geotermik": {
+      "old": "地热学",
+      "current": "地ᴳ热ᵀ学ᴵ"
+    },
+    "sinonimik": {
+      "old": "共名学",
+      "current": "共ˢ名ᴼ学ᴵ"
+    },
+    "epigrafik": {
+      "old": "表记学",
+      "current": "表ᴱ记ᴳ学ᴵ"
+    }
+  },
+  "group_counts": {
+    "共ˢ名ᴼ学ᴵ": [
+      0,
+      1
+    ],
+    "共名学": [
+      1,
+      0
+    ],
+    "兽": [
+      50,
+      47
+    ],
+    "地ᴳ热ᵀ学ᴵ": [
+      0,
+      1
+    ],
+    "地热学": [
+      1,
+      0
+    ],
+    "支ᴷ学ᴵ": [
+      0,
+      1
+    ],
+    "支学": [
+      1,
+      0
+    ],
+    "木": [
+      248,
+      246
+    ],
+    "棕": [
+      4,
+      6
+    ],
+    "累具ᴬ": [
+      0,
+      1
+    ],
+    "蓄电": [
+      1,
+      0
+    ],
+    "表ᴱ记ᴳ学ᴵ": [
+      0,
+      1
+    ],
+    "表记学": [
+      1,
+      0
+    ],
+    "驼": [
+      2,
+      4
+    ],
+    "鸟": [
+      135,
+      133
+    ],
+    "鸭": [
+      7,
+      8
+    ],
+    "鹦": [
+      6,
+      7
+    ],
+    "鹿": [
+      8,
+      9
+    ]
+  },
+  "safe_reverse_aliases": {
+    "木ᶠᴺ": "fenik",
+    "木ᴹᴱ": "metroksil",
+    "鸟ᴸᴿ": "lori",
+    "鸟ᴹᴿ": "merĝ",
+    "兽ᴸᴶ": "ljam",
+    "兽ⱽᴺ": "venad",
+    "兽ᴳⱽ": "gvanak",
+    "支学": "kladik",
+    "蓄电": "akumulator",
+    "地热学": "geotermik",
+    "共名学": "sinonimik",
+    "表记学": "epigrafik"
+  },
+  "canonical_sidecar_sha256": "f4f5d19c476367f485ce5754d3e2dc9df583414eb623f6893e344fc9bfeeb1b0",
+  "baseline_monaco_sha256": "b3c191d35b328ec5093910192f6b83b641efaafa16026b9b7f81b02c5c63acc5",
+  "current_monaco_sha256": "3245454de2317fc9e5f75bf9b87b7ce180fa27fc161dc44584c4e1aa48da33a7",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10629,
+  "group_count_documentation_changes": 453,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "gvanak": "グアナコ。南米の野生のラクダ科動物 Lama guanicoe。中国語名は「原驼」。国際的な guanaco と学名から種を確かめられる。「兽」は獣全般、「驼」はここではラクダ科。原の字で野生と家畜を区別するより、上付きの G を残すほうが短い。",
+    "ljam": "リャマ。PIVの動物義の lamo を指す別形。家畜のリャマ Lama glama。英語・スペイン語の llama と中国語の「大羊驼」が手掛かり。兽から驼に絞ると、グアナコ、アルパカとの近さを同じ字で覚えられる。",
+    "venad": "南米のパンパスジカ Ozotoceros bezoarticus。スペイン語の venado de las pampas に語形がよく残る。分かれた角を思い浮かべやすい「鹿」で、獣からシカ科まで絞れる。シカ属 Cervus とは別の属。 動物は独立指定 @venad@o → 鹿ⱽo とする。通常の venado は動詞 ven に継続・反復の ad と名詞語尾 o が続く読みを優先し、来行o とする。辞書の動物名 venad/o は残す。",
+    "merg^": "アイサ属 Mergus。カワアイサなどのカモ科の水鳥。中国語は「秋沙鸭属」。末字の鸭に鳥の形も残る。Mergus と merĝ の対応からも覚えられる。広く鳥を表す鸟に対し、カモ科まで絞れる。",
+    "akumulator": "蓄電池。電気をためて必要時に取り出す装置。国際語 accumulator、フランス語 accumulateur と同型。akumul＝累 は累積、ator＝具ᴬ は装置。PIVも akumuli の下に収める。通常の akumulatoro＝累具ᴬo と独立指定がそろい、akumulilo＝累具o とは上付きで区別できる。 独立表で「蓄」を使う最後の一件を改め、使用字種を一つ減らす。",
+    "fenik": "ナツメヤシ属 Phoenix。中国植物志の刺葵属、棕榈科。日本語でもナツメヤシ、カナリーヤシなど。棕なら木偏を保ったまま palm と同系だと分かる。実だけを表す枣に寄せず、属の範囲を保つ。",
+    "metroksil": "サゴヤシ属 Metroxylon。属名はギリシャ語で木の髄と木材に由来する。棕は木偏を残してヤシ科を示す。代表種でサゴが取れるが、でんぷんを表す sagu＝西米 は別に残せる。",
+    "lori": "オビロインコ属 Lorius。花蜜を食べるインコの仲間。学名 Lorius が語形の手掛かり。中国語の鹦鹉の頭字で、下部の鸟が鳥類を示す。オウム目の仲間を papag や melopsitak と同じ字でまとめられる。",
+    "geotermik": "地熱学。地球内部の熱を研究する分野。geo は地球、term は熱、ik は研究分野。英語 geothermal の geo＋thermal が手掛かり。geoterm＝地ᴳ热ᵀ を丸ごと読み、fonetik と同じ学ᴵを足せる。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。",
+    "epigrafik": "碑文学・金石学。古代の碑文や銘文を研究する。英語 epigraphy に通じる。表面に記すという情景を epi＝表ᴱ と graf＝记ᴳ で表し、epigraf＝表ᴱ记ᴳ に学ᴵを加える。PIVの epigrafo の第1義が対象。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。",
+    "sinonimik": "類義語どうしの意味の微妙な違いを調べる学問。国際語 synonym の syn- は一緒、onyma は名。共と名で同じ意味に結び付く言葉を示し、学で研究対象とする。既存の sinonim＝共ˢ名ᴼ を生かす。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。",
+    "kladik": "分岐学、分岐分類法。進化上の関係に従って生物を分類する方法。英語 cladistics。系統樹の枝を支、研究方法を学でとらえる。klad＝支ᴷ と kladogenez＝支ᴷ源ᴳ に合わせる。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。"
+  },
+  "linked_reverse_forms": {
+    "鹿ᴾ": "pudu",
+    "鹿ᴹ": "mazam",
+    "鹿ᴳ": "gvemul",
+    "鹿ᴮᴸ": "blastocer",
+    "鹦ᴹ": "melopsitak",
+    "棕ᴷ": "kamerops",
+    "油棕": "ele",
+    "热ᵀ规使具": "termoreguligil",
+    "西红花": "safran",
+    "热ᵀ计ᴹ": "termometr"
+  },
+  "retained": {
+    "ven": "来",
+    "ad": "行",
+    "anas": "鸭",
+    "geo": "地ᴳ",
+    "merg": "沉",
+    "lam": "跛",
+    "kamel": "驼",
+    "alpak": "驼ᴬ",
+    "vikun": "小羊驼",
+    "cerv": "鹿",
+    "pudu": "鹿ᴾ",
+    "mazam": "鹿ᴹ",
+    "gvemul": "鹿ᴳ",
+    "blastocer": "鹿ᴮᴸ",
+    "papag": "鹦",
+    "melopsitak": "鹦ᴹ",
+    "palm": "棕",
+    "kamerops": "棕ᴷ",
+    "ele": "油棕",
+    "feniks": "凤",
+    "akumul": "累",
+    "ator": "具ᴬ",
+    "il": "具",
+    "numerator": "号具ᴬ",
+    "fonetik": "音ᶠᴼ学ᴵ",
+    "geoterm": "地ᴳ热ᵀ",
+    "term": "热ᵀ",
+    "epigraf": "表ᴱ记ᴳ",
+    "sinonim": "共ˢ名ᴼ",
+    "klad": "支ᴷ",
+    "ik": "学ᴵ",
+    "termoreguligil": "热ᵀ规使具",
+    "safran": "西红花",
+    "termometr": "热ᵀ计ᴹ"
+  }
+}
