@@ -1,0 +1,130 @@
+{
+  "revision": "latir-20261213",
+  "changes": {
+    "latir": {
+      "old": "香豌豆",
+      "current": "豆ᴸᵀ"
+    },
+    "polikromi": {
+      "old": "彩ᴾ",
+      "current": "多ᴾ色ᴷᴵ"
+    },
+    "feminism": {
+      "old": "女ᶠ",
+      "current": "女ᶠᴱ主义"
+    },
+    "marki": {
+      "old": "疆",
+      "current": "边区"
+    },
+    "oniks": {
+      "old": "玛瑙",
+      "current": "玉ᴼ"
+    },
+    "lukt": {
+      "old": "搏",
+      "current": "斗"
+    },
+    "astronomi": {
+      "old": "天ᴬ",
+      "current": "星ᴬ学ᴺ"
+    }
+  },
+  "group_counts": {
+    "多ᴾ色ᴷᴵ": [
+      0,
+      1
+    ],
+    "天": [
+      2,
+      1
+    ],
+    "女": [
+      5,
+      4
+    ],
+    "女ᶠᴱ主义": [
+      0,
+      1
+    ],
+    "彩": [
+      3,
+      2
+    ],
+    "搏": [
+      1,
+      0
+    ],
+    "斗": [
+      0,
+      1
+    ],
+    "星ᴬ学ᴺ": [
+      0,
+      1
+    ],
+    "玉": [
+      4,
+      5
+    ],
+    "玛瑙": [
+      1,
+      0
+    ],
+    "疆": [
+      1,
+      0
+    ],
+    "豆": [
+      35,
+      36
+    ],
+    "边区": [
+      0,
+      1
+    ],
+    "香豌豆": [
+      1,
+      0
+    ]
+  },
+  "safe_reverse_aliases": {
+    "香豌豆": "latir",
+    "彩ᴾ": "polikromi",
+    "女ᶠ": "feminism",
+    "疆": "marki",
+    "玛瑙": "oniks",
+    "搏": "lukt",
+    "天ᴬ": "astronomi"
+  },
+  "canonical_sidecar_sha256": "16ff568b1f6650202270ef897465939280aca808db20911bd229546c10dd0c66",
+  "baseline_monaco_sha256": "0e3a2b8f944264d5fc50d7f473b21576c9e744d5982d0a800fac64cfa2081741",
+  "current_monaco_sha256": "ec1bf7208667482d9f023a1720b22fc7ff9b8f50a810fb20e5dfb427a373712e",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10634,
+  "group_count_documentation_changes": 46,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "latir": "Lathyrus is a genus in the pea family. Use 豆 with ᴸᵀ to cover the whole genus and keep 豆 and 豆ᴸ for fab and legumen.",
+    "polikromi": "Use 多ᴾ for poli and 色ᴷᴵ for color, as in trikromi. The chemistry reading of chrome does not apply.",
+    "feminism": "Distinguish the movement or doctrine from the word for woman. Reuse 女ᶠᴱ and 主义.",
+    "marki": "The historical march was a border district. Use 边 for a border and 区 for an area. Preserve the independent verb mark/i.",
+    "oniks": "Use the gemstone mnemonic 玉 with ᴼ and keep unmarked 玉 for gem.",
+    "lukt": "Use the simplified character 斗 for a struggle or contest.",
+    "astronomi": "Reuse 星ᴬ for heavenly bodies and 学ᴺ for the discipline, following the established scientific names in -nomi. The reading 律ᴺ for law remains available in other terms."
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "fab": "豆",
+    "legumen": "豆ᴸ",
+    "gem": "玉",
+    "poli": "多ᴾ",
+    "mark": "标ᴹ",
+    "region": "区",
+    "rand": "边",
+    "paradiz": "天",
+    "trikromi": "三色ᴷᴵ",
+    "astr": "星ᴬ",
+    "nomi": "学ᴺ"
+  }
+}

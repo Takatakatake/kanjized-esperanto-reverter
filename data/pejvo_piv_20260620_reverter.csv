@@ -355,10 +355,12 @@ ekzogami,外ᴱᶻ配ᴳ,0,ekzogami,9042
 ksenofobi,外ᴷˢ怕ᶠ,0,ksenofobi,9534
 polifoni,多ᴾ声ᶠᴼ,0,polifoni,9891
 politeist,多ᴾ神ᵀ家,0,politeist,9899
+polikromi,多ᴾ色ᴷᴵ,0,polikromi,7034
 polipodi,多ᴾ足ᴾᴼ,0,polipodi,9896
 sfinglipid,天蛾脂ᴸᴾ,0,sfinglipid,10004
 cefalopod,头ᶜ足ᴾᴼ,0,cefalopod,8937
 ginekologi,女ᴳ学ᴸᴳ,0,ginekologi,9233
+feminism,女ᶠᴱ主义,0,feminism,239
 ekzistencialism,存ᴱᴺ主义,0,ekzistencialism,9040
 benzoil,安息香基ᴵ,0,benzoil,8893
 makropod,宏ᴹ足ᴾᴼ,0,makropod,9585
@@ -1082,6 +1084,7 @@ heliogravur,日ᴴ刻ᴳ,0,heliogravur,9281
 heliotrop,日ᴴ向ᵀ,0,heliotrop,10267
 kronometr,时ᴷ计ᴹ,0,kronometr,10298
 kronograf,时ᴷ记ᴳ,0,kronograf,9529
+astronomi,星ᴬ学ᴺ,0,astronomi,4480
 astrolog,星ᴬ学家,0,astrolog,8853
 enantiotrop,映ᴱ向ᵀ,0,enantiotrop,10250
 enantiomorf,映ᴱ形ᴹ,0,enantiomorf,10249
@@ -3949,6 +3952,7 @@ koronil,豆ᴷᴿ,0,koronil,5034
 krotalari,豆ᴷᵀ,0,krotalari,5040
 lent,豆ᴸᴺ,0,lent,5010
 lupen,豆ᴸᴾ,0,lupen,5013
+latir,豆ᴸᵀ,0,latir,6764
 leguminoz,豆ᴸᶻ,0,leguminoz,5025
 ononid,豆ᴼᴺ,0,ononid,5030
 fazeolus,豆ᶠˢ,0,fazeolus,5036
@@ -4204,7 +4208,7 @@ majoran,香草ᴹ,0,majoran,7632
 origan,香草ᴼ,0,origan,7633
 paĉul,香草ᴾ,0,pac^ul,7631
 rosmaren,香草ᴿ,0,rosmaren,7634
-latir,香豌豆,0,latir,6764
+latir,香豌豆,0,latir,reverse-alias:20261213
 hipopotam,马河ᴾ,0,hipopotam,9351
 hipogrif,马狮鹰,0,hipogrif,9347
 hipodrom,马道ᴰ,0,hipodrom,9343
@@ -5546,7 +5550,7 @@ fagot,大管,0,fagot,8494
 palt,大衣,0,palt,5263
 soj,大豆,0,soj,6215
 rabarb,大黄,0,rabarb,7407
-astronomi,天ᴬ,0,astronomi,4480
+astronomi,天ᴬ,0,astronomi,reverse-alias:20261213
 anĝel,天使,0,anĝel,4192
 aspart,天冬,0,aspart,8490
 nadir,天底,0,nadir,8696
@@ -5584,7 +5588,7 @@ vaginal,套ⱽ,0,vaginal,5812
 galoŝ,套鞋,0,galoŝ,5782
 ginek,女ᴳ,0,ginek,242
 nj,女ᴺ,0,nj,240
-feminism,女ᶠ,0,feminism,239
+feminism,女ᶠ,0,feminism,reverse-alias:20261213
 kontralt,女低,0,kontralt,reverse-alias:20261128
 ligustr,女贞,0,ligustr,8243
 puding,奶冻,0,puding,7941
@@ -5872,7 +5876,7 @@ protokol,录ᴾ,0,protokol,2885
 adjektiv,形ᴬ,0,adjektiv,786
 morf,形ᴹ,0,morf,787
 loteri,彩ᴸ,0,loteri,7033
-polikromi,彩ᴾ,0,polikromi,7034
+polikromi,彩ᴾ,0,polikromi,reverse-alias:20261213
 vitral,彩窗,0,vitral,7970
 influ,影ᴵ,0,influ,2744
 film,影ᶠ,0,film,2743
@@ -6951,10 +6955,11 @@ titi,猴ᵀ,0,titi,7736
 kiv,猴桃,0,kiv,7348
 susceptibl,率ˢ,0,susceptibl,3800
 jad,玉ᴶ,0,jad,7116
+oniks,玉ᴼ,0,oniks,7177
 maiz,玉米,0,maiz,5754
 gliptik,玉雕,0,gliptik,7654
 atut,王牌,0,atut,7272
-oniks,玛瑙,0,oniks,7177
+oniks,玛瑙,0,oniks,reverse-alias:20261213
 petol,玩ᴾ,0,petol,1786
 eglanteri,玫ᴱ,0,eglanteri,2514
 bracelet,环ᴮ,0,bracelet,3537
@@ -8224,6 +8229,7 @@ dialektik,辩证,0,dialektik,7456
 sakrilegi,辱ˢ,0,sakrilegi,5580
 later,边ᴸ,0,later,3858
 marĝen,边ᴹ,0,marg^en,3859
+marki,边区,0,marki,8054
 emigr,迁ᴱ,0,emigr,4573
 pas,过ᴾ,0,pas,128
 transit,过ᵀ,0,transit,131
@@ -9690,7 +9696,7 @@ stik,插,0,stik,7053
 rivel,揭,0,rivel,5614
 sponsor,援,0,sponsor,7373
 agit,搅,0,agit,5428
-lukt,搏,0,lukt,5753
+lukt,搏,0,lukt,reverse-alias:20261213
 kamera,摄,0,kamera,6923
 pendol,摆,0,pendol,5575
 sku,摇,0,sku,4231
@@ -9723,6 +9729,7 @@ tut,整,0,tut,969
 pans,敷,0,pans,6744
 kler,文,0,kler,3306
 fast,斋,0,fast,5765
+lukt,斗,0,lukt,5753
 klin,斜,0,klin,2687
 asert,断,0,asert,4939
 nov,新,0,nov,899
@@ -10122,7 +10129,7 @@ lim,界,0,lim,869
 brut,畜,0,brut,5587
 strategi,略,0,strategi,6755
 terat,畸,0,terat,7539
-marki,疆,0,marki,8054
+marki,疆,0,marki,reverse-alias:20261213
 dub,疑,0,dub,1540
 terapi,疗,0,terapi,5985
 malari,疟,0,malari,6731
