@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "kredit-audio-20261213",
-  "current_csv_sha256": "274d900955466c86a2fda8b881ec8a4b9656c3a405d8fb711fe6a3e1becd543d",
+  "dictionary_revision": "megateri-20261213",
+  "current_csv_sha256": "6c6d435f8cad979a4b767bddc45e1aa8a3db73c009b9b7f5dd94360a60b8a8ad",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

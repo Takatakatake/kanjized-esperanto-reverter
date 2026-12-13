@@ -381,6 +381,7 @@ stratigraf,层ˢᵀ记ᴳ,0,stratigraf,10063
 eksponometr,展ᴱᴺ计ᴹ,0,eksponometr,9035
 petroselin,岩ᴾ伞ˢᴸ,0,petroselin,9848
 petrologi,岩ᴾ学ᴸᴳ,0,petrologi,9847
+megateri,巨ᴹᴱ兽ᵀ,0,megateri,1502
 kseroftalmi,干ᴷ目ᴼᶠ,0,kseroftalmi,9537
 planimetri,平ᴾ测ᴹᵀ,0,planimetri,9868
 arĥitekt,建筑ᴬᴴ̂,0,arh^itekt,6877
@@ -874,6 +875,7 @@ prototip,原ᴾᵀ型,0,prototip,8831
 protoplasm,原ᴾᵀ浆,0,protoplasm,9918
 protopter,原ᴾᵀ翅,0,protopter,9919
 antonim,反ᴬ名ᴼ,0,antonim,8807
+antinomi,反ᴬ律ᴺ,0,antinomi,8802
 antarkt,反ᴬ极ᴬ,0,antarkt,3270
 antikorpuskl,反ᴬ粒ᴷ,0,antikorpuskl,8800
 antipartikl,反ᴬ粒ᴾ,0,antipartikl,8799
@@ -1031,7 +1033,7 @@ paskvil,批文ᴾˢ,0,paskvil,8565
 teĥnik,技ᵀᴴ̂,0,teĥnik,4338
 teknikologi,技学ᴸᴳ,0,teknikologi,10085
 antigen,抗ᴬ原ᴳ,0,antigen,8797
-antinomi,抗ᴬ律ᴺ,0,antinomi,8802
+antinomi,抗ᴬ律ᴺ,0,antinomi,reverse-alias:20261213
 anticiklon,抗ᴬ旋ᶜ,0,anticiklon,reverse-alias:20261201
 anticiklon,抗ᴬ气旋,0,anticiklon,8794
 antikorpuskl,抗ᴬ粒ᴷ,0,antikorpuskl,reverse-alias:20261212
@@ -1573,6 +1575,7 @@ fulgoromorf,蜡蝉形ᴹ,0,fulgoromorf,9187
 helmintologi,蠕学ᴸᴳ,0,helmintologi,9286
 hemoliz,血ᴴ解ᴸ,0,hemoliz,9293
 globulemi,血球血ᴱ,0,globulemi,10403
+veŝt,衣ⱽˢ̂,0,veŝt,4446
 kompensator,补ᴷ具ᴬ,0,kompensator,9489
 ekspresionist,表ᴱᴷ家,0,ekspresionist,9037
 epiglot,表ᴱ声门,0,epiglot,9098
@@ -1891,7 +1894,7 @@ ljam,兽ᴸᴶ,0,ljam,1459
 lutreol,兽ᴸᴸ,0,lutreol,1497
 marsupial,兽ᴹˢ,0,marsupial,1452
 manat,兽ᴹᴬ,0,manat,reverse-alias:20261123
-megateri,兽ᴹᴳ,0,megateri,1502
+megateri,兽ᴹᴳ,0,megateri,reverse-alias:20261213
 monodelf,兽ᴹᴺ,0,monodelf,1503
 marmoz,兽ᴹᴿ,0,marmoz,1483
 martes,兽ᴹᵀ,0,martes,1484
@@ -2967,6 +2970,7 @@ blapt,甲ᴮᴾ,0,blapt,2616
 buprest,甲ᴮᴿ,0,buprest,2648
 dermest,甲ᴰᴿ,0,dermest,2650
 ksestobi,甲ᴷˢ,0,ksestobi,2669
+karab,甲ᴷᴮ,0,karab,2614
 kokcinel,甲ᴷᴷ,0,kokcinel,2680
 koleopter,甲ᴷᴸ,0,koleopter,6091
 kalosom,甲ᴷᴹ,0,kalosom,2651
@@ -3760,7 +3764,7 @@ anelid,虫ᴬᴱ,0,anelid,2596
 akeronti,虫ᴬᴵ,0,akeronti,reverse-alias:20261129
 arkti,虫ᴬᴷ,0,arkti,2615
 alcioni,虫ᴬᴸ,0,alcioni,2640
-anobi,虫ᴬᴺ,0,anobi,2585
+anobi,虫ᴬᴺ,0,anobi,reverse-alias:20261213
 atropos,虫ᴬᴾ,0,atropos,reverse-alias:20261129
 argonaŭt,虫ᴬᴿ,0,argonau^t,2592
 antedon,虫ᴬᵀ,0,antedon,2645
@@ -3777,7 +3781,7 @@ drozofil,虫ᴰᶻ,0,drozofil,reverse-alias:20261212
 ekinokok,虫ᴱᴷ,0,ekinokok,2666
 elater,虫ᴱᴸ,0,elater,2590
 elatr,虫ᴱᵀ,0,elatr,2594
-elafr,虫ᴱᶠ,0,elafr,2617
+elafr,虫ᴱᶠ,0,elafr,reverse-alias:20261213
 geris,虫ᴳˢ,0,geris,2619
 goliat,虫ᴳᴸ,0,goliat,2626
 glosin,虫ᴳᴺ,0,glosin,reverse-alias:20261211
@@ -3786,7 +3790,7 @@ iksod,虫ᴵᴰ,0,iksod,2595
 ikneŭmon,虫ᴵᴷ,0,ikneu^mon,2668
 ip,虫ᴵᴾ,0,ip,2604
 ksestobi,虫ᴷˢ,0,ksestobi,reverse-alias:20261206
-karab,虫ᴷᴮ,0,karab,2614
+karab,虫ᴷᴮ,0,karab,reverse-alias:20261213
 koriks,虫ᴷᴷ,0,koriks,2634
 kalosom,虫ᴷᴸ,0,kalosom,reverse-alias:20261203
 komatul,虫ᴷᴹ,0,komatul,2599
@@ -4025,6 +4029,7 @@ telekomand,远令ᴷ,0,telekomand,10089
 telefilm,远影ᶠ,0,telefilm,10086
 telegrafi,远志ᴳ,0,telegrafi,10356
 telemetr,远计ᴹ,0,telemetr,10091
+telegraf,远记ᴳ,0,telegraf,1695
 koneks,连ᴷˢ,0,koneks,669
 konekt,连ᴷᴺ,0,konekt,668
 dekadenc,退ᴰᴷ,0,dekadenc,5005
@@ -4273,7 +4278,7 @@ kongr,鱼ᴷᴺ,0,kongr,1609
 korifen,鱼ᴷᴿ,0,korifen,1627
 lojt,鱼ᴸᴶ,0,lojt,1577
 labrak,鱼ᴸᴷ,0,labrak,1654
-lamn,鱼ᴸᴹ,0,lamn,1600
+lamn,鱼ᴸᴹ,0,lamn,reverse-alias:20261213
 lampetr,鱼ᴸᴾ,0,lampetr,1632
 latimeri,鱼ᴸᵀ,0,latimeri,1638
 leptocefal,鱼ᴸᶜ,0,leptocefal,1645
@@ -6024,7 +6029,7 @@ korvet,护舰,0,korvet,7878
 bulten,报ᴮ,0,bulten,1694
 depeŝ,报ᴰ,0,depes^,1697
 raport,报ᴿ,0,raport,1693
-telegraf,报ᵀ,0,telegraf,1695
+telegraf,报ᵀ,0,telegraf,reverse-alias:20261213
 reprezali,报复,0,reprezali,8100
 pelerin,披ᴾ,0,pelerin,3470
 ŝal,披肩,0,s^al,8397
@@ -7011,8 +7016,10 @@ hub,田ᴴ,0,hub,814
 idili,田园,0,idili,8162
 atletik,田径,0,atletik,8619
 skarab,甲ˢ,0,skarab,6087
+anobi,甲ᴬ,0,anobi,2585
 blend,甲ᴮ,0,blend,6088
 ditisk,甲ᴰ,0,ditisk,2631
+elafr,甲ᴱ,0,elafr,2617
 geotrup,甲ᴳ,0,geotrup,2591
 harpal,甲ᴴ,0,harpal,2589
 lagri,甲ᴸ,0,lagri,6089
@@ -8662,6 +8669,7 @@ torped,鱼雷,0,torped,6543
 iktiosaŭr,鱼龙,0,iktiosau^r,7805
 ciprin,鲤ᶜ,0,ciprin,5842
 skval,鲨ˢ,0,skval,5197
+lamn,鲨ᴸ,0,lamn,1600
 ŝagrin,鲨皮,0,s^agrin,7270
 kaĉalot,鲸ᴷ,0,kac^alot,4491
 narval,鲸ᴺ,0,narval,4490
@@ -9293,7 +9301,7 @@ ter,地,0,ter,964
 scen,场,0,scen,3508
 adres,址,0,adres,2130
 averaĝ,均,0,averag^,7428
-veŝt,坎,0,veŝt,4446
+veŝt,坎,0,veŝt,reverse-alias:20261213
 sid,坐,0,sid,957
 krater,坑,0,krater,7023
 blok,块,0,blok,3768

@@ -1,0 +1,130 @@
+{
+  "revision": "megateri-20261213",
+  "changes": {
+    "megateri": {
+      "old": "兽ᴹᴳ",
+      "current": "巨ᴹᴱ兽ᵀ"
+    },
+    "karab": {
+      "old": "虫ᴷᴮ",
+      "current": "甲ᴷᴮ"
+    },
+    "elafr": {
+      "old": "虫ᴱᶠ",
+      "current": "甲ᴱ"
+    },
+    "veŝt": {
+      "old": "坎",
+      "current": "衣ⱽˢ̂"
+    },
+    "telegraf": {
+      "old": "报ᵀ",
+      "current": "远记ᴳ"
+    },
+    "anobi": {
+      "old": "虫ᴬᴺ",
+      "current": "甲ᴬ"
+    },
+    "antinomi": {
+      "old": "抗ᴬ律ᴺ",
+      "current": "反ᴬ律ᴺ"
+    },
+    "lamn": {
+      "old": "鱼ᴸᴹ",
+      "current": "鲨ᴸ"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      51,
+      50
+    ],
+    "反ᴬ律ᴺ": [
+      0,
+      1
+    ],
+    "坎": [
+      1,
+      0
+    ],
+    "巨ᴹᴱ兽ᵀ": [
+      0,
+      1
+    ],
+    "抗ᴬ律ᴺ": [
+      1,
+      0
+    ],
+    "报": [
+      8,
+      7
+    ],
+    "甲": [
+      19,
+      22
+    ],
+    "虫": [
+      78,
+      75
+    ],
+    "衣": [
+      1,
+      2
+    ],
+    "远记ᴳ": [
+      0,
+      1
+    ],
+    "鱼": [
+      104,
+      103
+    ],
+    "鲨": [
+      3,
+      4
+    ]
+  },
+  "safe_reverse_aliases": {
+    "兽ᴹᴳ": "megateri",
+    "虫ᴷᴮ": "karab",
+    "虫ᴱᶠ": "elafr",
+    "坎": "veŝt",
+    "报ᵀ": "telegraf",
+    "虫ᴬᴺ": "anobi",
+    "抗ᴬ律ᴺ": "antinomi",
+    "鱼ᴸᴹ": "lamn"
+  },
+  "canonical_sidecar_sha256": "68520b6a1ea017643ac2dc3b0c60df36aa0830a01869adf86fdadaf5e2aac498",
+  "baseline_monaco_sha256": "82fb5c6a3d252b68ad54d184d8212097ae3b0c295300014d9b2c8e6d35601832",
+  "current_monaco_sha256": "0e3a2b8f944264d5fc50d7f473b21576c9e744d5982d0a800fac64cfa2081741",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10633,
+  "group_count_documentation_changes": 258,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "megateri": "Greek mega (great) and therion (beast) identify the giant ground sloth. Use the same 巨ᴹᴱ and 兽ᵀ as the regular reading, preserving the two annotations in that reading.",
+    "karab": "Carabus is a genus of ground beetles (Carabidae, Coleoptera). Share 甲 with kalosom while preserving ᴷᴮ and the bare 甲 for kiras.",
+    "elafr": "Elaphrus is also a carabid beetle genus. Use 甲 and the shorter identifier ᴱ.",
+    "veŝt": "Link a waistcoat to vest (衣), drop the dedicated character 坎 and distinguish veŝt by ⱽˢ̂. Keep 衣 for vest.",
+    "telegraf": "Use distance 远 and writing 记ᴳ for the telegraph in both ordinary and explicit readings. Preserve the normal segmentation.",
+    "anobi": "Anobium is a beetle genus (Coleoptera). Share 甲 and shorten the identifier to ᴬ.",
+    "antinomi": "The two principles in an antinomy contradict one another. Express opposition with 反ᴬ and retain 律ᴺ for law.",
+    "lamn": "Lamna is a genus of sharks (Lamnidae). Use 鲨 with ᴸ and retain bare 鲨 for ŝark."
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "vest": "衣",
+    "kiras": "甲",
+    "koleopter": "甲ᴷᴸ",
+    "kalosom": "甲ᴷᴹ",
+    "teri": "兽ᵀ",
+    "best": "兽",
+    "ŝark": "鲨",
+    "skval": "鲨ˢ",
+    "insekt": "虫",
+    "tele": "远",
+    "graf": "记ᴳ",
+    "megafon": "巨ᴹᴱ声ᶠᴼ",
+    "megalit": "巨ᴹᴱ石ᴸᵀ"
+  }
+}
