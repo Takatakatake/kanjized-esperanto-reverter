@@ -1,11 +1,12 @@
 esperanto,kanji,priority,source_root,source_line
 otorinolaringologi,耳ᴼᵀ鼻ᴿ喉ᴸ学ᴸᴳ,0,otorinolaringologi,9786
-epipaleolitik,后ᴱ古ᴾ石ᴸᵀ学ᴵ,0,epipaleolitik,9101
+epipaleolitik,后ᴱ古ᴾ石ᴸᵀ学ᴵ,0,epipaleolitik,reverse-alias:20261214
 dikromiat,二ᴰᴵ金ᴷᴿ盐ᴬ,0,dikromiat,9007
 endokardit,内ᴱᴰ心ᴷᴬ炎ᵀ,0,endokardit,9076
 endoskopi,内ᴱᴰ镜ˢᴷᴱᴵ,0,endoskopi,6056
+epipaleolitik,后ᴱ古ᴾ石ᴸᵀ纪,0,epipaleolitik,9101
 antibiotik,抗ᴬ生ᴮᴼ布ᵀᴷ,0,antibiotik,8793
-neolitik,新ᴺᴱ石ᴸᵀ学ᴵ,0,neolitik,9703
+neolitik,新ᴺᴱ石ᴸᵀ学ᴵ,0,neolitik,reverse-alias:20261214
 traĥeotomi,气管ᵀᴴ̂切ᵀᴹ,0,trah^eotomi,10152
 biontologi,生ᴮᴵ在ᴼ学ᴸᴳ,0,biontologi,8911
 oftalmoskopi,目ᴼᶠ镜ˢᴷᴼᴵ,0,oftalmoskopi,9735
@@ -13,6 +14,7 @@ neŭrologi,神经ᴺᵁ̆学ᴸᴳ,0,neu^rologi,9708
 granulocitemi,粒ᴳᴺ胞ᶜᴵ血ᴱ,0,granulocitemi,10402
 otoskopi,耳ᴼᵀ镜ˢᴷᴼᴵ,0,otoskopi,9788
 kromolitografi,色ᴷᴹ石ᴸᵀ志ᴳ,0,kromolitografi,9527
+trigonometri,三角ᵀᴿ测ᴹᵀ,0,trigonometri,7354
 diazotat,二ᴰᴵ氮ᴬ盐ᴬ,0,diazotat,9002
 diklorid,二ᴰᴵ氯化ᴵᴰ,0,diklorid,9005
 disulfid,二ᴰᴵ硫化ᴵᴰ,0,disulfid,9021
@@ -22,7 +24,7 @@ refleksologi,反射ᴿˢ学ᴸᴳ,0,refleksologi,9948
 stomatoskopi,口ˢ镜ˢᴷˢᴵ,0,stomatoskopi,10061
 arĥeologi,古ᴬᴴ̂学ᴸᴳ,0,arh^eologi,8828
 paleontologi,古ᴾ在ᴼ学ᴸᴳ,0,paleontologi,8830
-paleolitik,古ᴾ石ᴸᵀ学ᴵ,0,paleolitik,9801
+paleolitik,古ᴾ石ᴸᵀ学ᴵ,0,paleolitik,reverse-alias:20261214
 perikardiit,围ᴾ心ᴷᴰ炎ᵀ,0,perikardiit,9833
 geomorfologi,地ᴳ形ᴹ学ᴸᴳ,0,geomorfologi,9225
 geokronologi,地ᴳ时ᴷ学ᴸᴳ,0,geokronologi,9218
@@ -34,6 +36,7 @@ mikrobiologi,微生ᴮᴼ学ᴸᴳ,0,mikrobiologi,9633
 bazidiomikot,担子菌ᴹᴵᴮᴼ,0,bazidiomikot,8891
 bazidiomicet,担子菌ᴹᶜᴮᴼ,0,bazidiomicet,8890
 bronkoskopi,支ᴮ镜ˢᴷᴮᴵ,0,bronkoskopi,8929
+neolitik,新ᴺᴱ石ᴸᵀ纪,0,neolitik,9703
 anoksemi,无ᴬ氧ᴼᴷ血ᴱ,0,anoksemi,8789
 abiogenez,无ᴬ生ᴮᴼ源ᴳ,0,abiogenez,8704
 kronostratigrafi,时ᴷ层ˢᵀ志ᴳ,0,kronostratigrafi,9532
@@ -73,7 +76,8 @@ stroboskopi,闪ˢ镜ˢᴷˢᴵ,0,stroboskopi,10066
 ezofagoskopi,食管镜ˢᴷᴱᴵ,0,ezofagoskopi,9124
 medolopati,髓ᴹᴰ病ᴾᴹᴼ,0,medolopati,9600
 iĥtiopterig,鱼ᴵᴴ̂翅ᴾᴳ,0,ih^tiopterig,10434
-mezolitik,中石ᴸᵀ学ᴵ,0,mezolitik,9629
+mezolitik,中o石ᴸᵀ纪,0,mezolitik,reverse-alias:20261214
+mezolitik,中石ᴸᵀ学ᴵ,0,mezolitik,reverse-alias:20261214
 bimetalism,二ᴮ金ᴹ主义,0,bimetalism,8901
 disom,二ᴰᴵ体ˢᴹ,0,disom,9020
 digram,二ᴰᴵ字ᴳᴹ,0,digram,9004
@@ -104,6 +108,7 @@ arkeologi,古ᴬᴼ学ᴸᴳ,0,arkeologi,8829
 arkeopterig,古ᴬᴼ翅ᴾᴳ,0,arkeopterig,10231
 paleontologi,古ᴾᴺ学ᴸᴳ,0,paleontologi,reverse-alias:20261212
 paleontolog,古ᴾ在ᴼ学家,0,paleontolog,8827
+paleolitik,古ᴾ石ᴸᵀ纪,0,paleolitik,9801
 faringoskopi,咽镜ˢᴷᶠᴵ,0,faringoskopi,9127
 tetragram,四ᵀᴬ字ᴳᴹ,0,tetragram,10130
 gramofon,图ᴳᴹ声ᶠᴼ,0,gramofon,10361
@@ -234,6 +239,7 @@ sterilizator,不育化具ᴬ,0,sterilizator,10055
 orientalism,东ᴼᴸ主义,0,orientalism,9750
 hermafrodit,两ᴴ性ᴬᶠ,0,hermafrodit,6777
 individualism,个ᴵᴸ主义,0,individualism,9391
+mezolitik,中石ᴸᵀ纪,0,mezolitik,9629
 mesoenter,中肠ᴱᴹᴼ,0,mesoenter,9615
 mezenter,中肠ᴱᴹᶻ,0,mezenter,9614
 orkidektomi,丸ᴼ除ᴱᴷ,0,orkidektomi,9754
@@ -1030,6 +1036,7 @@ spirometri,息测ᴹᵀ,0,spirometri,10041
 polipoz,息肉症ᴼ,0,polipoz,9897
 pesimism,悲ᴾ主义,0,pesimism,9843
 ideogram,意字ᴳᴹ,0,ideogram,9374
+ideologi,意学ᴸᴳ,0,ideologi,4640
 idiotism,愚ᴵ主义,0,idiotism,9376
 estezometr,感ᴱ计ᴹ,0,estezometr,9110
 polemolog,战ᴾ学家,0,polemolog,9885
@@ -1699,7 +1706,7 @@ krakt,鸟ᴷᴿᴬ,0,krakt,1146
 kurl,鸟ᴷᵁᴿ,0,kurl,1143
 ornitiski,鸟ᴼ坐骨,0,ornitiski,10453
 ornitolog,鸟ᴼ学家,0,ornitolog,9758
-poliplektr,鸟ᴾᴼᴸ,0,poliplektr,1134
+poliplektr,鸟ᴾᴼᴸ,0,poliplektr,reverse-alias:20261214
 ptilonorink,鸟ᴾᵀᴵ,0,ptilonorink,1138
 ĉifĉaf,鸟ᶜ̂ᶠ,0,c^ifc^af,1088
 kasuar,鹤鸵ᴷˢ,0,kasuar,8492
@@ -2256,6 +2263,7 @@ evoluci,展ᴱᶜ,0,evoluci,3373
 ŝoĥt,屠ˢ̂,0,s^oh^t,5590
 karj,山核桃,0,karj,7659
 filadelf,山梅花,0,filadelf,7838
+petrol,岩ᴾ油,0,petrol,3129
 enorm,巨ᴱᴺ,0,enorm,167
 megalomani,巨ᴹ狂,0,megalomani,10299
 tukan,巨嘴鸟,0,tukan,8303
@@ -2669,7 +2677,7 @@ foradendr,木ᶠᴰ,0,foradendr,599
 frangol,木ᶠᴳ,0,frangol,391
 fenik,木ᶠᴺ,0,fenik,reverse-alias:20261213
 forsiti,木ᶠᴼ,0,forsiti,626
-fortunel,木ᶠᴿ,0,fortunel,567
+fortunel,木ᶠᴿ,0,fortunel,reverse-alias:20261214
 fatsi,木ᶠᵀ,0,fatsi,380
 zantoksil,木ᶻᴺ,0,zantoksil,397
 vikstremi,木ⱽᴷ,0,vikstremi,607
@@ -3492,7 +3500,7 @@ marubi,草ᴹᴮ,0,marubi,2382
 moldavik,草ᴹᴰ,0,moldavik,2482
 meniant,草ᴹᴱ,0,meniant,2431
 martagon,草ᴹᴳ,0,martagon,reverse-alias:20261129
-manihot,草ᴹᴴ,0,manihot,2430
+manihot,草ᴹᴴ,0,manihot,reverse-alias:20261214
 mirabil,草ᴹᴵ,0,mirabil,2432
 miskant,草ᴹᴷ,0,miskant,2247
 molini,草ᴹᴸ,0,molini,2384
@@ -3754,6 +3762,7 @@ ampelopraz,葱ᴬᴹ,0,ampelopraz,4974
 sakarat,蔗盐ᴬ,0,sakarat,9971
 sakaroz,蔗糖ᴼ,0,sakaroz,10386
 sakarometr,蔗计ᴹ,0,sakarometr,9972
+manihot,薯ᴹᴴ,0,manihot,2430
 safran,藏红花,0,safran,reverse-alias:20261213
 spirogir,藻ˢᴾ,0,spirogir,5445
 klamidomonad,藻ᴷᴰ,0,klamidomonad,5462
@@ -4079,6 +4088,8 @@ eksplic,释ᴱᶜ,0,eksplic,7421
 barit,重晶石,0,barit,7762
 lami,野芝麻,0,lami,7325
 vici,野豌豆,0,vici,8147
+poliplektr,野鸡ᴾ,0,poliplektr,1134
+tetra,野鸡ᵀ,0,tetra,6432
 urogal,野鸡ᵁ,0,urogal,6434
 fazan,野鸡ᶠ,0,fazan,6433
 stronci,金ˢᵀ,0,stronci,319
@@ -4357,7 +4368,7 @@ bernikl,鸟ᴮᴿ,0,bernikl,1106
 botaŭr,鸟ᴮᵀ,0,botau^r,1038
 bucer,鸟ᴮᶜ,0,bucer,1067
 bufag,鸟ᴮᶠ,0,bufag,1065
-bonazi,鸟ᴮᶻ,0,bonazi,1087
+bonazi,鸟ᴮᶻ,0,bonazi,reverse-alias:20261214
 dromaj,鸟ᴰᴶ,0,dromaj,1147
 diomede,鸟ᴰᴹ,0,diomede,1108
 dromice,鸟ᴰᴿ,0,dromice,1109
@@ -4587,7 +4598,6 @@ hura,万岁,0,hura,7638
 miriametr,万米,0,miriametr,9659
 mart,三月,0,mart,633
 trinitr,三硝,0,trinitr,7360
-trigonometri,三角,0,trigonometri,7354
 kolonel,上校,0,kolonel,5846
 epiteli,上皮,0,epiteli,7860
 apelaci,上诉,0,apelaci,6589
@@ -6430,6 +6440,7 @@ ial,某因,0,ial,36
 iam,某时,0,iam,33
 iel,某样,0,iel,37
 iom,某量,0,iom,34
+fortunel,柑ᶠ,0,fortunel,567
 kontaĝ,染ᴷ,0,kontag^,5678
 tinktur,染ᵀ,0,tinktur,5677
 supl,柔ˢ,0,supl,3475
@@ -6669,7 +6680,7 @@ konfisk,没收,0,konfisk,7998
 asfalt,沥青,0,asfalt,6476
 potam,河ᴾ,0,potam,1817
 kastor,河狸,0,kastor,7927
-petrol,油ᴾ,0,petrol,3129
+petrol,油ᴾ,0,petrol,reverse-alias:20261214
 ele,油棕,0,ele,401
 nap,油菜,0,nap,6807
 domin,治ᴰ,0,domin,1326
@@ -8027,7 +8038,7 @@ uest,西ᵁ,0,uest,3127
 sagu,西米,0,sagu,7533
 mulĉ,覆ᴹ,0,mulc^,4418
 spekt,观ˢ,0,spekt,4641
-ideologi,观ᴵ,0,ideologi,4640
+ideologi,观ᴵ,0,ideologi,reverse-alias:20261214
 observatori,观台,0,observatori,7152
 preskrib,规ᴾ,0,preskrib,3197
 cirkel,规ᶜ,0,cirkel,3196
@@ -8359,7 +8370,7 @@ mazut,重油,0,mazut,8700
 prunel,野李,0,prunel,6867
 bizon,野牛,0,bizon,7532
 piknik,野餐,0,piknik,5158
-tetra,野鸡,0,tetra,6432
+bonazi,野鸡,0,bonazi,1087
 doz,量ᴰ,0,doz,3455
 metrik,量ᴹ,0,metrik,3456
 kvantum,量子,0,kvantum,6097

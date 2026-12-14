@@ -1,3 +1,7 @@
+## 2026-12-14
+
+新版では 野鸡o を bonazio、野鸡ᵀo を tetrao、野鸡ᴾo を poliplektro と読みます。数詞の 四ᵀᴬ は従来どおりです。三角o は triangulo、三角ᵀᴿo は trigono、三角ᵀᴿ测ᴹᵀo は trigonometrio です。旧原稿の 野鸡o を tetrao、三角o を trigonometrio と読むには固定旧版を選んでください。
+
 ## 2026-12-13
 
 新版の漢字だけの原稿では、巨杉o を sekvojadendro、翅指ᴰo と 翅o指ᴰo を pterodaktilo と読みます。木ˢᴶo と 龙ᴾᴰo の旧表記も復元できます。固定旧版は 巨杉o を egabio、翅指ᴰo を pterdaktilo と読みます。egabio と sekvojadendro を使い分けるときは、元の綴りを含むルビ付き HTML を保存してください。

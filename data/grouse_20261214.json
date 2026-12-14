@@ -1,0 +1,195 @@
+{
+  "revision": "grouse-20261214",
+  "changes": {
+    "bonazi": {
+      "old": "鸟ᴮᶻ",
+      "current": "野鸡"
+    },
+    "tetra": {
+      "old": "野鸡",
+      "current": "野鸡ᵀ"
+    },
+    "poliplektr": {
+      "old": "鸟ᴾᴼᴸ",
+      "current": "野鸡ᴾ"
+    },
+    "trigonometri": {
+      "old": "三角",
+      "current": "三角ᵀᴿ测ᴹᵀ"
+    },
+    "petrol": {
+      "old": "油ᴾ",
+      "current": "岩ᴾ油"
+    },
+    "ideologi": {
+      "old": "观ᴵ",
+      "current": "意学ᴸᴳ"
+    },
+    "fortunel": {
+      "old": "木ᶠᴿ",
+      "current": "柑ᶠ"
+    },
+    "manihot": {
+      "old": "草ᴹᴴ",
+      "current": "薯ᴹᴴ"
+    },
+    "paleolitik": {
+      "old": "古ᴾ石ᴸᵀ学ᴵ",
+      "current": "古ᴾ石ᴸᵀ纪"
+    },
+    "mezolitik": {
+      "old": "中石ᴸᵀ学ᴵ",
+      "current": "中石ᴸᵀ纪"
+    },
+    "neolitik": {
+      "old": "新ᴺᴱ石ᴸᵀ学ᴵ",
+      "current": "新ᴺᴱ石ᴸᵀ纪"
+    },
+    "epipaleolitik": {
+      "old": "后ᴱ古ᴾ石ᴸᵀ学ᴵ",
+      "current": "后ᴱ古ᴾ石ᴸᵀ纪"
+    }
+  },
+  "group_counts": {
+    "三角": [
+      2,
+      1
+    ],
+    "三角ᵀᴿ测ᴹᵀ": [
+      0,
+      1
+    ],
+    "中石ᴸᵀ学ᴵ": [
+      1,
+      0
+    ],
+    "中石ᴸᵀ纪": [
+      0,
+      1
+    ],
+    "古ᴾ石ᴸᵀ学ᴵ": [
+      1,
+      0
+    ],
+    "古ᴾ石ᴸᵀ纪": [
+      0,
+      1
+    ],
+    "后ᴱ古ᴾ石ᴸᵀ学ᴵ": [
+      1,
+      0
+    ],
+    "后ᴱ古ᴾ石ᴸᵀ纪": [
+      0,
+      1
+    ],
+    "岩ᴾ油": [
+      0,
+      1
+    ],
+    "意学ᴸᴳ": [
+      0,
+      1
+    ],
+    "新ᴺᴱ石ᴸᵀ学ᴵ": [
+      1,
+      0
+    ],
+    "新ᴺᴱ石ᴸᵀ纪": [
+      0,
+      1
+    ],
+    "木": [
+      245,
+      244
+    ],
+    "柑": [
+      1,
+      2
+    ],
+    "油": [
+      2,
+      1
+    ],
+    "草": [
+      367,
+      366
+    ],
+    "薯": [
+      3,
+      4
+    ],
+    "观": [
+      3,
+      2
+    ],
+    "野鸡": [
+      3,
+      5
+    ],
+    "鸟": [
+      133,
+      131
+    ]
+  },
+  "safe_reverse_aliases": {
+    "鸟ᴮᶻ": "bonazi",
+    "鸟ᴾᴼᴸ": "poliplektr",
+    "油ᴾ": "petrol",
+    "观ᴵ": "ideologi",
+    "木ᶠᴿ": "fortunel",
+    "草ᴹᴴ": "manihot",
+    "古ᴾ石ᴸᵀ学ᴵ": "paleolitik",
+    "中石ᴸᵀ学ᴵ": "mezolitik",
+    "新ᴺᴱ石ᴸᵀ学ᴵ": "neolitik",
+    "后ᴱ古ᴾ石ᴸᵀ学ᴵ": "epipaleolitik"
+  },
+  "canonical_sidecar_sha256": "697e75f3fb4615383d3bbe363d4e5ed8d064a0be1a9223aac0575fffac764d7c",
+  "baseline_monaco_sha256": "e6773921b269c412b243f0daee498f7c5e331b2f7fe985742e9c07f8de0540ab",
+  "current_monaco_sha256": "df1128a65a724f4db07ceedbdce19b1d5af81971ebad47685aa2dd5028badcf6",
+  "current_items": 10641,
+  "unchanged_assignment_count": 10629,
+  "group_count_documentation_changes": 751,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "bonazi": "エゾライチョウの推奨名 bonazio に無印を譲り、旧表記の鸟ᴮᶻも残す。",
+    "tetra": "鳥の旧称は野鸡ᵀに分ける。数詞接頭辞の四ᵀᴬを保ち、固定旧版の野鸡はtetraと読む。",
+    "poliplektr": "キジ科のコクジャク属。pavofazano の後半と同じ野鸡を使う。",
+    "trigonometri": "三角と測定を示す。trigon の識別子を維持し、無印の三角は tri と angul に分けて読む。",
+    "petrol": "国際語の岩と油に対応させる。石油は引き続き ŝtonoleo に戻す。",
+    "ideologi": "意と学を ide と logi に対応させ、ideolog の意学家にもそろえる。",
+    "fortunel": "キンカン属を citrus と同じ柑で表す。",
+    "manihot": "木薯属と代表種のキャッサバの関係を薯で示す。",
+    "paleolitik": "旧石器時代。石器時代の四語では学問の学を時代の纪に換える。",
+    "mezolitik": "中石器時代。連結母音を含む中o石ᴸᵀ纪と独立した中石ᴸᵀ纪の両方を受け付ける。",
+    "neolitik": "新石器時代。新ᴺᴱで neo と nov を区別する。",
+    "epipaleolitik": "旧石器時代末の文化として纪を用いる。ほかの ik には適用しない。",
+    "tajfun": "風を表す一字を残し、音に近い台は省く。",
+    "tifon": "tajfun と同じ风で区別する。",
+    "akronim": "akro 系の锐と名ᴼを共用し、語構成を優先する。",
+    "recit": "暗唱と再引用の両義を再引にまとめる。"
+  },
+  "linked_reverse_forms": {
+    "中o石ᴸᵀ纪": "mezolitik"
+  },
+  "retained": {
+    "trigon": "三角ᵀᴿ",
+    "fazan": "野鸡ᶠ",
+    "urogal": "野鸡ᵁ",
+    "tajfun": "风ᵀ",
+    "tifon": "风ᵀᶠ",
+    "recit": "再引",
+    "akronim": "锐名ᴼ",
+    "ideolog": "意学家",
+    "logi": "学ᴸᴳ",
+    "epok": "纪",
+    "petr": "岩ᴾ",
+    "ol": "比",
+    "ole": "油",
+    "maniok": "薯",
+    "citrus": "柑",
+    "tetr": "琴鸡",
+    "tetraon": "鸟ᵀᵀ",
+    "bantam": "鸡ᴮ"
+  }
+}
