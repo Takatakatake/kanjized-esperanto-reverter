@@ -21,7 +21,7 @@ def test_current_and_archived_spellings_in_every_download(edition):
     effective = app.current_effective_download_data if edition == CURRENT else app.legacy_effective_download_data
     for raw in (*app.edition_download_data(edition), effective(edition)):
         indexes.append(app.build_mapping_index(app.read_assignment_csv(io.BytesIO(raw))))
-    expected = {'蟹': 'krab', '龙': 'drak', '三角': 'trigonometri'}
+    expected = {'蟹': 'krab', '龙': 'drak', '三角': ('triangul' if edition == CURRENT else 'trigonometri')}
     for root, earlier, current, legacy in DROMI_CASES:
         expected[earlier] = root
         expected[current] = root if edition == CURRENT else legacy
