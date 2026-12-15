@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "grouse-20261214",
+  "revision": "meter-20261216",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "df1128a65a724f4db07ceedbdce19b1d5af81971ebad47685aa2dd5028badcf6",
+  "monaco_all_sha256": "f7ac2b47b1e72a42549ae183acb2a31ca96507f7b5b18b4d4abc448594ae7805",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "697e75f3fb4615383d3bbe363d4e5ed8d064a0be1a9223aac0575fffac764d7c",
+  "canonical_sidecar_sha256": "a2a80c7a0f3d414cca6c206d2e248b22f1e9febc7e7c7049f7edf4af9a2c496c",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1866,8 +1866,8 @@
       "current": "野鸡ᴾ"
     },
     "trigonometri": {
-      "old": "三角",
-      "current": "三角ᵀᴿ测ᴹᵀ"
+      "old": "三角ᵀᴿ测ᴹᵀ",
+      "current": "三角ᵀᴿ计ᴹᵀ"
     },
     "petrol": {
       "old": "油ᴾ",
@@ -1900,10 +1900,190 @@
     "epipaleolitik": {
       "old": "后ᴱ古ᴾ石ᴸᵀ学ᴵ",
       "current": "后ᴱ古ᴾ石ᴸᵀ纪"
+    },
+    "geometr": {
+      "old": "地ᴳ测ᴹᴱ",
+      "current": "地ᴳ计ᴹ"
+    },
+    "perimetr": {
+      "old": "围ᴾ测ᴹᴱ",
+      "current": "围ᴾ计ᴹ"
+    },
+    "diametr": {
+      "old": "通ᴰ测ᴹᴱ",
+      "current": "通ᴰ计ᴹ"
+    },
+    "metrologi": {
+      "old": "米学ᴸᴳ",
+      "current": "计ᴹ学ᴸᴳ"
+    },
+    "izometr": {
+      "old": "等ᴵ米",
+      "current": "等ᴵ计ᴹ"
+    },
+    "metri": {
+      "old": "测ᴹᵀ",
+      "current": "计ᴹᵀ"
+    },
+    "adaptometri": {
+      "old": "适ᴬ测ᴹᵀ",
+      "current": "适ᴬ计ᴹᵀ"
+    },
+    "aerometri": {
+      "old": "气测ᴹᵀ",
+      "current": "气计ᴹᵀ"
+    },
+    "alkalometri": {
+      "old": "碱ᴬ测ᴹᵀ",
+      "current": "碱ᴬ计ᴹᵀ"
+    },
+    "altometri": {
+      "old": "高测ᴹᵀ",
+      "current": "高计ᴹᵀ"
+    },
+    "hipsometri": {
+      "old": "高ᴴ测ᴹᵀ",
+      "current": "高ᴴ计ᴹᵀ"
+    },
+    "anemometri": {
+      "old": "风ᴬ测ᴹᵀ",
+      "current": "风ᴬ计ᴹᵀ"
+    },
+    "antropometri": {
+      "old": "人ᴬ测ᴹᵀ",
+      "current": "人ᴬ计ᴹᵀ"
+    },
+    "batometri": {
+      "old": "深ᴮ测ᴹᵀ",
+      "current": "深ᴮ计ᴹᵀ"
+    },
+    "biometri": {
+      "old": "生ᴮᴼ测ᴹᵀ",
+      "current": "生ᴮᴼ计ᴹᵀ"
+    },
+    "ciklometri": {
+      "old": "环ᶜ测ᴹᵀ",
+      "current": "环ᶜ计ᴹᵀ"
+    },
+    "densometri": {
+      "old": "密测ᴹᵀ",
+      "current": "密计ᴹᵀ"
+    },
+    "fonometri": {
+      "old": "声ᶠᴼ测ᴹᵀ",
+      "current": "声ᶠᴼ计ᴹᵀ"
+    },
+    "fotometri": {
+      "old": "光ᶠ测ᴹᵀ",
+      "current": "光ᶠ计ᴹᵀ"
+    },
+    "geometri": {
+      "old": "地ᴳ测ᴹᵀ",
+      "current": "地ᴳ计ᴹᵀ"
+    },
+    "goniometri": {
+      "old": "角ᴳ测ᴹᵀ",
+      "current": "角ᴳ计ᴹᵀ"
+    },
+    "gravimetri": {
+      "old": "重ᴳ测ᴹᵀ",
+      "current": "重ᴳ计ᴹᵀ"
+    },
+    "gravitometri": {
+      "old": "引ᴳ测ᴹᵀ",
+      "current": "引ᴳ计ᴹᵀ"
+    },
+    "hidrometri": {
+      "old": "水ᴴ测ᴹᵀ",
+      "current": "水ᴴ计ᴹᵀ"
+    },
+    "higrometri": {
+      "old": "湿ᴴᴳ测ᴹᵀ",
+      "current": "湿ᴴᴳ计ᴹᵀ"
+    },
+    "interferometri": {
+      "old": "涉ᴵ测ᴹᵀ",
+      "current": "涉ᴵ计ᴹᵀ"
+    },
+    "izometri": {
+      "old": "等ᴵ测ᴹᵀ",
+      "current": "等ᴵ计ᴹᵀ"
+    },
+    "jodometri": {
+      "old": "碘测ᴹᵀ",
+      "current": "碘计ᴹᵀ"
+    },
+    "kolormetri": {
+      "old": "色测ᴹᵀ",
+      "current": "色计ᴹᵀ"
+    },
+    "kolorometri": {
+      "old": "色测ᴹᵀᴷᴼ",
+      "current": "色计ᴹᵀᴷᴼ"
+    },
+    "kraniometri": {
+      "old": "颅测ᴹᵀ",
+      "current": "颅计ᴹᵀ"
+    },
+    "kriometri": {
+      "old": "冻测ᴹᵀ",
+      "current": "冻计ᴹᵀ"
+    },
+    "kronometri": {
+      "old": "时ᴷ测ᴹᵀ",
+      "current": "时ᴷ计ᴹᵀ"
+    },
+    "optometri": {
+      "old": "视ᴼ测ᴹᵀ",
+      "current": "视ᴼ计ᴹᵀ"
+    },
+    "pelvometri": {
+      "old": "盆测ᴹᵀ",
+      "current": "盆计ᴹᵀ"
+    },
+    "planimetri": {
+      "old": "平ᴾ测ᴹᵀ",
+      "current": "平ᴾ计ᴹᵀ"
+    },
+    "sakarometri": {
+      "old": "蔗测ᴹᵀ",
+      "current": "蔗计ᴹᵀ"
+    },
+    "sensometri": {
+      "old": "感ˢˢ测ᴹᵀ",
+      "current": "感ˢˢ计ᴹᵀ"
+    },
+    "spektrometri": {
+      "old": "谱测ᴹᵀ",
+      "current": "谱计ᴹᵀ"
+    },
+    "spirometri": {
+      "old": "息测ᴹᵀ",
+      "current": "息计ᴹᵀ"
+    },
+    "stekiometri": {
+      "old": "配比测ᴹᵀ",
+      "current": "配比计ᴹᵀ"
+    },
+    "stereometri": {
+      "old": "立体测ᴹᵀ",
+      "current": "立体计ᴹᵀ"
+    },
+    "telemetri": {
+      "old": "远测ᴹᵀ",
+      "current": "远计ᴹᵀ"
+    },
+    "tensimetri": {
+      "old": "压ᵀ测ᴹᵀ",
+      "current": "压ᵀ计ᴹᵀ"
+    },
+    "termometri": {
+      "old": "热ᵀ测ᴹᵀ",
+      "current": "热ᵀ计ᴹᵀ"
     }
   },
-  "current_csv_sha256": "0679c4e1e25a6500689c3a3d055511ac62e7b9a52b53e40ff556bc6440a5ae15",
-  "current_snippet_csv_sha256": "94e8cf7c59386e2ec3e53f6f872bdcc583912fa3a88479a298948e273ebde45f",
+  "current_csv_sha256": "17e563f8ee4be8ee8b7f9254bf409b12f5382419a7f34455db32af32bfbf9276",
+  "current_snippet_csv_sha256": "0d2808e7e883b5769567efddb0661c0d11a8cd52d881552d1442c8be549c1a9c",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -2293,13 +2473,60 @@
     "中石ᴸᵀ学ᴵ": "mezolitik",
     "新ᴺᴱ石ᴸᵀ学ᴵ": "neolitik",
     "后ᴱ古ᴾ石ᴸᵀ学ᴵ": "epipaleolitik",
-    "中o石ᴸᵀ纪": "mezolitik"
+    "中o石ᴸᵀ纪": "mezolitik",
+    "地ᴳ测ᴹᴱ": "geometr",
+    "围ᴾ测ᴹᴱ": "perimetr",
+    "通ᴰ测ᴹᴱ": "diametr",
+    "米学ᴸᴳ": "metrologi",
+    "等ᴵ米": "izometr",
+    "测ᴹᵀ": "metri",
+    "三角ᵀᴿ测ᴹᵀ": "trigonometri",
+    "适ᴬ测ᴹᵀ": "adaptometri",
+    "气测ᴹᵀ": "aerometri",
+    "碱ᴬ测ᴹᵀ": "alkalometri",
+    "高测ᴹᵀ": "altometri",
+    "高ᴴ测ᴹᵀ": "hipsometri",
+    "风ᴬ测ᴹᵀ": "anemometri",
+    "人ᴬ测ᴹᵀ": "antropometri",
+    "深ᴮ测ᴹᵀ": "batometri",
+    "生ᴮᴼ测ᴹᵀ": "biometri",
+    "环ᶜ测ᴹᵀ": "ciklometri",
+    "密测ᴹᵀ": "densometri",
+    "声ᶠᴼ测ᴹᵀ": "fonometri",
+    "光ᶠ测ᴹᵀ": "fotometri",
+    "地ᴳ测ᴹᵀ": "geometri",
+    "角ᴳ测ᴹᵀ": "goniometri",
+    "重ᴳ测ᴹᵀ": "gravimetri",
+    "引ᴳ测ᴹᵀ": "gravitometri",
+    "水ᴴ测ᴹᵀ": "hidrometri",
+    "湿ᴴᴳ测ᴹᵀ": "higrometri",
+    "涉ᴵ测ᴹᵀ": "interferometri",
+    "等ᴵ测ᴹᵀ": "izometri",
+    "碘测ᴹᵀ": "jodometri",
+    "色测ᴹᵀ": "kolormetri",
+    "色测ᴹᵀᴷᴼ": "kolorometri",
+    "颅测ᴹᵀ": "kraniometri",
+    "冻测ᴹᵀ": "kriometri",
+    "时ᴷ测ᴹᵀ": "kronometri",
+    "视ᴼ测ᴹᵀ": "optometri",
+    "盆测ᴹᵀ": "pelvometri",
+    "平ᴾ测ᴹᵀ": "planimetri",
+    "蔗测ᴹᵀ": "sakarometri",
+    "感ˢˢ测ᴹᵀ": "sensometri",
+    "谱测ᴹᵀ": "spektrometri",
+    "息测ᴹᵀ": "spirometri",
+    "配比测ᴹᵀ": "stekiometri",
+    "立体测ᴹᵀ": "stereometri",
+    "远测ᴹᵀ": "telemetri",
+    "压ᵀ测ᴹᵀ": "tensimetri",
+    "热ᵀ测ᴹᵀ": "termometri",
+    "测ᴹᴱ": "metr"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
-  "current_item_count": 10641,
-  "current_csv_count": 11043,
+  "current_item_count": 10640,
+  "current_csv_count": 11089,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2556,7 +2783,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "dd6d7c3e1c7b9a8b90493e12e5aa80af7844a025",
+  "canonical_source_commit": "a6e227b36ddd137a5236cbc02d78f61112f33e75",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -2610,5 +2837,7 @@
   "sequoia_20261213_manifest": "data/sequoia_20261213.json",
   "sequoia_20261213_manifest_sha256": "81a3ede901d5c3c1e468a23c0830b446bf606f5dca9c81e5de4a6959e33ad60b",
   "grouse_20261214_manifest": "data/grouse_20261214.json",
-  "grouse_20261214_manifest_sha256": "aaea2e662b829c6f983245d4ea2f82d07751fd0f1b36acb241820d15ae4c215b"
+  "grouse_20261214_manifest_sha256": "aaea2e662b829c6f983245d4ea2f82d07751fd0f1b36acb241820d15ae4c215b",
+  "meter_20261216_manifest": "data/meter_20261216.json",
+  "meter_20261216_manifest_sha256": "de79dbb9112718d10f4302332ab12c391edd123cd3642f320a45cc9dad097239"
 }

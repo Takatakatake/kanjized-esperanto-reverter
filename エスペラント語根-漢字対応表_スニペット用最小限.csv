@@ -14,6 +14,7 @@ granulocitemi,粒ᴳᴺ胞ᶜᴵ血ᴱ
 otoskopi,耳ᴼᵀ镜ˢᴷᴼᴵ
 kromolitografi,色ᴷᴹ石ᴸᵀ志ᴳ
 trigonometri,三角ᵀᴿ测ᴹᵀ
+trigonometri,三角ᵀᴿ计ᴹᵀ
 diazotat,二ᴰᴵ氮ᴬ盐ᴬ
 diklorid,二ᴰᴵ氯化ᴵᴰ
 disulfid,二ᴰᴵ硫化ᴵᴰ
@@ -117,6 +118,7 @@ topologi,地ᵀᴾ学ᴸᴳ
 fonogram,声ᶠᴼ字ᴳᴹ
 fonologi,声ᶠᴼ学ᴸᴳ
 fonometri,声ᶠᴼ测ᴹᵀ
+fonometri,声ᶠᴼ计ᴹᵀ
 fonoskop,声ᶠᴼ镜ˢᴷ
 ksenofob,外ᴷˢ怕ᶠᴼ
 ksenartr,外ᴷˢ节ᴬᴿ
@@ -142,6 +144,7 @@ kardiologi,心ᴷᴰ学ᴸᴳ
 kardimiopati,心ᴷᴰ肌病ᴾ
 psikopat,心ᴾˢ病ᴾᴬ
 sensometri,感ˢˢ测ᴹᵀ
+sensometri,感ˢˢ计ᴹᵀ
 tonsilektomi,扁桃ᵀ除ᴱᴷ
 antheli,抗ᴬᴺ日ᴴᴱ
 antiproton,抗ᴬ质子子ᴼ
@@ -166,10 +169,12 @@ kloridemi,氯化ᴵᴰ血ᴱ
 hidrogeolog,水ᴴ地ᴳ学家
 speleologi,洞ˢᴾ学ᴸᴳ
 higrometri,湿ᴴᴳ测ᴹᵀ
+higrometri,湿ᴴᴳ计ᴹᵀ
 higroskop,湿ᴴᴳ镜ˢᴷ
 pirgeometr,火ᴾ地ᴳ计ᴹ
 fiziografi,物理ᶠᴵ志ᴳ
 biometri,生ᴮᴼ测ᴹᵀ
+biometri,生ᴮᴼ计ᴹᵀ
 patologi,病ᴾᴬ学ᴸᴳ
 megavat,百万ᴹᴳ瓦ⱽ
 dermatologi,皮ᴰᵀ学ᴸᴳ
@@ -204,6 +209,7 @@ adenoidit,腺ᴬ似ᴼ炎ᵀ
 adenopati,腺ᴬ病ᴾᴬᴼ
 kromofotografi,色ᴷᴹ拍志ᴳ
 kolorometri,色测ᴹᵀᴷᴼ
+kolorometri,色计ᴹᵀᴷᴼ
 artrologi,节ᴬᴿ学ᴸᴳ
 artropod,节ᴬᴿ足ᴾᴼ
 polenolog,花粉ᴾᴸ学家
@@ -260,6 +266,7 @@ simpatektomi,交感除ᴱᴷ
 akuŝologi,产ᴬ学ᴸᴳ
 antropologi,人ᴬ学ᴸᴳ
 antropometri,人ᴬ测ᴹᵀ
+antropometri,人ᴬ计ᴹᵀ
 dielektrikmetr,介电ᴰ计ᴹ
 pseŭdonim,伪ᴾ名ᴺᴵ
 pseŭdoartr,伪ᴾ节ᴬᴿ
@@ -268,6 +275,7 @@ somatogami,体ˢᵀ配ᴳ
 klaŭstr,修院ᴷᵁ̆
 franj,兄ᶠᴿ女ᴺ
 fotometri,光ᶠ测ᴹᵀ
+fotometri,光ᶠ计ᴹᵀ
 hologram,全ᴴ图ᴳᴹ
 holomorfi,全ᴴ形ᴹᴵ
 panteist,全ᴾ神ᵀ家
@@ -307,6 +315,7 @@ bromid,卤ᴮ化ᴵᴰ
 ovariektomi,卵巢除ᴱᴷ
 baroskop,压ᴮ镜ˢᴷ
 tensimetri,压ᵀ测ᴹᵀ
+tensimetri,压ᵀ计ᴹᵀ
 protozo,原ᴾᵀ兽ᶻ
 protokanajl,原ᴾᵀ恶棍
 antineŭtron,反ᴬ中子ᴺ
@@ -350,6 +359,7 @@ ikonoskop,圣像镜ˢᴷ
 geologi,地ᴳ学ᴸᴳ
 geometr,地ᴳ测ᴹᴱ
 geometri,地ᴳ测ᴹᵀ
+geometri,地ᴳ计ᴹᵀ
 topolog,地ᵀᴾ学家
 topografi,地ᵀᴾ志ᴳ
 topograf,地ᵀᴾ记ᴳ
@@ -394,11 +404,13 @@ petrologi,岩ᴾ学ᴸᴳ
 megateri,巨ᴹᴱ兽ᵀ
 kseroftalmi,干ᴷ目ᴼᶠ
 planimetri,平ᴾ测ᴹᵀ
+planimetri,平ᴾ计ᴹᵀ
 arĥitekt,建筑ᴬᴴ̂
 alotrofi,异ᴬᴸ养ᵀ
 alomorf,异ᴬᴸ形ᴹ
 alopati,异ᴬᴸ病ᴾ
 gravitometri,引ᴳ测ᴹᵀ
+gravitometri,引ᴳ计ᴹᵀ
 morfologi,形ᴹ学ᴸᴳ
 mikroorganism,微器ᴼ主义
 kardioid,心ᴷᴰ似ᴼ
@@ -446,6 +458,7 @@ anarĥi,无政ᴬᴴ̂
 helioskop,日ᴴ镜ˢᴷ
 kronologi,时ᴷ学ᴸᴳ
 kronometri,时ᴷ测ᴹᵀ
+kronometri,时ᴷ计ᴹᵀ
 komatogen,昏ᴷᴹ生ᴳ
 astrologi,星ᴬ学ᴸᴳ
 astronom,星ᴬ学ᴺᴼ
@@ -494,14 +507,17 @@ hidrologi,水ᴴ学ᴸᴳ
 hidrofob,水ᴴ怕ᶠᴼ
 hidrometri,水ᴴ测ᴹᵀ
 hidrosulfit,水ᴴ硫盐ᴵ
+hidrometri,水ᴴ计ᴹᵀ
 sedimentologi,沉ˢ学ᴸᴳ
 speleolog,洞ˢᴾ学家
 reologi,流ᴿ学ᴸᴳ
 eĥin,海胆ᴱᴴ̂
 interferometri,涉ᴵ测ᴹᵀ
+interferometri,涉ᴵ计ᴹᵀ
 limfatism,淋ᴸᵀ主义
 limfocit,淋ᴸ胞ᶜᴵ
 batometri,深ᴮ测ᴹᵀ
+batometri,深ᴮ计ᴹᵀ
 osmozometr,渗计ᴹᴼᴼ
 higrometr,湿ᴴᴳ计ᴹ
 higrograf,湿ᴴᴳ记ᴳ
@@ -519,6 +535,7 @@ termologi,热ᵀ学ᴸᴳ
 termometri,热ᵀ测ᴹᵀ
 termoelektron,热ᵀ电子ᴼ
 termoreguligil,热ᵀ规使具
+termometri,热ᵀ计ᴹᵀ
 termorelajs,热ᵀ转ᴿᴸ
 termoskop,热ᵀ镜ˢᴷ
 filologi,爱ᶠ学ᴸᴳ
@@ -526,6 +543,7 @@ panj,父ᴾᴬ女ᴺ
 fizioterapi,物理ᶠᴵ疗
 rojalism,王ᴿᴶ主义
 ciklometri,环ᶜ测ᴹᵀ
+ciklometri,环ᶜ计ᴹᵀ
 fenomenologi,现ᶠ学ᴸᴳ
 globoskop,球ᴳ镜ˢᴷ
 vathorometr,瓦ⱽ钟计ᴹ
@@ -575,6 +593,7 @@ silikoz,硅ˢᴷ症ᴼ
 silikat,硅ˢᴷ盐ᴬ
 sulfinat,硫ˢᴺ盐ᴬ
 alkalometri,碱ᴬ测ᴹᵀ
+alkalometri,碱ᴬ计ᴹᵀ
 karburator,碳ᴷᴿ具ᴬ
 fosforil,磷ᶠᴿ基ᴵ
 fosfatemi,磷盐ᴬ血ᴱ
@@ -589,6 +608,7 @@ stereotomi,立体切ᵀᴹ
 stereoplanigraf,立体划记ᴳ
 stereofon,立体声ᶠᴼ
 stereometri,立体测ᴹᵀ
+stereometri,立体计ᴹᵀ
 stereoskop,立体镜ˢᴷ
 pedologi,童ᴾ学ᴸᴳ
 pedofili,童ᴾ爱ᶠᴾ
@@ -597,6 +617,7 @@ izomorfi,等ᴵ形ᴹᴵ
 izospin,等ᴵ旋ˢᴺ
 izometri,等ᴵ测ᴹᵀ
 izostaz,等ᴵ滞ˢᶻ
+izometri,等ᴵ计ᴹᵀ
 izopod,等ᴵ足ᴾᴼ
 izocianat,等ᴵ青盐ᴬ
 tendenotomi,筋ᵀ切ᵀᴹ
@@ -707,10 +728,13 @@ epigram,表ᴱ字ᴳᴹ
 epimorfi,表ᴱ形ᴹᴵ
 spektator,观ˢ员ᴬᵀ
 optometri,视ᴼ测ᴹᵀ
+optometri,视ᴼ计ᴹᵀ
 goniometri,角ᴳ测ᴹᵀ
+goniometri,角ᴳ计ᴹᵀ
 keratit,角ᴷᵀ炎ᵀ
 lizosom,解ᴸ体ˢᴹ
 tiksotrop,触ᵀᴷ向ᵀ
+metrologi,计ᴹ学ᴸᴳ
 metronom,计ᴹ律ᴺᴼ
 grafologi,记ᴳ学ᴸᴳ
 diplomologi,证ᴰ学ᴸᴳ
@@ -724,14 +748,17 @@ kondrom,软骨ᴷᴺ瘤
 teleaŭtograf,远自ᴬ记ᴳ
 diktafon,述ᴰ声ᶠᴼ
 adaptometri,适ᴬ测ᴹᵀ
+adaptometri,适ᴬ计ᴹᵀ
 diagram,通ᴰ图ᴳᴹ
 diametr,通ᴰ测ᴹᴱ
 diatermi,通ᴰ温ᵀᴿ
 diaskop,通ᴰ镜ˢᴷ
 takikardi,速ᵀ心ᴷᴰ
 stekiometri,配比测ᴹᵀ
+stekiometri,配比计ᴹᵀ
 enzimologi,酵素学ᴸᴳ
 gravimetri,重ᴳ测ᴹᵀ
+gravimetri,重ᴳ计ᴹᵀ
 dozologi,量ᴰ学ᴸᴳ
 bismutat,金ᴮˢ盐ᴬ
 kromiil,金ᴷᴿ基ᴵ
@@ -756,6 +783,7 @@ fonetism,音ᶠᴼ主义
 fonetik,音ᶠᴼ学ᴵ
 anemogram,风ᴬ图ᴳᴹ
 anemometri,风ᴬ测ᴹᵀ
+anemometri,风ᴬ计ᴹᵀ
 reŭmatologi,风湿学ᴸᴳ
 ezofagoskop,食管镜ˢᴷ
 empirism,验ᴱᴾ主义
@@ -764,6 +792,7 @@ medolit,髓ᴹᴰ炎ᵀ
 medolpati,髓ᴹᴰ病ᴾ
 hipsogram,高ᴴ图ᴳᴹ
 hipsometri,高ᴴ测ᴹᵀ
+hipsometri,高ᴴ计ᴹᵀ
 altimetr,高计ᴹᴬᴵ
 iktiolog,鱼ᴵᴷ学家
 iĥtiosaŭr,鱼龙ᴵᴴ̂
@@ -843,6 +872,7 @@ agronom,农学ᴺᴼ
 mitrit,冠ᴹ炎ᵀ
 glaciologi,冰学ᴸᴳ
 kriometri,冻测ᴹᵀ
+kriometri,冻计ᴹᵀ
 krioskopi,冻镜ˢᴷ
 decigram,分ᴰᶜ克
 decilitr,分ᴰᶜ升
@@ -923,6 +953,7 @@ bursit,囊ᴮ炎ᵀ
 foliklit,囊ᶠ炎ᵀ
 etiolog,因ᴱ学家
 pericikl,围ᴾ环ᶜ
+perimetr,围ᴾ计ᴹ
 pedolog,土ᴾ学家
 grundologi,土学ᴸᴳ
 orikteropod,土豚ᴼᴰ
@@ -937,6 +968,7 @@ geolog,地ᴳ学家
 geoterm,地ᴳ热ᵀ
 geofizik,地ᴳ物理
 geosfer,地ᴳ球ˢ
+geometr,地ᴳ计ᴹ
 geograf,地ᴳ记ᴳ
 kadastr,地籍ᴷᴰ
 metropoliten,地铁ᴹᴾ
@@ -984,6 +1016,7 @@ uterit,宫ᵁ炎ᵀ
 deĉifr,密ᴰᶜ̂
 densometri,密测ᴹᵀ
 treponem,密螺旋体
+densometri,密计ᴹᵀ
 oligomer,寡ᴼ链节
 aktinometr,射ᴬ计ᴹ
 radiolog,射ᴿ学家
@@ -1033,6 +1066,7 @@ seksolog,性ˢ学家
 venere,性病ⱽᴱ
 spirometri,息测ᴹᵀ
 polipoz,息肉症ᴼ
+spirometri,息计ᴹᵀ
 pesimism,悲ᴾ主义
 ideogram,意字ᴳᴹ
 ideologi,意学ᴸᴳ
@@ -1187,6 +1221,7 @@ aerolit,气石ᴸᵀ
 trakeofit,气管植ᶠ
 trakeit,气管炎ᵀ
 aeronaŭt,气航ᴺᴬ
+aerometri,气计ᴹᵀ
 sulfamat,氨硫盐ᴬ
 azotemi,氮ᴬ血ᴱ
 nitrid,氮化ᴵᴰ
@@ -1294,6 +1329,7 @@ sapozid,皂糖ᴼ子
 dermit,皮ᴰ炎ᵀ
 kortikotrop,皮ᴷ向ᵀ
 pelvometri,盆测ᴹᵀ
+pelvometri,盆计ᴹᵀ
 halofit,盐ᴴ植ᶠ
 palpebrit,目皮炎ᵀ
 cekumit,盲肠炎ᵀ
@@ -1317,6 +1353,7 @@ skleroz,硬ˢ症ᴼ
 zepelin,硬式飞艇
 jodid,碘化ᴵᴰ
 jodometri,碘测ᴹᵀ
+jodometri,碘计ᴹᵀ
 alkaloid,碱ᴬ似ᴼ
 karbonid,碳化ᴵᴰ
 magnetofon,磁声ᶠᴼ
@@ -1342,6 +1379,7 @@ izotrop,等ᴵ向ᵀ
 izomorf,等ᴵ形ᴹ
 izokron,等ᴵ时ᴷ
 izoterm,等ᴵ热ᵀ
+izometr,等ᴵ计ᴹ
 izoglos,等ᴵ语ᴳ
 tendenit,筋ᵀ炎ᵀ
 uzurpator,篡员ᴬᵀ
@@ -1461,6 +1499,7 @@ naŭtik,航ᴺᵁ̆
 jaĥt,艇ᴶᴴ̂
 eŭritm,良ᴱ律ᴿ
 kolormetri,色测ᴹᵀ
+kolormetri,色计ᴹᵀ
 gangliit,节ᴳ炎ᵀ
 aŭrikul,花ᴬᵁ̆
 polen,花粉ᴾᴸ
@@ -1568,6 +1607,7 @@ stafilokok,葡萄球菌
 ŝalot,葱ˢ̂ᴸ
 sakarometri,蔗测ᴹᵀ
 sakaromicet,蔗菌ᴹᶜ
+sakarometri,蔗计ᴹᵀ
 balanit,藤壶炎ᵀ
 kaŭlerp,藻ᴷᵁ̆
 karafit,藻ᴷ植ᶠ
@@ -1616,6 +1656,7 @@ kateĥiz,诲ᴷᴴ̂
 proverbologi,谚学ᴸᴳ
 spektrogram,谱图ᴳᴹ
 spektrometri,谱测ᴹᵀ
+spektrometri,谱计ᴹᵀ
 spektroskop,谱镜ˢᴷ
 glutamat,谷氨盐ᴬ
 pizolit,豌石ᴸᵀ
@@ -1633,12 +1674,14 @@ telekinez,远动ᴷᶻ
 telefon,远声ᶠᴼ
 telefotograf,远拍记ᴳ
 telemetri,远测ᴹᵀ
+telemetri,远计ᴹᵀ
 teleskop,远镜ˢᴷ
 moderator,适ᴹ具ᴬ
 rekursi,递归ᴿˢ
 diakron,通ᴰ时ᴷ
 diagenez,通ᴰ源ᴳ
 diaterm,通ᴰ热ᵀ
+diametr,通ᴰ计ᴹ
 takimetr,速ᵀ计ᴹ
 takigraf,速ᵀ记ᴳ
 gametofit,配子植ᶠ
@@ -1676,6 +1719,7 @@ fonetist,音ᶠᴼ家
 budĝet,预算ᴮᴰ
 kraniologi,颅学ᴸᴳ
 kraniometri,颅测ᴹᵀ
+kraniometri,颅计ᴹᵀ
 anemometr,风ᴬ计ᴹ
 reŭmatism,风湿主义
 reŭmatolog,风湿学家
@@ -1690,6 +1734,7 @@ epifizit,骨端炎ᵀ
 ostektomi,骨除ᴱᴷ
 hipsometr,高ᴴ计ᴹ
 altometri,高测ᴹᵀ
+altometri,高计ᴹᵀ
 demonomani,魔ᴰᴹ狂
 sardin,鱼ˢᴬᴿ
 seriol,鱼ˢᴱᴿ
@@ -3932,6 +3977,7 @@ breĉi,角砾岩
 tikso,触ᵀᴷ
 dialektolog,言学家
 avert,警ᴬⱽ
+metri,计ᴹᵀ
 kogn,认ᴷᴳ
 konfes,认ᴷᶠ
 konsili,议ᴷᴵ
@@ -8922,6 +8968,7 @@ glos,舌ᴳ
 tang,舞ᵀ
 spat,苞ˢ
 sakr,荐ˢ
+metr,计ᴹ
 log,诱ᴸ
 piĉ,调ᴾ
 ergot,距ᴱ
@@ -8938,7 +8985,6 @@ sol,液ˢ
 bat,深ᴮ
 oz,糖ᴼ
 sin,自ˢ
-metr,计ᴹ
 glos,语ᴳ
 log,志ᴸ
 log,话ᴸ
