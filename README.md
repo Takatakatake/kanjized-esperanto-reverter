@@ -1,3 +1,7 @@
+## 2026-12-16
+
+長さの単位は米、計測・計器は计ᴹ、測定法は计ᴹᵀです。例えば 热ᵀ计ᴹo は termometro、热ᵀ计ᴹᵀo は termometrio に戻ります。直前の46表記と語中の 测ᴹᴱ も新版で復元できます。固定旧版は従来の辞書で読みます。
+
 ## 2026-12-14
 
 新版では 野鸡o を bonazio、野鸡ᵀo を tetrao、野鸡ᴾo を poliplektro と読みます。数詞の 四ᵀᴬ は従来どおりです。三角o は triangulo、三角ᵀᴿo は trigono、三角ᵀᴿ测ᴹᵀo は trigonometrio です。旧原稿の 野鸡o を tetrao、三角o を trigonometrio と読むには固定旧版を選んでください。
