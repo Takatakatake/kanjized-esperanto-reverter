@@ -403,6 +403,19 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
         ("blastocer", "鹿ᴮᴸ", "兽ᴮˢ", "20261212"),
         ("barbaden", "蔓ᴮ", "西番莲", "20261212"),
         ("dikotom", "二ᴰᴷ切ᵀᴼ", "叉ᴰ", "20261212"),
+        ("efedr", "麻黄", "木ᴱᶠ", "20261216"),
+        ("pteraspid", "翅甲", "翼甲", "20261216"),
+        ("pteraspidmorf", "翅甲形ᴹ", "翼甲形ᴹ", "20261216"),
+        ("ikon", "像ᴵ", "圣像", "20261216"),
+        ("grapfrukt", "柑ᴳ", "果ᴳᴿ", "20261216"),
+        ("pampelmus", "柑ᴾ", "果ᴾ", "20261216"),
+        ("komedi", "喜剧", "剧ᴷ", "20261216"),
+        ("tragedi", "悲剧", "悲ᵀ", "20261216"),
+        ("ikonografi", "像ᴵ志ᴳ", "圣像志ᴳ", "20261216"),
+        ("ikonoklast", "像ᴵ屑", "圣像屑", "20261216"),
+        ("ikonologi", "像ᴵ学ᴸᴳ", "圣像学ᴸᴳ", "20261216"),
+        ("ikonoskop", "像ᴵ镜ˢᴷ", "圣像镜ˢᴷ", "20261216"),
+        ("ikonostaz", "像ᴵ滞ˢᶻ", "圣像滞ˢᶻ", "20261216"),
         ("geometr", "地ᴳ计ᴹ", "地ᴳ测ᴹᴱ", "20261216"),
         ("perimetr", "围ᴾ计ᴹ", "围ᴾ测ᴹᴱ", "20261216"),
         ("diametr", "通ᴰ计ᴹ", "通ᴰ测ᴹᴱ", "20261216"),
@@ -597,6 +610,15 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
             raise ValueError(f"Conflicting learner form {key}")
         rows.append({"kanji": key, "esperanto": reading, "priority": 0,
                      "source_root": reading, "source_line": "learner-form:20261212"})
+    # Chemical in is word-specific. Never expose 碱ᴵ as a standalone suffix.
+    for key, owner in (("麻黄", "efedr"), ("麻黄碱", "efedrin"), ("伪ᴾ", "pseŭdo"), ("女", "in")):
+        if key not in owners or owners[key]["esperanto"] != owner:
+            raise ValueError(f"Unexpected ephedrine component owner for {key}")
+    for key, reading in (("麻黄碱ᴵ", "efedrin"), ("伪ᴾ麻黄碱ᴵ", "pseŭdoefedrin")):
+        if key in owners:
+            raise ValueError(f"Conflicting learner form {key}")
+        rows.append({"kanji": key, "esperanto": reading, "priority": 0,
+                     "source_root": reading, "source_line": "learner-form:20261216"})
     # Whole normal spellings consume the learner gloss 基 as part of 丙基.
     # A plain leading 异 here belongs to fremd; the marked spelling belongs to izo.
     for key, owner in (("异丙", "izopropil"), ("异", "fremd"), ("丙", "propil"), ("等ᴵ", "izo"), ("等", "egal")):

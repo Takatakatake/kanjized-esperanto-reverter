@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "meter-20261216",
+  "revision": "ephedra-20261216",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "f7ac2b47b1e72a42549ae183acb2a31ca96507f7b5b18b4d4abc448594ae7805",
+  "monaco_all_sha256": "3463ba3c6aaca4e5ca7f9cd566dac6f06905af9badef4efedf706e6515e9f484",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "a2a80c7a0f3d414cca6c206d2e248b22f1e9febc7e7c7049f7edf4af9a2c496c",
+  "canonical_sidecar_sha256": "41ca038c94a71f0d43c057f87f3de3fd9e89d75977ab46502d3d9a94e0bd7adb",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2080,10 +2080,62 @@
     "termometri": {
       "old": "热ᵀ测ᴹᵀ",
       "current": "热ᵀ计ᴹᵀ"
+    },
+    "efedr": {
+      "old": "木ᴱᶠ",
+      "current": "麻黄"
+    },
+    "pteraspid": {
+      "old": "翼甲",
+      "current": "翅甲"
+    },
+    "pteraspidmorf": {
+      "old": "翼甲形ᴹ",
+      "current": "翅甲形ᴹ"
+    },
+    "ikon": {
+      "old": "圣像",
+      "current": "像ᴵ"
+    },
+    "grapfrukt": {
+      "old": "果ᴳᴿ",
+      "current": "柑ᴳ"
+    },
+    "pampelmus": {
+      "old": "果ᴾ",
+      "current": "柑ᴾ"
+    },
+    "komedi": {
+      "old": "剧ᴷ",
+      "current": "喜剧"
+    },
+    "tragedi": {
+      "old": "悲ᵀ",
+      "current": "悲剧"
+    },
+    "ikonografi": {
+      "old": "圣像志ᴳ",
+      "current": "像ᴵ志ᴳ"
+    },
+    "ikonoklast": {
+      "old": "圣像屑",
+      "current": "像ᴵ屑"
+    },
+    "ikonologi": {
+      "old": "圣像学ᴸᴳ",
+      "current": "像ᴵ学ᴸᴳ"
+    },
+    "ikonoskop": {
+      "old": "圣像镜ˢᴷ",
+      "current": "像ᴵ镜ˢᴷ"
+    },
+    "ikonostaz": {
+      "old": "圣像滞ˢᶻ",
+      "current": "像ᴵ滞ˢᶻ"
     }
   },
-  "current_csv_sha256": "17e563f8ee4be8ee8b7f9254bf409b12f5382419a7f34455db32af32bfbf9276",
-  "current_snippet_csv_sha256": "0d2808e7e883b5769567efddb0661c0d11a8cd52d881552d1442c8be549c1a9c",
+  "current_csv_sha256": "ccdf1cce20acfc54411dcff58800069d218488cb8a8a386f23b525c9e55a35eb",
+  "current_snippet_csv_sha256": "bcda72bcbf9d61ddf9d371a4025dc5acd04791f7e9b268e5d872241c95c5c94f",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -2520,13 +2572,28 @@
     "远测ᴹᵀ": "telemetri",
     "压ᵀ测ᴹᵀ": "tensimetri",
     "热ᵀ测ᴹᵀ": "termometri",
-    "测ᴹᴱ": "metr"
+    "测ᴹᴱ": "metr",
+    "木ᴱᶠ": "efedr",
+    "翼甲": "pteraspid",
+    "翼甲形ᴹ": "pteraspidmorf",
+    "圣像": "ikon",
+    "果ᴳᴿ": "grapfrukt",
+    "果ᴾ": "pampelmus",
+    "剧ᴷ": "komedi",
+    "悲ᵀ": "tragedi",
+    "圣像志ᴳ": "ikonografi",
+    "圣像屑": "ikonoklast",
+    "圣像学ᴸᴳ": "ikonologi",
+    "圣像镜ˢᴷ": "ikonoskop",
+    "圣像滞ˢᶻ": "ikonostaz",
+    "麻黄碱ᴵ": "efedrin",
+    "伪ᴾ麻黄碱ᴵ": "pseŭdoefedrin"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10640,
-  "current_csv_count": 11089,
+  "current_csv_count": 11104,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2783,7 +2850,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "a6e227b36ddd137a5236cbc02d78f61112f33e75",
+  "canonical_source_commit": "fa7b4372fd18a4a087bef7988a2640c0802123cf",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -2839,5 +2906,7 @@
   "grouse_20261214_manifest": "data/grouse_20261214.json",
   "grouse_20261214_manifest_sha256": "aaea2e662b829c6f983245d4ea2f82d07751fd0f1b36acb241820d15ae4c215b",
   "meter_20261216_manifest": "data/meter_20261216.json",
-  "meter_20261216_manifest_sha256": "de79dbb9112718d10f4302332ab12c391edd123cd3642f320a45cc9dad097239"
+  "meter_20261216_manifest_sha256": "de79dbb9112718d10f4302332ab12c391edd123cd3642f320a45cc9dad097239",
+  "ephedra_20261216_manifest": "data/ephedra_20261216.json",
+  "ephedra_20261216_manifest_sha256": "916559bb0923d9824a81349ebcab9d6a22a71c4d1cc3930f71a0a70584e3e8ef"
 }

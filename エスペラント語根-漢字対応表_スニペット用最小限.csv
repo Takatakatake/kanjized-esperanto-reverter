@@ -85,6 +85,7 @@ dipod,二ᴰᴵ足ᴾᴼ
 dikotom,二ᴰᴷ切ᵀᴼ
 nefoskop,云ᴺᶠ镜ˢᴷ
 antropomorfism,人ᴬ形ᴹ主义
+pseŭdoefedrin,伪ᴾ麻黄碱ᴵ
 fototropism,光ᶠ向ᵀ主义
 panteism,全ᴾ神ᵀ主义
 sinonimik,共ˢ名ᴼ学ᴵ
@@ -273,6 +274,9 @@ pseŭdoartr,伪ᴾ节ᴬᴿ
 pseŭdopod,伪ᴾ足ᴾᴼ
 somatogami,体ˢᵀ配ᴳ
 klaŭstr,修院ᴷᵁ̆
+ikonologi,像ᴵ学ᴸᴳ
+ikonostaz,像ᴵ滞ˢᶻ
+ikonoskop,像ᴵ镜ˢᴷ
 franj,兄ᶠᴿ女ᴺ
 fotometri,光ᶠ测ᴹᵀ
 fotometri,光ᶠ计ᴹᵀ
@@ -842,6 +846,7 @@ homoteti,位似ᴴᴵ
 tujon,侧柏ᵀᴼ
 vaĉ,值ⱽᶜ̂
 hipnoz,催眠ᴴᶻ
+ikonografi,像ᴵ志ᴳ
 megommetr,兆ᴹ计ᴹ
 precedent,先例ᴾᵀ
 fotokemi,光ᶠ化学
@@ -1430,6 +1435,7 @@ pteridi,羊齿ᴾᴵ
 polistik,羊齿ᴾᴸ
 platiceri,羊齿ᴾᵀ
 cistopterid,羊齿ᶜˢ
+pteraspidmorf,翅甲形ᴹ
 pteropod,翅足ᴾᴼ
 pteraspidmorf,翼甲形ᴹ
 pubi,耻骨ᴾᴵ
@@ -1755,6 +1761,7 @@ ptilonorink,鸟ᴾᵀᴵ
 ĉifĉaf,鸟ᶜ̂ᶠ
 kasuar,鹤鸵ᴷˢ
 maltoz,麦芽糖ᴼ
+efedrin,麻黄碱ᴵ
 buterometr,黄油计ᴹ
 melanemi,黑ᴹ血ᴱ
 timpanit,鼓室炎ᵀ
@@ -1901,6 +1908,7 @@ pup,偶ᴾᴾ
 kleptomani,偷ᴷ狂
 hipnototerapi,催眠疗
 arogant,傲ᴬᴺ
+ikonoklast,像ᴵ屑
 monak,僧ᴹᴷ
 vokoid,元ⱽᴰ
 fototerapi,光ᶠ疗
@@ -4930,6 +4938,7 @@ afrodizi,催情
 hipnot,催眠
 orgojl,傲ᴼ
 statu,像ˢ
+ikon,像ᴵ
 bonz,僧ᴮ
 cenobit,僧ᶜ
 muskardin,僵病
@@ -5443,6 +5452,7 @@ laring,喉ᴸ
 stertor,喘ˢ
 dispne,喘ᴰ
 jubil,喜ᴶ
+komedi,喜剧
 erupci,喷ᴱ
 jet,喷ᴶ
 tern,喷ᵀ
@@ -6027,6 +6037,7 @@ rimors,悔ᴿ
 delic,悦ᴰ
 pesim,悲ᴾ
 tragedi,悲ᵀ
+tragedi,悲剧
 afekci,情ᴬ
 emoci,情ᴱ
 humor,情ᴴ
@@ -6485,6 +6496,8 @@ ial,某因
 iam,某时
 iel,某样
 iom,某量
+grapfrukt,柑ᴳ
+pampelmus,柑ᴾ
 fortunel,柑ᶠ
 kontaĝ,染ᴷ
 tinktur,染ᵀ
@@ -7553,6 +7566,7 @@ greg,群ᴳ
 hord,群ᴴ
 arkipelag,群岛
 volan,羽ⱽ
+pteraspid,翅甲
 paŭt,翘嘴
 lop,翻ᴸ
 envergur,翼展
@@ -8844,6 +8858,7 @@ ergot,麦角
 narkot,麻ᴺ
 ricin,麻ᴿ
 lepr,麻风
+efedr,麻黄
 buks,黄杨
 buter,黄油
 ksantom,黄瘤

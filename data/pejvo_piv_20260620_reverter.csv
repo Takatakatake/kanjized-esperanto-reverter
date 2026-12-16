@@ -86,6 +86,7 @@ dipod,二ᴰᴵ足ᴾᴼ,0,dipod,10244
 dikotom,二ᴰᴷ切ᵀᴼ,0,dikotom,2999
 nefoskop,云ᴺᶠ镜ˢᴷ,0,nefoskop,9697
 antropomorfism,人ᴬ形ᴹ主义,0,antropomorfism,8814
+pseŭdoefedrin,伪ᴾ麻黄碱ᴵ,0,pseŭdoefedrin,learner-form:20261216
 fototropism,光ᶠ向ᵀ主义,0,fototropism,9180
 panteism,全ᴾ神ᵀ主义,0,panteism,9807
 sinonimik,共ˢ名ᴼ学ᴵ,0,sinonimik,10013
@@ -274,6 +275,9 @@ pseŭdoartr,伪ᴾ节ᴬᴿ,0,pseu^doartr,9924
 pseŭdopod,伪ᴾ足ᴾᴼ,0,pseu^dopod,9926
 somatogami,体ˢᵀ配ᴳ,0,somatogami,10024
 klaŭstr,修院ᴷᵁ̆,0,klau^str,6710
+ikonologi,像ᴵ学ᴸᴳ,0,ikonologi,9381
+ikonostaz,像ᴵ滞ˢᶻ,0,ikonostaz,9383
+ikonoskop,像ᴵ镜ˢᴷ,0,ikonoskop,9382
 franj,兄ᶠᴿ女ᴺ,0,franj,10430
 fotometri,光ᶠ测ᴹᵀ,0,fotometri,reverse-alias:20261216
 fotometri,光ᶠ计ᴹᵀ,0,fotometri,9171
@@ -354,9 +358,9 @@ periheli,围ᴾ日ᴴᴱ,0,periheli,9830
 perimetr,围ᴾ测ᴹᴱ,0,perimetr,reverse-alias:20261216
 perisperm,围ᴾ种ˢᴿ,0,perisperm,9836
 periskop,围ᴾ镜ˢᴷ,0,periskop,9835
-ikonologi,圣像学ᴸᴳ,0,ikonologi,9381
-ikonostaz,圣像滞ˢᶻ,0,ikonostaz,9383
-ikonoskop,圣像镜ˢᴷ,0,ikonoskop,9382
+ikonologi,圣像学ᴸᴳ,0,ikonologi,reverse-alias:20261216
+ikonostaz,圣像滞ˢᶻ,0,ikonostaz,reverse-alias:20261216
+ikonoskop,圣像镜ˢᴷ,0,ikonoskop,reverse-alias:20261216
 geologi,地ᴳ学ᴸᴳ,0,geologi,9221
 geometr,地ᴳ测ᴹᴱ,0,geometr,reverse-alias:20261216
 geometri,地ᴳ测ᴹᵀ,0,geometri,reverse-alias:20261216
@@ -843,6 +847,7 @@ homoteti,位似ᴴᴵ,0,homoteti,7865
 tujon,侧柏ᵀᴼ,0,tujon,10169
 vaĉ,值ⱽᶜ̂,0,vac^,231
 hipnoz,催眠ᴴᶻ,0,hipnoz,6436
+ikonografi,像ᴵ志ᴳ,0,ikonografi,9379
 megommetr,兆ᴹ计ᴹ,0,megommetr,9603
 precedent,先例ᴾᵀ,0,precedent,8421
 fotokemi,光ᶠ化学,0,fotokemi,9168
@@ -960,7 +965,7 @@ grundologi,土学ᴸᴳ,0,grundologi,9263
 orikteropod,土豚ᴼᴰ,0,orikteropod,1510
 hagiografi,圣ᴴ志ᴳ,0,hagiografi,9265
 hagiograf,圣ᴴ记ᴳ,0,hagiograf,9264
-ikonografi,圣像志ᴳ,0,ikonografi,9379
+ikonografi,圣像志ᴳ,0,ikonografi,reverse-alias:20261216
 ontogenez,在ᴼ源ᴳ,0,ontogenez,9745
 geodinamik,地ᴳ力ᴰ,0,geodinamik,9213
 geokemi,地ᴳ化学,0,geokemi,9217
@@ -1431,8 +1436,9 @@ pteridi,羊齿ᴾᴵ,0,pteridi,6319
 polistik,羊齿ᴾᴸ,0,polistik,6326
 platiceri,羊齿ᴾᵀ,0,platiceri,6327
 cistopterid,羊齿ᶜˢ,0,cistopterid,6332
+pteraspidmorf,翅甲形ᴹ,0,pteraspidmorf,9929
 pteropod,翅足ᴾᴼ,0,pteropod,9931
-pteraspidmorf,翼甲形ᴹ,0,pteraspidmorf,9929
+pteraspidmorf,翼甲形ᴹ,0,pteraspidmorf,reverse-alias:20261216
 pubi,耻骨ᴾᴵ,0,pubi,6431
 enterit,肠ᴱ炎ᵀ,0,enterit,9385
 enteralgi,肠ᴱ痛ᴬ,0,enteralgi,9084
@@ -1756,6 +1762,7 @@ ptilonorink,鸟ᴾᵀᴵ,0,ptilonorink,1138
 ĉifĉaf,鸟ᶜ̂ᶠ,0,c^ifc^af,1088
 kasuar,鹤鸵ᴷˢ,0,kasuar,8492
 maltoz,麦芽糖ᴼ,0,maltoz,10385
+efedrin,麻黄碱ᴵ,0,efedrin,learner-form:20261216
 buterometr,黄油计ᴹ,0,buterometr,8933
 melanemi,黑ᴹ血ᴱ,0,melanemi,9610
 timpanit,鼓室炎ᵀ,0,timpanit,10134
@@ -1902,6 +1909,7 @@ pup,偶ᴾᴾ,0,pup,1947
 kleptomani,偷ᴷ狂,0,kleptomani,10290
 hipnototerapi,催眠疗,0,hipnototerapi,9340
 arogant,傲ᴬᴺ,0,arogant,4477
+ikonoklast,像ᴵ屑,0,ikonoklast,9380
 monak,僧ᴹᴷ,0,monak,6167
 vokoid,元ⱽᴰ,0,vokoid,4918
 fototerapi,光ᶠ疗,0,fototerapi,9177
@@ -2171,7 +2179,7 @@ saturn,土ˢᵀ,0,saturn,636
 grundolog,土学家,0,grundolog,9262
 grundgenez,土源ᴳ,0,grundgenez,9260
 sakral,圣ˢᴷ,0,sakral,3220
-ikonoklast,圣像屑,0,ikonoklast,9380
+ikonoklast,圣像屑,0,ikonoklast,reverse-alias:20261216
 sakristi,圣器室,0,sakristi,8236
 eŭkaristi,圣餐ᴱ,0,eu^karisti,7087
 ĉe,在ᶜ̂,0,ĉe,97
@@ -2592,7 +2600,7 @@ eritren,木ᴱᴺ,0,eritren,464
 epakrid,木ᴱᴾ,0,epakrid,463
 ereti,木ᴱᴿ,0,ereti,424
 eŭkalipt,木ᴱᵀ,0,eŭkalipt,628
-efedr,木ᴱᶠ,0,efedr,423
+efedr,木ᴱᶠ,0,efedr,reverse-alias:20261216
 grosulari,木ᴳˢ,0,grosulari,reverse-alias:20261121
 gardeni,木ᴳᴱ,0,gardeni,627
 gink,木ᴳᴷ,0,gink,620
@@ -2760,7 +2768,7 @@ analitik,析ᴬᵀ,0,analitik,4465
 sorp,果ˢᴿ,0,sorp,366
 aliz,果ᴬᴸ,0,aliz,1199
 graviol,果ᴳᴸ,0,graviol,1211
-grapfrukt,果ᴳᴿ,0,grapfrukt,1204
+grapfrukt,果ᴳᴿ,0,grapfrukt,reverse-alias:20261216
 kurm,果ᴷᴿ,0,kurm,1210
 loganber,果ᴸᴳ,0,loganber,1213
 mespil,果ᴹˢ,0,mespil,1202
@@ -4931,6 +4939,7 @@ afrodizi,催情,0,afrodizi,6721
 hipnot,催眠,0,hipnot,6435
 orgojl,傲ᴼ,0,orgojl,4478
 statu,像ˢ,0,statu,945
+ikon,像ᴵ,0,ikon,6202
 bonz,僧ᴮ,0,bonz,6166
 cenobit,僧ᶜ,0,cenobit,6168
 muskardin,僵病,0,muskardin,7678
@@ -5157,7 +5166,7 @@ spad,剑ˢ,0,spad,5642
 rapir,剑ᴿ,0,rapir,5643
 skeĉ,剧ˢ,0,skeĉ,3714
 dram,剧ᴰ,0,dram,3712
-komedi,剧ᴷ,0,komedi,3713
+komedi,剧ᴷ,0,komedi,reverse-alias:20261216
 melodram,剧ᴹ,0,melodram,3716
 fars,剧ᶠ,0,fars,3715
 dramaturg,剧作,0,dramaturg,8606
@@ -5444,6 +5453,7 @@ laring,喉ᴸ,0,laring,3967
 stertor,喘ˢ,0,stertor,7560
 dispne,喘ᴰ,0,dispne,7561
 jubil,喜ᴶ,0,jubil,794
+komedi,喜剧,0,komedi,3713
 erupci,喷ᴱ,0,erupci,4782
 jet,喷ᴶ,0,jet,4780
 tern,喷ᵀ,0,tern,4781
@@ -5509,7 +5519,7 @@ orikterop,土豚,0,orikterop,1507
 kaki,土黄,0,kaki,8263
 hagi,圣ᴴ,0,hagi,3219
 kanoniz,圣ᴷ,0,kanoniz,3218
-ikon,圣像,0,ikon,6202
+ikon,圣像,0,ikon,reverse-alias:20261216
 anglikan,圣公,0,anglikan,7520
 sakristi,圣器,0,sakristi,reverse-alias:20261114
 sakrament,圣礼,0,sakrament,7671
@@ -6027,7 +6037,8 @@ kontrici,悔ᴷ,0,kontrici,4681
 rimors,悔ᴿ,0,rimors,4680
 delic,悦ᴰ,0,delic,8052
 pesim,悲ᴾ,0,pesim,4929
-tragedi,悲ᵀ,0,tragedi,4927
+tragedi,悲ᵀ,0,tragedi,reverse-alias:20261216
+tragedi,悲剧,0,tragedi,4927
 afekci,情ᴬ,0,afekci,3417
 emoci,情ᴱ,0,emoci,3415
 humor,情ᴴ,0,humor,3414
@@ -6460,7 +6471,7 @@ lici,果ᴸ,0,lici,1200
 mirtel,果ᴹ,0,mirtel,1196
 nuks,果ᴺ,0,nuks,1191
 oksikok,果ᴼ,0,oksikok,1207
-pampelmus,果ᴾ,0,pampelmus,1205
+pampelmus,果ᴾ,0,pampelmus,reverse-alias:20261216
 rezult,果ᴿ,0,rezult,1193
 citron,果ᶜ,0,citron,reverse-alias:20261127
 hort,果园,0,hort,8629
@@ -6486,6 +6497,8 @@ ial,某因,0,ial,36
 iam,某时,0,iam,33
 iel,某样,0,iel,37
 iom,某量,0,iom,34
+grapfrukt,柑ᴳ,0,grapfrukt,1204
+pampelmus,柑ᴾ,0,pampelmus,1205
 fortunel,柑ᶠ,0,fortunel,567
 kontaĝ,染ᴷ,0,kontag^,5678
 tinktur,染ᵀ,0,tinktur,5677
@@ -7554,10 +7567,11 @@ greg,群ᴳ,0,greg,223
 hord,群ᴴ,0,hord,224
 arkipelag,群岛,0,arkipelag,8286
 volan,羽ⱽ,0,volan,2071
+pteraspid,翅甲,0,pteraspid,7298
 paŭt,翘嘴,0,pau^t,8249
 lop,翻ᴸ,0,lop,4057
 envergur,翼展,0,envergur,8655
-pteraspid,翼甲,0,pteraspid,7298
+pteraspid,翼甲,0,pteraspid,reverse-alias:20261216
 senil,老ˢ,0,senil,4915
 old,老ᴼ,0,old,4916
 geriatr,老医,0,geriatr,8609
@@ -8845,6 +8859,7 @@ ergot,麦角,0,ergot,6454
 narkot,麻ᴺ,0,narkot,6517
 ricin,麻ᴿ,0,ricin,6518
 lepr,麻风,0,lepr,7406
+efedr,麻黄,0,efedr,423
 buks,黄杨,0,buks,7477
 buter,黄油,0,buter,2147
 ksantom,黄瘤,0,ksantom,7987

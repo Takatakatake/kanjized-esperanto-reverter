@@ -1,0 +1,218 @@
+{
+  "revision": "ephedra-20261216",
+  "changes": {
+    "efedr": {
+      "old": "木ᴱᶠ",
+      "current": "麻黄"
+    },
+    "pteraspid": {
+      "old": "翼甲",
+      "current": "翅甲"
+    },
+    "pteraspidmorf": {
+      "old": "翼甲形ᴹ",
+      "current": "翅甲形ᴹ"
+    },
+    "ikon": {
+      "old": "圣像",
+      "current": "像ᴵ"
+    },
+    "grapfrukt": {
+      "old": "果ᴳᴿ",
+      "current": "柑ᴳ"
+    },
+    "pampelmus": {
+      "old": "果ᴾ",
+      "current": "柑ᴾ"
+    },
+    "komedi": {
+      "old": "剧ᴷ",
+      "current": "喜剧"
+    },
+    "tragedi": {
+      "old": "悲ᵀ",
+      "current": "悲剧"
+    },
+    "ikonografi": {
+      "old": "圣像志ᴳ",
+      "current": "像ᴵ志ᴳ"
+    },
+    "ikonoklast": {
+      "old": "圣像屑",
+      "current": "像ᴵ屑"
+    },
+    "ikonologi": {
+      "old": "圣像学ᴸᴳ",
+      "current": "像ᴵ学ᴸᴳ"
+    },
+    "ikonoskop": {
+      "old": "圣像镜ˢᴷ",
+      "current": "像ᴵ镜ˢᴷ"
+    },
+    "ikonostaz": {
+      "old": "圣像滞ˢᶻ",
+      "current": "像ᴵ滞ˢᶻ"
+    }
+  },
+  "group_counts": {
+    "像": [
+      2,
+      3
+    ],
+    "像ᴵ学ᴸᴳ": [
+      0,
+      1
+    ],
+    "像ᴵ屑": [
+      0,
+      1
+    ],
+    "像ᴵ志ᴳ": [
+      0,
+      1
+    ],
+    "像ᴵ滞ˢᶻ": [
+      0,
+      1
+    ],
+    "像ᴵ镜ˢᴷ": [
+      0,
+      1
+    ],
+    "剧": [
+      6,
+      5
+    ],
+    "喜剧": [
+      0,
+      1
+    ],
+    "圣像": [
+      1,
+      0
+    ],
+    "圣像学ᴸᴳ": [
+      1,
+      0
+    ],
+    "圣像屑": [
+      1,
+      0
+    ],
+    "圣像志ᴳ": [
+      1,
+      0
+    ],
+    "圣像滞ˢᶻ": [
+      1,
+      0
+    ],
+    "圣像镜ˢᴷ": [
+      1,
+      0
+    ],
+    "悲": [
+      5,
+      4
+    ],
+    "悲剧": [
+      0,
+      1
+    ],
+    "木": [
+      244,
+      243
+    ],
+    "果": [
+      24,
+      22
+    ],
+    "柑": [
+      2,
+      4
+    ],
+    "翅甲": [
+      0,
+      1
+    ],
+    "翅甲形ᴹ": [
+      0,
+      1
+    ],
+    "翼甲": [
+      1,
+      0
+    ],
+    "翼甲形ᴹ": [
+      1,
+      0
+    ],
+    "麻黄": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "木ᴱᶠ": "efedr",
+    "翼甲": "pteraspid",
+    "翼甲形ᴹ": "pteraspidmorf",
+    "圣像": "ikon",
+    "果ᴳᴿ": "grapfrukt",
+    "果ᴾ": "pampelmus",
+    "剧ᴷ": "komedi",
+    "悲ᵀ": "tragedi",
+    "圣像志ᴳ": "ikonografi",
+    "圣像屑": "ikonoklast",
+    "圣像学ᴸᴳ": "ikonologi",
+    "圣像镜ˢᴷ": "ikonoskop",
+    "圣像滞ˢᶻ": "ikonostaz"
+  },
+  "canonical_sidecar_sha256": "41ca038c94a71f0d43c057f87f3de3fd9e89d75977ab46502d3d9a94e0bd7adb",
+  "baseline_monaco_sha256": "f7ac2b47b1e72a42549ae183acb2a31ca96507f7b5b18b4d4abc448594ae7805",
+  "current_monaco_sha256": "3463ba3c6aaca4e5ca7f9cd566dac6f06905af9badef4efedf706e6515e9f484",
+  "current_items": 10640,
+  "group_count_documentation_changes": 278,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "efedr": "マオウ属を一括して木と呼ぶより、日中の既成名「麻黄」を使うと植物とエフェドリンの関係がわかる。ここで麻はしびれの意味を示す独立要素ではない。",
+    "pteraspid": "翼状の盾に由来する名。pter に使う翅で語源上のつながりを示し、盾を表す甲と組み合わせる。既存の一語根としての分解を保つ。",
+    "pteraspidmorf": "語頭を pteraspid の翅甲とそろえる。morf に対応する形ᴹを引き継ぎ、分解した場合も同じ表記を得られる。",
+    "ikon": "聖像に限らない図像を含めて像で示し、関連語と同じ識別子を用いる。",
+    "grapfrukt": "グレープフルーツを柑橘類の柑で示す。無印は citrus に残し、頭文字の ᴳ で区別する。",
+    "pampelmus": "ブンタンも柑橘類なので柑で示し、識別子の ᴾ を引き継ぐ。",
+    "komedi": "劇の種類が分かるように喜を添え、悲劇と対になる喜劇の名称を用いる。",
+    "tragedi": "悲しみだけでなく劇であることが分かり、喜剧との対比で覚えやすくなる。",
+    "ikonografi": "ikon とそろえ、後半の志ᴳを保持する。通常の分解では連結母音 o も残す。",
+    "ikonoklast": "ikon とそろえ、後半の屑を保持する。通常の分解では連結母音 o も残す。",
+    "ikonologi": "ikon とそろえ、後半の学ᴸᴳを保持する。通常の分解では連結母音 o も残す。",
+    "ikonoskop": "ikon とそろえ、後半の镜ˢᴷを保持する。通常の分解では連結母音 o も残す。",
+    "ikonostaz": "ikon とそろえ、後半の滞ˢᶻを保持する。通常の分解では連結母音 o も残す。"
+  },
+  "linked_reverse_forms": {
+    "麻黄碱ᴵ": "efedrin",
+    "伪ᴾ麻黄碱ᴵ": "pseŭdoefedrin"
+  },
+  "retained": {
+    "efedrin": "麻黄碱",
+    "morf": "形ᴹ",
+    "pter": "翅",
+    "in": "女",
+    "silogism": "论ˢ主义",
+    "lesiv": "碱",
+    "alkal": "碱ᴬ",
+    "sod": "碱ˢ",
+    "plane": "翼",
+    "metri": "计ᴹᵀ",
+    "al": "向",
+    "envergur": "翼展",
+    "citrus": "柑",
+    "fortunel": "柑ᶠ",
+    "ŝajn": "像",
+    "statu": "像ˢ",
+    "aflikt": "悲",
+    "teatr": "剧",
+    "tragik": "悲ᵀᴷ",
+    "trist": "悲ᵀˢ",
+    "tinunkol": "鸟ᵀᴷ"
+  }
+}
