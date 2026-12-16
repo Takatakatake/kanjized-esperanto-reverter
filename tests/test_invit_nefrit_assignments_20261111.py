@@ -73,6 +73,15 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
     extra = [row for row in current if row['kanji'] not in ordinary_keys]
     assert len(ordinary) + len(extra) == len(current)
     extra = without_learner_rows(extra)
+    assert len(extra) == 9
+    chemical_forms = [row for row in extra if row['source_line'] == 'learner-form:20261216']
+    assert len(chemical_forms) == 2
+    assert {(row['kanji'], row['esperanto'], row['source_root'], row['priority'])
+            for row in chemical_forms} == {
+        ('麻黄碱ᴵ', 'efedrin', 'efedrin', 0),
+        ('伪ᴾ麻黄碱ᴵ', 'pseŭdoefedrin', 'pseŭdoefedrin', 0),
+    }
+    extra = [row for row in extra if row['source_line'] != 'learner-form:20261216']
     assert len(extra) == 7
     learner_forms = {(row['kanji'], row['esperanto']) for row in extra
                      if row['source_line'] == 'learner-form:20261123'}
