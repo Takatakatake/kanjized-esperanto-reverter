@@ -1,0 +1,104 @@
+{
+  "revision": "pouch-20261216",
+  "changes": {
+    "marsupial": {
+      "old": "兽ᴹˢ",
+      "current": "袋ᴹᴸ"
+    },
+    "koal": {
+      "old": "兽ᴷᴸ",
+      "current": "袋ᴷᴸ"
+    },
+    "falanger": {
+      "old": "兽ᶠᴸ",
+      "current": "袋ᶠ"
+    },
+    "kironekt": {
+      "old": "兽ᴷᵀ",
+      "current": "袋ᴷ"
+    },
+    "h^ironekt": {
+      "old": "兽ᴴ̂",
+      "current": "袋ᴴ̂"
+    },
+    "kaŭpoks": {
+      "old": "痘ᴷ",
+      "current": "牛痘"
+    },
+    "paleozoik": {
+      "old": "古生",
+      "current": "古ᴾ生"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      47,
+      42
+    ],
+    "古ᴾ生": [
+      0,
+      1
+    ],
+    "古生": [
+      1,
+      0
+    ],
+    "牛痘": [
+      0,
+      1
+    ],
+    "痘": [
+      3,
+      2
+    ],
+    "袋": [
+      4,
+      9
+    ]
+  },
+  "safe_reverse_aliases": {
+    "兽ᴹˢ": "marsupial",
+    "兽ᴷᴸ": "koal",
+    "兽ᶠᴸ": "falanger",
+    "兽ᴷᵀ": "kironekt",
+    "兽ᴴ̂": "h^ironekt",
+    "痘ᴷ": "kaŭpoks",
+    "古生": "paleozoik"
+  },
+  "canonical_sidecar_sha256": "cb891c08094c2d9bca349a381b0a98dd8f1943802d3e3fe0467c4abc2e41a828",
+  "baseline_monaco_sha256": "a33d32ca3f4b9dd21e8772d0893fa9f597e9797f3246adca4aa6f4cb6bb7fcca",
+  "current_monaco_sha256": "94abebb4402eaca2d8e72f81396135e890e58f5a36e411eb67fb62e2dceb5532",
+  "current_items": 10639,
+  "group_count_documentation_changes": 48,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "marsupial": "有袋類の目印に、育児嚢を表す marsupi＝袋ᴹ の「袋」を使う。まとまりである有袋類と器官の育児嚢を区別するため、語末の l を加えて袋ᴹᴸとする。",
+    "koal": "コアラは有袋類。育児嚢を連想できる「袋」を使い、旧表記の識別子ᴷᴸを引き継ぐ。連立を表す koalici＝盟ᴷᴸ は別の語根。",
+    "falanger": "クスクスの仲間を含む Phalanger 属は有袋類。樹上で暮らす習性よりも育児嚢を共通の目印とし、袋の仲間で重ならない頭文字ᶠを使う。",
+    "kironekt": "ミズオポッサム属 Chironectes は有袋類。育児嚢を示す「袋」を共用する。別綴りの ĥironekt に対して、こちらは頭文字 k で読む。",
+    "h^ironekt": "PIV が kironekto を参照先とする別綴り。同じ有袋類なので「袋」を共用し、ĥ の山形符を上付きにも残して kironekt と区別する。",
+    "kaŭpoks": "牛痘を表す語。英語 cowpox と PIV の bova pokso に対応し、「牛」で種類を、「痘」で病名の共通部分を示す。「牛痘」全体で読みが決まる。",
+    "paleozoik": "古生代と古生界を表す。古いものを指す paleo の古ᴾに、生命を表す「生」を合わせる。地質時代と地層の両方に使える二字を保ち、語根は分けない。"
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "sak": "袋",
+    "poŝ": "袋ᴾ",
+    "vombat": "袋ⱽ",
+    "marsupi": "袋ᴹ",
+    "didelf": "鼠ᴰ",
+    "oposum": "鼠ᴼᴾ",
+    "marmoz": "兽ᴹᴿ",
+    "monodelf": "兽ᴹᴺ",
+    "makrop": "袋鼠",
+    "kanguru": "袋鼠ᴷ",
+    "valabi": "袋鼠ⱽ",
+    "alp": "峰",
+    "dromedar": "单峰驼",
+    "baktri": "双驼",
+    "koalici": "盟ᴷᴸ",
+    "paleo": "古ᴾ",
+    "antheli": "反ᴬ日ᴴᴱ",
+    "antistrof": "反ᴬ节ˢᵀ"
+  }
+}

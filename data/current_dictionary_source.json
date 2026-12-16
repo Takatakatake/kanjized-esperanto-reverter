@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "antheli-antistrof-20261216",
+  "revision": "pouch-20261216",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "a33d32ca3f4b9dd21e8772d0893fa9f597e9797f3246adca4aa6f4cb6bb7fcca",
+  "monaco_all_sha256": "94abebb4402eaca2d8e72f81396135e890e58f5a36e411eb67fb62e2dceb5532",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "87bd033e96fd746f0549b5f35ea4c5b4d70c13fd1582f40f4f928fdb47aef9a4",
+  "canonical_sidecar_sha256": "cb891c08094c2d9bca349a381b0a98dd8f1943802d3e3fe0467c4abc2e41a828",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2140,10 +2140,38 @@
     "antistrof": {
       "old": "抗ᴬ节ˢᵀ",
       "current": "反ᴬ节ˢᵀ"
+    },
+    "marsupial": {
+      "old": "兽ᴹˢ",
+      "current": "袋ᴹᴸ"
+    },
+    "koal": {
+      "old": "兽ᴷᴸ",
+      "current": "袋ᴷᴸ"
+    },
+    "falanger": {
+      "old": "兽ᶠᴸ",
+      "current": "袋ᶠ"
+    },
+    "kironekt": {
+      "old": "兽ᴷᵀ",
+      "current": "袋ᴷ"
+    },
+    "h^ironekt": {
+      "old": "兽ᴴ̂",
+      "current": "袋ᴴ̂"
+    },
+    "kaŭpoks": {
+      "old": "痘ᴷ",
+      "current": "牛痘"
+    },
+    "paleozoik": {
+      "old": "古生",
+      "current": "古ᴾ生"
     }
   },
-  "current_csv_sha256": "e54b8a1b6e45d839b68a9d140c1ee638807b04261e2b877617300f16edbcbc2c",
-  "current_snippet_csv_sha256": "abb0ea0c975ed213f00ec8d1dc11666a60c1b4eb984253a063c80ee472974ef2",
+  "current_csv_sha256": "8faa54948f8d0bd839312dafd3aed3f3c5d86f6900759e40b94fddd48b45107f",
+  "current_snippet_csv_sha256": "5f9d0db558dc500e5445a6adc0ce2640c6b3d8b7d4490b49bfbf4d89c0b9aa9e",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -2598,13 +2626,20 @@
     "伪ᴾ麻黄碱ᴵ": "pseŭdoefedrin",
     "抗ᴬᴺ日ᴴᴱ": "antheli",
     "抗ᴬ节ˢᵀ": "antistrof",
-    "抗ᴬᴺ": "ant"
+    "抗ᴬᴺ": "ant",
+    "兽ᴹˢ": "marsupial",
+    "兽ᴷᴸ": "koal",
+    "兽ᶠᴸ": "falanger",
+    "兽ᴷᵀ": "kironekt",
+    "兽ᴴ̂": "h^ironekt",
+    "痘ᴷ": "kaŭpoks",
+    "古生": "paleozoik"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11106,
+  "current_csv_count": 11113,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2861,7 +2896,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "266cbb283db790aae3736796519d0479269e01f0",
+  "canonical_source_commit": "94a620f9d6c350c9bad0731c68ce9f38eb109d2c",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -2921,5 +2956,7 @@
   "ephedra_20261216_manifest": "data/ephedra_20261216.json",
   "ephedra_20261216_manifest_sha256": "916559bb0923d9824a81349ebcab9d6a22a71c4d1cc3930f71a0a70584e3e8ef",
   "antheli_antistrof_20261216_manifest": "data/antheli_antistrof_20261216.json",
-  "antheli_antistrof_20261216_manifest_sha256": "625582797e50ea06223772fd125e0bb4cc17fa95d9bd53a34969f8bcecf1b1c5"
+  "antheli_antistrof_20261216_manifest_sha256": "625582797e50ea06223772fd125e0bb4cc17fa95d9bd53a34969f8bcecf1b1c5",
+  "pouch_20261216_manifest": "data/pouch_20261216.json",
+  "pouch_20261216_manifest_sha256": "e86f7e042bbdfbc9252109d14a683a801020fa31d0c136195db8be491184feac"
 }

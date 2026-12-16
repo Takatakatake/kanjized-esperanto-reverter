@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "antheli-antistrof-20261216",
-  "current_csv_sha256": "e54b8a1b6e45d839b68a9d140c1ee638807b04261e2b877617300f16edbcbc2c",
+  "dictionary_revision": "pouch-20261216",
+  "current_csv_sha256": "8faa54948f8d0bd839312dafd3aed3f3c5d86f6900759e40b94fddd48b45107f",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
