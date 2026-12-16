@@ -1952,19 +1952,19 @@ galeopitek,兽ᴳᴸ,0,galeopitek,1453
 gvemul,兽ᴳᴹ,0,gvemul,reverse-alias:20261212
 genot,兽ᴳᴺ,0,genot,1448
 gvanak,兽ᴳⱽ,0,gvanak,reverse-alias:20261213
-ĥironekt,兽ᴴ̂,0,h^ironekt,1515
+ĥironekt,兽ᴴ̂,0,h^ironekt,reverse-alias:20261216
 hien,兽ᴴᴱ,0,hien,1445
 haliker,兽ᴴᴸ,0,haliker,1494
 herpest,兽ᴴᴿ,0,herpest,1495
 korsak,兽ᴷˢ,0,korsak,reverse-alias:20261121
 koendu,兽ᴷᴰ,0,koendu,1481
 kaguang,兽ᴷᴳ,0,kaguang,1496
-koal,兽ᴷᴸ,0,koal,1446
+koal,兽ᴷᴸ,0,koal,reverse-alias:20261216
 karibu,兽ᴷᴿ,0,karibu,reverse-alias:20261123
-kironekt,兽ᴷᵀ,0,kironekt,1501
+kironekt,兽ᴷᵀ,0,kironekt,reverse-alias:20261216
 ljam,兽ᴸᴶ,0,ljam,reverse-alias:20261213
 lutreol,兽ᴸᴸ,0,lutreol,1497
-marsupial,兽ᴹˢ,0,marsupial,1452
+marsupial,兽ᴹˢ,0,marsupial,reverse-alias:20261216
 manat,兽ᴹᴬ,0,manat,reverse-alias:20261123
 megateri,兽ᴹᴳ,0,megateri,reverse-alias:20261213
 monodelf,兽ᴹᴺ,0,monodelf,1503
@@ -1985,7 +1985,7 @@ tragelaf,兽ᵀᴳ,0,tragelaf,1504
 tamandu,兽ᵀᴹ,0,tamandu,1498
 unci,兽ᵁᶜ,0,unci,reverse-alias:20261123
 civet,兽ᶜᴵ,0,civet,1447
-falanger,兽ᶠᴸ,0,falanger,1499
+falanger,兽ᶠᴸ,0,falanger,reverse-alias:20261216
 zibet,兽ᶻᴮ,0,zibet,1473
 zoologi,兽ᶻᴸ,0,zoologi,1441
 valabi,兽ⱽᴸ,0,valabi,reverse-alias:20261129
@@ -2113,6 +2113,7 @@ arĥaik,古ᴬᴷ,0,arh^aik,4474
 arkeo,古ᴬᴼ,0,arkeo,4469
 arka,古ᴬᴿ,0,arka,4467
 paleont,古ᴾᴺ,0,paleont,reverse-alias:20261212
+paleozoik,古ᴾ生,0,paleozoik,8185
 paleontologi,古学ᴾ,0,paleontologi,reverse-alias:20261212
 platform,台ᴾᴸ,0,platform,5166
 peron,台ᴾᴿ,0,peron,5163
@@ -3973,6 +3974,9 @@ etat,表ᴱᵀ,0,etat,3359
 epicentr,表ᴱ央,0,epicentr,9089
 epigrafik,表记学,0,epigrafik,reverse-alias:20261213
 kakeksi,衰ᴷᴷ,0,kakeksi,6659
+ĥironekt,袋ᴴ̂,0,h^ironekt,1515
+koal,袋ᴷᴸ,0,koal,1446
+marsupial,袋ᴹᴸ,0,marsupial,1452
 kanguru,袋鼠ᴷ,0,kanguru,7699
 valabi,袋鼠ⱽ,0,valabi,1488
 tajlor,裁ᵀᴿ,0,tajlor,4413
@@ -5349,7 +5353,7 @@ bav,口水,0,bav,8205
 palat,口顶,0,palat,5758
 muzel,口鼻,0,muzel,5882
 paleo,古ᴾ,0,paleo,4470
-paleozoik,古生,0,paleozoik,8185
+paleozoik,古生,0,paleozoik,reverse-alias:20261216
 propozici,句ᴾ,0,propozici,3781
 vers,句ⱽ,0,vers,3780
 sintaks,句法,0,sintaks,6415
@@ -6973,6 +6977,7 @@ oks,牛ᴼ,0,oks,2139
 poefag,牛ᴾ,0,poefag,2140
 zebu,牛ᶻ,0,zebu,2138
 bifstek,牛排,0,bifstek,5578
+kaŭpoks,牛痘,0,kaŭpoks,5431
 sukijak,牛锅,0,sukijak,8482
 peoni,牡丹,0,peoni,7530
 taŭr,牡牛,0,tau^r,6196
@@ -7154,7 +7159,7 @@ skab,疮疤,0,skab,6642
 ekzantem,疹ᴱ,0,ekzantem,7066
 tikl,痒ᵀ,0,tikl,5380
 urtik,痒ᵁ,0,urtik,5381
-kaŭpoks,痘ᴷ,0,kaŭpoks,5431
+kaŭpoks,痘ᴷ,0,kaŭpoks,reverse-alias:20261216
 variol,痘ⱽ,0,variol,5430
 algi,痛ᴬ,0,algi,1539
 podagr,痛风,0,podagr,7700
@@ -8070,8 +8075,10 @@ reprezent,表ᴿ,0,reprezent,3360
 ideografi,表意,0,ideografi,10366
 bluz,衫ᴮ,0,bluz,2951
 kaĥeksi,衰ᴷ,0,kah^eksi,6658
+kironekt,袋ᴷ,0,kironekt,1501
 marsupi,袋ᴹ,0,marsupi,2764
 poŝ,袋ᴾ,0,poŝ,2762
+falanger,袋ᶠ,0,falanger,1499
 vombat,袋ⱽ,0,vombat,2763
 makrop,袋鼠,0,makrop,7698
 surtut,袍ˢ,0,surtut,4362
