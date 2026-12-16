@@ -1,0 +1,61 @@
+{
+  "revision": "antheli-antistrof-20261216",
+  "changes": {
+    "antheli": {
+      "old": "抗ᴬᴺ日ᴴᴱ",
+      "current": "反ᴬ日ᴴᴱ"
+    },
+    "antistrof": {
+      "old": "抗ᴬ节ˢᵀ",
+      "current": "反ᴬ节ˢᵀ"
+    }
+  },
+  "group_counts": {
+    "反ᴬ日ᴴᴱ": [
+      0,
+      1
+    ],
+    "反ᴬ节ˢᵀ": [
+      0,
+      1
+    ],
+    "抗ᴬᴺ日ᴴᴱ": [
+      1,
+      0
+    ],
+    "抗ᴬ节ˢᵀ": [
+      1,
+      0
+    ]
+  },
+  "safe_reverse_aliases": {
+    "抗ᴬᴺ日ᴴᴱ": "antheli",
+    "抗ᴬ节ˢᵀ": "antistrof"
+  },
+  "canonical_sidecar_sha256": "87bd033e96fd746f0549b5f35ea4c5b4d70c13fd1582f40f4f928fdb47aef9a4",
+  "baseline_monaco_sha256": "3463ba3c6aaca4e5ca7f9cd566dac6f06905af9badef4efedf706e6515e9f484",
+  "current_monaco_sha256": "a33d32ca3f4b9dd21e8772d0893fa9f597e9797f3246adca4aa6f4cb6bb7fcca",
+  "current_items": 10639,
+  "group_count_documentation_changes": 0,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "antheli": "対日像は太陽と反対の方向に見える光学現象。ギリシャ語の「向かい側」と「太陽」に合わせ、ant/onim と同じ反ᴬに、太陽を示す日ᴴᴱを続ける。",
+    "antistrof": "古代ギリシャの合唱歌で先の詩節に応じる対の詩節。語源の「逆に向きを変える」に沿って応答関係を反ᴬで表し、詩節を意味する strof の节ˢᵀを保つ。"
+  },
+  "linked_reverse_forms": {
+    "抗ᴬᴺ": "ant"
+  },
+  "retained": {
+    "anti": "抗ᴬ",
+    "ant": "在",
+    "strof": "节ˢᵀ",
+    "heli": "气ᴴ",
+    "antifraz": "反ᴬ句",
+    "antipod": "反ᴬ足ᴾᴼ",
+    "antitez": "反ᴬ题ᵀᶻ",
+    "antinomi": "反ᴬ律ᴺ",
+    "mal": "反",
+    "ikon": "像ᴵ",
+    "ikonografi": "像ᴵ志ᴳ"
+  }
+}
