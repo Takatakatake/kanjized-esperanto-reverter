@@ -1,3 +1,7 @@
+## 2026-12-17 · alcelaf, boselaf, tragelaf, brakin, braĥin, melo, dietik
+
+アンテロープ3語、甲虫3語（異綴りを含む）、食事法の学問 dietik について、新旧どちらの表記も復元できます。甲ᴹᴼo はツチハンミョウの meloo、鼠ᴹᴸo はアナグマの melo です。甲ᴹᴱo は meto のままです。metilo は 甲ᴹo、hipokastano は 木ᴴˢo の形から復元します。甲基o は kirasbazo、马栗o は hipokaŝtano に戻ります。固定旧版の辞書は変更していません。
+
 ## 2026-12-17 · antifon, biologi, geografi, psikologi, zoologi, ekologi, leptinotars, dendrolag
 
 交唱の 反ᴬ声ᶠᴼ、甲虫の 甲ᴸᴾ、キノボリカンガルーの 袋鼠ᴰ と、学問名5件の新旧表記を復元できます。甲ᴸ は lagri、甲 は kiras として読みます。心ᴾˢo学ᴸᴳo と 心ᴾˢ学ᴸᴳo はどちらも psikologio です。固定旧版の読みは維持しました。

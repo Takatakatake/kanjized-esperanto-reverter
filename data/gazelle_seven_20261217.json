@@ -1,0 +1,104 @@
+{
+  "revision": "gazelle-seven-20261217",
+  "changes": {
+    "alcelaf": {
+      "old": "兽ᴬᴸ",
+      "current": "羚ᴬᴸ"
+    },
+    "boselaf": {
+      "old": "兽ᴮᴸ",
+      "current": "羚ᴮ"
+    },
+    "tragelaf": {
+      "old": "兽ᵀᴳ",
+      "current": "羚ᵀ"
+    },
+    "brakin": {
+      "old": "虫ᴮᴿ",
+      "current": "甲ᴮᴷ"
+    },
+    "brah^in": {
+      "old": "虫ᴮᴴ̂",
+      "current": "甲ᴮᴴ̂"
+    },
+    "melo": {
+      "old": "虫ᴹ",
+      "current": "甲ᴹᴼ"
+    },
+    "dietik": {
+      "old": "节ᴰᴷ",
+      "current": "节学ᴵ"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      40,
+      37
+    ],
+    "甲": [
+      26,
+      29
+    ],
+    "羚": [
+      4,
+      7
+    ],
+    "节": [
+      9,
+      8
+    ],
+    "节学ᴵ": [
+      0,
+      1
+    ],
+    "虫": [
+      67,
+      64
+    ]
+  },
+  "safe_reverse_aliases": {
+    "兽ᴬᴸ": "alcelaf",
+    "兽ᴮᴸ": "boselaf",
+    "兽ᵀᴳ": "tragelaf",
+    "虫ᴮᴿ": "brakin",
+    "虫ᴮᴴ̂": "brah^in",
+    "虫ᴹ": "melo",
+    "节ᴰᴷ": "dietik"
+  },
+  "canonical_sidecar_sha256": "66603de447d91778e201bda338ff7f3b7cfe1e086f1db7dcbed520802f22bbf7",
+  "baseline_monaco_sha256": "89634a3ccb14add5709df676e86dd92c3fc31a14b5e2b7a17e6fc14f129a1d25",
+  "current_monaco_sha256": "e4f3ac3bac2079c7b42f3da8536294f7ea8685111c9ef485b3ef9d7401a3912c",
+  "current_items": 10639,
+  "group_count_documentation_changes": 139,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "alcelaf": "ハーテビースト属。PIV でアンテロープの仲間とされる。羚は antilop などと共用でき、画数も上付きも変わらない。",
+    "boselaf": "ニルガイ。中国語名「大蓝羚」の羚で、ウシ科のアンテロープの一種と分かる。上付きは頭文字の ᴮ に短縮した。",
+    "tragelaf": "ブッシュバックなどを含む林羚属。ほかのアンテロープ類と同じ羚を使い、頭文字の ᵀ だけで区別する。",
+    "brakin": "ホソクビゴミムシ属。PIV の学名表記 Brachynus は Brachinus を指す。硬い前ばねを思い起こせる甲で一画減る。甲ᴮᴿ は buprest に残し、ᴮᴷ とする。",
+    "brah^in": "PIV では brakin の異綴り。同じ甲虫なので甲でそろえ、ĥ の字上符を残して甲ᴮᴴ̂ と書く。",
+    "melo": "ツチハンミョウ属 Meloe。甲虫の甲と、語根の頭と末尾の ᴹᴼ を使う。甲ᴹ は metil、甲ᴹᴸ は melolont、旧表記 甲ᴹᴱ は met のために残す。昆虫の meloo とアナグマの melo を区別する。",
+    "dietik": "食事法とその治療効果を研究する学問。食事を節する diet の「节」と、学問を示す ik の「学ᴵ」を合わせ、独立指定でも dietiko と同じ構成が分かる。"
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "c^am": "羚",
+    "antilop": "羚ᴬ",
+    "gazel": "羚ᴳ",
+    "gnu": "羚ᴳᴺ",
+    "kiras": "甲",
+    "buprest": "甲ᴮᴿ",
+    "lagri": "甲ᴸ",
+    "leptinotars": "甲ᴸᴾ",
+    "melolont": "甲ᴹᴸ",
+    "metil": "甲ᴹ",
+    "mel": "鼠ᴹᴸ",
+    "met": "置",
+    "diet": "节",
+    "ik": "学ᴵ",
+    "indikator": "指ᴵᵀ",
+    "nau^tik": "航ᴺᵁ̆",
+    "hipokastan": "木ᴴˢ",
+    "hipokas^tan": "马栗"
+  }
+}

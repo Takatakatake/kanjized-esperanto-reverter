@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "logi-eight-20261217",
+  "revision": "gazelle-seven-20261217",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "89634a3ccb14add5709df676e86dd92c3fc31a14b5e2b7a17e6fc14f129a1d25",
+  "monaco_all_sha256": "e4f3ac3bac2079c7b42f3da8536294f7ea8685111c9ef485b3ef9d7401a3912c",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "4ea51039395742f595184c2514d02ee87b1c514993624739bf15438cb67d46f1",
+  "canonical_sidecar_sha256": "66603de447d91778e201bda338ff7f3b7cfe1e086f1db7dcbed520802f22bbf7",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2224,10 +2224,38 @@
     "ekologi": {
       "old": "态ᴱ",
       "current": "境ᴱ学ᴸᴳ"
+    },
+    "alcelaf": {
+      "old": "兽ᴬᴸ",
+      "current": "羚ᴬᴸ"
+    },
+    "boselaf": {
+      "old": "兽ᴮᴸ",
+      "current": "羚ᴮ"
+    },
+    "tragelaf": {
+      "old": "兽ᵀᴳ",
+      "current": "羚ᵀ"
+    },
+    "brakin": {
+      "old": "虫ᴮᴿ",
+      "current": "甲ᴮᴷ"
+    },
+    "brah^in": {
+      "old": "虫ᴮᴴ̂",
+      "current": "甲ᴮᴴ̂"
+    },
+    "melo": {
+      "old": "虫ᴹ",
+      "current": "甲ᴹᴼ"
+    },
+    "dietik": {
+      "old": "节ᴰᴷ",
+      "current": "节学ᴵ"
     }
   },
-  "current_csv_sha256": "dcc2274dd495999e3b346c975d24deb4422075a31e7697790a715bb257dbb6f2",
-  "current_snippet_csv_sha256": "8d2dbc9af4f217cd6baa60f43428beea113e028c10449be433cbc7d3f8aca473",
+  "current_csv_sha256": "a20e2c0af7b779641f4014e786fc8708b5a62a614cf51bdf761a46ef6c0e55e7",
+  "current_snippet_csv_sha256": "1c99bc61808aa0d0599876975b532f31728bdb73e53905bcb7ebd5e29252c01c",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -2704,13 +2732,20 @@
     "地ᴳᴳ": "geografi",
     "心ᴾ": "psikologi",
     "兽ᶻᴸ": "zoologi",
-    "态ᴱ": "ekologi"
+    "态ᴱ": "ekologi",
+    "兽ᴬᴸ": "alcelaf",
+    "兽ᴮᴸ": "boselaf",
+    "兽ᵀᴳ": "tragelaf",
+    "虫ᴮᴿ": "brakin",
+    "虫ᴮᴴ̂": "brah^in",
+    "虫ᴹ": "melo",
+    "节ᴰᴷ": "dietik"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11128,
+  "current_csv_count": 11135,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2967,7 +3002,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "260ebf4182aa5c9cd5d9d45b03edc42bcec9d5b2",
+  "canonical_source_commit": "22a4848e1faeccad49f132c648637ee11f928e53",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -3033,5 +3068,7 @@
   "anti_bio_20261217_manifest": "data/anti_bio_20261217.json",
   "anti_bio_20261217_manifest_sha256": "aaafef2458517e0012dd062093a71f6ebd7feb5eff1e8f262e9933d66e284095",
   "logi_eight_20261217_manifest": "data/logi_eight_20261217.json",
-  "logi_eight_20261217_manifest_sha256": "32644f5f09e0c558240a171b4746e6d6eae666c3af2b6e5461429a92e5034038"
+  "logi_eight_20261217_manifest_sha256": "32644f5f09e0c558240a171b4746e6d6eae666c3af2b6e5461429a92e5034038",
+  "gazelle_seven_20261217_manifest": "data/gazelle_seven_20261217.json",
+  "gazelle_seven_20261217_manifest_sha256": "d9fd588ceda4b84039c1b1e7649a27b6ee333fa3668e7de339483d54911ccd3d"
 }
