@@ -1317,6 +1317,7 @@ limet,甜柠ᴸᵀ,0,limet,7963
 biont,生ᴮᴵ将,0,biont,reverse-alias:20261206
 bioterapi,生ᴮᴼ疗,0,bioterapi,8913
 fiziolog,生理学家,0,fiziolog,9145
+braĥin,甲ᴮᴴ̂,0,brah^in,2677
 tire,甲状ᵀᴱ,0,tire,6263
 tiroidit,甲状炎ᵀ,0,tiroidit,10141
 galvanometr,电ᴳ计ᴹ,0,galvanometr,9050
@@ -1632,7 +1633,7 @@ algologi,藻学ᴸᴳ,0,algologi,8758
 orcin,虎鲸ᴼᶜ,0,orcin,1471
 aĥeronti,虫ᴬᴴ̂,0,ah^eronti,reverse-alias:20261129
 aleŭrod,虫ᴬᵁ̆,0,aleu^rod,2642
-braĥin,虫ᴮᴴ̂,0,brah^in,2677
+braĥin,虫ᴮᴴ̂,0,brah^in,reverse-alias:20261217
 eĥinokok,虫ᴱᴴ̂,0,eh^inokok,2679
 entomolog,虫ᴱ学家,0,entomolog,9085
 liĝe,虫ᴸᴳ̂,0,lig^e,2609
@@ -1944,11 +1945,11 @@ framason,共济会,0,framason,6686
 kodeks,典ᴷᴰ,0,kodeks,3785
 smilodont,兽ˢᴹ,0,smilodont,reverse-alias:20261205
 agvara,兽ᴬᴳ,0,agvara,1474
-alcelaf,兽ᴬᴸ,0,alcelaf,1491
+alcelaf,兽ᴬᴸ,0,alcelaf,reverse-alias:20261217
 armadel,兽ᴬᴿ,0,armadel,1492
 blastocer,兽ᴮˢ,0,blastocer,reverse-alias:20261212
 besti,兽ᴮᴵ,0,besti,1464
-boselaf,兽ᴮᴸ,0,boselaf,1493
+boselaf,兽ᴮᴸ,0,boselaf,reverse-alias:20261217
 bradip,兽ᴮᴿ,0,bradip,reverse-alias:20261125
 desmod,兽ᴰˢ,0,desmod,reverse-alias:20261128
 dazip,兽ᴰᴬ,0,dazip,1512
@@ -1989,7 +1990,7 @@ pakiderm,兽ᴾᴷ,0,pakiderm,reverse-alias:20261123
 pipistrel,兽ᴾᴾ,0,pipistrel,reverse-alias:20261129
 procion,兽ᴾᴿ,0,procion,1489
 pterop,兽ᴾᵀ,0,pterop,reverse-alias:20261129
-tragelaf,兽ᵀᴳ,0,tragelaf,1504
+tragelaf,兽ᵀᴳ,0,tragelaf,reverse-alias:20261217
 tamandu,兽ᵀᴹ,0,tamandu,1498
 unci,兽ᵁᶜ,0,unci,reverse-alias:20261123
 civet,兽ᶜᴵ,0,civet,1447
@@ -3051,6 +3052,7 @@ bio,生ᴮᴼ,0,bio,907
 gener,生ᴳᴿ,0,gener,908
 genotip,生ᴳ型,0,genotip,9211
 plazi,生ᴾᴸ,0,plazi,910
+brakin,甲ᴮᴷ,0,brakin,2629
 blapt,甲ᴮᴾ,0,blapt,2616
 buprest,甲ᴮᴿ,0,buprest,2648
 dermest,甲ᴰᴿ,0,dermest,2650
@@ -3062,6 +3064,7 @@ kalosom,甲ᴷᴹ,0,kalosom,2651
 kopris,甲ᴷᴾ,0,kopris,2633
 leptinotars,甲ᴸᴾ,0,leptinotars,2673
 melolont,甲ᴹᴸ,0,melolont,6090
+melo,甲ᴹᴼ,0,melo,2610
 cerambik,甲ᶜᴿ,0,cerambik,2659
 cicindel,甲ᶜᶜ,0,cicindel,2665
 elektronik,电ᴱᴺ,0,elektronik,3349
@@ -3278,6 +3281,7 @@ osmund,羊齿ᴼ,0,osmund,6318
 pterid,羊齿ᴾ,0,pterid,6317
 ceterak,羊齿ᶜ,0,ceterak,6324
 rea,美洲鸵,0,rea,8041
+alcelaf,羚ᴬᴸ,0,alcelaf,1491
 gnu,羚ᴳᴺ,0,gnu,7243
 pterig,翅ᴾᴳ,0,pterig,6005
 pterodaktil,翅指ᴰ,0,pterodaktil,6259
@@ -3352,8 +3356,9 @@ kolormetr,色计ᴹ,0,kolormetr,9484
 artemizi,艾ᴬᴿ,0,artemizi,6850
 strof,节ˢᵀ,0,strof,5201
 artr,节ᴬᴿ,0,artr,5202
-dietik,节ᴰᴷ,0,dietik,5204
+dietik,节ᴰᴷ,0,dietik,reverse-alias:20261217
 ganglion,节ᴳᴺ,0,ganglion,5205
+dietik,节学ᴵ,0,dietik,5204
 kolokasi,芋ᴷˢ,0,kolokasi,2571
 asfodel,花ᴬˢ,0,asfodel,1667
 agapant,花ᴬᴳ,0,agapant,1665
@@ -3863,7 +3868,7 @@ afid,虫ᴬᶠ,0,afid,2582
 alveolin,虫ᴬⱽ,0,alveolin,2662
 bostrik,虫ᴮˢ,0,bostrik,2647
 blapt,虫ᴮᴾ,0,blapt,reverse-alias:20261205
-brakin,虫ᴮᴿ,0,brakin,2629
+brakin,虫ᴮᴿ,0,brakin,reverse-alias:20261217
 buprest,虫ᴮᵀ,0,buprest,reverse-alias:20261205
 demodeks,虫ᴰᴹ,0,demodeks,2657
 dermest,虫ᴰᴿ,0,dermest,reverse-alias:20261205
@@ -7581,7 +7586,9 @@ filik,羊齿,0,filik,6316
 estetik,美学,0,estetik,6826
 manikur,美甲,0,manikur,7575
 antilop,羚ᴬ,0,antilop,7241
+boselaf,羚ᴮ,0,boselaf,1493
 gazel,羚ᴳ,0,gazel,7242
+tragelaf,羚ᵀ,0,tragelaf,1504
 svarm,群ˢ,0,svarm,6758
 greg,群ᴳ,0,greg,223
 hord,群ᴴ,0,hord,224
@@ -7968,7 +7975,7 @@ geotrup,虫ᴳ,0,geotrup,reverse-alias:20261206
 harpal,虫ᴴ,0,harpal,reverse-alias:20261205
 koral,虫ᴷ,0,koral,2578
 laŭs,虫ᴸ,0,lau^s,2603
-melo,虫ᴹ,0,melo,2610
+melo,虫ᴹ,0,melo,reverse-alias:20261217
 nepa,虫ᴺ,0,nepa,2611
 ojstr,虫ᴼ,0,ojstr,reverse-alias:20261211
 pedik,虫ᴾ,0,pedik,2581

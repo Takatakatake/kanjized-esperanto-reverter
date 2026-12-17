@@ -7,6 +7,7 @@ import json
 import pytest
 
 import esperanto_converter as app
+from test_gazelle_seven import before_gazelle_seven
 from test_biont_four import CURRENT, LEGACY, ENDINGS
 from tools.build_reverter_dictionary_from_all_json import rows_from_all_json
 
@@ -20,7 +21,7 @@ LOGI_EIGHT_CASES = tuple((key, entry["old"], entry["current"], None)
 def before_logi_eight(rows):
     """Reconstitute the previous snapshot for older release tests."""
     restored = []
-    for row in rows:
+    for row in before_gazelle_seven(rows):
         root = row["source_root"]
         if root in CHANGES:
             entry = CHANGES[root]
@@ -37,7 +38,7 @@ def before_logi_eight(rows):
 
 def test_complete_dictionary_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf8"))))
-    assert len(rows) == 11128
+    assert len(rows) == 11135
     prior = before_logi_eight(rows)
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
