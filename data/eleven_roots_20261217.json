@@ -1,0 +1,174 @@
+{
+  "revision": "eleven-roots-20261217",
+  "changes": {
+    "lolig": {
+      "old": "贝ᴸᴸ",
+      "current": "鱼ᴸᴸ"
+    },
+    "telekopi": {
+      "old": "远复",
+      "current": "远复ᴷ"
+    },
+    "ip": {
+      "old": "虫ᴵᴾ",
+      "current": "甲ᴵ"
+    },
+    "kantarid": {
+      "old": "虫ᴷᴺ",
+      "current": "甲ᴷᴺ"
+    },
+    "proton": {
+      "old": "质子子",
+      "current": "质子子ᴼ"
+    },
+    "elektron": {
+      "old": "电子",
+      "current": "电子ᴼ"
+    },
+    "foton": {
+      "old": "光子",
+      "current": "光ᶠ子ᴼ"
+    },
+    "taban": {
+      "old": "虫ᵀᴮ",
+      "current": "蝇ᵀ"
+    },
+    "perdrik": {
+      "old": "鸟ᴾᴰ",
+      "current": "野鸡ᴾᴿ"
+    },
+    "frankolin": {
+      "old": "鸟ᶠᴷ",
+      "current": "野鸡ᶠᴿ"
+    },
+    "tetraon": {
+      "old": "鸟ᵀᵀ",
+      "current": "松鸡"
+    }
+  },
+  "group_counts": {
+    "光ᶠ子ᴼ": [
+      0,
+      1
+    ],
+    "光子": [
+      1,
+      0
+    ],
+    "松鸡": [
+      0,
+      1
+    ],
+    "甲": [
+      29,
+      31
+    ],
+    "电子": [
+      1,
+      0
+    ],
+    "电子ᴼ": [
+      0,
+      1
+    ],
+    "虫": [
+      64,
+      61
+    ],
+    "蝇": [
+      6,
+      7
+    ],
+    "贝": [
+      20,
+      19
+    ],
+    "质子子": [
+      1,
+      0
+    ],
+    "质子子ᴼ": [
+      0,
+      1
+    ],
+    "远复": [
+      1,
+      0
+    ],
+    "远复ᴷ": [
+      0,
+      1
+    ],
+    "野鸡": [
+      5,
+      7
+    ],
+    "鱼": [
+      102,
+      103
+    ],
+    "鸟": [
+      131,
+      128
+    ]
+  },
+  "safe_reverse_aliases": {
+    "贝ᴸᴸ": "lolig",
+    "远复": "telekopi",
+    "虫ᴵᴾ": "ip",
+    "虫ᴷᴺ": "kantarid",
+    "质子子": "proton",
+    "电子": "elektron",
+    "光子": "foton",
+    "虫ᵀᴮ": "taban",
+    "鸟ᴾᴰ": "perdrik",
+    "鸟ᶠᴷ": "frankolin",
+    "鸟ᵀᵀ": "tetraon"
+  },
+  "canonical_sidecar_sha256": "356610399dcab2a37a5875307d2c63acb0962f6a16964bc54746121e12536b40",
+  "baseline_monaco_sha256": "80c4539d9d744621867f147cb9fd9fe3e89702c46aca8bb1046d273011d8544d",
+  "current_monaco_sha256": "3ee987a40eda14fb71cfd6732681f0ae49896e7e8131cc7439c45d89881a5f44",
+  "current_items": 10639,
+  "group_count_documentation_changes": 350,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "lolig": "ヤリイカの仲間。軟体動物だが、魚の字を使う「墨魚」のように姿や呼び名から覚えられる。既存の kalmar と魚の字を共用し、labr の 鱼ᴸ を保つ。",
+    "telekopi": "遠くに写しを送るファクシミリ。tele の 远 と kopi の 复ᴷ を通常の語根分解と同じ形で使う。",
+    "ip": "キクイムシの Ips 属。甲虫であることを甲で示し、虫の群で必要だった二文字の識別子も一文字にできる。",
+    "kantarid": "ミドリゲンセイはツチハンミョウ科の甲虫。ᴷᴺ を残して甲虫の仲間を示す。",
+    "proton": "陽子。prot の 质子 と、粒子名の -on に対応する 子ᴼ を重ねる。二つの子には別々の役割があり、antiproton ともそろう。",
+    "elektron": "電子。電気を示す 电 と、粒子名の -on を示す 子ᴼ を結ぶ。termoelektron の後半ともそろう。",
+    "foton": "光子。光を表す fot の 光ᶠ と、粒子名の -on の 子ᴼ をともに使う。写真を撮る fot と分数の on の表記は保つ。",
+    "taban": "アブ属 Tabanus はハエ目アブ科。ハナアブ科の sirfed などと同様に、ハエの仲間を 蝇 で示す。",
+    "perdrik": "ヤマウズラ属。より広くイワシャコ属なども指すため、キジ科の野鳥を示す 野鸡 を共用し、先にある 野鸡ᴾ と区別する。",
+    "frankolin": "シャコ属。キジ科の野鳥を 野鸡 で示し、fazan の 野鸡ᶠ と読み分ける。",
+    "tetraon": "ライチョウ類の Tetrao 属。松林の連想と「西方松鸡」「黑嘴松鸡」の呼び名を生かし、よく似た綴りの tetra と区別する。"
+  },
+  "retained_rationale": {
+    "poliplektr": "キジ科の既存の識別子 ᴾ を perdrik に渡さない。",
+    "tetra": "エゾライチョウの別名。bonazi の無印と数詞接頭辞の 四ᵀᴬ も保つ。",
+    "urogal": "既存の種の読みを保ち、属を表す tetraon と区別する。"
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "tetra": "野鸡ᵀ",
+    "poliplektr": "野鸡ᴾ",
+    "kalmar": "鱼ᴷᴹ",
+    "fot": "拍",
+    "on": "分",
+    "ripet": "复",
+    "kopi": "复ᴷ",
+    "labr": "鱼ᴸ",
+    "prot": "质子",
+    "antiproton": "反ᴬ质子子ᴼ",
+    "termoelektron": "热ᵀ电子ᴼ",
+    "kiras": "甲",
+    "bonazi": "野鸡",
+    "kok": "鸡",
+    "urogal": "野鸡ᵁ",
+    "tele": "远",
+    "fazan": "野鸡ᶠ",
+    "pin": "松",
+    "muŝ": "蝇"
+  }
+}

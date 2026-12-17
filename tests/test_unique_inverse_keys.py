@@ -56,10 +56,15 @@ def test_exact_reviewed_set_existing_owners_and_previous_repairs(source):
     base = records(source)
     previous = base + tuple((owner, key, '0') for key, owner in PREVIOUS[source].items())
     final = app.effective_mapping_records(source, app.load_dictionary_source(source))
-    expected = previous + tuple((owner, key, '0') for key, owner in NEW[source].items())
+    # The previously approved current supplement for telekopi is now
+    # also canonical. The effective table must contain a single entry.
+    adopted = {"远复ᴷ": "telekopi"} if source == CURRENT else {}
+    assert {key: owner for owner, key, _ in base if key in NEW[source]} == adopted
+    additions = {key: owner for key, owner in NEW[source].items() if key not in adopted}
+    expected = previous + tuple((owner, key, '0') for key, owner in additions.items())
     assert final == expected
     before, after = flat(index(previous)), flat(index(final))
-    assert {key: value for key, value in after.items() if key not in before} == NEW[source]
+    assert {key: value for key, value in after.items() if key not in before} == additions
     assert all(after[key] == value for key, value in before.items())
     idx = index(final)
     for key, owner in {**PREVIOUS[source], **NEW[source]}.items():
@@ -141,7 +146,7 @@ def test_effective_exports_are_exact_ui_records_and_fixed_exports_remain_fixed(s
     assert app.dataframe_to_mapping_records(custom) == expected
     assert index(app.effective_mapping_records('custom', custom)) == index(expected)
     fixed, _ = app.edition_download_data(source)
-    expected_sha = ('6fedcebd654e32a04973eabe180e9c94a1728d4c6db4c7e17d876356fb1dc58f'
+    expected_sha = ('baca4d4c668a37993f201185fd24a32bfc550f3085394ec518321fec844a0b86'
                     if source == CURRENT else 'eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14')
     assert hashlib.sha256(fixed).hexdigest() == expected_sha
     meta = app.source_provenance(source)
