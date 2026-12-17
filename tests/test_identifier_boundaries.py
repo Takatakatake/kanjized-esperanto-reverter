@@ -98,6 +98,17 @@ def test_all_effective_complete_keys_with_24_endings_preserve_existing_results(s
     suffixes = ('', 'o', 'oj', 'on', 'ojn', 'a', 'aj', 'an', 'ajn', 'e', 'i',
                 'as', 'is', 'os', 'us', 'u', 'ado', 'ita', 'anta', 'inta',
                 'onta', 'ilo', 'aro', 'ulo')
+    # These four aliases represent only reviewed whole words. For other
+    # endings, assert the pre-alias component reading, including visible i.
+    paired_forms = {}
+    components = {}
+    if source == 'pejvo-piv-20260620':
+        for stem, owner, prior in (('无ᴬ缩ˢ', 'asistoli', 'ansistol'),
+                                   ('良ᴱ声ᶠᴼ', 'eŭfoni', 'eŭfon')):
+            for visible in ('', 'i'):
+                components[stem + visible] = prior + visible
+                for ending in ('', 'o', 'oj', 'on', 'ojn', 'a', 'aj', 'an', 'ajn', 'e', 'en'):
+                    paired_forms[stem + visible + ending] = owner + ending
     for bucket in idx.by_length.values():
         for key in bucket:
             for suffix in suffixes:
@@ -106,7 +117,9 @@ def test_all_effective_complete_keys_with_24_endings_preserve_existing_results(s
                 # spelling with a literal linking i. A past-tense/participle
                 # suffix from @root@ starts with its own i.
                 root = {"多ᴾ足ᴾᴼ": "polipodi", "超ᴹ心ᴾˢ": "metapsiki"}.get(key)
-                if source == 'pejvo-piv-20260620' and root and suffix in ('is', 'ita', 'inta', 'ilo'):
+                if key in components:
+                    expected = paired_forms.get(text, components[key] + suffix)
+                elif source == 'pejvo-piv-20260620' and root and suffix in ('is', 'ita', 'inta', 'ilo'):
                     expected = root + suffix
                 else:
                     expected = old_greedy(text, idx)
