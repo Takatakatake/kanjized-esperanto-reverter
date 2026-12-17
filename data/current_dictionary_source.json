@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "gazelle-seven-20261217",
+  "revision": "indication-nautics-20261217",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "e4f3ac3bac2079c7b42f3da8536294f7ea8685111c9ef485b3ef9d7401a3912c",
+  "monaco_all_sha256": "80c4539d9d744621867f147cb9fd9fe3e89702c46aca8bb1046d273011d8544d",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "66603de447d91778e201bda338ff7f3b7cfe1e086f1db7dcbed520802f22bbf7",
+  "canonical_sidecar_sha256": "98b439f4a372043efa15b212f1982d4de3056358940870eddedbdc5ac8d85205",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2252,10 +2252,18 @@
     "dietik": {
       "old": "节ᴰᴷ",
       "current": "节学ᴵ"
+    },
+    "indikator": {
+      "old": "指ᴵᵀ",
+      "current": "指ᴵ具ᴬ"
+    },
+    "nau^tik": {
+      "old": "航ᴺᵁ̆",
+      "current": "航ᴺᴬ学ᴵ"
     }
   },
-  "current_csv_sha256": "a20e2c0af7b779641f4014e786fc8708b5a62a614cf51bdf761a46ef6c0e55e7",
-  "current_snippet_csv_sha256": "1c99bc61808aa0d0599876975b532f31728bdb73e53905bcb7ebd5e29252c01c",
+  "current_csv_sha256": "6fedcebd654e32a04973eabe180e9c94a1728d4c6db4c7e17d876356fb1dc58f",
+  "current_snippet_csv_sha256": "d91abf0f7f44b83c3f54b05c5c0f2bb45a3a52fbeb7dcdfa90b27b5d0c95b512",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -2739,13 +2747,15 @@
     "虫ᴮᴿ": "brakin",
     "虫ᴮᴴ̂": "brah^in",
     "虫ᴹ": "melo",
-    "节ᴰᴷ": "dietik"
+    "节ᴰᴷ": "dietik",
+    "指ᴵᵀ": "indikator",
+    "航ᴺᵁ̆": "nau^tik"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11135,
+  "current_csv_count": 11137,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -3002,7 +3012,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "22a4848e1faeccad49f132c648637ee11f928e53",
+  "canonical_source_commit": "96c37b015216d201c929e06b086b54ba9069eb05",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -3070,5 +3080,7 @@
   "logi_eight_20261217_manifest": "data/logi_eight_20261217.json",
   "logi_eight_20261217_manifest_sha256": "32644f5f09e0c558240a171b4746e6d6eae666c3af2b6e5461429a92e5034038",
   "gazelle_seven_20261217_manifest": "data/gazelle_seven_20261217.json",
-  "gazelle_seven_20261217_manifest_sha256": "d9fd588ceda4b84039c1b1e7649a27b6ee333fa3668e7de339483d54911ccd3d"
+  "gazelle_seven_20261217_manifest_sha256": "d9fd588ceda4b84039c1b1e7649a27b6ee333fa3668e7de339483d54911ccd3d",
+  "indication_nautics_20261217_manifest": "data/indication_nautics_20261217.json",
+  "indication_nautics_20261217_manifest_sha256": "9b1ca677beb39e661be358204a579bfab2c4c7e99a993de033315a781ed0a4fa"
 }

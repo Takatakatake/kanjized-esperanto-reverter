@@ -692,6 +692,7 @@ laparotomi,腹ᴸ切ᵀᴹ,0,laparotomi,9546
 laparoskopi,腹ᴸ镜ˢᴷ,0,laparoskopi,9545
 aŭtomorfi,自ᴬ形ᴹᴵ,0,au^tomorfi,10218
 glosektomi,舌ᴳ除ᴱᴷ,0,glosektomi,9244
+naŭtik,航ᴺᴬ学ᴵ,0,nau^tik,4487
 erotogen,色ᴱᴿ生ᴳ,0,erotogen,9106
 kromodinamik,色ᴷᴹ力ᴰ,0,kromodinamik,10405
 kromosfer,色ᴷᴹ球ˢ,0,kromosfer,9528
@@ -1108,6 +1109,7 @@ fototipi,拍型ᶠᴵ,0,fototipi,9179
 fotokromi,拍色ᴷᴵ,0,fotokromi,9169
 fototelegraf,拍远记ᴳ,0,fototelegraf,9175
 daktilograf,指ᴰ记ᴳ,0,daktilograf,8962
+indikator,指ᴵ具ᴬ,0,indikator,1183
 oscilator,振ᴼ具ᴬ,0,oscilator,9767
 oscilograf,振ᴼ记ᴳ,0,oscilograf,9768
 vibrafon,振声ᶠᴼ,0,vibrafon,10198
@@ -1513,7 +1515,7 @@ aŭtonomi,自治ᴬᴵ,0,au^tonomi,6495
 naturalism,自然主义,0,naturalism,9694
 ozonometr,臭氧计ᴹ,0,ozonometr,9794
 glosit,舌ᴳ炎ᵀ,0,glosit,9245
-naŭtik,航ᴺᵁ̆,0,nau^tik,4487
+naŭtik,航ᴺᵁ̆,0,nau^tik,reverse-alias:20261217
 jaĥt,艇ᴶᴴ̂,0,jah^t,4778
 eŭritm,良ᴱ律ᴿ,0,eu^ritm,9121
 kolormetri,色测ᴹᵀ,0,kolormetri,reverse-alias:20261216
@@ -2462,7 +2464,7 @@ fotogliptik,拍玉雕,0,fotogliptik,9165
 traktor,拖ᵀᴷ,0,traktor,3732
 tordometr,拧计ᴹ,0,tordometr,10149
 ŝvabr,拭ˢ̂,0,s^vabr,3292
-indikator,指ᴵᵀ,0,indikator,1183
+indikator,指ᴵᵀ,0,indikator,reverse-alias:20261217
 indic,指ᴵᶜ,0,indic,1182
 vibraci,振ⱽᶜ,0,vibraci,6062
 vibrator,振具ᴬ,0,vibrator,9766

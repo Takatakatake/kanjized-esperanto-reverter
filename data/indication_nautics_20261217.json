@@ -1,0 +1,59 @@
+{
+  "revision": "indication-nautics-20261217",
+  "changes": {
+    "indikator": {
+      "old": "指ᴵᵀ",
+      "current": "指ᴵ具ᴬ"
+    },
+    "nau^tik": {
+      "old": "航ᴺᵁ̆",
+      "current": "航ᴺᴬ学ᴵ"
+    }
+  },
+  "group_counts": {
+    "指": [
+      4,
+      3
+    ],
+    "指ᴵ具ᴬ": [
+      0,
+      1
+    ],
+    "航": [
+      5,
+      4
+    ],
+    "航ᴺᴬ学ᴵ": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "指ᴵᵀ": "indikator",
+    "航ᴺᵁ̆": "nau^tik"
+  },
+  "canonical_sidecar_sha256": "98b439f4a372043efa15b212f1982d4de3056358940870eddedbdc5ac8d85205",
+  "baseline_monaco_sha256": "e4f3ac3bac2079c7b42f3da8536294f7ea8685111c9ef485b3ef9d7401a3912c",
+  "current_monaco_sha256": "80c4539d9d744621867f147cb9fd9fe3e89702c46aca8bb1046d273011d8544d",
+  "current_items": 10639,
+  "group_count_documentation_changes": 7,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "indikator": "PIV では indik の派生語。指ᴵ は「示す」、具ᴬ は特定の働きをする装置を表す。指示薬の意味もあるが、指ᴵ具o（indikilo）との綴りの違いを保ち、累具ᴬ（akumulator）と同じ方法で語形を示す。",
+    "nau^tik": "航海術。航ᴺᴬ で航海の要素を示し、技術の名称にも使う ik を学ᴵ で表す。PIV の見出しは一体のまま扱い、学習者版の分け方と航空・宇宙航行の三語に表記をそろえる。"
+  },
+  "retained_rationale": {
+    "nau^t": "航ᴺᴬ は aeronaŭt などで使う航海の要素。旧表記 航ᴺᵁ̆ を naŭt に渡すと、従来の naŭtik の読みを失うため。"
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "nau^t": "航ᴺᴬ",
+    "ator": "具ᴬ",
+    "ik": "学ᴵ",
+    "indik": "指ᴵ",
+    "aviad": "航",
+    "aeronau^tik": "气航ᴺᴬ学ᴵ",
+    "astronau^tik": "星ᴬ航ᴺᴬ学ᴵ",
+    "kosmonau^tik": "宇航ᴺᴬ学ᴵ"
+  }
+}
