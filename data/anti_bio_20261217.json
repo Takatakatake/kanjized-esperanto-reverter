@@ -1,0 +1,143 @@
+{
+  "revision": "anti-bio-20261217",
+  "changes": {
+    "anticiklon": {
+      "old": "抗ᴬ气旋",
+      "current": "反ᴬ气旋"
+    },
+    "antipati": {
+      "old": "抗ᴬ情",
+      "current": "反ᴬ情"
+    },
+    "cefalaspid": {
+      "old": "头甲",
+      "current": "头ᶜ甲"
+    },
+    "cefalaspidomorf": {
+      "old": "头甲形ᴹ",
+      "current": "头ᶜ甲形ᴹ"
+    },
+    "piral": {
+      "old": "虫ᴾᴿ",
+      "current": "蛾ᴾ"
+    },
+    "rafi": {
+      "old": "木ᴿᶠ",
+      "current": "棕ᴿᶠ"
+    },
+    "topinambur": {
+      "old": "菊ᵀᴺ",
+      "current": "菊芋"
+    }
+  },
+  "group_counts": {
+    "反ᴬ情": [
+      0,
+      1
+    ],
+    "反ᴬ气旋": [
+      0,
+      1
+    ],
+    "头ᶜ甲": [
+      0,
+      1
+    ],
+    "头ᶜ甲形ᴹ": [
+      0,
+      1
+    ],
+    "头甲": [
+      1,
+      0
+    ],
+    "头甲形ᴹ": [
+      1,
+      0
+    ],
+    "抗ᴬ情": [
+      1,
+      0
+    ],
+    "抗ᴬ气旋": [
+      1,
+      0
+    ],
+    "木": [
+      243,
+      242
+    ],
+    "棕": [
+      6,
+      7
+    ],
+    "菊": [
+      70,
+      69
+    ],
+    "菊芋": [
+      0,
+      1
+    ],
+    "虫": [
+      69,
+      68
+    ],
+    "蛾": [
+      13,
+      14
+    ]
+  },
+  "safe_reverse_aliases": {
+    "抗ᴬ气旋": "anticiklon",
+    "抗ᴬ情": "antipati",
+    "头甲": "cefalaspid",
+    "头甲形ᴹ": "cefalaspidomorf",
+    "虫ᴾᴿ": "piral",
+    "木ᴿᶠ": "rafi",
+    "菊ᵀᴺ": "topinambur"
+  },
+  "canonical_sidecar_sha256": "80c4843da620ef8540b1572e8a28ab9ff00ce40e817d958e1a04be0f91b3a0a2",
+  "baseline_monaco_sha256": "94abebb4402eaca2d8e72f81396135e890e58f5a36e411eb67fb62e2dceb5532",
+  "current_monaco_sha256": "483fee1825c3a7ff5bc45b3e754762fba9abd271c1af97ab89e3c2f6c1f749ec",
+  "current_items": 10639,
+  "group_count_documentation_changes": 398,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "anticiklon": "高気圧。低気圧と同じ半球で風が逆に回る関係を「反ᴬ」で示す。ciklon の「气旋」を残すと中国語の反气旋にも通じる。",
+    "antipati": "嫌悪や反感。anti- が表す反対の向きに「反ᴬ」、-pati- が表す感情に「情」を使う。「反感」からも思い出せる。",
+    "cefalaspid": "頭に盾のような甲をもつ古生代の魚。cefal の「头ᶜ」に「甲」を続け、pteraspid の「翅甲」と盾の意味を共有する。",
+    "cefalaspidomorf": "頭甲類を表す関連語。cefalaspid の「头ᶜ甲」と morf の「形ᴹ」を保つ。学習者版の連結母音 o もそのまま残す。",
+    "piral": "小型のガの仲間。「蛾」なら、大まかな「虫」から一歩踏み込んで仲間が分かる。無印の mote は維持し、識別子は ᴾ 一字で足りる。",
+    "rafi": "ラフィアヤシ属の植物とその葉から取る繊維。ヤシ科の palm、metroksil と「棕」を共用する。棕ᴿ は rotang が使うため ᴿᶠ を引き継ぐ。",
+    "topinambur": "キク科のキクイモ。花を思わせる「菊」に食用になる地下の塊茎を表す「芋」を加える。日本語と中国語の既成名「菊芋」だけで読みが決まる。"
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "azuki": "豆ᴬᶻ",
+    "soj": "大豆",
+    "anti": "抗ᴬ",
+    "antikorp": "抗ᴬ体",
+    "antipod": "反ᴬ足ᴾᴼ",
+    "antistrof": "反ᴬ节ˢᵀ",
+    "antheli": "反ᴬ日ᴴᴱ",
+    "ciklon": "气旋",
+    "pati": "情",
+    "apati": "无ᴬ情",
+    "telepati": "远情",
+    "cefal": "头ᶜ",
+    "aspid": "眼镜蛇ᴬ",
+    "pteraspid": "翅甲",
+    "pteraspidmorf": "翅甲形ᴹ",
+    "kap": "头",
+    "kiras": "甲",
+    "morf": "形ᴹ",
+    "form": "形",
+    "mote": "蛾",
+    "palm": "棕",
+    "rotang": "棕ᴿ",
+    "tragopogon": "菊ᵀᴬ",
+    "kolokazi": "芋",
+    "krizantem": "菊"
+  }
+}

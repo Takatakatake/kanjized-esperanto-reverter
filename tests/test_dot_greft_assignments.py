@@ -26,6 +26,7 @@ from test_biont_four import CASES as BIONT_FOUR_CASES, without_learner_rows
 from test_geotrup_izo import GEOTRUP_CASES, rows_outside_restored_isopropyl
 from test_dromi_triceratop import DROMI_CASES
 from test_muskarden_anodont import MUSSEL_CASES
+from test_anti_bio import before_anti_bio
 from test_pouch import before_pouch
 from test_anti import before_anti
 from test_ephedra import before_ephedra
@@ -63,8 +64,8 @@ def test_full_snapshot_all_keys_and_only_approved_transfer():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  oldrows=list(csv.DictReader(io.StringIO(app.PRE_DOT_GREFT_20261018_CSV.read_text(encoding='utf-8'))))
  newrows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))))
- assert len(oldrows)==10676 and len(newrows)==11113
- previous_other_rows, current_other_rows = rows_outside_verified_changes(oldrows, before_meter(before_ephedra(before_anti(before_pouch(newrows)))), NOV28_CHANGES, '20261128')
+ assert len(oldrows)==10676 and len(newrows)==11120
+ previous_other_rows, current_other_rows = rows_outside_verified_changes(oldrows, before_meter(before_ephedra(before_anti(before_pouch(before_anti_bio(newrows))))), NOV28_CHANGES, '20261128')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_CHANGES, '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, [c for c in NOV29_ELEVEN if c[0] != 'stratus'], '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_THREE, '20261129')
@@ -133,7 +134,7 @@ def test_aliases_reject_conflicts_and_current_source_is_pinned():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  rows=current_rows_from_all_json(data)
  assert len(data['items'])==source['current_item_count']==10639
- assert len(rows)==source['current_csv_count']==11113
+ assert len(rows)==source['current_csv_count']==11120
  assert [(r['kanji'],r['esperanto']) for r in rows if r['kanji']=='妆']==[('妆','dot')]
  assert '妆' not in source['reverse_only_aliases']
  assert hashlib.sha256((app.ROOT/'data/dot-greft-20261018.json').read_bytes()).hexdigest()==source['dot_greft_manifest_sha256']

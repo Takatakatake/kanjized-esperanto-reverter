@@ -7,6 +7,7 @@ import json
 import pytest
 
 import esperanto_converter as app
+from test_anti_bio import before_anti_bio
 from test_pouch import before_pouch
 from test_biont_four import CURRENT, LEGACY, ENDINGS
 from tools.build_reverter_dictionary_from_all_json import rows_from_all_json
@@ -42,8 +43,8 @@ def before_anti(rows):
 
 def test_complete_dictionary_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf8"))))
-    assert len(rows) == 11113
-    prior = before_anti(before_pouch(rows))
+    assert len(rows) == 11120
+    prior = before_anti(before_pouch(before_anti_bio(rows)))
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()

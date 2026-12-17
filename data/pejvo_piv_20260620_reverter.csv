@@ -383,6 +383,7 @@ politeist,多ᴾ神ᵀ家,0,politeist,9899
 polikromi,多ᴾ色ᴷᴵ,0,polikromi,7034
 polipodi,多ᴾ足ᴾᴼ,0,polipodi,9896
 sfinglipid,天蛾脂ᴸᴾ,0,sfinglipid,10004
+cefalaspidomorf,头ᶜ甲形ᴹ,0,cefalaspidomorf,8936
 cefalopod,头ᶜ足ᴾᴼ,0,cefalopod,8937
 ginekologi,女ᴳ学ᴸᴳ,0,ginekologi,9233
 feminism,女ᶠᴱ主义,0,feminism,239
@@ -927,6 +928,7 @@ protopter,原ᴾᵀ翅,0,protopter,9919
 antonim,反ᴬ名ᴼ,0,antonim,8807
 antinomi,反ᴬ律ᴺ,0,antinomi,8802
 antarkt,反ᴬ极ᴬ,0,antarkt,3270
+anticiklon,反ᴬ气旋,0,anticiklon,8794
 antikorpuskl,反ᴬ粒ᴷ,0,antikorpuskl,8800
 antipartikl,反ᴬ粒ᴾ,0,antipartikl,8799
 antimateri,反ᴬ质ᴹ,0,antimateri,learner-form:20261212
@@ -1007,7 +1009,7 @@ glicine,大豆ᴳᴱ,0,glicine,6217
 aspartat,天冬盐ᴬ,0,aspartat,8851
 centrosom,央体ˢᴹ,0,centrosom,8947
 cefalotorak,头ᶜ胸ᵀ,0,cefalotorak,8939
-cefalaspidomorf,头甲形ᴹ,0,cefalaspidomorf,8936
+cefalaspidomorf,头甲形ᴹ,0,cefalaspidomorf,reverse-alias:20261217
 vaginalit,套ⱽ炎ᵀ,0,vaginalit,10184
 ginekolog,女ᴳ学家,0,ginekolog,9232
 feminist,女ᶠᴱ家,0,feminist,9131
@@ -1090,7 +1092,7 @@ teknikologi,技学ᴸᴳ,0,teknikologi,10085
 antigen,抗ᴬ原ᴳ,0,antigen,8797
 antinomi,抗ᴬ律ᴺ,0,antinomi,reverse-alias:20261213
 anticiklon,抗ᴬ旋ᶜ,0,anticiklon,reverse-alias:20261201
-anticiklon,抗ᴬ气旋,0,anticiklon,8794
+anticiklon,抗ᴬ气旋,0,anticiklon,reverse-alias:20261217
 antikorpuskl,抗ᴬ粒ᴷ,0,antikorpuskl,reverse-alias:20261212
 antipartikl,抗ᴬ粒ᴾ,0,antipartikl,reverse-alias:20261212
 antiseps,抗ᴬ腐ˢ,0,antiseps,10227
@@ -2100,6 +2102,7 @@ karoten,参ᴷ素,0,karoten,7255
 ĝemin,双ᴳ̂,0,g^emin,282
 brig,双帆船,0,brig,7284
 antifraz,反ᴬ句,0,antifraz,8796
+antipati,反ᴬ情,0,antipati,8803
 reaktor,反应堆,0,reaktor,6456
 generator,发电ᴳ,0,generator,6189
 variant,变ⱽ在,0,variant,10191
@@ -2247,6 +2250,7 @@ mahoni,天竹ᴹ,0,mahoni,8331
 central,央ᶜᴸ,0,central,3323
 centromer,央链节,0,centromer,8946
 kapitul,头ᴷᵀ,0,kapitul,818
+cefalaspid,头ᶜ甲,0,cefalaspid,7244
 cefalospin,头ᶜ脊,0,cefalospin,8938
 klem,夹ᴷᴸ,0,klem,4883
 klip,夹ᴷᴾ,0,klip,4884
@@ -2435,7 +2439,7 @@ teknologi,技ᵀᴸ,0,teknologi,4337
 inhib,抑ᴵᴺ,0,inhib,6490
 antikorp,抗ᴬ体,0,antikorp,8798
 antifraz,抗ᴬ句,0,antifraz,reverse-alias:20261206
-antipati,抗ᴬ情,0,antipati,8803
+antipati,抗ᴬ情,0,antipati,reverse-alias:20261217
 protestant,抗ᴾᴺ,0,protestant,3521
 rezistanc,抗ᴿᴺ,0,rezistanc,3522
 refrakt,折ᴿᶠ,0,refrakt,3377
@@ -2704,7 +2708,7 @@ robur,木ᴿᴮ,0,robur,reverse-alias:20261127
 robini,木ᴿᴵ,0,robini,528
 ramn,木ᴿᴹ,0,ramn,483
 rambutan,木ᴿᵀ,0,rambutan,586
-rafi,木ᴿᶠ,0,rafi,482
+rafi,木ᴿᶠ,0,rafi,reverse-alias:20261217
 ravenal,木ᴿⱽ,0,ravenal,553
 tamarik,木ᵀᴬ,0,tamarik,394
 teobrom,木ᵀᴮ,0,teobrom,556
@@ -2812,6 +2816,7 @@ mekan,械ᴹᴷ,0,mekan,4128
 meĥan,械ᴹᴺ,0,meh^an,4127
 inspekt,检ᴵᴺ,0,inspekt,3343
 lazaret,检疫院,0,lazaret,8161
+rafi,棕ᴿᶠ,0,rafi,482
 ŝed,棚ˢ̂,0,s^ed,4255
 barak,棚ᴮᴿ,0,barak,4253
 fitoterapi,植ᶠ疗,0,fitoterapi,9143
@@ -3715,7 +3720,7 @@ ptarmik,菊ᴾᵀ,0,ptarmik,5093
 tusilag,菊ᵀˢ,0,tusilag,5055
 tragopogon,菊ᵀᴬ,0,tragopogon,5109
 taget,菊ᵀᴳ,0,taget,5074
-topinambur,菊ᵀᴺ,0,topinambur,5108
+topinambur,菊ᵀᴺ,0,topinambur,reverse-alias:20261217
 tragopog,菊ᵀᴾ,0,tragopog,5103
 taraksak,菊ᵀᴿ,0,taraksak,5102
 cinerari,菊ᶜᴺ,0,cinerari,5098
@@ -3893,7 +3898,7 @@ nekrofor,虫ᴺᴷ,0,nekrofor,reverse-alias:20261213
 nereid,虫ᴺᴿ,0,nereid,2637
 notonekt,虫ᴺᵀ,0,notonekt,2671
 oksiur,虫ᴼᴷ,0,oksiur,2627
-piral,虫ᴾᴿ,0,piral,2621
+piral,虫ᴾᴿ,0,piral,reverse-alias:20261217
 taban,虫ᵀᴮ,0,taban,2586
 trogi,虫ᵀᴳ,0,trogi,2623
 trombidi,虫ᵀᴹ,0,trombidi,2658
@@ -5652,7 +5657,7 @@ staŭl,失速,0,stau^l,7701
 pru,头ᴾ,0,pru,817
 cefal,头ᶜ,0,cefal,816
 turban,头巾,0,turban,7959
-cefalaspid,头甲,0,cefalaspid,7244
+cefalaspid,头甲,0,cefalaspid,reverse-alias:20261217
 tini,头癣,0,tini,8419
 skalp,头皮,0,skalp,8378
 aliteraci,头韵,0,aliteraci,8551
@@ -7870,6 +7875,7 @@ centaŭre,菊ᶜ,0,centau^re,5056
 zini,菊ᶻ,0,zini,5045
 verbesin,菊ⱽ,0,verbesin,5104
 amonit,菊石,0,amonit,8112
+topinambur,菊芋,0,topinambur,5108
 serpul,菌ˢ,0,serpul,5528
 astre,菌ᴬ,0,astre,reverse-alias:20261201
 bakteri,菌ᴮ,0,bakteri,5485
@@ -8016,6 +8022,7 @@ akeronti,蛾ᴬ,0,akeronti,2663
 bombiks,蛾ᴮ,0,bombiks,7413
 hermini,蛾ᴴ,0,hermini,7412
 katokal,蛾ᴷ,0,katokal,2652
+piral,蛾ᴾ,0,piral,2621
 tine,蛾ᵀ,0,tine,2583
 falen,蛾ᶠ,0,falen,2618
 zigen,蛾ᶻ,0,zigen,2625
