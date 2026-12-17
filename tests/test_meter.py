@@ -7,6 +7,7 @@ import json
 import pytest
 
 import esperanto_converter as app
+from test_anti_bio import before_anti_bio
 from test_pouch import before_pouch
 from test_anti import before_anti
 from test_ephedra import before_ephedra
@@ -46,8 +47,8 @@ def before_meter(rows):
 
 def test_complete_dictionary_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf8"))))
-    assert len(rows) == 11113
-    prior = before_meter(before_ephedra(before_anti(before_pouch(rows))))
+    assert len(rows) == 11120
+    prior = before_meter(before_ephedra(before_anti(before_pouch(before_anti_bio(rows)))))
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()

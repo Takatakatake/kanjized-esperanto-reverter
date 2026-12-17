@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "pouch-20261216",
+  "revision": "anti-bio-20261217",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "94abebb4402eaca2d8e72f81396135e890e58f5a36e411eb67fb62e2dceb5532",
+  "monaco_all_sha256": "483fee1825c3a7ff5bc45b3e754762fba9abd271c1af97ab89e3c2f6c1f749ec",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "cb891c08094c2d9bca349a381b0a98dd8f1943802d3e3fe0467c4abc2e41a828",
+  "canonical_sidecar_sha256": "80c4843da620ef8540b1572e8a28ab9ff00ce40e817d958e1a04be0f91b3a0a2",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1362,8 +1362,8 @@
       "current": "海雕"
     },
     "anticiklon": {
-      "old": "抗ᴬ旋ᶜ",
-      "current": "抗ᴬ气旋"
+      "old": "抗ᴬ气旋",
+      "current": "反ᴬ气旋"
     },
     "katokal": {
       "old": "虫ᴷᵀ",
@@ -2168,10 +2168,34 @@
     "paleozoik": {
       "old": "古生",
       "current": "古ᴾ生"
+    },
+    "antipati": {
+      "old": "抗ᴬ情",
+      "current": "反ᴬ情"
+    },
+    "cefalaspid": {
+      "old": "头甲",
+      "current": "头ᶜ甲"
+    },
+    "cefalaspidomorf": {
+      "old": "头甲形ᴹ",
+      "current": "头ᶜ甲形ᴹ"
+    },
+    "piral": {
+      "old": "虫ᴾᴿ",
+      "current": "蛾ᴾ"
+    },
+    "rafi": {
+      "old": "木ᴿᶠ",
+      "current": "棕ᴿᶠ"
+    },
+    "topinambur": {
+      "old": "菊ᵀᴺ",
+      "current": "菊芋"
     }
   },
-  "current_csv_sha256": "8faa54948f8d0bd839312dafd3aed3f3c5d86f6900759e40b94fddd48b45107f",
-  "current_snippet_csv_sha256": "5f9d0db558dc500e5445a6adc0ce2640c6b3d8b7d4490b49bfbf4d89c0b9aa9e",
+  "current_csv_sha256": "6380e01eca360dce30d6af8ff1ff932a700ac2f429bdf35b8eb14cee98c7d5ab",
+  "current_snippet_csv_sha256": "72a01985e6c2de5910b584f8c1b4011dc25e57d9e91559333d935e14c623a313",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -2633,13 +2657,20 @@
     "兽ᴷᵀ": "kironekt",
     "兽ᴴ̂": "h^ironekt",
     "痘ᴷ": "kaŭpoks",
-    "古生": "paleozoik"
+    "古生": "paleozoik",
+    "抗ᴬ气旋": "anticiklon",
+    "抗ᴬ情": "antipati",
+    "头甲": "cefalaspid",
+    "头甲形ᴹ": "cefalaspidomorf",
+    "虫ᴾᴿ": "piral",
+    "木ᴿᶠ": "rafi",
+    "菊ᵀᴺ": "topinambur"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11113,
+  "current_csv_count": 11120,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -2896,7 +2927,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "94a620f9d6c350c9bad0731c68ce9f38eb109d2c",
+  "canonical_source_commit": "e8707c52701da6930a2a164f60dff0b5dd6e52d3",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -2958,5 +2989,7 @@
   "antheli_antistrof_20261216_manifest": "data/antheli_antistrof_20261216.json",
   "antheli_antistrof_20261216_manifest_sha256": "625582797e50ea06223772fd125e0bb4cc17fa95d9bd53a34969f8bcecf1b1c5",
   "pouch_20261216_manifest": "data/pouch_20261216.json",
-  "pouch_20261216_manifest_sha256": "e86f7e042bbdfbc9252109d14a683a801020fa31d0c136195db8be491184feac"
+  "pouch_20261216_manifest_sha256": "e86f7e042bbdfbc9252109d14a683a801020fa31d0c136195db8be491184feac",
+  "anti_bio_20261217_manifest": "data/anti_bio_20261217.json",
+  "anti_bio_20261217_manifest_sha256": "aaafef2458517e0012dd062093a71f6ebd7feb5eff1e8f262e9933d66e284095"
 }

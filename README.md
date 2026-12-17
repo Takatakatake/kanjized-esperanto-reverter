@@ -1,3 +1,7 @@
+## 2026-12-17
+
+反ᴬ气旋o は anticiklono、反ᴬ情o は antipatio、头ᶜ甲o は cefalaspido、头ᶜ甲形ᴹoj は cefalaspidomorfoj に戻ります。蛾ᴾ・棕ᴿᶠ・菊芋も追加しました。抗ᴬ气旋o と 抗ᴬ旋ᶜo も新版で anticiklono に戻せます。固定旧版の読みは変更していません。
+
 ## 2026-12-16
 
 有袋類の5語根を袋でまとめました。袋ᴹ は marsupi、袋ᴹᴸ は marsupial です。牛痘o は kaŭpokso、古ᴾ生o は paleozoiko に戻ります。旧表記も復元できます。以前の牛痘o を bovakno、古ᴾ生o を paleonasko に戻す場合は、固定旧版を選んでください。
