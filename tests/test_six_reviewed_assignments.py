@@ -54,7 +54,7 @@ def test_only_two_editions_and_no_new_historical_aliases():
         assert [r["kanji"] for r in rows if r["esperanto"] == root] == [new]
         assert old not in {r["kanji"] for r in rows}
     supplement = json.loads((app.ROOT / "data/current_inverse_aliases.json").read_bytes())
-    assert len(supplement["aliases"]) == 9
+    assert len(supplement["aliases"]) == 13
     assert {r["kanji"]: r["esperanto"] for r in supplement["aliases"]} == app.CURRENT_INVERSE_ALIAS_PAIRS
     legacy_raw, legacy_two_column = app.edition_download_data(OLD)
     assert hashlib.sha256(legacy_raw).hexdigest() == app.EDITION_POLICY["fixed_csv_sha256"]

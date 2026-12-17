@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "current-compound-inverse-20261018-v3",
+  "revision": "current-compound-inverse-20261217-v4",
   "source_id": "pejvo-piv-20260620",
   "dictionary_revision": "gazelle-seven-20261217",
   "current_csv_sha256": "a20e2c0af7b779641f4014e786fc8708b5a62a614cf51bdf761a46ef6c0e55e7",
@@ -44,6 +44,22 @@
     {
       "kanji": "远复ᴷ",
       "esperanto": "telekopi"
+    },
+    {
+      "kanji": "无ᴬ缩ˢ",
+      "esperanto": "asistoli"
+    },
+    {
+      "kanji": "无ᴬ缩ˢi",
+      "esperanto": "asistoli"
+    },
+    {
+      "kanji": "良ᴱ声ᶠᴼ",
+      "esperanto": "eŭfoni"
+    },
+    {
+      "kanji": "良ᴱ声ᶠᴼi",
+      "esperanto": "eŭfoni"
     }
   ],
   "reason": "Restore the approved observed compound renderings with a unique active original spelling, without changing forward output, assignments, identifiers, canonical CSV bytes, or existing full-key ownership. Keep the independently approved earlier supplements.",
@@ -92,5 +108,16 @@
       "中肠ᴱ": "Multiple observed original spellings; no automatic owner chosen."
     },
     "release_gate": "Recheck complete existing keys and every saved old/new forward output with the final runtime, including the superscript-identifier boundary guard, before release."
+  },
+  "paired_i_review": {
+    "previous_revision": "current-compound-inverse-20261018-v3",
+    "previous_manifest_sha256": "246716198f3159ea78974535f0b2cace12119b9fec0cba55ed6d36b3e5c8569b",
+    "new_keys": [
+      "无ᴬ缩ˢ",
+      "无ᴬ缩ˢi",
+      "良ᴱ声ᶠᴼ",
+      "良ᴱ声ᶠᴼi"
+    ],
+    "scope": "The two academic stems and their learner spellings with a visible final i restore the same roots. Only match standalone stems and regular noun, adjective or adverb endings. Keep an, sistol, eŭ and fon in other contexts. No new kanji or identifiers."
   }
 }

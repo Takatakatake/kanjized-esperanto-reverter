@@ -225,6 +225,15 @@ def dataframe_to_mapping_records(df: pd.DataFrame) -> tuple[tuple[str, str, str]
 
 
 CURRENT_INVERSE_SOURCE_ID = "pejvo-piv-20260620"
+# The learner spelling keeps the final i visible. The academic spelling
+# folds it into the root. Include both forms in the current export only.
+_PAIRED_I_ROOTS = {
+    "无ᴬ缩ˢ": "asistoli", "无ᴬ缩ˢi": "asistoli",
+    "良ᴱ声ᶠᴼ": "eŭfoni", "良ᴱ声ᶠᴼi": "eŭfoni",
+}
+_PAIRED_I_END = re.compile(r"(?:[oa]j?n?|en?)?(?![\w\u0300-\u036f])")
+
+
 CURRENT_INVERSE_ALIAS_PAIRS = {
     '兰炎ᵀ': 'orkidit',
     '盐ᴬ': 'at',
@@ -235,6 +244,7 @@ CURRENT_INVERSE_ALIAS_PAIRS = {
     '插ᴾ': 'pol',
     '白ᴸᴱ': 'leŭk',
     '远复ᴷ': 'telekopi',
+    **_PAIRED_I_ROOTS,
 }
 
 
@@ -550,6 +560,19 @@ def convert_kanji_esperanto_to_alphabet(text: str, mapping: MappingIndex) -> str
             replacement = mapping.by_length[length].get(substring)
             if replacement is None:
                 continue
+            # These spellings overlap an+sistol and eŭ+fon. Do not consume
+            # them inside a compound or before an unreviewed ending. Enable
+            # the guard only for a paired owner, including reloaded exports.
+            if _PAIRED_I_ROOTS.get(substring) == replacement:
+                base = substring.removesuffix("i")
+                other = base if substring != base else base + "i"
+                if mapping.by_length.get(len(other), {}).get(other) == replacement:
+                    if (i and (text[i-1].isalnum() or text[i-1] == "_"
+                               or text[i-1] in _IDENTIFIER_CONTINUATION_CHARS
+                               or "\u0300" <= text[i-1] <= "\u036f")):
+                        continue
+                    if not _PAIRED_I_END.match(text, end):
+                        continue
             # The new 蔗子 key spells sakar + id. Before a longer 子- stem,
             # preserve the earlier 蔗 + 子叶 / 子宫 / 子午 boundary. A different
             # custom owner or an explicit longer match still wins.
