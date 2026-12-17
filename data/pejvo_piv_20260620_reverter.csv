@@ -144,6 +144,7 @@ kardiotomi,心ᴷᴰ切ᵀᴹ,0,kardiotomi,9450
 kardiogram,心ᴷᴰ图ᴳᴹ,0,kardiogram,10285
 kardiologi,心ᴷᴰ学ᴸᴳ,0,kardiologi,9446
 kardimiopati,心ᴷᴰ肌病ᴾ,0,kardimiopati,9442
+psikologi,心ᴾˢ学ᴸᴳ,0,psikologi,833
 psikopat,心ᴾˢ病ᴾᴬ,0,psikopat,9447
 sensometri,感ˢˢ测ᴹᵀ,0,sensometri,reverse-alias:20261216
 sensometri,感ˢˢ计ᴹᵀ,0,sensometri,9996
@@ -175,6 +176,7 @@ higrometri,湿ᴴᴳ计ᴹᵀ,0,higrometri,9329
 higroskop,湿ᴴᴳ镜ˢᴷ,0,higroskop,9330
 pirgeometr,火ᴾ地ᴳ计ᴹ,0,pirgeometr,9854
 fiziografi,物理ᶠᴵ志ᴳ,0,fiziografi,9144
+biologi,生ᴮᴼ学ᴸᴳ,0,biologi,904
 biometri,生ᴮᴼ测ᴹᵀ,0,biometri,reverse-alias:20261216
 biometri,生ᴮᴼ计ᴹᵀ,0,biometri,8909
 patologi,病ᴾᴬ学ᴸᴳ,0,patologi,10320
@@ -288,6 +290,7 @@ pankromat,全ᴾ色ᴷᴿ,0,pankromat,9806
 oktaedr,八ᴼᵀ面ᴱ,0,oktaedr,9736
 heksaedr,六ᴴᴬ面ᴱ,0,heksaedr,9272
 sinartr,共ˢ节ᴬᴿ,0,sinartr,10463
+zoologi,兽ᶻ学ᴸᴳ,0,zoologi,1441
 endoterm,内ᴱᴰ热ᵀ,0,endoterm,9083
 endogen,内ᴱᴰ生ᴳ,0,endogen,9074
 endoderm,内ᴱᴰ皮ᴰ,0,endoderm,9072
@@ -325,6 +328,7 @@ protozo,原ᴾᵀ兽ᶻ,0,protozo,7470
 protokanajl,原ᴾᵀ恶棍,0,protokanajl,9917
 antineŭtron,反ᴬ中子ᴺ,0,antineŭtron,learner-form:20261212
 antineŭtrin,反ᴬ中微子,0,antineu^trin,8801
+antifon,反ᴬ声ᶠᴼ,0,antifon,8795
 antheli,反ᴬ日ᴴᴱ,0,antheli,10420
 antistrof,反ᴬ节ˢᵀ,0,antistrof,8804
 antipod,反ᴬ足ᴾᴼ,0,antipod,10226
@@ -371,6 +375,7 @@ topolog,地ᵀᴾ学家,0,topolog,9220
 topografi,地ᵀᴾ志ᴳ,0,topografi,10148
 topograf,地ᵀᴾ记ᴳ,0,topograf,9216
 paroĥ,堂区ᴾᴴ̂,0,paroh^,6419
+ekologi,境ᴱ学ᴸᴳ,0,ekologi,2095
 fonometr,声ᶠᴼ计ᴹ,0,fonometr,9155
 fonograf,声ᶠᴼ记ᴳ,0,fonograf,1354
 ektoderm,外ᴱᴷ皮ᴰ,0,ektoderm,9038
@@ -436,7 +441,7 @@ polemologi,战ᴾ学ᴸᴳ,0,polemologi,9886
 tonsilit,扁桃ᵀ炎ᵀ,0,tonsilit,10147
 amplifikator,扩ᴬᴷ具ᴬ,0,amplifikator,8777
 antineŭtrin,抗ᴬ中微子,0,antineu^trin,reverse-alias:20261212
-antifon,抗ᴬ声ᶠᴼ,0,antifon,8795
+antifon,抗ᴬ声ᶠᴼ,0,antifon,reverse-alias:20261217
 antitoksin,抗ᴬ毒ᵀᴺ,0,antitoksin,8806
 antistrof,抗ᴬ节ˢᵀ,0,antistrof,reverse-alias:20261216
 antipod,抗ᴬ足ᴾᴼ,0,antipod,reverse-alias:20261212
@@ -975,6 +980,7 @@ geodinamik,地ᴳ力ᴰ,0,geodinamik,9213
 geokemi,地ᴳ化学,0,geokemi,9217
 geosinklinal,地ᴳ向斜,0,geosinklinal,9228
 geolog,地ᴳ学家,0,geolog,9219
+geografi,地ᴳ志ᴳ,0,geografi,967
 geoterm,地ᴳ热ᵀ,0,geoterm,10264
 geofizik,地ᴳ物理,0,geofizik,9214
 geosfer,地ᴳ球ˢ,0,geosfer,9227
@@ -1946,7 +1952,7 @@ boselaf,兽ᴮᴸ,0,boselaf,1493
 bradip,兽ᴮᴿ,0,bradip,reverse-alias:20261125
 desmod,兽ᴰˢ,0,desmod,reverse-alias:20261128
 dazip,兽ᴰᴬ,0,dazip,1512
-dendrolag,兽ᴰᴰ,0,dendrolag,1506
+dendrolag,兽ᴰᴰ,0,dendrolag,reverse-alias:20261217
 dugong,兽ᴰᴳ,0,dugong,reverse-alias:20261123
 dazipod,兽ᴰᶻ,0,dazipod,1490
 ekidn,兽ᴱᴰ,0,ekidn,1466
@@ -1989,7 +1995,7 @@ unci,兽ᵁᶜ,0,unci,reverse-alias:20261123
 civet,兽ᶜᴵ,0,civet,1447
 falanger,兽ᶠᴸ,0,falanger,reverse-alias:20261216
 zibet,兽ᶻᴮ,0,zibet,1473
-zoologi,兽ᶻᴸ,0,zoologi,1441
+zoologi,兽ᶻᴸ,0,zoologi,reverse-alias:20261217
 valabi,兽ⱽᴸ,0,valabi,reverse-alias:20261129
 venad,兽ⱽᴺ,0,venad,reverse-alias:20261213
 endo,内ᴱᴰ,0,endo,111
@@ -2189,7 +2195,7 @@ ikonoklast,圣像屑,0,ikonoklast,reverse-alias:20261216
 sakristi,圣器室,0,sakristi,8236
 eŭkaristi,圣餐ᴱ,0,eu^karisti,7087
 ĉe,在ᶜ̂,0,ĉe,97
-geografi,地ᴳᴳ,0,geografi,967
+geografi,地ᴳᴳ,0,geografi,reverse-alias:20261217
 geocentr,地ᴳ央,0,geocentr,9212
 geoteknik,地ᴳ技,0,geoteknik,9229
 geopolitik,地ᴳ政,0,geopolitik,9226
@@ -3054,6 +3060,7 @@ kokcinel,甲ᴷᴷ,0,kokcinel,2680
 koleopter,甲ᴷᴸ,0,koleopter,6091
 kalosom,甲ᴷᴹ,0,kalosom,2651
 kopris,甲ᴷᴾ,0,kopris,2633
+leptinotars,甲ᴸᴾ,0,leptinotars,2673
 melolont,甲ᴹᴸ,0,melolont,6090
 cerambik,甲ᶜᴿ,0,cerambik,2659
 cicindel,甲ᶜᶜ,0,cicindel,2665
@@ -3887,7 +3894,7 @@ krizop,虫ᴷᶻ,0,krizop,2635
 lumbrik,虫ᴸᴮ,0,lumbrik,2600
 libel,虫ᴸᴸ,0,libel,2676
 lepism,虫ᴸᴹ,0,lepism,2597
-leptinotars,虫ᴸᴺ,0,leptinotars,2673
+leptinotars,虫ᴸᴺ,0,leptinotars,reverse-alias:20261217
 lept,虫ᴸᴾ,0,lept,2608
 licen,虫ᴸᶜ,0,licen,reverse-alias:20261128
 makaon,虫ᴹᴷ,0,makaon,reverse-alias:20261128
@@ -3982,6 +3989,7 @@ kakeksi,衰ᴷᴷ,0,kakeksi,6659
 ĥironekt,袋ᴴ̂,0,h^ironekt,1515
 koal,袋ᴷᴸ,0,koal,1446
 marsupial,袋ᴹᴸ,0,marsupial,1452
+dendrolag,袋鼠ᴰ,0,dendrolag,1506
 kanguru,袋鼠ᴷ,0,kanguru,7699
 valabi,袋鼠ⱽ,0,valabi,1488
 tajlor,裁ᵀᴿ,0,tajlor,4413
@@ -6003,7 +6011,7 @@ emblem,徽ᴱ,0,emblem,5686
 heraldik,徽ᴴ,0,heraldik,5685
 kokard,徽ᴷ,0,kokard,5687
 mens,心ᴹ,0,mens,832
-psikologi,心ᴾ,0,psikologi,833
+psikologi,心ᴾ,0,psikologi,reverse-alias:20261217
 psikiatr,心医,0,psikiatr,7430
 karpel,心皮,0,karpel,7505
 kardiografi,心记,0,kardiografi,10284
@@ -6019,7 +6027,7 @@ neglekt,忽ᴺ,0,neglekt,5257
 nostalgi,怀ᴺ,0,nostalgi,8373
 nostalgi,怀旧,0,nostalgi,reverse-alias:20261017
 aci,态ᴬ,0,aci,2096
-ekologi,态ᴱ,0,ekologi,2095
+ekologi,态ᴱ,0,ekologi,reverse-alias:20261217
 fobi,怕ᶠ,0,fobi,6396
 horor,怖ᴴ,0,horor,6145
 kontempl,思ᴷ,0,kontempl,1290
@@ -7110,7 +7118,7 @@ batat,甘薯,0,batat,8226
 limed,甜柠,0,limed,7962
 paprik,甜椒,0,paprik,8376
 bet,甜菜,0,bet,5577
-biologi,生ᴮ,0,biologi,904
+biologi,生ᴮ,0,biologi,reverse-alias:20261217
 gen,生ᴳ,0,gen,905
 okaz,生ᴼ,0,okaz,903
 poez,生ᴾ,0,poez,909

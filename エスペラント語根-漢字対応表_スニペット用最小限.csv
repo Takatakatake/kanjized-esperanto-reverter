@@ -143,6 +143,7 @@ kardiotomi,心ᴷᴰ切ᵀᴹ
 kardiogram,心ᴷᴰ图ᴳᴹ
 kardiologi,心ᴷᴰ学ᴸᴳ
 kardimiopati,心ᴷᴰ肌病ᴾ
+psikologi,心ᴾˢ学ᴸᴳ
 psikopat,心ᴾˢ病ᴾᴬ
 sensometri,感ˢˢ测ᴹᵀ
 sensometri,感ˢˢ计ᴹᵀ
@@ -174,6 +175,7 @@ higrometri,湿ᴴᴳ计ᴹᵀ
 higroskop,湿ᴴᴳ镜ˢᴷ
 pirgeometr,火ᴾ地ᴳ计ᴹ
 fiziografi,物理ᶠᴵ志ᴳ
+biologi,生ᴮᴼ学ᴸᴳ
 biometri,生ᴮᴼ测ᴹᵀ
 biometri,生ᴮᴼ计ᴹᵀ
 patologi,病ᴾᴬ学ᴸᴳ
@@ -287,6 +289,7 @@ pankromat,全ᴾ色ᴷᴿ
 oktaedr,八ᴼᵀ面ᴱ
 heksaedr,六ᴴᴬ面ᴱ
 sinartr,共ˢ节ᴬᴿ
+zoologi,兽ᶻ学ᴸᴳ
 endoterm,内ᴱᴰ热ᵀ
 endogen,内ᴱᴰ生ᴳ
 endoderm,内ᴱᴰ皮ᴰ
@@ -324,6 +327,7 @@ protozo,原ᴾᵀ兽ᶻ
 protokanajl,原ᴾᵀ恶棍
 antineŭtron,反ᴬ中子ᴺ
 antineŭtrin,反ᴬ中微子
+antifon,反ᴬ声ᶠᴼ
 antheli,反ᴬ日ᴴᴱ
 antistrof,反ᴬ节ˢᵀ
 antipod,反ᴬ足ᴾᴼ
@@ -370,6 +374,7 @@ topolog,地ᵀᴾ学家
 topografi,地ᵀᴾ志ᴳ
 topograf,地ᵀᴾ记ᴳ
 paroĥ,堂区ᴾᴴ̂
+ekologi,境ᴱ学ᴸᴳ
 fonometr,声ᶠᴼ计ᴹ
 fonograf,声ᶠᴼ记ᴳ
 ektoderm,外ᴱᴷ皮ᴰ
@@ -974,6 +979,7 @@ geodinamik,地ᴳ力ᴰ
 geokemi,地ᴳ化学
 geosinklinal,地ᴳ向斜
 geolog,地ᴳ学家
+geografi,地ᴳ志ᴳ
 geoterm,地ᴳ热ᵀ
 geofizik,地ᴳ物理
 geosfer,地ᴳ球ˢ
@@ -3053,6 +3059,7 @@ kokcinel,甲ᴷᴷ
 koleopter,甲ᴷᴸ
 kalosom,甲ᴷᴹ
 kopris,甲ᴷᴾ
+leptinotars,甲ᴸᴾ
 melolont,甲ᴹᴸ
 cerambik,甲ᶜᴿ
 cicindel,甲ᶜᶜ
@@ -3981,6 +3988,7 @@ kakeksi,衰ᴷᴷ
 ĥironekt,袋ᴴ̂
 koal,袋ᴷᴸ
 marsupial,袋ᴹᴸ
+dendrolag,袋鼠ᴰ
 kanguru,袋鼠ᴷ
 valabi,袋鼠ⱽ
 tajlor,裁ᵀᴿ
