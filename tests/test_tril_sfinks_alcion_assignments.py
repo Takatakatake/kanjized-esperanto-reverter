@@ -89,7 +89,7 @@ def test_current_manifest_download_and_fixed_legacy():
     assert hashlib.sha256(legacy_raw).hexdigest() == app.EDITION_POLICY["fixed_csv_sha256"]
     assert hashlib.sha256(legacy_two).hexdigest() == app.EDITION_POLICY["fixed_two_column_sha256"]
     supplement = json.loads((app.ROOT / "data/current_inverse_aliases.json").read_bytes())
-    assert len(supplement["aliases"]) == 9
+    assert len(supplement["aliases"]) == 13
     assert {r["kanji"]: r["esperanto"] for r in supplement["aliases"]} == app.CURRENT_INVERSE_ALIAS_PAIRS
 
 def test_user_csv_not_reassigned():
