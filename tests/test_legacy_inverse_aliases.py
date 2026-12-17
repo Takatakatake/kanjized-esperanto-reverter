@@ -59,7 +59,7 @@ def test_no_automatic_aliases_in_current_archives_or_custom():
     # The primary current source receives exactly its separately approved set.
     current = app.load_dictionary_source(CURRENT)
     current_records = app.dataframe_to_mapping_records(current)
-    assert app.effective_mapping_records(CURRENT, current) == current_records + tuple((root, key, "0") for key, root in app.CURRENT_INVERSE_ALIAS_PAIRS.items())
+    assert app.effective_mapping_records(CURRENT, current) == current_records + tuple((root, key, "0") for key, root in app.CURRENT_INVERSE_ALIAS_PAIRS.items() if key != "远复ᴷ")
     assert app.source_provenance(CURRENT)["inverse_compatibility_revision"].startswith("current-compound-inverse-")
     # Even a custom copy of the old original must not silently acquire the supplement.
     frame = app.read_assignment_csv(io.BytesIO(app.edition_download_data(OLD)[0]))

@@ -1,3 +1,7 @@
+## 2026-12-17 · lolig, telekopi, ip, kantarid, proton, elektron, foton, taban, perdrik, frankolin, tetraon
+
+新版は11語の旧表記も復元します。松鸡o は新版で tetraono、固定旧版で従来どおり pinkoko です。野鸡ᴾo は poliplektro のままです。远复ᴷ は新版の標準辞書に入り、補助辞書との重複は1件として扱います。
+
 ## 2026-12-17 · indikator, naŭtik
 
 新版では 指ᴵ具ᴬo と 指ᴵᵀo がどちらも indikatoro、航ᴺᴬ学ᴵo と 航ᴺᵁ̆o がどちらも naŭtiko に戻ります。航ᴺᴬ は引き続き naŭt です。固定旧版の辞書は変更していません。

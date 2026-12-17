@@ -861,6 +861,7 @@ megommetr,兆ᴹ计ᴹ,0,megommetr,9603
 precedent,先例ᴾᵀ,0,precedent,8421
 fotokemi,光ᶠ化学,0,fotokemi,9168
 fotosintez,光ᶠ合ˢ,0,fotosintez,9173
+foton,光ᶠ子ᴼ,0,foton,10262
 fotosfer,光ᶠ球ˢ,0,fotosfer,9172
 fotometr,光ᶠ计ᴹ,0,fotometr,10261
 imunologi,免学ᴸᴳ,0,imunologi,9390
@@ -1682,6 +1683,7 @@ glutamat,谷氨盐ᴬ,0,glutamat,9249
 pizolit,豌石ᴸᵀ,0,pizolit,9864
 kalandra,象甲ᴷᴸ,0,kalandra,7981
 konkologi,贝学ᴸᴳ,0,konkologi,9496
+proton,质子子ᴼ,0,proton,10369
 stadium,赛场ˢᴹ,0,stadium,5942
 metamorf,超ᴹ形ᴹ,0,metamorf,10302
 metafizik,超ᴹ物理,0,metafizik,10301
@@ -1710,6 +1712,8 @@ vinologi,酒学ᴸᴳ,0,vinologi,10201
 tartrat,酒石盐ᴬ,0,tartrat,10347
 jahurt,酸乳ᴶᴴ,0,jahurt,7155
 grosulari,醋栗ᴳᴸ,0,grosulari,593
+perdrik,野鸡ᴾᴿ,0,perdrik,1029
+frankolin,野鸡ᶠᴿ,0,frankolin,1043
 dozometr,量ᴰ计ᴹ,0,dozometr,9031
 eŭropi,金ᴱᵁ̆,0,eu^ropi,308
 kromiflav,金ᴷᴿ黄,0,kromiflav,9525
@@ -3063,6 +3067,7 @@ karab,甲ᴷᴮ,0,karab,2614
 kokcinel,甲ᴷᴷ,0,kokcinel,2680
 koleopter,甲ᴷᴸ,0,koleopter,6091
 kalosom,甲ᴷᴹ,0,kalosom,2651
+kantarid,甲ᴷᴺ,0,kantarid,2681
 kopris,甲ᴷᴾ,0,kopris,2633
 leptinotars,甲ᴸᴾ,0,leptinotars,2673
 melolont,甲ᴹᴸ,0,melolont,6090
@@ -3072,6 +3077,7 @@ cicindel,甲ᶜᶜ,0,cicindel,2665
 elektronik,电ᴱᴺ,0,elektronik,3349
 galvanoterapi,电ᴳ疗,0,galvanoterapi,8212
 elektrovalent,电价ⱽ,0,elektrovalent,9055
+elektron,电子ᴼ,0,elektron,10248
 elektroliz,电解ᴸ,0,elektroliz,9048
 elektrometr,电计ᴹ,0,elektrometr,9049
 bariton,男中音,0,bariton,7492
@@ -3886,13 +3892,13 @@ glosin,虫ᴳᴺ,0,glosin,reverse-alias:20261211
 gordi,虫ᴳᴿ,0,gordi,2613
 iksod,虫ᴵᴰ,0,iksod,2595
 ikneŭmon,虫ᴵᴷ,0,ikneu^mon,2668
-ip,虫ᴵᴾ,0,ip,2604
+ip,虫ᴵᴾ,0,ip,reverse-alias:20261217
 ksestobi,虫ᴷˢ,0,ksestobi,reverse-alias:20261206
 karab,虫ᴷᴮ,0,karab,reverse-alias:20261213
 koriks,虫ᴷᴷ,0,koriks,2634
 kalosom,虫ᴷᴸ,0,kalosom,reverse-alias:20261203
 komatul,虫ᴷᴹ,0,komatul,2599
-kantarid,虫ᴷᴺ,0,kantarid,2681
+kantarid,虫ᴷᴺ,0,kantarid,reverse-alias:20261217
 kopris,虫ᴷᴾ,0,kopris,reverse-alias:20261213
 krizomel,虫ᴷᴿ,0,krizomel,reverse-alias:20261205
 katokal,虫ᴷᵀ,0,katokal,reverse-alias:20261202
@@ -3913,7 +3919,7 @@ nereid,虫ᴺᴿ,0,nereid,2637
 notonekt,虫ᴺᵀ,0,notonekt,2671
 oksiur,虫ᴼᴷ,0,oksiur,2627
 piral,虫ᴾᴿ,0,piral,reverse-alias:20261217
-taban,虫ᵀᴮ,0,taban,2586
+taban,虫ᵀᴮ,0,taban,reverse-alias:20261217
 trogi,虫ᵀᴳ,0,trogi,2623
 trombidi,虫ᵀᴹ,0,trombidi,2658
 tenebri,虫ᵀᴺ,0,tenebri,reverse-alias:20261212
@@ -4065,7 +4071,7 @@ vign,豆ⱽᴳ,0,vign,5027
 voandze,豆ⱽᴺ,0,voandze,5035
 arkiteŭt,贝ᴬᴿ,0,arkiteu^t,4865
 korbikul,贝ᴷᴿ,0,korbikul,4868
-lolig,贝ᴸᴸ,0,lolig,4851
+lolig,贝ᴸᴸ,0,lolig,reverse-alias:20261217
 litorin,贝ᴸᵀ,0,litorin,4853
 meleagren,贝ᴹᴸ,0,meleagren,4869
 pinktad,贝ᴾᴷ,0,pinktad,4863
@@ -4076,7 +4082,7 @@ testacel,贝ᵀˢ,0,testacel,4866
 tridakn,贝ᵀᴷ,0,tridakn,4864
 kvestor,财务官,0,kvestor,7609
 respons,责ᴿˢ,0,respons,3214
-proton,质子子,0,proton,10369
+proton,质子子,0,proton,reverse-alias:20261217
 ŝakr,贩ˢ̂,0,s^akr,5585
 deprec,贬ᴰᴾ,0,deprec,7290
 konsistenc,贯ᴷᴺ,0,konsistenc,6237
@@ -4132,6 +4138,7 @@ pase,过ᴾᴱ,0,pase,130
 preter,过ᴾᴿ,0,preter,129
 progresi,进ᴾᴵ,0,progresi,3190
 telekomand,远令ᴷ,0,telekomand,10089
+telekopi,远复ᴷ,0,telekopi,10090
 telefilm,远影ᶠ,0,telefilm,10086
 telegrafi,远志ᴳ,0,telegrafi,10356
 telemetr,远计ᴹ,0,telemetr,10091
@@ -4386,6 +4393,7 @@ kongr,鱼ᴷᴺ,0,kongr,1609
 korifen,鱼ᴷᴿ,0,korifen,1627
 lojt,鱼ᴸᴶ,0,lojt,1577
 labrak,鱼ᴸᴷ,0,labrak,1654
+lolig,鱼ᴸᴸ,0,lolig,4851
 lamn,鱼ᴸᴹ,0,lamn,reverse-alias:20261213
 lampetr,鱼ᴸᴾ,0,lampetr,1632
 latimeri,鱼ᴸᵀ,0,latimeri,1638
@@ -4503,7 +4511,7 @@ otid,鸟ᴼᵀ,0,otid,1033
 ornitorink,鸟ᴼ嘴,0,ornitorink,9761
 perisore,鸟ᴾˢ,0,perisore,1126
 platale,鸟ᴾᴬ,0,platale,1117
-perdrik,鸟ᴾᴰ,0,perdrik,1029
+perdrik,鸟ᴾᴰ,0,perdrik,reverse-alias:20261217
 pterokl,鸟ᴾᴱ,0,pterokl,1119
 pirokorak,鸟ᴾᴵ,0,pirokorak,1130
 pinikol,鸟ᴾᴷ,0,pinikol,1116
@@ -4523,7 +4531,7 @@ tangar,鸟ᵀᴳ,0,tangar,1102
 tinunkol,鸟ᵀᴷ,0,tinunkol,1129
 tinam,鸟ᵀᴺ,0,tinam,1061
 tring,鸟ᵀᴿ,0,tring,1082
-tetraon,鸟ᵀᵀ,0,tetraon,1030
+tetraon,鸟ᵀᵀ,0,tetraon,reverse-alias:20261217
 uri,鸟ᵁᴿ,0,uri,1051
 ĉeti,鸟ᶜ̂,0,c^eti,1052
 cinkl,鸟ᶜᴺ,0,cinkl,1062
@@ -4531,7 +4539,7 @@ certi,鸟ᶜᴿ,0,certi,1068
 cirkaet,鸟ᶜᵀ,0,cirkaet,1107
 cirku,鸟ᶜᵁ,0,cirku,1069
 falarop,鸟ᶠᴬ,0,falarop,1040
-frankolin,鸟ᶠᴷ,0,frankolin,1043
+frankolin,鸟ᶠᴷ,0,frankolin,reverse-alias:20261217
 fulmar,鸟ᶠᴸ,0,fulmar,1089
 fenikur,鸟ᶠᴺ,0,fenikur,1110
 fenikopter,鸟ᶠᴾ,0,fenikopter,reverse-alias:20261123
@@ -4974,7 +4982,7 @@ kateĉu,儿茶,0,katec^u,6971
 megom,兆ᴹ,0,megom,6030
 precedenc,先例,0,precedenc,8420
 profet,先知,0,profet,5902
-foton,光子,0,foton,10262
+foton,光子,0,foton,reverse-alias:20261217
 optik,光学,0,optik,6072
 aŭreol,光环,0,au^reol,7666
 lumterapi,光疗,0,lumterapi,9176
@@ -6470,6 +6478,7 @@ mug,松ᴹ,0,mug,472
 cembr,松ᶜ,0,cembr,4047
 macutak,松茸,0,macutak,5572
 kolofon,松香,0,kolofon,8542
+tetraon,松鸡,0,tetraon,1030
 garol,松鸦,0,garol,8498
 sciur,松鼠,0,sciur,5928
 slab,板ˢ,0,slab,2058
@@ -7141,6 +7150,7 @@ ditisk,甲ᴰ,0,ditisk,2631
 elafr,甲ᴱ,0,elafr,2617
 geotrup,甲ᴳ,0,geotrup,2591
 harpal,甲ᴴ,0,harpal,2589
+ip,甲ᴵ,0,ip,2604
 lagri,甲ᴸ,0,lagri,6089
 metil,甲ᴹ,0,metil,6086
 nekrofor,甲ᴺ,0,nekrofor,2670
@@ -7155,7 +7165,7 @@ pil,电ᴾ,0,pil,3347
 elektroprodukto,电产,0,elektroprodukto,10408
 teleks,电传,0,teleks,8277
 elektrotip,电型,0,elektrotip,9053
-elektron,电子,0,elektron,10248
+elektron,电子,0,elektron,reverse-alias:20261217
 induktanc,电感,0,induktanc,7203
 elektrod,电极,0,elektrod,3654
 kurent,电流,0,kurent,5852
@@ -8059,6 +8069,7 @@ sirfed,蝇ˢ,0,sirfed,3850
 drozofil,蝇ᴰ,0,drozofil,2661
 glosin,蝇ᴳ,0,glosin,2632
 ojstr,蝇ᴼ,0,ojstr,2587
+taban,蝇ᵀ,0,taban,2586
 cece,蝇ᶜ,0,cece,2606
 kanacikad,蝉ᴷ,0,kanacikad,5597
 mincikad,蝉ᴹ,0,mincikad,5596
@@ -8368,7 +8379,7 @@ apoge,远ᴬ,0,apoge,5997
 hipermetrop,远ᴴ,0,hipermetrop,reverse-alias:20261128
 lontan,远ᴸ,0,lontan,5999
 telefoni,远声,0,telefoni,10355
-telekopi,远复,0,telekopi,10090
+telekopi,远复,0,telekopi,reverse-alias:20261217
 ekspedici,远征,0,ekspedici,8428
 telepati,远情,0,telepati,10093
 hipermetrop,远视,0,hipermetrop,5998
