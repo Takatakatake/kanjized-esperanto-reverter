@@ -1,0 +1,150 @@
+{
+  "revision": "logi-eight-20261217",
+  "changes": {
+    "antifon": {
+      "old": "抗ᴬ声ᶠᴼ",
+      "current": "反ᴬ声ᶠᴼ"
+    },
+    "leptinotars": {
+      "old": "虫ᴸᴺ",
+      "current": "甲ᴸᴾ"
+    },
+    "dendrolag": {
+      "old": "兽ᴰᴰ",
+      "current": "袋鼠ᴰ"
+    },
+    "biologi": {
+      "old": "生ᴮ",
+      "current": "生ᴮᴼ学ᴸᴳ"
+    },
+    "geografi": {
+      "old": "地ᴳᴳ",
+      "current": "地ᴳ志ᴳ"
+    },
+    "psikologi": {
+      "old": "心ᴾ",
+      "current": "心ᴾˢ学ᴸᴳ"
+    },
+    "zoologi": {
+      "old": "兽ᶻᴸ",
+      "current": "兽ᶻ学ᴸᴳ"
+    },
+    "ekologi": {
+      "old": "态ᴱ",
+      "current": "境ᴱ学ᴸᴳ"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      42,
+      40
+    ],
+    "兽ᶻ学ᴸᴳ": [
+      0,
+      1
+    ],
+    "反ᴬ声ᶠᴼ": [
+      0,
+      1
+    ],
+    "地": [
+      5,
+      4
+    ],
+    "地ᴳ志ᴳ": [
+      0,
+      1
+    ],
+    "境ᴱ学ᴸᴳ": [
+      0,
+      1
+    ],
+    "心": [
+      5,
+      4
+    ],
+    "心ᴾˢ学ᴸᴳ": [
+      0,
+      1
+    ],
+    "态": [
+      3,
+      2
+    ],
+    "抗ᴬ声ᶠᴼ": [
+      1,
+      0
+    ],
+    "生": [
+      9,
+      8
+    ],
+    "生ᴮᴼ学ᴸᴳ": [
+      0,
+      1
+    ],
+    "甲": [
+      25,
+      26
+    ],
+    "虫": [
+      68,
+      67
+    ],
+    "袋鼠": [
+      3,
+      4
+    ]
+  },
+  "safe_reverse_aliases": {
+    "抗ᴬ声ᶠᴼ": "antifon",
+    "虫ᴸᴺ": "leptinotars",
+    "兽ᴰᴰ": "dendrolag",
+    "生ᴮ": "biologi",
+    "地ᴳᴳ": "geografi",
+    "心ᴾ": "psikologi",
+    "兽ᶻᴸ": "zoologi",
+    "态ᴱ": "ekologi"
+  },
+  "canonical_sidecar_sha256": "4ea51039395742f595184c2514d02ee87b1c514993624739bf15438cb67d46f1",
+  "baseline_monaco_sha256": "483fee1825c3a7ff5bc45b3e754762fba9abd271c1af97ab89e3c2f6c1f749ec",
+  "current_monaco_sha256": "89634a3ccb14add5709df676e86dd92c3fc31a14b5e2b7a17e6fc14f129a1d25",
+  "current_items": 10639,
+  "group_count_documentation_changes": 153,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "antifon": "応答し合う歌声を表すため、反ᴬと音声の声ᶠᴼを組み合わせる。",
+    "leptinotars": "コロラドハムシは甲虫。甲ᴸをlagriに残し、次の子音pまで使う。",
+    "dendrolag": "キノボリカンガルー属。カンガルー類の袋鼠を共用する。",
+    "biologi": "bioとlogiの表記を組み合わせて生物学を示す。",
+    "geografi": "geoとgrafiの表記を組み合わせて地理学を示す。",
+    "psikologi": "psikとlogiの表記を組み合わせ、心理学を示す。通常の連結母音oも保つ。",
+    "zoologi": "zoとlogiの表記を組み合わせ、動物学を示す。通常の連結母音oも保つ。",
+    "ekologi": "ekoとlogiの表記を組み合わせて生態学を示す。"
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "psik": "心ᴾˢ",
+    "logi": "学ᴸᴳ",
+    "bi": "生ᴮᴵ",
+    "bio": "生ᴮᴼ",
+    "dialog": "话ᴰ",
+    "geo": "地ᴳ",
+    "zo": "兽ᶻ",
+    "valabi": "袋鼠ⱽ",
+    "fon": "底ᶠᴼ",
+    "anti": "抗ᴬ",
+    "grafi": "志ᴳ",
+    "eko": "境ᴱ",
+    "leandr": "虾ᴸᴺ",
+    "Leandr": "虾ᴸᴱ",
+    "kiras": "甲",
+    "lagri": "甲ᴸ",
+    "makrop": "袋鼠",
+    "kanguru": "袋鼠ᴷ",
+    "antifraz": "反ᴬ句",
+    "antikorp": "抗ᴬ体",
+    "antinomi": "反ᴬ律ᴺ",
+    "antistrof": "反ᴬ节ˢᵀ"
+  }
+}

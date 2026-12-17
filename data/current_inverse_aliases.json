@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261018-v3",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "anti-bio-20261217",
-  "current_csv_sha256": "6380e01eca360dce30d6af8ff1ff932a700ac2f429bdf35b8eb14cee98c7d5ab",
+  "dictionary_revision": "logi-eight-20261217",
+  "current_csv_sha256": "dcc2274dd495999e3b346c975d24deb4422075a31e7697790a715bb257dbb6f2",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

@@ -1,3 +1,7 @@
+## 2026-12-17 · antifon, biologi, geografi, psikologi, zoologi, ekologi, leptinotars, dendrolag
+
+交唱の 反ᴬ声ᶠᴼ、甲虫の 甲ᴸᴾ、キノボリカンガルーの 袋鼠ᴰ と、学問名5件の新旧表記を復元できます。甲ᴸ は lagri、甲 は kiras として読みます。心ᴾˢo学ᴸᴳo と 心ᴾˢ学ᴸᴳo はどちらも psikologio です。固定旧版の読みは維持しました。
+
 ## 2026-12-17
 
 反ᴬ气旋o は anticiklono、反ᴬ情o は antipatio、头ᶜ甲o は cefalaspido、头ᶜ甲形ᴹoj は cefalaspidomorfoj に戻ります。蛾ᴾ・棕ᴿᶠ・菊芋も追加しました。抗ᴬ气旋o と 抗ᴬ旋ᶜo も新版で anticiklono に戻せます。固定旧版の読みは変更していません。
