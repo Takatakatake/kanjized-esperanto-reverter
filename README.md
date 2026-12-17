@@ -1,3 +1,7 @@
+## 2026-12-17 · indikator, naŭtik
+
+新版では 指ᴵ具ᴬo と 指ᴵᵀo がどちらも indikatoro、航ᴺᴬ学ᴵo と 航ᴺᵁ̆o がどちらも naŭtiko に戻ります。航ᴺᴬ は引き続き naŭt です。固定旧版の辞書は変更していません。
+
 ## 2026-12-17 · alcelaf, boselaf, tragelaf, brakin, braĥin, melo, dietik
 
 アンテロープ3語、甲虫3語（異綴りを含む）、食事法の学問 dietik について、新旧どちらの表記も復元できます。甲ᴹᴼo はツチハンミョウの meloo、鼠ᴹᴸo はアナグマの melo です。甲ᴹᴱo は meto のままです。metilo は 甲ᴹo、hipokastano は 木ᴴˢo の形から復元します。甲基o は kirasbazo、马栗o は hipokaŝtano に戻ります。固定旧版の辞書は変更していません。
