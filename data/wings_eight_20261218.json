@@ -1,0 +1,146 @@
+{
+  "revision": "wings-eight-20261218",
+  "changes": {
+    "alektor": {
+      "old": "鸟ᴬᴿ",
+      "current": "野鸡ᴬ"
+    },
+    "sekvoj": {
+      "old": "木ˢᴱᴷ",
+      "current": "杉ˢ"
+    },
+    "pirul": {
+      "old": "鸟ᴾᴿ",
+      "current": "雀ᴾᵁ"
+    },
+    "neofron": {
+      "old": "鸟ᴺᶠ",
+      "current": "鹰ᴺᶠ"
+    },
+    "pinikol": {
+      "old": "鸟ᴾᴷ",
+      "current": "松雀"
+    },
+    "monoplan": {
+      "old": "单划",
+      "current": "单翼"
+    },
+    "biplan": {
+      "old": "二ᴮ划",
+      "current": "二ᴮ翼"
+    },
+    "deltoid": {
+      "old": "三角洲似ᴼ",
+      "current": "三角似ᴼ"
+    }
+  },
+  "group_counts": {
+    "三角似ᴼ": [
+      0,
+      1
+    ],
+    "三角洲似ᴼ": [
+      1,
+      0
+    ],
+    "二ᴮ划": [
+      1,
+      0
+    ],
+    "二ᴮ翼": [
+      0,
+      1
+    ],
+    "单划": [
+      1,
+      0
+    ],
+    "单翼": [
+      0,
+      1
+    ],
+    "木": [
+      242,
+      241
+    ],
+    "杉": [
+      4,
+      5
+    ],
+    "松雀": [
+      0,
+      1
+    ],
+    "野鸡": [
+      7,
+      8
+    ],
+    "雀": [
+      10,
+      11
+    ],
+    "鸟": [
+      128,
+      124
+    ],
+    "鹰": [
+      7,
+      8
+    ]
+  },
+  "safe_reverse_aliases": {
+    "鸟ᴬᴿ": "alektor",
+    "木ˢᴱᴷ": "sekvoj",
+    "鸟ᴾᴿ": "pirul",
+    "鸟ᴺᶠ": "neofron",
+    "鸟ᴾᴷ": "pinikol",
+    "单划": "monoplan",
+    "二ᴮ划": "biplan",
+    "三角洲似ᴼ": "deltoid"
+  },
+  "canonical_sidecar_sha256": "a247b94f9a9c28d48d0b0224edbe70b03d2f598bfb972a93ab6d51afb736f70f",
+  "baseline_monaco_sha256": "3ee987a40eda14fb71cfd6732681f0ae49896e7e8131cc7439c45d89881a5f44",
+  "current_monaco_sha256": "1a4be6840e245e0332f452da4caeecc9244ffc688a620c0d6c065d7adf304744",
+  "current_items": 10639,
+  "group_count_documentation_changes": 393,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "alektor": "イワシャコ属 Alectoris はキジ科。perdrik・frankolin などと野鸡を共用し、無印の野鸡は bonazi に残す。",
+    "sekvoj": "セコイア属の Sequoia sempervirens は日本のスギと同科別属。和名セコイアメスギと中国名の北美红杉に共通する杉を使い、sekvojadendr の巨杉と区別する。",
+    "pirul": "鳥の pirol と同じウソを指し、ウソ属も表す。アトリ科の仲間と雀を共用し、pirol の雀ᴾᴿを守るため pirul は雀ᴾᵁとする。",
+    "neofron": "エジプトハゲワシはタカ科。ヒゲワシ gipaet の鹰ᴳと同じ字を用い、旧識別子ᴺᶠを引き継ぐ。",
+    "pinikol": "中国名は松雀属。Pinicola はラテン語で松と住む者を組み合わせた名で、英名にも Pine がある。松が生息環境を、雀がアトリ科の鳥を思い出す手掛かりになる。",
+    "monoplan": "単葉機は主翼が一段。単一を表す单と、航空用語の plan が指す揚力を生む翼面の翼を合わせる。一般の plan は划のまま。",
+    "biplan": "複葉機は主翼が上下二段。数を示す bi の二ᴮと航空用語の翼を合わせる。@biplano@ でも生物の生ᴮᴵと取り違えない。",
+    "deltoid": "三角筋の語源は大文字のΔに似た形。三角洲の洲は河口の地形を指すため、この語だけ三角を使う。似ᴼを残すと oid の役割が見え、三角肌と同じ16画になる。"
+  },
+  "retained_rationale": {
+    "plan": "図面や計画の意味を残す。航空用語の二つの見出しにだけ翼を使う。",
+    "plane": "揚力を生み出す翼面の意味を保つ。",
+    "bi": "数詞の二ᴮと生命の生ᴮᴵを文脈で読み分ける。",
+    "delt": "河口の地形を指す三角洲も引き続き使う。",
+    "oid": "類似を示す既存の識別子を三角筋でも引き継ぐ。",
+    "pirol": "ウソの同義語。識別子ᴾᴿを保持する。",
+    "bonazi": "推奨形のため野鸡の無印を守る。"
+  },
+  "linked_reverse_forms": {},
+  "retained": {
+    "bonazi": "野鸡",
+    "perdrik": "野鸡ᴾᴿ",
+    "frankolin": "野鸡ᶠᴿ",
+    "sekvojadendr": "巨杉",
+    "pirol": "雀ᴾᴿ",
+    "gipaet": "鹰ᴳ",
+    "falk": "鹰",
+    "pin": "松",
+    "loksi": "雀ᴸ",
+    "mono": "单",
+    "bi": "生ᴮᴵ",
+    "plan": "划",
+    "plane": "翼",
+    "envergur": "翼展",
+    "delt": "三角洲",
+    "oid": "似ᴼ",
+    "trigon": "三角ᵀᴿ"
+  }
+}

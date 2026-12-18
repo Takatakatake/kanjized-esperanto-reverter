@@ -81,6 +81,14 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # historical/custom sources keep their own mapping. They never become Monaco
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     aliases = (
+        ("alektor", "野鸡ᴬ", "鸟ᴬᴿ", "20261218"),
+        ("sekvoj", "杉ˢ", "木ˢᴱᴷ", "20261218"),
+        ("pirul", "雀ᴾᵁ", "鸟ᴾᴿ", "20261218"),
+        ("neofron", "鹰ᴺᶠ", "鸟ᴺᶠ", "20261218"),
+        ("pinikol", "松雀", "鸟ᴾᴷ", "20261218"),
+        ("monoplan", "单翼", "单划", "20261218"),
+        ("biplan", "二ᴮ翼", "二ᴮ划", "20261218"),
+        ("deltoid", "三角似ᴼ", "三角洲似ᴼ", "20261218"),
         ("lolig", "鱼ᴸᴸ", "贝ᴸᴸ", "20261217"),
         ("telekopi", "远复ᴷ", "远复", "20261217"),
         ("ip", "甲ᴵ", "虫ᴵᴾ", "20261217"),
