@@ -169,6 +169,7 @@ gasometr,气ᴳ计ᴹᴳᴼ,0,gasometr,8727
 meteorologi,气ᴹᴿ学ᴸᴳ,0,meteorologi,8723
 aeronaŭtik,气航ᴺᴬ学ᴵ,0,aeronau^tik,8731
 kloridemi,氯化ᴵᴰ血ᴱ,0,kloridemi,10295
+hidroaeroplan,水ᴴo气o翼,0,hidroaeroplan,reverse-alias:20261218
 hidrogeolog,水ᴴ地ᴳ学家,0,hidrogeolog,9309
 speleologi,洞ˢᴾ学ᴸᴳ,0,speleologi,10032
 higrometri,湿ᴴᴳ测ᴹᵀ,0,higrometri,reverse-alias:20261216
@@ -1246,12 +1247,14 @@ sulfamat,氨硫盐ᴬ,0,sulfamat,10070
 azotemi,氮ᴬ血ᴱ,0,azotemi,8869
 nitrid,氮化ᴵᴰ,0,nitrid,9721
 klorid,氯化ᴵᴰ,0,klorid,10294
+hidroplan,水ᴴo翼,0,hidroplan,reverse-alias:20261218
 hidrodinamik,水ᴴ力ᴰ,0,hidrodinamik,9303
 hidrocefal,水ᴴ头ᶜ,0,hidrocefal,10270
 hidrolog,水ᴴ学家,0,hidrolog,9318
 hidrografi,水ᴴ志ᴳ,0,hidrografi,9312
 hidrofobi,水ᴴ怕ᶠ,0,hidrofobi,9307
-hidroaeroplan,水ᴴ气划,0,hidroaeroplan,9302
+hidroaeroplan,水ᴴ气划,0,hidroaeroplan,reverse-alias:20261218
+hidroaeroplan,水ᴴ气翼,0,hidroaeroplan,9302
 hidroksid,水ᴴ氧化,0,hidroksid,9316
 hidrokarbid,水ᴴ炭子,0,hidrokarbid,9313
 hidroterm,水ᴴ热ᵀ,0,hidroterm,10271
@@ -2858,6 +2861,7 @@ trikofit,毛癣菌,0,trikofit,8341
 milimetr,毫ᴹᴹ,0,milimetr,reverse-alias:20261129
 demokrat,民ᴰᴱ,0,demokrat,1300
 pleb,民ᴾᴸ,0,pleb,1301
+aeroplan,气o翼,0,aeroplan,reverse-alias:20261218
 argon,气ᴬᴳ,0,argon,1419
 atmosfer,气ᴬᵀ,0,atmosfer,1413
 helium,气ᴴᴹ,0,helium,1422
@@ -2879,11 +2883,12 @@ nitrit,氮盐ᴵ,0,nitrit,10317
 klorat,氯盐ᴬ,0,klorat,10292
 klorit,氯盐ᴵ,0,klorit,10293
 kloremi,氯血ᴱ,0,kloremi,9472
-hidroplan,水ᴴ划,0,hidroplan,9322
+hidroplan,水ᴴ划,0,hidroplan,reverse-alias:20261218
 hidroksi,水ᴴ氧,0,hidroksi,9315
 hidroelektr,水ᴴ电,0,hidroelektr,9304
 hidroterapi,水ᴴ疗,0,hidroterapi,9326
 hidrokarbon,水ᴴ碳,0,hidrokarbon,9314
+hidroplan,水ᴴ翼,0,hidroplan,9322
 hidracid,水ᴴ酸,0,hidracid,9301
 dafodil,水仙ᴰ,0,dafodil,2412
 jonkvil,水仙ᴶ,0,jonkvil,6790
@@ -4274,6 +4279,7 @@ separat,隔ˢᵀ,0,separat,5698
 izolmetr,隔计ᴹ,0,izolmetr,9414
 obstrukc,障ᴼᴿ,0,obstrukc,2932
 kanaben,雀ᴷᴮ,0,kanaben,4792
+karduel,雀ᴷᴰ,0,karduel,1114
 kardel,雀ᴷᴿ,0,kardel,4790
 pirol,雀ᴾᴿ,0,pirol,4787
 pirul,雀ᴾᵁ,0,pirul,1078
@@ -4441,7 +4447,7 @@ sul,鸟ˢᴸ,0,sul,1050
 somateri,鸟ˢᴹ,0,somateri,reverse-alias:20261213
 serpentari,鸟ˢᴺ,0,serpentari,1135
 sirapt,鸟ˢᴾ,0,sirapt,1100
-serin,鸟ˢᴿ,0,serin,1080
+serin,鸟ˢᴿ,0,serin,reverse-alias:20261218
 sturn,鸟ˢᵀ,0,sturn,1026
 alka,鸟ᴬᴬ,0,alka,1142
 albatros,鸟ᴬᴮ,0,albatros,1155
@@ -4480,7 +4486,7 @@ jabiru,鸟ᴶᴮ,0,jabiru,1091
 kreks,鸟ᴷˢ,0,kreks,1072
 katart,鸟ᴷᴬ,0,katart,1083
 kolibr,鸟ᴷᴮ,0,kolibr,reverse-alias:20261128
-karduel,鸟ᴷᴰ,0,karduel,1114
+karduel,鸟ᴷᴰ,0,karduel,reverse-alias:20261218
 karadri,鸟ᴷᴵ,0,karadri,1103
 kokotraŭst,鸟ᴷᴷ,0,kokotrau^st,1132
 kalidr,鸟ᴷᴸ,0,kalidr,1093
@@ -6741,10 +6747,11 @@ radon,气ᴿ,0,radon,1420
 fluor,气ᶠ,0,fluor,1421
 veter,气ⱽ,0,veter,reverse-alias:20261202
 klimat,气候,0,klimat,5714
-aeroplan,气划,0,aeroplan,8732
+aeroplan,气划,0,aeroplan,reverse-alias:20261218
 aerostat,气态,0,aerostat,8733
 ciklon,气旋,0,ciklon,6116
 trake,气管,0,trake,6627
+aeroplan,气翼,0,aeroplan,8732
 emfizem,气肿,0,emfizem,7550
 temperament,气质,0,temperament,7844
 hidrid,氢化,0,hidrid,7576
@@ -8625,6 +8632,7 @@ diafragm,隔膜,0,diafragm,6846
 interstic,隙ᴵ,0,interstic,8209
 handikap,障ᴴ,0,handikap,2931
 obstakl,障ᴼ,0,obstakl,2930
+serin,雀ˢ,0,serin,1080
 emberiz,雀ᴱ,0,emberiz,4788
 hortulan,雀ᴴ,0,hortulan,4793
 kanari,雀ᴷ,0,kanari,4786
@@ -8835,7 +8843,7 @@ lodikl,鳞ᴸ,0,lodikl,6137
 skolop,鸟ˢ,0,skolop,1021
 arde,鸟ᴬ,0,arde,1017
 did,鸟ᴰ,0,did,1048
-elani,鸟ᴱ,0,elani,1070
+elani,鸟ᴱ,0,elani,reverse-alias:20261218
 galbul,鸟ᴳ,0,galbul,1027
 hipola,鸟ᴴ,0,hipola,1090
 ibis,鸟ᴵ,0,ibis,1144
@@ -8886,6 +8894,7 @@ naŭtil,鹦螺,0,nau^til,8135
 psitak,鹦鹉,0,psitak,reverse-alias:20261017
 akcipitr,鹰ᴬ,0,akcipitr,6101
 bute,鹰ᴮ,0,bute,6100
+elani,鹰ᴱ,0,elani,1070
 gipaet,鹰ᴳ,0,gipaet,6102
 milv,鹰ᴹ,0,milv,6104
 niz,鹰ᴺ,0,niz,6099
