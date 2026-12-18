@@ -1,0 +1,130 @@
+{
+  "revision": "aviation-six-20261218",
+  "changes": {
+    "karduel": {
+      "old": "鸟ᴷᴰ",
+      "current": "雀ᴷᴰ"
+    },
+    "serin": {
+      "old": "鸟ˢᴿ",
+      "current": "雀ˢ"
+    },
+    "elani": {
+      "old": "鸟ᴱ",
+      "current": "鹰ᴱ"
+    },
+    "aeroplan": {
+      "old": "气划",
+      "current": "气翼"
+    },
+    "hidroplan": {
+      "old": "水ᴴ划",
+      "current": "水ᴴ翼"
+    },
+    "hidroaeroplan": {
+      "old": "水ᴴ气划",
+      "current": "水ᴴ气翼"
+    }
+  },
+  "group_counts": {
+    "气划": [
+      1,
+      0
+    ],
+    "气翼": [
+      0,
+      1
+    ],
+    "水ᴴ划": [
+      1,
+      0
+    ],
+    "水ᴴ气划": [
+      1,
+      0
+    ],
+    "水ᴴ气翼": [
+      0,
+      1
+    ],
+    "水ᴴ翼": [
+      0,
+      1
+    ],
+    "雀": [
+      11,
+      13
+    ],
+    "鸟": [
+      124,
+      121
+    ],
+    "鹰": [
+      8,
+      9
+    ]
+  },
+  "safe_reverse_aliases": {
+    "鸟ᴷᴰ": "karduel",
+    "鸟ˢᴿ": "serin",
+    "鸟ᴱ": "elani",
+    "气划": "aeroplan",
+    "水ᴴ划": "hidroplan",
+    "水ᴴ气划": "hidroaeroplan"
+  },
+  "canonical_sidecar_sha256": "2eed8820f725be3387abdc65380cdbca1ee05e6dd3bd3611c114152df3f6af68",
+  "baseline_monaco_sha256": "1a4be6840e245e0332f452da4caeecc9244ffc688a620c0d6c065d7adf304744",
+  "current_monaco_sha256": "9c098f92c7d92237e736989482a186823b24258c7ee9c5a29eaeb23ee01a0b03",
+  "current_items": 10639,
+  "group_count_documentation_changes": 140,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "karduel": "ゴシキヒワ属 Carduelis はアトリ科。種を表す kardel＝雀ᴷᴿ と雀を共用し、属の識別子ᴷᴰを保つ。",
+    "serin": "アトリ科の Serinus 属。カナリア kanari＝雀ᴷ もこの属に入る。小鳥の雀を共用し、識別子はˢの一字に短縮する。",
+    "elani": "カタグロトビ属 Elanus はタカ科。PIVでもトビ milv と近い猛禽とされ、鹰ᴹと同じ字を使う。勢いを表す elan とは別の語根。",
+    "aeroplan": "気流の中で揚力を生む固定翼機。空気の气と翼面の翼を組み合わせ、単葉機・複葉機と字をそろえる。既存の接続母音を残す。",
+    "hidroplan": "水上飛行機。水上を表す水ᴴと翼面の翼を使う。水o翼o は水中翼 akvoplaneo、水ᴴo翼o は hidroplano と読み分ける。",
+    "hidroaeroplan": "水上飛行機。水の水ᴴと、飛行機 aeroplan の气翼を組み合わせる。接続母音を二つ残すことで、短い同義語 hidroplano と区別できる。"
+  },
+  "sources": {
+    "karduel": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=179226",
+    "serin": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=179557",
+    "elani": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=175281",
+    "aeroplan": "https://www.reta-vortaro.de/revo/art/aeropl.html",
+    "hidroplan": "https://www.eventoj.hu/steb/vortaroj/aeronautika-terminaro-jarlibro-1941-iel.pdf#page=8",
+    "hidroaeroplan": "https://www.espero.com.cn/old/epch/00a/03-00-32.htm"
+  },
+  "history": [
+    "鳥の3属はPIV2020の記載をITISの分類と照合した。雀はスズメ科に限定せず、アトリ科の小鳥にも用いる。",
+    "以前は既存の plan との対応を優先した。単葉機・複葉機への翼の採用後、航空用語集と実例を再確認した。機体を表す aeroplano と hidroplano の読みを優先する。",
+    "学習者版では航空語の接続母音を、学術版では独立した各語根を保持する。水を表す hidr と翼面を表す plan を、ヒドラや計画の意味から区別する。"
+  ],
+  "retained_rationale": {
+    "plan": "航空用語で翼面を表す場合に限り翼を使い、計画や図面の意味には划を残す。",
+    "plane": "翼板・翼面の意味を保つ。水中翼を表す akvoplaneo も水o翼oのまま。",
+    "akv": "水の無印を守り、hidr の水ᴴと区別する。",
+    "milv": "トビの識別子ᴹを保持する。"
+  },
+  "linked_reverse_forms": {
+    "气o翼": "aeroplan",
+    "水ᴴo翼": "hidroplan",
+    "水ᴴo气o翼": "hidroaeroplan"
+  },
+  "retained": {
+    "kardel": "雀ᴷᴿ",
+    "kanari": "雀ᴷ",
+    "pirul": "雀ᴾᵁ",
+    "pirol": "雀ᴾᴿ",
+    "milv": "鹰ᴹ",
+    "falk": "鹰",
+    "neofron": "鹰ᴺᶠ",
+    "plan": "划",
+    "plane": "翼",
+    "aer": "气",
+    "hidr": "水ᴴ",
+    "akv": "水",
+    "monoplan": "单翼",
+    "biplan": "二ᴮ翼",
+    "elan": "冲ᴱ"
+  }
+}

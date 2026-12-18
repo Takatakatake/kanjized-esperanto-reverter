@@ -1,3 +1,7 @@
+## 2026-12-18 · karduel, serin, elani, aeroplan, hidroplan, hidroaeroplan
+
+新版は6語の旧表記も復元します。通常の气o翼o・水ᴴo翼o・水ᴴo气o翼oと、独立指定の气翼o・水ᴴ翼o・水ᴴ气翼oは、いずれも順に aeroplano・hidroplano・hidroaeroplano に戻ります。水o翼o は akvoplaneo です。固定旧版の読みは変わりません。
+
 ## 2026-12-18 · alektor, sekvoj, pirul, neofron, pinikol, monoplan, biplan, deltoid
 
 新版は8語の旧表記も復元します。松雀o は pinikolo、单翼o は monoplano、二ᴮ翼o は biplano、三角似ᴼo は deltoido に戻ります。固定旧版はそれぞれ pinalaŭdo、monoplaneo、biplaneo、trigonometrioido です。
