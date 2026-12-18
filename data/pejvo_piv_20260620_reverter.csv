@@ -241,7 +241,7 @@ iktiologi,鱼ᴵᴷ学ᴸᴳ,0,iktiologi,9384
 iktiopterig,鱼ᴵᴷ翅ᴾᴳ,0,iktiopterig,10435
 kuriterapi,kuri疗,0,kuriterapi,9544
 butilhidroksi,丁基水ᴴ氧,0,butilhidroksi,10423
-deltoid,三角洲似ᴼ,0,deltoid,8977
+deltoid,三角洲似ᴼ,0,deltoid,reverse-alias:20261218
 superpozici,上ˢᴾ位ᴾ,0,superpozici,10077
 agnostikism,不可知主义,0,agnostikism,10376
 sterilizator,不育化具ᴬ,0,sterilizator,10055
@@ -822,6 +822,7 @@ trilobit,三叶ᴸ受,0,trilobit,reverse-alias:20261213
 trilobit,三叶ᴸ虫,0,trilobit,10161
 trikromi,三色ᴷᴵ,0,trikromi,6500
 trigon,三角ᵀᴿ,0,trigon,7355
+deltoid,三角似ᴼ,0,deltoid,8977
 aŭtokrati,专制ᴬᴵ,0,au^tokrati,7143
 orientalist,东ᴼᴸ家,0,orientalist,9751
 orientologi,东学ᴸᴳ,0,orientologi,9753
@@ -1155,7 +1156,7 @@ enantiotrop,映ᴱ向ᵀ,0,enantiotrop,10250
 enantiomorf,映ᴱ形ᴹ,0,enantiomorf,10249
 kinoskop,映镜ˢᴷ,0,kinoskop,9465
 santal,木ˢᴬᴺ,0,santal,623
-sekvoj,木ˢᴱᴷ,0,sekvoj,622
+sekvoj,木ˢᴱᴷ,0,sekvoj,reverse-alias:20261218
 aŝok,木ᴬˢ̂,0,as^ok,474
 astrakant,木ᴬˢᵀ,0,astrakant,594
 ailant,木ᴬᴵᴸ,0,ailant,382
@@ -1843,7 +1844,8 @@ perpleks,乱ᴾᴿ,0,perpleks,4533
 papilom,乳头瘤,0,papilom,7726
 laktoz,乳糖ᴼ,0,laktoz,10384
 bikonkav,二ᴮ凹,0,bikonkav,6052
-biplan,二ᴮ划,0,biplan,6054
+biplan,二ᴮ划,0,biplan,reverse-alias:20261218
+biplan,二ᴮ翼,0,biplan,6054
 bident,二ᴮ齿,0,bident,8899
 dietil,二乙基,0,dietil,10426
 biceps,二头肌,0,biceps,7195
@@ -4175,6 +4177,7 @@ eksplic,释ᴱᶜ,0,eksplic,7421
 barit,重晶石,0,barit,7762
 lami,野芝麻,0,lami,7325
 vici,野豌豆,0,vici,8147
+alektor,野鸡ᴬ,0,alektor,1105
 poliplektr,野鸡ᴾ,0,poliplektr,1134
 tetra,野鸡ᵀ,0,tetra,6432
 urogal,野鸡ᵁ,0,urogal,6434
@@ -4273,6 +4276,7 @@ obstrukc,障ᴼᴿ,0,obstrukc,2932
 kanaben,雀ᴷᴮ,0,kanaben,4792
 kardel,雀ᴷᴿ,0,kardel,4790
 pirol,雀ᴾᴿ,0,pirol,4787
+pirul,雀ᴾᵁ,0,pirul,1078
 ŝik,雅ˢ̂,0,s^ik,3970
 koncentr,集ᴷᴺ,0,koncentr,996
 kolektiv,集ᴷⱽ,0,kolektiv,997
@@ -4446,7 +4450,7 @@ agami,鸟ᴬᴳ,0,agami,1066
 alcion,鸟ᴬᴸ,0,alcion,8549
 antus,鸟ᴬᴺ,0,antus,1145
 apterig,鸟ᴬᴾ,0,apterig,1104
-alektor,鸟ᴬᴿ,0,alektor,1105
+alektor,鸟ᴬᴿ,0,alektor,reverse-alias:20261218
 avocet,鸟ᴬⱽ,0,avocet,1085
 bobolink,鸟ᴮᴮ,0,bobolink,1121
 bukorak,鸟ᴮᴷ,0,bukorak,1153
@@ -4505,7 +4509,7 @@ motacil,鸟ᴹᵀ,0,motacil,1031
 nikte,鸟ᴺᴷ,0,nikte,1077
 numeni,鸟ᴺᴹ,0,numeni,1096
 nucifrag,鸟ᴺᶜ,0,nucifrag,1125
-neofron,鸟ᴺᶠ,0,neofron,1115
+neofron,鸟ᴺᶠ,0,neofron,reverse-alias:20261218
 oriol,鸟ᴼᴸ,0,oriol,1025
 otid,鸟ᴼᵀ,0,otid,1033
 ornitorink,鸟ᴼ嘴,0,ornitorink,9761
@@ -4514,13 +4518,13 @@ platale,鸟ᴾᴬ,0,platale,1117
 perdrik,鸟ᴾᴰ,0,perdrik,reverse-alias:20261217
 pterokl,鸟ᴾᴱ,0,pterokl,1119
 pirokorak,鸟ᴾᴵ,0,pirokorak,1130
-pinikol,鸟ᴾᴷ,0,pinikol,1116
+pinikol,鸟ᴾᴷ,0,pinikol,reverse-alias:20261218
 pelikan,鸟ᴾᴸ,0,pelikan,1028
 palmiped,鸟ᴾᴹ,0,palmiped,1042
 pronel,鸟ᴾᴺ,0,pronel,1098
 porfiri,鸟ᴾᴼ,0,porfiri,1118
 pipi,鸟ᴾᴾ,0,pipi,1059
-pirul,鸟ᴾᴿ,0,pirul,1078
+pirul,鸟ᴾᴿ,0,pirul,reverse-alias:20261218
 petrel,鸟ᴾᵀ,0,petrel,1097
 ploce,鸟ᴾᶜ,0,ploce,1064
 pufin,鸟ᴾᶠ,0,pufin,1079
@@ -4557,6 +4561,7 @@ kairin,鸭ᴷᴬ,0,kairin,1092
 kerkedul,鸭ᴷᴿ,0,kerkedul,4191
 kakatu,鹦ᴷᴷ,0,kakatu,5272
 psitak,鹦ᴾˢ,0,psitak,7616
+neofron,鹰ᴺᶠ,0,neofron,1115
 blastocer,鹿ᴮᴸ,0,blastocer,1505
 narkotik,麻ᴺᴷ,0,narkotik,6519
 narkoz,麻ᴺᶻ,0,narkoz,6520
@@ -5269,13 +5274,14 @@ apopleksi,卒中,0,apopleksi,8231
 singular,单ˢ,0,singular,1189
 fraŭl,单ᶠ,0,fraŭl,1188
 unit,单位,0,unit,6410
-monoplan,单划,0,monoplan,9683
+monoplan,单划,0,monoplan,reverse-alias:20261218
 monotip,单型,0,monotip,9688
 monoklin,单斜,0,monoklin,9673
 monokristal,单晶,0,monokristal,9675
 rek,单杠,0,rek,8130
 monomani,单狂,0,monomani,9678
 ocel,单眼,0,ocel,8116
+monoplan,单翼,0,monoplan,9683
 monoton,单调,0,monoton,10312
 antarkt,南ᴬ,0,antarkt,reverse-alias:20261125
 erudici,博ᴱ,0,erudici,2966
@@ -6453,6 +6459,7 @@ variete,杂耍,0,variete,6926
 suveren,权ˢ,0,suveren,1319
 aŭtoritat,权ᴬ,0,aŭtoritat,1318
 prerogativ,权ᴾ,0,prerogativ,1320
+sekvoj,杉ˢ,0,sekvoj,622
 kriptomeri,杉ᴷ,0,kriptomeri,631
 taksodi,杉ᵀ,0,taksodi,555
 statur,材ˢ,0,statur,4025
@@ -6477,6 +6484,7 @@ larici,松ᴸ,0,larici,517
 mug,松ᴹ,0,mug,472
 cembr,松ᶜ,0,cembr,4047
 macutak,松茸,0,macutak,5572
+pinikol,松雀,0,pinikol,1116
 kolofon,松香,0,kolofon,8542
 tetraon,松鸡,0,tetraon,1030
 garol,松鸦,0,garol,8498

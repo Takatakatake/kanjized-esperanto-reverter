@@ -1,3 +1,7 @@
+## 2026-12-18 · alektor, sekvoj, pirul, neofron, pinikol, monoplan, biplan, deltoid
+
+新版は8語の旧表記も復元します。松雀o は pinikolo、单翼o は monoplano、二ᴮ翼o は biplano、三角似ᴼo は deltoido に戻ります。固定旧版はそれぞれ pinalaŭdo、monoplaneo、biplaneo、trigonometrioido です。
+
 ## 2026-12-17 · lolig, telekopi, ip, kantarid, proton, elektron, foton, taban, perdrik, frankolin, tetraon
 
 新版は11語の旧表記も復元します。松鸡o は新版で tetraono、固定旧版で従来どおり pinkoko です。野鸡ᴾo は poliplektro のままです。远复ᴷ は新版の標準辞書に入り、補助辞書との重複は1件として扱います。

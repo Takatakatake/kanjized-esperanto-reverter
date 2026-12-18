@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261217-v4",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "eleven-roots-20261217",
-  "current_csv_sha256": "baca4d4c668a37993f201185fd24a32bfc550f3085394ec518321fec844a0b86",
+  "dictionary_revision": "wings-eight-20261218",
+  "current_csv_sha256": "ae4124da6ab69586cc7b99a33a7a31bd53918f4cf4b9167f975906bbdd1a905f",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
