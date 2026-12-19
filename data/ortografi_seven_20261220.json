@@ -1,0 +1,89 @@
+{
+  "revision": "ortografi-seven-20261220",
+  "changes": {
+    "ceratoni": {
+      "old": "木ᶜᴱ",
+      "current": "角豆ᶜ"
+    },
+    "mangifer": {
+      "old": "木ᴹᶠ",
+      "current": "芒果ᴹᶠ"
+    },
+    "kreks": {
+      "old": "鸟ᴷˢ",
+      "current": "秧鸡ᴷ"
+    },
+    "porfiri": {
+      "old": "鸟ᴾᴼ",
+      "current": "秧鸡ᴾ"
+    },
+    "focen": {
+      "old": "兽ᶠ",
+      "current": "海豚ᶠ"
+    },
+    "ortografi": {
+      "old": "拼",
+      "current": "直ᴼ志ᴳ"
+    },
+    "parget": {
+      "old": "拼ᴾ",
+      "current": "拼"
+    }
+  },
+  "safe_reverse_aliases": {
+    "木ᶜᴱ": "ceratoni",
+    "木ᴹᶠ": "mangifer",
+    "鸟ᴷˢ": "kreks",
+    "鸟ᴾᴼ": "porfiri",
+    "兽ᶠ": "focen",
+    "拼ᴾ": "parget"
+  },
+  "previous_revision": "chemistry-ten-20261219",
+  "retained": {
+    "krek": "鸭ᴷᴷ",
+    "angul": "角",
+    "orto": "直ᴼ",
+    "grafi": "志ᴳ",
+    "balen": "鲸",
+    "cetac": "鲸ᶜ",
+    "simetri": "称ˢ",
+    "citiz": "豆ᶜ",
+    "karob": "角豆",
+    "mang": "芒果",
+    "porfir": "斑岩",
+    "delfen": "海豚",
+    "ral": "秧鸡",
+    "fulik": "秧鸡ᶠ",
+    "galinol": "秧鸡ᴳ",
+    "galinul": "秧鸡ᴳᵁ",
+    "kakografi": "劣ᴷ志ᴳ"
+  },
+  "rationale": {
+    "ceratoni": "イナゴマメ属 Ceratonia。学名の由来は小さな角。湾曲したさやの形を「角」で、マメ科を「豆」で示す。実の karob に無印の角豆を残し、属に ᶜ を添える。",
+    "mangifer": "マンゴー属 Mangifera。実をつける木を表す。マンゴーの実 mang の芒果を共用し、音の手掛かりの芒と果実の果を残す。属は従来の ᴹᶠ で区別する。",
+    "kreks": "ウズラクイナ Crex crex はクイナ科。日本語の秧鶏、中国語の秧鸡科から、ral などの秧鸡を共用する。コガモの krek＝鸭ᴷᴷ とは区別する。",
+    "porfiri": "セイケイの仲間 Porphyrio。種と属の両方をクイナ科の秧鸡で表し、ral の無印を保つ。秧は稲などの苗。秧鸡全体がクイナ類の名称で、ニワトリとは異なる。",
+    "focen": "ネズミイルカ属 Phocoena。ハクジラ類であるが、和名のイルカや中国語の鼠海豚から姿を連想しやすい海豚を採用。delfen＝海豚との区別に ᶠ を残す。",
+    "ortografi": "正書法。ギリシャ語の「正しい」と「書く」に対応する orto＝直ᴼ、grafi＝志ᴳ をそのまま連結し、既存の通常変換と語根指定の表記をそろえる。kakografi＝劣ᴷ志ᴳ とも対応する。",
+    "parget": "寄せ木張りの床。木片を組み合わせる意味を持つ拼を残す。ortografi が直ᴼ志ᴳへ移ったので無印とし、従来の拼ᴾの復元も保つ。"
+  },
+  "references": {
+    "ceratoni": "https://www.mnhn.fr/en/carob-tree",
+    "mangifer": "https://www.iplant.cn/fsz/info/Mangifera",
+    "kreks": "https://www.vogelwarte.ch/en/birds-of-switzerland/corn-crake/",
+    "porfiri": "https://datacenter.kiz.ac.cn/DataBase/BirdDetail/116",
+    "focen": "https://www.kahaku.go.jp/research/db/zoology/marmam/pictorial_book/p_phocoena.html",
+    "ortografi": "https://dictionnaire-academie.fr/article/A9O0807"
+  },
+  "history": [
+    "新版の拼o は pargeto、固定旧版では ortografio と読む。両版で拼ᴾo は pargeto に戻す。新版の直ᴼ志ᴳo は既存の通常変換と独立語根指定のどちらからも ortografio に戻す。",
+    "独立語根と学習用の分解で同じ綴りに戻る場合は識別子を足さない。角豆ᶜ は語根全体で ceratoni と読ませる。角と豆ᶜの単独の読みは保つ。",
+    "語釈と分解は学習者版・学術版とも保持し、旧識別子で書かれた木ᶜᴱ・木ᴹᶠ・鸟ᴷˢ・鸟ᴾᴼ・兽ᶠ・拼ᴾの読みも保護する。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    }
+  }
+}

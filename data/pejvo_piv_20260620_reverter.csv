@@ -1385,6 +1385,7 @@ pelvometri,盆计ᴹᵀ,0,pelvometri,9822
 halofit,盐ᴴ植ᶠ,0,halofit,2423
 palpebrit,目皮炎ᵀ,0,palpebrit,9802
 cekumit,盲肠炎ᵀ,0,cekumit,8940
+ortografi,直ᴼ志ᴳ,0,ortografi,5259
 ortogenez,直ᴼ源ᴳ,0,ortogenez,9762
 ciklogir,直升机ᶜ,0,ciklogir,5655
 korelativ,相关ᴷᵀ,0,korelativ,7232
@@ -1556,6 +1557,7 @@ eŭritm,良ᴱ律ᴿ,0,eu^ritm,9121
 kolormetri,色测ᴹᵀ,0,kolormetri,reverse-alias:20261216
 kolormetri,色计ᴹᵀ,0,kolormetri,9486
 gangliit,节ᴳ炎ᵀ,0,gangliit,8843
+mangifer,芒果ᴹᶠ,0,mangifer,577
 aŭrikul,花ᴬᵁ̆,0,au^rikul,1668
 polen,花粉ᴾᴸ,0,polen,reverse-alias:20261123
 polenolog,花粉学家,0,polenolog,9887
@@ -2729,7 +2731,7 @@ monodor,木ᴹᴼ,0,monodor,548
 mirik,木ᴹᴿ,0,mirik,497
 mangostan,木ᴹᵀ,0,mangostan,602
 mug,木ᴹᵁ,0,mug,reverse-alias:20261120
-mangifer,木ᴹᶠ,0,mangifer,577
+mangifer,木ᴹᶠ,0,mangifer,reverse-alias:20261220
 mezere,木ᴹᶻ,0,mezere,521
 mangrov,木ᴹⱽ,0,mangrov,547
 negund,木ᴺᴳ,0,negund,reverse-alias:20261127
@@ -2775,7 +2777,7 @@ tetraklin,木ᵀᵀ,0,tetraklin,606
 cestr,木ᶜˢ,0,cestr,reverse-alias:20261219
 ĉat,木ᶜ̂,0,c^at,399
 cedrel,木ᶜᴰ,0,cedrel,439
-ceratoni,木ᶜᴱ,0,ceratoni,564
+ceratoni,木ᶜᴱ,0,ceratoni,reverse-alias:20261220
 cikas,木ᶜᴷ,0,cikas,421
 celtid,木ᶜᴸ,0,celtid,440
 cinamom,木ᶜᴺ,0,cinamom,461
@@ -2965,6 +2967,7 @@ ukij,浮世绘,0,ukij,7946
 dugong,海牛ᴰ,0,dugong,1476
 otari,海狮ᴼ,0,otari,reverse-alias:20261123
 spatang,海胆ˢ,0,spatang,2655
+focen,海豚ᶠ,0,focen,1467
 haliker,海豹ᴴ,0,haliker,1494
 rosmar,海豹ᴿ,0,rosmar,reverse-alias:20261123
 impregn,浸ᴵᴹ,0,impregn,4426
@@ -3241,6 +3244,8 @@ kabal,秘ᴷᴮ,0,kabal,3231
 konfidenci,秘ᴷᴵ,0,konfidenci,3230
 ĉart,租ᶜ̂,0,c^art,3465
 galinol,秧鸡ᴳ,0,galinol,8359
+kreks,秧鸡ᴷ,0,kreks,1072
+porfiri,秧鸡ᴾ,0,porfiri,1118
 fulik,秧鸡ᶠ,0,fulik,8358
 volumenometr,积计ᴹ,0,volumenometr,10206
 kvalif,称ᴷⱽ,0,kvalif,4695
@@ -4072,6 +4077,7 @@ regulator,规具ᴬ,0,regulator,9950
 televizi,视ᵀᶻ,0,televizi,3815
 kerat,角ᴷᵀ,0,kerat,1995
 breĉi,角砾岩,0,brec^i,8535
+ceratoni,角豆ᶜ,0,ceratoni,564
 tikso,触ᵀᴷ,0,tikso,1845
 dialektolog,言学家,0,dialektolog,8996
 avert,警ᴬⱽ,0,avert,2928
@@ -4534,7 +4540,7 @@ haliaet,鸟ᴴᴸ,0,haliaet,reverse-alias:20261201
 hematop,鸟ᴴᴹ,0,hematop,1113
 himantop,鸟ᴴᴺ,0,himantop,1123
 jabiru,鸟ᴶᴮ,0,jabiru,1091
-kreks,鸟ᴷˢ,0,kreks,1072
+kreks,鸟ᴷˢ,0,kreks,reverse-alias:20261220
 katart,鸟ᴷᴬ,0,katart,1083
 kolibr,鸟ᴷᴮ,0,kolibr,reverse-alias:20261128
 karduel,鸟ᴷᴰ,0,karduel,reverse-alias:20261218
@@ -4579,7 +4585,7 @@ pinikol,鸟ᴾᴷ,0,pinikol,reverse-alias:20261218
 pelikan,鸟ᴾᴸ,0,pelikan,1028
 palmiped,鸟ᴾᴹ,0,palmiped,1042
 pronel,鸟ᴾᴺ,0,pronel,1098
-porfiri,鸟ᴾᴼ,0,porfiri,1118
+porfiri,鸟ᴾᴼ,0,porfiri,reverse-alias:20261220
 pipi,鸟ᴾᴾ,0,pipi,1059
 pirul,鸟ᴾᴿ,0,pirul,reverse-alias:20261218
 petrel,鸟ᴾᵀ,0,petrel,1097
@@ -5116,7 +5122,7 @@ pudu,兽ᴾ,0,pudu,reverse-alias:20261211
 teri,兽ᵀ,0,teri,1456
 unaŭ,兽ᵁ,0,unau^,reverse-alias:20261128
 civetikt,兽ᶜ,0,civetikt,1500
-focen,兽ᶠ,0,focen,1467
+focen,兽ᶠ,0,focen,reverse-alias:20261220
 zo,兽ᶻ,0,zo,1439
 viver,兽ⱽ,0,viver,1465
 veterinar,兽医,0,veterinar,7795
@@ -6250,7 +6256,7 @@ impoŝt,拱座,0,impos^t,8480
 arkad,拱廊,0,arkad,8192
 cintr,拱架,0,cintr,7162
 boks,拳击,0,boks,6206
-parget,拼ᴾ,0,parget,5260
+parget,拼ᴾ,0,parget,reverse-alias:20261220
 kakemon,挂轴,0,kakemon,7958
 mobil,挂饰,0,mobil,6118
 indik,指ᴵ,0,indik,1181
@@ -9902,7 +9908,7 @@ parentez,括,0,parentez,5152
 viŝ,拭,0,viŝ,3291
 volb,拱,0,volb,6264
 pugn,拳,0,pugn,4051
-ortografi,拼,0,ortografi,5259
+parget,拼,0,parget,5260
 pren,拿,0,pren,927
 ten,持,0,ten,963
 pend,挂,0,pend,1902
