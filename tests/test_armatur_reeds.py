@@ -57,7 +57,7 @@ def test_no_intermediate_profile_or_ambiguous_old_spelling_aliases():
 def test_current_manifest_downloads_and_group_descriptions():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     path=app.ROOT/source['armatur_reeds_manifest'];manifest=json.loads(path.read_bytes())
-    assert source['revision']=='anti-series-20261219'
+    assert source['revision']=='particles-poaceae-20261219'
     assert manifest['revision']=='2026-10-25-armatur-reeds'
     assert manifest['changes']=={r:list(v) for r,v in CHANGES.items()}
     assert manifest['safe_reverse_aliases']=={}
@@ -164,6 +164,35 @@ def test_current_manifest_downloads_and_group_descriptions():
     assert set(manifest['documentation_only_changes']) & grass_nine['changes'].keys() == grass_ids.keys()
     assert grass_nine['group_counts']['草'] == [366, 361]
     assert grass_nine['group_counts']['禾'] == [4, 9]
+    particle_path = app.ROOT / source['particles_poaceae_20261219_manifest']
+    assert hashlib.sha256(particle_path.read_bytes()).hexdigest() == source['particles_poaceae_20261219_manifest_sha256']
+    particles_poaceae = json.loads(particle_path.read_bytes())
+    poaceae_ids = {
+        'air': ('禾', 'ar'),
+        'amofil': ('禾', 'am'),
+        'andropogon': ('禾', 'ad'),
+        'antoksant': ('禾', 'an'),
+        'bromus': ('禾', 'b'),
+        'cinodont': ('禾', 'cn'),
+        'daktilis': ('禾', 'dk'),
+        'egilop': ('禾', 'e'),
+        'elitrigi': ('禾', 'el'),
+        'falar': ('禾', 'fa'),
+        'falarid': ('禾', 'fr'),
+        'festuk': ('禾', 'fs'),
+        'fle': ('禾', 'f'),
+        'hordelim': ('禾', 'hr'),
+        'kalamagrostid': ('禾', 'k'),
+        'loli': ('禾', 'll'),
+        'mish^ant': ('禾', 'ms'),
+        'miskant': ('禾', 'mk'),
+        'molini': ('禾', 'm'),
+        'sesleri': ('禾', 's'),
+        'ze': ('禾', 'z'),
+    }
+    assert set(manifest['documentation_only_changes']) & particles_poaceae['changes'].keys() == poaceae_ids.keys()
+    assert particles_poaceae['group_counts']['草'] == [361, 340]
+    assert particles_poaceae['group_counts']['禾'] == [9, 30]
     for root in manifest['documentation_only_changes']:
         expected = latest['expected_target_items'].get(root, manifest['expected_target_items'][root])
         if root in plants['expected_target_items']:
@@ -195,7 +224,7 @@ def test_current_manifest_downloads_and_group_descriptions():
         body = expected['body']
         before_kanji = expected['kanji']
         for update, identifiers in ((reviewed, new_plant_ids), (later, {'tazet': ('水仙', 't')}),
-                                   (newest, {'pecaj': ('白菜', 'なし')}), (eleven, {}), (three, {}), (eight, {'eglanteri': ('玫', 'e')}), (moth, {'martagon': ('百合', 'm'), 'dioskore': ('薯', 'd')}), (mushroom, {}), (weather, {}), (weather_now, {}), (beetle_grass_espalier, {'cimbopogon': ('香茅', 'cm')}), (reviewed_invertebrates, {}), (reviewed_nine, {}), (smilodont_parlament, {}), (taksodi, {}), (ksestobi, {}), (sorp_six, {'pulmonari': ('肺草', 'なし')}), (biont_four, {'verbezen': ('菊', 'vz')}), (grouse, {'manihot': ('薯', 'mh')}), (anti_bio, {}), (grass_nine, grass_ids)):
+                                   (newest, {'pecaj': ('白菜', 'なし')}), (eleven, {}), (three, {}), (eight, {'eglanteri': ('玫', 'e')}), (moth, {'martagon': ('百合', 'm'), 'dioskore': ('薯', 'd')}), (mushroom, {}), (weather, {}), (weather_now, {}), (beetle_grass_espalier, {'cimbopogon': ('香茅', 'cm')}), (reviewed_invertebrates, {}), (reviewed_nine, {}), (smilodont_parlament, {}), (taksodi, {}), (ksestobi, {}), (sorp_six, {'pulmonari': ('肺草', 'なし')}), (biont_four, {'verbezen': ('菊', 'vz')}), (grouse, {'manihot': ('薯', 'mh')}), (anti_bio, {}), (grass_nine, grass_ids), (particles_poaceae, poaceae_ids)):
             if root in identifiers:
                 assert body == update['changes'][root]['old']
                 body = update['changes'][root]['current']
@@ -217,7 +246,7 @@ def test_current_manifest_downloads_and_group_descriptions():
         row = next(row for row in monaco['items'] if row['sourceRoot']==root and row['body']==body)
         assert row['documentation'] == expected_doc
     for body,root in CONTROLS.items():assert items[root]['body']==body
-    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11194
+    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11221
     for root,(_,new) in CHANGES.items():assert [r['kanji'] for r in rows if r['source_root']==root]==[new]
     full,two=app.edition_download_data(CURRENT)
     assert hashlib.sha256(full).hexdigest()==source['current_csv_sha256']

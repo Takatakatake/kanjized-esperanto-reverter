@@ -1,0 +1,301 @@
+{
+  "revision": "particles-poaceae-20261219",
+  "changes": {
+    "krek": {
+      "old": "鸟ᴷᴿ",
+      "current": "鸭ᴷᴷ"
+    },
+    "falar": {
+      "old": "草ᶠᴬ",
+      "current": "禾ᶠᴬ"
+    },
+    "festuk": {
+      "old": "草ᶠᴱ",
+      "current": "禾ᶠˢ"
+    },
+    "miskant": {
+      "old": "草ᴹᴷ",
+      "current": "禾ᴹᴷ"
+    },
+    "ze": {
+      "old": "草ᶻ",
+      "current": "禾ᶻ"
+    },
+    "air": {
+      "old": "草ᴬᴿ",
+      "current": "禾ᴬᴿ"
+    },
+    "fle": {
+      "old": "草ᶠ",
+      "current": "禾ᶠ"
+    },
+    "loli": {
+      "old": "草ᴸᴸ",
+      "current": "禾ᴸᴸ"
+    },
+    "amofil": {
+      "old": "草ᴬᶠ",
+      "current": "禾ᴬᴹ"
+    },
+    "bromus": {
+      "old": "草ᴮˢ",
+      "current": "禾ᴮ"
+    },
+    "egilop": {
+      "old": "草ᴱᴳ",
+      "current": "禾ᴱ"
+    },
+    "molini": {
+      "old": "草ᴹᴸ",
+      "current": "禾ᴹ"
+    },
+    "falarid": {
+      "old": "草ᶠᴰ",
+      "current": "禾ᶠᴿ"
+    },
+    "mish^ant": {
+      "old": "草ᴹˢ",
+      "current": "禾ᴹˢ"
+    },
+    "sesleri": {
+      "old": "草ˢˢ",
+      "current": "禾ˢ"
+    },
+    "cinodont": {
+      "old": "草ᶜᴰ",
+      "current": "禾ᶜᴺ"
+    },
+    "daktilis": {
+      "old": "草ᴰˢ",
+      "current": "禾ᴰᴷ"
+    },
+    "elitrigi": {
+      "old": "草ᴱᴵ",
+      "current": "禾ᴱᴸ"
+    },
+    "hordelim": {
+      "old": "草ᴴᴼ",
+      "current": "禾ᴴᴿ"
+    },
+    "antoksant": {
+      "old": "草ᴬᴺᵀᴼ",
+      "current": "禾ᴬᴺ"
+    },
+    "andropogon": {
+      "old": "草ᴬᴺᴰ",
+      "current": "禾ᴬᴰ"
+    },
+    "kalamagrostid": {
+      "old": "草ᴷᴳ",
+      "current": "禾ᴷ"
+    },
+    "fonon": {
+      "old": "声子",
+      "current": "声ᶠᴼ子ᴼ"
+    },
+    "idiotism": {
+      "old": "愚ᴵ主义",
+      "current": "习语"
+    },
+    "nukleon": {
+      "old": "核子",
+      "current": "核ᴺ子ᴼ"
+    },
+    "mezon": {
+      "old": "中子",
+      "current": "中子ᴼ"
+    },
+    "neu^tron": {
+      "old": "中子ᴺ",
+      "current": "中ᴺᴱ子ᴼ"
+    }
+  },
+  "group_counts": {
+    "中ᴺᴱ子ᴼ": [
+      0,
+      1
+    ],
+    "中子": [
+      2,
+      0
+    ],
+    "中子ᴼ": [
+      0,
+      1
+    ],
+    "习语": [
+      0,
+      1
+    ],
+    "声ᶠᴼ子ᴼ": [
+      0,
+      1
+    ],
+    "声子": [
+      1,
+      0
+    ],
+    "愚ᴵ主义": [
+      1,
+      0
+    ],
+    "核ᴺ子ᴼ": [
+      0,
+      1
+    ],
+    "核子": [
+      1,
+      0
+    ],
+    "禾": [
+      9,
+      30
+    ],
+    "草": [
+      361,
+      340
+    ],
+    "鸟": [
+      120,
+      119
+    ],
+    "鸭": [
+      8,
+      9
+    ]
+  },
+  "safe_reverse_aliases": {
+    "鸟ᴷᴿ": "krek",
+    "草ᶠᴬ": "falar",
+    "草ᶠᴱ": "festuk",
+    "草ᴹᴷ": "miskant",
+    "草ᶻ": "ze",
+    "草ᴬᴿ": "air",
+    "草ᶠ": "fle",
+    "草ᴸᴸ": "loli",
+    "草ᴬᶠ": "amofil",
+    "草ᴮˢ": "bromus",
+    "草ᴱᴳ": "egilop",
+    "草ᴹᴸ": "molini",
+    "草ᶠᴰ": "falarid",
+    "草ᴹˢ": "mish^ant",
+    "草ˢˢ": "sesleri",
+    "草ᶜᴰ": "cinodont",
+    "草ᴰˢ": "daktilis",
+    "草ᴱᴵ": "elitrigi",
+    "草ᴴᴼ": "hordelim",
+    "草ᴬᴺᵀᴼ": "antoksant",
+    "草ᴬᴺᴰ": "andropogon",
+    "草ᴷᴳ": "kalamagrostid",
+    "声子": "fonon",
+    "愚ᴵ主义": "idiotism",
+    "核子": "nukleon",
+    "中子": "mezon",
+    "中子ᴺ": "neu^tron"
+  },
+  "previous_aliases": {},
+  "protected_ant": {
+    "反ᴬ": "ant",
+    "抗ᴬᴺ": "ant",
+    "抗ᴬᴺ日ᴴᴱ": "antheli",
+    "反ᴬ中ᴺᴱ子ᴼ": "antineu^tron",
+    "反ᴬ中子ᴺ": "antineu^tron",
+    "反ᴬ质ᴹ": "antimateri"
+  },
+  "canonical_sidecar_sha256": "814696bd08bdd072c2e7aa6553c21ca938410b7926f595e9c8406fc3ea05ddbb",
+  "baseline_monaco_sha256": "31bc4f930c708fc83cfdb510a4aed8b9ffbb4c89f3716cf7014b45204115fde2",
+  "current_monaco_sha256": "7c8df5ccd66e72031bb434c1003d4efbbcc1cd4c6fef85955994b4e677b808ba",
+  "current_items": 10639,
+  "group_count_documentation_changes": 476,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "falar": "Phalaris／クサヨシ属。イネ科を示す禾を共用し、草の9画から5画に減らす。PIVがfalaridoを参照。",
+    "festuk": "ウシノケグサ属・Festuca。イネ科を示す禾を共用し、草の9画から5画に減らす。7月26日はイネ科の野草として草。分類を示す共用字が増えた。fle なしの小規模な試算では禾ᶠになる。",
+    "miskant": "ススキ属の別綴り。イネ科を示す禾を共用し、草の9画から5画に減らす。7月26日は他のイネ科草本と草を共用。既に禾の併用が定着したため2語で再検討。",
+    "ze": "トウモロコシ属・Zea。イネ科を示す禾を共用し、草の9画から5画に減らす。zeino にも及ぶので ze/in/o の区切りを残し、in は置き換えない。",
+    "air": "Aira／ヌカススキ属。イネ科を示す禾を共用し、草の9画から5画に減らす。空気は aer。",
+    "fle": "アワガエリ属・Phleum。イネ科を示す禾を共用し、草の9画から5画に減らす。過去の標本に登場。21語を一緒に検討した結果ではこの短い語が禾ᶠ。",
+    "loli": "Lolium／ドクムギ属。イネ科を示す禾を共用し、草の9画から5画に減らす。lol＝毒麦とlolig＝鱼ᴸᴸは維持。",
+    "amofil": "Ammophila／オオハマガヤ属。イネ科を示す禾を共用し、草の9画から5画に減らす。KewではCalamagrostisの異名。",
+    "bromus": "スズメノチャヒキ属・Bromus。イネ科を示す禾を共用し、草の9画から5画に減らす。7月の麦案は栽培麦を連想しやすく保留。直近5語の禾採用で別の共用先ができた。",
+    "egilop": "Aegilops／エギロプス属。イネ科を示す禾を共用し、草の9画から5画に減らす。",
+    "molini": "Molinia／モリニア属。イネ科を示す禾を共用し、草の9画から5画に減らす。ススキ属とは区別する。",
+    "falarid": "Phalaris／クサヨシ属。イネ科を示す禾を共用し、草の9画から5画に減らす。falarと同じ属。idは独立の接尾辞として扱わない。",
+    "mish^ant": "ススキ属・Miscanthus。イネ科を示す禾を共用し、草の9画から5画に減らす。今回の21件同時試算では禾ᴹはmoliniに付く。7件だけの試算から識別子が変わる。",
+    "sesleri": "Sesleria／セスレリア属。イネ科を示す禾を共用し、草の9画から5画に減らす。",
+    "cinodont": "Cynodon／ギョウギシバ属。イネ科を示す禾を共用し、草の9画から5画に減らす。",
+    "daktilis": "カモガヤ属・Dactylis。イネ科を示す禾を共用し、草の9画から5画に減らす。麦案を保留した経緯は bromus と同じ。禾ᴰ は digitari のため、Kを加える。",
+    "elitrigi": "Elytrigia／旧シバムギ属。イネ科を示す禾を共用し、草の9画から5画に減らす。KewではElymusの異名。elim＝麦ᴱ、kvik＝麦草は維持。",
+    "hordelim": "Hordelymus／ホルデリムス属。イネ科を示す禾を共用し、草の9画から5画に減らす。PIVの学名表記はHordelimus。H. europaeusで照合。",
+    "antoksant": "Anthoxanthum／ハルガヤ属。イネ科を示す禾を共用し、草の9画から5画に減らす。",
+    "andropogon": "Andropogon／メリケンカルカヤ属。イネ科を示す禾を共用し、草の9画から5画に減らす。",
+    "kalamagrostid": "Calamagrostis／ノガリヤス属。イネ科を示す禾を共用し、草の9画から5画に減らす。",
+    "fonon": "結晶格子の振動の量子。音を表す結合形の声ᶠᴼと粒子の子ᴼを合わせる。背景を表す独立の fon は底ᶠᴼに保つ。",
+    "nukleon": "陽子と中性子の総称。核ᴺと粒子の子ᴼを合わせ、通常の分解と独立指定で同じ構成を示す。",
+    "neu^tron": "中性子。中性に対応する中ᴺᴱと粒子の子ᴼで、中間子 mezon と区別する。旧表記の中子ᴺも読み戻せるよう残す。",
+    "mezon": "中間子。中間を示す mez の中と粒子の子ᴼを合わせる。旧表記の中子は引き続き mezon と読む。",
+    "krek": "コガモはカモ科。既存の鸭ᴷ、鸭ᴷᴿ、鸭ᴷᴬを残し、コガモには先頭と末尾の k を使う。PIVの別項にある入り江は対象外。",
+    "idiotism": "その言語特有の言い回し。習慣とことばを示す习语で覚える。愚かさや主義を表す語から区別し、慣用語法の見出しだけに適用する。"
+  },
+  "sources": {
+    "falar": "https://powo.science.kew.org/taxon/18717-1",
+    "air": "https://powo.science.kew.org/taxon/30002921-2",
+    "loli": "https://powo.science.kew.org/taxon/18423-1",
+    "amofil": "https://powo.science.kew.org/taxon/30207324-2",
+    "egilop": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A17369-1",
+    "molini": "https://powo.science.kew.org/taxon/18523-1",
+    "falarid": "https://powo.science.kew.org/taxon/18717-1",
+    "sesleri": "https://powo.science.kew.org/taxon/19005-1",
+    "cinodont": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A331181-2",
+    "elitrigi": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A18013-1",
+    "hordelim": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A18237-1",
+    "antoksant": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A17483-1/general-information",
+    "andropogon": "https://powo.science.kew.org/taxon/328293-2",
+    "kalamagrostid": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A325388-2/general-information"
+  },
+  "history": [
+    "粒子では proton・elektron・foton と同じく子ᴼを使う。分数を表す独立の on は分のまま。",
+    "イネ科には既存の禾を共用する。栽培麦に限らず野草も含む。既存の禾9件と鸭8件は識別子も含めて維持する。",
+    "学習者版の idiot/ism/o は境界を保ち、この見出しに限って习/语/oと表示する。学術版の idiotism/o は习语/o。习语o は新版で idiotismo、固定旧版で kutimlingvo と読む。"
+  ],
+  "retained_rationale": {},
+  "linked_reverse_forms": {},
+  "retained": {
+    "on": "分",
+    "ism": "主义",
+    "merg^": "鸭ᴹ",
+    "kreks": "鸟ᴷˢ",
+    "kairin": "鸭ᴷᴬ",
+    "tadorn": "鸭ᵀ",
+    "somateri": "鸭ˢ",
+    "lingv": "语",
+    "mez": "中",
+    "kutim": "习",
+    "fon": "底ᶠᴼ",
+    "holk": "禾ᴴ",
+    "lige": "禾ᴸ",
+    "oriz": "草ᴼᴿ",
+    "cinozur": "禾ᶜ",
+    "alopekur": "禾ᴬᴸ",
+    "digitari": "禾ᴰ",
+    "anti": "反ᴬᴺ",
+    "idiot": "愚ᴵ",
+    "elim": "麦ᴱ",
+    "anas": "鸭",
+    "fuligul": "鸭ᶠ",
+    "klangul": "鸭ᴷ",
+    "kerkedul": "鸭ᴷᴿ",
+    "lolig": "鱼ᴸᴸ",
+    "nukle": "核ᴺ",
+    "lol": "毒麦",
+    "kvik": "麦草",
+    "gramine": "禾",
+    "gramin": "禾ᴳᴿ",
+    "gliceri": "禾ᴳᴸ",
+    "agrostid": "禾ᴬ",
+    "elektron": "电子ᴼ",
+    "foton": "光ᶠ子ᴼ",
+    "proton": "质子子ᴼ",
+    "stult": "愚"
+  }
+}

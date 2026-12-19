@@ -1,3 +1,7 @@
+## 2026-12-19 · krek, falar, festuk, miskant, ze, air, fle, loli, amofil, bromus, egilop, molini, falarid, misĥant, sesleri, cinodont, daktilis, elitrigi, hordelim, antoksant, andropogon, kalamagrostid, fonon, idiotism, nukleon, mezon, neŭtron
+
+新版では「习语o」を idiotismo、固定旧版では kutimlingvo に戻します。コガモは 鸭ᴷᴷ です。新版でも粒子名4件、イネ科21件と愚ᴵ主义、鸟ᴷᴿの旧表記を復元できます。中子 は mezon、中子ᴺ は neŭtron のままです。
+
 ## 2026-12-19 · anti, antibiotik, anticiklon, antifon, antifraz, antigen, antikorp, antikorpuskl, antineŭtrin, antinomi, antipartikl, antipati, antipod, antiproton, antiseps, antistrof, antitez, antitoksin
 
 新版では anti を反ᴬᴺ、antibiotik を反ᴬᴺ生ᴮᴼ素と表します。抗ᴬ、抗ᴬ生ᴮᴼ布ᵀᴷ、反粒子の旧表記も復元できます。反ᴬ は ant の語限定の読みを保ち、分詞は在のままです。固定旧版の辞書は変更していません。
