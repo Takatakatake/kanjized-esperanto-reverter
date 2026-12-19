@@ -526,6 +526,7 @@ sedimentologi,沉ˢ学ᴸᴳ,0,sedimentologi,9982
 speleolog,洞ˢᴾ学家,0,speleolog,10031
 reologi,流ᴿ学ᴸᴳ,0,reologi,9953
 eĥin,海胆ᴱᴴ̂,0,eh^in,7082
+haliĥer,海豹ᴴᴴ̂,0,halih^er,1514
 interferometri,涉ᴵ测ᴹᵀ,0,interferometri,reverse-alias:20261216
 interferometri,涉ᴵ计ᴹᵀ,0,interferometri,9399
 limfatism,淋ᴸᵀ主义,0,limfatism,9561
@@ -709,7 +710,7 @@ salikari,草ˢᴬᴸᴵ,0,salikari,2257
 spekulari,草ˢᴾᴱᴷ,0,spekulari,2572
 strelici,草ˢᵀᴿᴱ,0,strelici,2503
 asperul,草ᴬˢᴾᴱ,0,asperul,2240
-alopekur,草ᴬᴸᴼᴾ,0,alopekur,2452
+alopekur,草ᴬᴸᴼᴾ,0,alopekur,reverse-alias:20261219
 antoksant,草ᴬᴺᵀᴼ,0,antoksant,2507
 arabidops,草ᴬᴿᴬᴮ,0,arabidops,2508
 helode,草ᴴᴱᴸᴼ,0,helode,2563
@@ -879,7 +880,7 @@ sinonim,共ˢ名ᴼ,0,sinonim,10342
 sinkron,共ˢ时ᴷ,0,sinkron,10341
 ankiloz,关节强直,0,ankiloz,7848
 eĥidn,兽ᴱᴴ̂,0,eh^idn,1511
-haliĥer,兽ᴴᴴ̂,0,halih^er,1514
+haliĥer,兽ᴴᴴ̂,0,halih^er,reverse-alias:20261219
 zoolog,兽ᶻ学家,0,zoolog,10213
 zoomorf,兽ᶻ形ᴹ,0,zoomorf,10214
 zoofit,兽ᶻ植ᶠ,0,zoofit,10211
@@ -1974,7 +1975,7 @@ genot,兽ᴳᴺ,0,genot,1448
 gvanak,兽ᴳⱽ,0,gvanak,reverse-alias:20261213
 ĥironekt,兽ᴴ̂,0,h^ironekt,reverse-alias:20261216
 hien,兽ᴴᴱ,0,hien,1445
-haliker,兽ᴴᴸ,0,haliker,1494
+haliker,兽ᴴᴸ,0,haliker,reverse-alias:20261219
 herpest,兽ᴴᴿ,0,herpest,1495
 korsak,兽ᴷˢ,0,korsak,reverse-alias:20261121
 koendu,兽ᴷᴰ,0,koendu,1481
@@ -2932,6 +2933,7 @@ ukij,浮世绘,0,ukij,7946
 dugong,海牛ᴰ,0,dugong,1476
 otari,海狮ᴼ,0,otari,reverse-alias:20261123
 spatang,海胆ˢ,0,spatang,2655
+haliker,海豹ᴴ,0,haliker,1494
 rosmar,海豹ᴿ,0,rosmar,reverse-alias:20261123
 impregn,浸ᴵᴹ,0,impregn,4426
 marin,浸ᴹᴿ,0,marin,4423
@@ -3180,6 +3182,7 @@ balot,票ᴮᴬ,0,balot,reverse-alias:20261129
 ĉek,票ᶜ̂,0,ĉek,3316
 prohib,禁ᴾᴿ,0,prohib,4890
 ion,离子ᴵ,0,ion,6106
+alopekur,禾ᴬᴸ,0,alopekur,2452
 gliceri,禾ᴳᴸ,0,gliceri,8593
 gramin,禾ᴳᴿ,0,gramin,8592
 partikular,私ᴾᵀ,0,partikular,3517
@@ -3488,7 +3491,7 @@ bazili,草ᴮᶻ,0,bazili,2348
 daktilis,草ᴰˢ,0,daktilis,2462
 drakunkol,草ᴰᴬ,0,drakunkol,2259
 difenbaki,草ᴰᴮ,0,difenbaki,2513
-digitari,草ᴰᴳ,0,digitari,2463
+digitari,草ᴰᴳ,0,digitari,reverse-alias:20261219
 digital,草ᴰᴵ,0,digital,2568
 diktamn,草ᴰᴷ,0,diktamn,2413
 delfini,草ᴰᴸ,0,delfini,2241
@@ -3530,7 +3533,7 @@ helikoni,草ᴴᴱ,0,helikoni,2467
 harpagofit,草ᴴᴳ,0,harpagofit,2541
 hidrastid,草ᴴᴵ,0,hidrastid,2518
 hotujni,草ᴴᴶ,0,hotujni,2245
-holk,草ᴴᴷ,0,holk,2286
+holk,草ᴴᴷ,0,holk,reverse-alias:20261219
 helebor,草ᴴᴸ,0,helebor,2205
 humul,草ᴴᴹ,0,humul,2319
 hemant,草ᴴᴺ,0,hemant,2360
@@ -3571,7 +3574,7 @@ litops,草ᴸˢ,0,litops,2378
 logani,草ᴸᴬ,0,logani,2380
 labrusk,草ᴸᴮ,0,labrusk,reverse-alias:20261128
 leguzi,草ᴸᴱ,0,leguzi,2373
-lige,草ᴸᴳ,0,lige,2292
+lige,草ᴸᴳ,0,lige,reverse-alias:20261219
 lentibulari,草ᴸᴵ,0,lentibulari,2552
 levkoj,草ᴸᴷ,0,levkoj,2562
 loli,草ᴸᴸ,0,loli,2293
@@ -3673,7 +3676,7 @@ circe,草ᶜᴿ,0,circe,2308
 citin,草ᶜᵀ,0,citin,2309
 cimicifug,草ᶜᶜ,0,cimicifug,2512
 ceratofil,草ᶜᶠ,0,ceratofil,2510
-cinozur,草ᶜᶻ,0,cinozur,2411
+cinozur,草ᶜᶻ,0,cinozur,reverse-alias:20261219
 fraksinel,草ᶠˢ,0,fraksinel,2517
 falar,草ᶠᴬ,0,falar,2217
 farbit,草ᶠᴮ,0,farbit,2225
@@ -4494,7 +4497,7 @@ kormoran,鸟ᴷᴹ,0,kormoran,1154
 kairin,鸟ᴷᴺ,0,kairin,reverse-alias:20261201
 kondor,鸟ᴷᴼ,0,kondor,1150
 krek,鸟ᴷᴿ,0,krek,1055
-kiti,鸟ᴷᵀ,0,kiti,1054
+kiti,鸟ᴷᵀ,0,kiti,reverse-alias:20261219
 kuruk,鸟ᴷᵁ,0,kuruk,1073
 koraci,鸟ᴷᶜ,0,koraci,1084
 kvecal,鸟ᴷⱽ,0,kvecal,1094
@@ -5053,7 +5056,7 @@ hin,兽ᴴ,0,hin,1455
 izatis,兽ᴵ,0,izatis,reverse-alias:20261120
 kiang,兽ᴷ,0,kiang,reverse-alias:20261129
 lutr,兽ᴸ,0,lutr,1442
-mirmekofag,兽ᴹ,0,mirmekofag,1444
+mirmekofag,兽ᴹ,0,mirmekofag,reverse-alias:20261219
 nazu,兽ᴺ,0,nazu,1460
 otari,兽ᴼ,0,otari,reverse-alias:20261123
 pudu,兽ᴾ,0,pudu,reverse-alias:20261211
@@ -7383,6 +7386,10 @@ divorc,离婚,0,divorc,7830
 jon,离子,0,jon,6105
 centrifug,离心,0,centrifug,6355
 agrostid,禾ᴬ,0,agrostid,8594
+digitari,禾ᴰ,0,digitari,2463
+holk,禾ᴴ,0,holk,2286
+lige,禾ᴸ,0,lige,2292
+cinozur,禾ᶜ,0,cinozur,2411
 linĉ,私刑,0,linc^,6354
 alopeci,秃ᴬ,0,alopeci,6448
 vultur,秃鹰,0,vultur,5983
@@ -8030,6 +8037,7 @@ gobius,虾虎,0,gobius,8515
 erozi,蚀ᴱ,0,erozi,6282
 akvafort,蚀刻,0,akvafort,8348
 alteraci,蚀变,0,alteraci,7582
+mirmekofag,蚁吞,0,mirmekofag,1444
 anofel,蚊ᴬ,0,anofel,4589
 kul,蚊ᴷ,0,kul,4588
 anodont,蚌ᴬ,0,anodont,4862
@@ -8869,6 +8877,7 @@ kvivit,鸣ᴷ,0,kvivit,4955
 mek,鸣ᴹ,0,mek,4952
 pep,鸣ᴾ,0,pep,4949
 rukul,鸣ᴿ,0,rukul,4954
+kiti,鸥ᴷ,0,kiti,1054
 lar,鸥ᴸ,0,lar,5127
 moned,鸦ᴹ,0,moned,5736
 frugileg,鸦ᶠ,0,frugileg,5737

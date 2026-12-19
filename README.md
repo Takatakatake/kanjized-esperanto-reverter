@@ -1,3 +1,7 @@
+## 2026-12-19 · digitari, holk, cinozur, lige, alopekur, mirmekofag, haliker, haliĥer, kiti
+
+新版ではイネ科の5語と動物4語の新旧の表記を復元できます。禾ᴬは agrostid、禾ᴬᴸは alopekur に戻ります。海豹ᴴo は halikero、海豹ᴴᴴ̂o は haliĥero です。固定旧版の読みは変わりません。
+
 ## 2026-12-18 · karduel, serin, elani, aeroplan, hidroplan, hidroaeroplan
 
 新版は6語の旧表記も復元します。通常の气o翼o・水ᴴo翼o・水ᴴo气o翼oと、独立指定の气翼o・水ᴴ翼o・水ᴴ气翼oは、いずれも順に aeroplano・hidroplano・hidroaeroplano に戻ります。水o翼o は akvoplaneo です。固定旧版の読みは変わりません。
