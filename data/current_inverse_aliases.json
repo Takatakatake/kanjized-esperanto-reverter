@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261217-v4",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "anaerobi-nine-20261219",
-  "current_csv_sha256": "22e776a245841d6e2c58f970f704b19e9373d1bb626f1b21e15c24907bccc773",
+  "dictionary_revision": "bonvol-five-20261219",
+  "current_csv_sha256": "fd182290b3d1fe81f9f40f42c1358f2b5c0e7143451aa964c0c18991f315f9d9",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

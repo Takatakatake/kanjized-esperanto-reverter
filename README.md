@@ -1,3 +1,7 @@
+## 2026-12-19 · bonvol, kakofoni, ŝtern, cirkaet, cirku
+
+良愿、劣ᴷ声ᶠᴼ、鸥ˢ̂、鹰ᶜᵀ、鹰ᶜ の5表記を登録し、それぞれの旧表記も保持しました。新版では 无ᴬ气生ᴮᴵa と従来の 无ᴬn气o生ᴮᴵa をどちらも anaerobia に復元できます。固定旧版の辞書は変更していません。
+
 ## 2026-12-19 · anaerobi, arkiteŭt, kokotraŭst, gip, brunfelsi, cestr, meteorism, kuret, manometr
 
 通常の 无ᴬn气o生ᴮᴵa を anaerobia、压ᴹᴺo计ᴹo を manometro に戻します。新版では 鼓肠o は meteorismo、刮勺o は kureto です。旧表記9件も復元できます。固定旧版ではそれぞれ tamburkolbaso と skrapkulero の読みを維持します。

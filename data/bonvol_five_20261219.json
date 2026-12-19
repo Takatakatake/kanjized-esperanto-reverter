@@ -1,0 +1,138 @@
+{
+  "revision": "bonvol-five-20261219",
+  "changes": {
+    "bonvol": {
+      "old": "愿ᴮ",
+      "current": "良愿"
+    },
+    "kakofoni": {
+      "old": "噪ᴷ",
+      "current": "劣ᴷ声ᶠᴼ"
+    },
+    "s^tern": {
+      "old": "鸟ˢ̂",
+      "current": "鸥ˢ̂"
+    },
+    "cirkaet": {
+      "old": "鸟ᶜᵀ",
+      "current": "鹰ᶜᵀ"
+    },
+    "cirku": {
+      "old": "鸟ᶜᵁ",
+      "current": "鹰ᶜ"
+    }
+  },
+  "group_counts": {
+    "劣ᴷ声ᶠᴼ": [
+      0,
+      1
+    ],
+    "噪": [
+      2,
+      1
+    ],
+    "愿": [
+      3,
+      2
+    ],
+    "良愿": [
+      0,
+      1
+    ],
+    "鸟": [
+      117,
+      114
+    ],
+    "鸥": [
+      3,
+      4
+    ],
+    "鹰": [
+      10,
+      12
+    ]
+  },
+  "safe_reverse_aliases": {
+    "愿ᴮ": "bonvol",
+    "噪ᴷ": "kakofoni",
+    "鸟ˢ̂": "s^tern",
+    "鸟ᶜᵀ": "cirkaet",
+    "鸟ᶜᵁ": "cirku"
+  },
+  "previous_aliases": {},
+  "protected_ant": {
+    "反ᴬ": "ant",
+    "抗ᴬᴺ": "ant",
+    "抗ᴬᴺ日ᴴᴱ": "antheli",
+    "反ᴬ中ᴺᴱ子ᴼ": "antineu^tron",
+    "反ᴬ中子ᴺ": "antineu^tron",
+    "反ᴬ质ᴹ": "antimateri"
+  },
+  "canonical_sidecar_sha256": "7dfab96253509a24c7c4b048747704d30e0a960ba25cb82db5028aa7e4cbadcb",
+  "baseline_monaco_sha256": "57e6240472aaa1499f66b7b9896226a98f582e3b4e5d76d68288f112d2d60ad3",
+  "current_monaco_sha256": "fe816cab208ba388902802fcfab0a785e865a92d2eba1aa15252c2db1e92370c",
+  "current_items": 10639,
+  "group_count_documentation_changes": 130,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "s^tern": "アジサシ類。PIV の ŝtern は Sterna 属とその近縁属を指す。カモメ科の共通点を mev、lar、kiti と同じ「鸥」で示す。燕鸥より短く、ŝ の識別子 ˢ̂ で stern とも区別できる。",
+    "bonvol": "好意をもって応じる。bon の「良」と vol の「愿」を合わせ、bonvolu の丁寧な頼み方にも善意が見える。通常の6見出しはすでにこの組み合わせなので、独立指定の表記をそろえる。",
+    "cirku": "チュウヒ属 Circus。鳥全般よりもタカ科を連想しやすい「鹰」を使い、短い語根に ᶜ を付ける。サーカスの cirk とは別の語根。",
+    "cirkaet": "チュウヒワシ属 Circaetus。タカ科に属し、cirku と同じ「鹰」で仲間を示す。従来の ᶜᵀ で二つを区別し、同義の serpentaglo の分解も保つ。",
+    "kakofoni": "音や語の不調和。ギリシャ語の「悪い」と「声、音」に対応させ、kakografi の 劣ᴷ と eŭfoni の 声ᶠᴼ を共用する。音が小さくても響きが悪い場合を表せる。"
+  },
+  "sources": {
+    "s^tern": "https://www.godac.jamstec.go.jp/bismal/j/view/9033945",
+    "cirku": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=175280&source=to_print",
+    "cirkaet": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=175280&source=to_print",
+    "bonvol": "https://reta-vortaro.de/revo/art/vol.html",
+    "kakofoni": "https://www.cnrtl.fr/etymologie/cacophonie"
+  },
+  "history": [
+    "通常の anaerobia も @anaerobi@a も 无ᴬ气生ᴮᴵa とする。学習者版の語根の区切りと原注は保ち、この見出しに限って無と気の間の n、気と生の間の o を表示しない。従来の 无ᴬn气o生ᴮᴵa の読みを保護する。",
+    "aerobi は好気性、anaerobi は嫌気性。通常の aerobia、malaerobia、neaerobia は従来の区切りを保つ。manometro の連結母音と独立指定の違いも維持する。",
+    "7月の kakografi の見直しでは kakofoni は別扱いだった。12月15日に比較した案を採用し、語根全体で kakofoni に戻せるようにする。独立した kak、foni の表記は保つ。"
+  ],
+  "retained_rationale": {},
+  "linked_reverse_forms": {},
+  "retained": {
+    "bon": "良",
+    "vol": "愿",
+    "volont": "愿ⱽᴺ",
+    "bru": "噪",
+    "kak": "屎",
+    "kakografi": "劣ᴷ志ᴳ",
+    "eu^foni": "良ᴱ声ᶠᴼ",
+    "foni": "声ᶠᴵ",
+    "mev": "鸥",
+    "lar": "鸥ᴸ",
+    "kiti": "鸥ᴷ",
+    "stern": "铺",
+    "falk": "鹰",
+    "akcipitr": "鹰ᴬ",
+    "gip": "鹰ᴳᴾ",
+    "gipaet": "鹰ᴳ",
+    "aerobi": "气生ᴮᴵ",
+    "anaerobi": "无ᴬ气生ᴮᴵ",
+    "manometr": "压ᴹᴺ计ᴹ",
+    "cinozur": "禾ᶜ",
+    "anti": "反ᴬᴺ",
+    "antibiotik": "反ᴬᴺ生ᴮᴼ素",
+    "anticiklon": "反ᴬᴺ气旋",
+    "antifon": "反ᴬᴺ声ᶠᴼ",
+    "antifraz": "反ᴬᴺ句",
+    "antigen": "反ᴬᴺ原ᴳ",
+    "antikorp": "反ᴬᴺ体",
+    "antipartikl": "反ᴬᴺ粒ᴾ",
+    "antikorpuskl": "反ᴬᴺ粒ᴷ",
+    "antineu^trin": "反ᴬᴺ中微子",
+    "antinomi": "反ᴬᴺ律ᴺ",
+    "antipati": "反ᴬᴺ情",
+    "antistrof": "反ᴬᴺ节ˢᵀ",
+    "antitez": "反ᴬᴺ题ᵀᶻ",
+    "antitoksin": "反ᴬᴺ毒ᵀᴺ",
+    "antipod": "反ᴬᴺ足ᴾᴼ",
+    "antiseps": "反ᴬᴺ腐ˢ",
+    "antiproton": "反ᴬᴺ质子子ᴼ"
+  }
+}
