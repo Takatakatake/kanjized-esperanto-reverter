@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261217-v4",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "aviation-six-20261218",
-  "current_csv_sha256": "8036abedbbe43363c5b9b2811ae9c8cdb59e09633cf3f2babeef388520a589ff",
+  "dictionary_revision": "grass-nine-20261219",
+  "current_csv_sha256": "52bcc02f248717dacf8ea8445ffadeabffa396af70a57e59000c2a86f835dd51",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

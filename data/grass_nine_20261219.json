@@ -1,0 +1,132 @@
+{
+  "revision": "grass-nine-20261219",
+  "changes": {
+    "digitari": {
+      "old": "草ᴰᴳ",
+      "current": "禾ᴰ"
+    },
+    "holk": {
+      "old": "草ᴴᴷ",
+      "current": "禾ᴴ"
+    },
+    "cinozur": {
+      "old": "草ᶜᶻ",
+      "current": "禾ᶜ"
+    },
+    "lige": {
+      "old": "草ᴸᴳ",
+      "current": "禾ᴸ"
+    },
+    "alopekur": {
+      "old": "草ᴬᴸᴼᴾ",
+      "current": "禾ᴬᴸ"
+    },
+    "mirmekofag": {
+      "old": "兽ᴹ",
+      "current": "蚁吞"
+    },
+    "haliker": {
+      "old": "兽ᴴᴸ",
+      "current": "海豹ᴴ"
+    },
+    "halih^er": {
+      "old": "兽ᴴᴴ̂",
+      "current": "海豹ᴴᴴ̂"
+    },
+    "kiti": {
+      "old": "鸟ᴷᵀ",
+      "current": "鸥ᴷ"
+    }
+  },
+  "group_counts": {
+    "兽": [
+      37,
+      34
+    ],
+    "海豹": [
+      1,
+      3
+    ],
+    "禾": [
+      4,
+      9
+    ],
+    "草": [
+      366,
+      361
+    ],
+    "蚁吞": [
+      0,
+      1
+    ],
+    "鸟": [
+      121,
+      120
+    ],
+    "鸥": [
+      2,
+      3
+    ]
+  },
+  "safe_reverse_aliases": {
+    "草ᴰᴳ": "digitari",
+    "草ᴴᴷ": "holk",
+    "草ᶜᶻ": "cinozur",
+    "草ᴸᴳ": "lige",
+    "草ᴬᴸᴼᴾ": "alopekur",
+    "兽ᴹ": "mirmekofag",
+    "兽ᴴᴸ": "haliker",
+    "兽ᴴᴴ̂": "halih^er",
+    "鸟ᴷᵀ": "kiti"
+  },
+  "canonical_sidecar_sha256": "50c553e4f73eabf93c7fa4708583e826f18ae7aa6781eafda044a620312d5870",
+  "baseline_monaco_sha256": "9c098f92c7d92237e736989482a186823b24258c7ee9c5a29eaeb23ee01a0b03",
+  "current_monaco_sha256": "6e13fa1c11a2b15166210dcbcf1769b06f1b4da1aee3bdbd0aed62105675b9bf",
+  "current_items": 10639,
+  "group_count_documentation_changes": 522,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "digitari": "イネ科のメヒシバ属 Digitaria。中国名は马唐属。イネ科を表す禾は穂のある姿を思わせ、ヌカボ属 agrostid と同じ字を使える。",
+    "holk": "シラゲガヤ属 Holcus はイネ科。植物を草と広く示すより、禾で仲間を示すと4画減り、識別子も頭文字 H で足りる。",
+    "cinozur": "イネ科の Cynosurus 属。PIV に同義の hundovosto もある。犬の尾という比喩に頼らず、禾でイネ科を示す。",
+    "lige": "地中海地域のイネ科 Lygeum 属。草本の仲間を穂の形から覚えやすい。lig＋e の副詞は従来どおり结eとする。",
+    "alopekur": "スズメノテッポウ属 Alopecurus はイネ科。以前の狐尾案には草を外す利点が乏しかった。今回は科を示す禾を共用でき、草の9画から5画へ減る。禾ᴬを使う agrostid の読みを守り、次の子音 L を添える。",
+    "mirmekofag": "オオアリクイ属 Myrmecophaga。学名の「アリを食べるもの」を、日本語のアリクイと同じ順で蚁と吞に表す。辞書の一語根を守り、属から科を作る mirmekofagedoj にも同じ表記を使う。",
+    "haliker": "ハイイロアザラシ属 Halichoerus。海で暮らすことと斑紋を思わせる海豹を共用する。無印の海豹は fok に、灰海豹は griz＋fok の組み合わせに残す。",
+    "halih^er": "PIV で halikero を参照する haliĥero の語根。同じ海豹に H と Ĥ を添え、綴りの違いを保つ。",
+    "kiti": "ミツユビカモメ。中国名は三趾鸥。PIV の定義にあるカモメ mev と鸥を共用し、鳥の形を字の中に残す。"
+  },
+  "sources": {
+    "digitari": "https://www.iplant.cn/z/frps/27415",
+    "holk": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A331212-2",
+    "cinozur": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A17838-1",
+    "lige": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A18446-1",
+    "alopekur": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A17424-1",
+    "mirmekofag": "https://doi.org/10.1093/mspecies/sey001",
+    "haliker": "https://www.kahaku.go.jp/research/db/zoology/marmam/pictorial_book/h_grypus.html",
+    "halih^er": "https://wszg.xmu.edu.cn/ExhibitionDetail?id=21056cd7-1392-47b6-a639-89f656df4e41",
+    "kiti": "https://www.town.koshimizu.hokkaido.jp/flower_bird/jp/bird-detail.php?no=71"
+  },
+  "history": [
+    "7月に保留した麦ではイネ科の野草までムギに見える。今回比べた禾はイネ科の gramine と gramin、ヌカボ属とドジョウツナギ属にすでに使われている。",
+    "12月6日に alopekur で維持した草ᴬᴸᴼᴾを過去の記録に残す。当時は狐尾との比較であり、今回は禾の共用を評価する。",
+    "11月18日の kiti の判断では、鳥一般と注釈で十分とした。その後に複数のカモ科やアトリ科の鳥で、より具体的な字を共用した。"
+  ],
+  "retained_rationale": {},
+  "linked_reverse_forms": {},
+  "retained": {
+    "gramine": "禾",
+    "gramin": "禾ᴳᴿ",
+    "gliceri": "禾ᴳᴸ",
+    "agrostid": "禾ᴬ",
+    "fok": "海豹",
+    "mev": "鸥",
+    "lar": "鸥ᴸ",
+    "lig": "结",
+    "formik": "蚁",
+    "glut": "吞",
+    "silikv": "果ˢ",
+    "anti": "抗ᴬ",
+    "antibiotik": "抗ᴬ生ᴮᴼ布ᵀᴷ"
+  }
+}
