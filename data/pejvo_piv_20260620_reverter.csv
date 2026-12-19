@@ -8,6 +8,7 @@ antineŭtron,反ᴬᴺ中ᴺᴱ子ᴼ,0,antineŭtron,learner-form:20261219
 epipaleolitik,后ᴱ古ᴾ石ᴸᵀ纪,0,epipaleolitik,9101
 antibiotik,抗ᴬ生ᴮᴼ布ᵀᴷ,0,antibiotik,reverse-alias:20261219
 neolitik,新ᴺᴱ石ᴸᵀ学ᴵ,0,neolitik,reverse-alias:20261214
+anaerobi,无ᴬn气o生ᴮᴵ,0,anaerobi,learner-form:20261219
 traĥeotomi,气管ᵀᴴ̂切ᵀᴹ,0,trah^eotomi,10152
 biontologi,生ᴮᴵ在ᴼ学ᴸᴳ,0,biontologi,8911
 oftalmoskopi,目ᴼᶠ镜ˢᴷᴼᴵ,0,oftalmoskopi,9735
@@ -104,6 +105,7 @@ prostatektomi,前列腺除ᴱᴷ,0,prostatektomi,9915
 dekapod,十ᴰᴬ足ᴾᴼ,0,dekapod,8976
 duodenit,十二指肠炎ᵀ,0,duodenit,10377
 kilopod,千ᴷᴵ足ᴾᴼ,0,kilopod,9462
+manometr,压ᴹᴺo计ᴹ,0,manometr,learner-form:20261219
 tensiometr,压ᵀ计ᴹᵀᴼ,0,tensiometr,7995
 diplokok,双ᴰᴾ菌ᴷᴷ,0,diplokok,9013
 diplopod,双ᴰᴾ足ᴾᴼ,0,diplopod,9015
@@ -163,6 +165,7 @@ antiproton,抗ᴬ质子子ᴼ,0,antiproton,reverse-alias:20261212
 fotolitografi,拍石ᴸᵀ志ᴳ,0,fotolitografi,9170
 politologi,政ᴾᴼ学ᴸᴳ,0,politologi,9903
 neoplazi,新ᴺᴱ生ᴾᴸ,0,neoplazi,9706
+anaerobi,无ᴬ气生ᴮᴵ,0,anaerobi,8778
 ateism,无ᴬ神ᵀ主义,0,ateism,8859
 anizotrop,无ᴬ等ᴵ向ᵀ,0,anizotrop,8788
 aneŭploid,无ᴬ良ᴱ倍ᴾ,0,aneu^ploid,10419
@@ -333,6 +336,7 @@ monoteism,单神ᵀ主义,0,monoteism,9686
 bromid,卤ᴮ化ᴵᴰ,0,bromid,9266
 ovariektomi,卵巢除ᴱᴷ,0,ovariektomi,9789
 baroskop,压ᴮ镜ˢᴷ,0,baroskop,8885
+manometr,压ᴹᴺ计ᴹ,0,manometr,7992
 tensimetri,压ᵀ测ᴹᵀ,0,tensimetri,reverse-alias:20261216
 tensimetri,压ᵀ计ᴹᵀ,0,tensimetri,10097
 protozo,原ᴾᵀ兽ᶻ,0,protozo,7470
@@ -1789,6 +1793,7 @@ altometri,高计ᴹᵀ,0,altometri,8771
 demonomani,魔ᴰᴹ狂,0,demonomani,8979
 sardin,鱼ˢᴬᴿ,0,sardin,1584
 seriol,鱼ˢᴱᴿ,0,seriol,1653
+arkiteŭt,鱼ᴬᴿᴷ,0,arkiteu^t,4865
 anĉov,鱼ᴬᶜ̂,0,anc^ov,1568
 iĥtio,鱼ᴵᴴ̂,0,ih^tio,1648
 leŭcisk,鱼ᴸᵁ̆,0,leu^cisk,1633
@@ -2553,7 +2558,7 @@ nihil,无ᴺᴴ,0,nihil,78
 senestez,无感ᴱ,0,senestez,10224
 anarkist,无政家,0,anarkist,8780
 anastigmat,无散光,0,anastigmat,8449
-anaerobi,无气生,0,anaerobi,8778
+anaerobi,无气生,0,anaerobi,reverse-alias:20261219
 fig,无花果,0,fig,5772
 dimanĉ,日ᴰᴹ,0,dimanĉ,360
 heliocentr,日ᴴ央,0,heliocentr,9278
@@ -2630,7 +2635,7 @@ brusoneti,木ᴮᴼ,0,brusoneti,597
 bertoleti,木ᴮᴿ,0,bertoleti,595
 balat,木ᴮᵀ,0,balat,418
 burser,木ᴮᵁ,0,burser,428
-brunfelsi,木ᴮᶠ,0,brunfelsi,596
+brunfelsi,木ᴮᶠ,0,brunfelsi,reverse-alias:20261219
 bugenvil,木ᴮⱽ,0,bugenvil,563
 dalbergi,木ᴰᴮ,0,dalbergi,565
 deodar,木ᴰᴰ,0,deodar,reverse-alias:20261120
@@ -2764,7 +2769,7 @@ tonk,木ᵀᴺ,0,tonk,486
 telope,木ᵀᴾ,0,telope,533
 terebint,木ᵀᴿ,0,terebint,375
 tetraklin,木ᵀᵀ,0,tetraklin,606
-cestr,木ᶜˢ,0,cestr,420
+cestr,木ᶜˢ,0,cestr,reverse-alias:20261219
 ĉat,木ᶜ̂,0,c^at,399
 cedrel,木ᶜᴰ,0,cedrel,439
 ceratoni,木ᶜᴱ,0,ceratoni,564
@@ -3432,6 +3437,7 @@ cikori,苦菜ᶜ,0,cikori,7482
 pomolog,苹学家,0,pomolog,9906
 stramoni,茄ˢᵀ,0,stramoni,5391
 atrop,茄ᴬᵀ,0,atrop,7436
+brunfelsi,茄ᴮᴿ,0,brunfelsi,596
 hiosciam,茄ᴴᶜ,0,hiosciam,5390
 melongen,茄ᴹᴸ,0,melongen,5392
 korm,茎叶体,0,korm,8096
@@ -4117,7 +4123,7 @@ fazeol,豆ᶠᶻ,0,fazeol,5007
 visteri,豆ⱽᴱ,0,visteri,5022
 vign,豆ⱽᴳ,0,vign,5027
 voandze,豆ⱽᴺ,0,voandze,5035
-arkiteŭt,贝ᴬᴿ,0,arkiteu^t,4865
+arkiteŭt,贝ᴬᴿ,0,arkiteu^t,reverse-alias:20261219
 korbikul,贝ᴷᴿ,0,korbikul,4868
 lolig,贝ᴸᴸ,0,lolig,reverse-alias:20261217
 litorin,贝ᴸᵀ,0,litorin,4853
@@ -4313,7 +4319,7 @@ kolegi,院ᴷᴸ,0,kolegi,1984
 prior,院长ᴾ,0,prior,6792
 ektomi,除ᴱᴷ,0,ektomi,3659
 elimin,除ᴱᴸ,0,elimin,3660
-meteorism,陨主义,0,meteorism,9623
+meteorism,陨主义,0,meteorism,reverse-alias:20261219
 segregaci,隔ˢᴳ,0,segregaci,5699
 separ,隔ˢᴿ,0,separ,5695
 separat,隔ˢᵀ,0,separat,5698
@@ -4321,6 +4327,7 @@ izolmetr,隔计ᴹ,0,izolmetr,9414
 obstrukc,障ᴼᴿ,0,obstrukc,2932
 kanaben,雀ᴷᴮ,0,kanaben,4792
 karduel,雀ᴷᴰ,0,karduel,1114
+kokotraŭst,雀ᴷᴷ,0,kokotrau^st,1132
 kardel,雀ᴷᴿ,0,kardel,4790
 pirol,雀ᴾᴿ,0,pirol,4787
 pirul,雀ᴾᵁ,0,pirul,1078
@@ -4514,7 +4521,7 @@ dromice,鸟ᴰᴿ,0,dromice,1109
 emu,鸟ᴱᴹ,0,emu,1140
 gastornit,鸟ᴳˢ,0,gastornit,1045
 galinag,鸟ᴳᴺ,0,galinag,1111
-gip,鸟ᴳᴾ,0,gip,1049
+gip,鸟ᴳᴾ,0,gip,reverse-alias:20261219
 glareol,鸟ᴳᴿ,0,glareol,1041
 guf,鸟ᴳᶠ,0,guf,1141
 hipsipet,鸟ᴴˢ,0,hipsipet,1156
@@ -4529,7 +4536,7 @@ katart,鸟ᴷᴬ,0,katart,1083
 kolibr,鸟ᴷᴮ,0,kolibr,reverse-alias:20261128
 karduel,鸟ᴷᴰ,0,karduel,reverse-alias:20261218
 karadri,鸟ᴷᴵ,0,karadri,1103
-kokotraŭst,鸟ᴷᴷ,0,kokotrau^st,1132
+kokotraŭst,鸟ᴷᴷ,0,kokotrau^st,reverse-alias:20261219
 kalidr,鸟ᴷᴸ,0,kalidr,1093
 kormoran,鸟ᴷᴹ,0,kormoran,1154
 kairin,鸟ᴷᴺ,0,kairin,reverse-alias:20261201
@@ -4609,6 +4616,7 @@ krek,鸭ᴷᴷ,0,krek,1055
 kerkedul,鸭ᴷᴿ,0,kerkedul,4191
 kakatu,鹦ᴷᴷ,0,kakatu,5272
 psitak,鹦ᴾˢ,0,psitak,7616
+gip,鹰ᴳᴾ,0,gip,1049
 neofron,鹰ᴺᶠ,0,neofron,1115
 blastocer,鹿ᴮᴸ,0,blastocer,1505
 narkotik,麻ᴺᴷ,0,narkotik,6519
@@ -5226,7 +5234,8 @@ jurisprudenc,判例,0,jurisprudenc,8659
 interez,利ᴵ,0,interez,3382
 profit,利ᴾ,0,profit,3381
 rugin,刮ᴿ,0,rugin,3880
-kuret,刮匙,0,kuret,7182
+kuret,刮勺,0,kuret,7182
+kuret,刮匙,0,kuret,reverse-alias:20261219
 uniform,制服,0,uniform,5402
 tan,制革,0,tan,6523
 strigl,刷ˢ,0,strigl,3826
@@ -5372,7 +5381,7 @@ kalandr,压光,0,kalandr,6800
 stres,压力,0,stres,6680
 balast,压舱,0,balast,6969
 gofr,压花,0,gofr,7839
-manometr,压计,0,manometr,7992
+manometr,压计,0,manometr,reverse-alias:20261219
 abomen,厌ᴬ,0,abomen,3937
 hat,厌ᴴ,0,hat,3938
 mizantrop,厌人,0,mizantrop,8083
@@ -7894,6 +7903,7 @@ hiskiam,茄ᴴ,0,hiskiam,5388
 likopersik,茄ᴸ,0,likopersik,5393
 mandragor,茄ᴹ,0,mandragor,5385
 petuni,茄ᴾ,0,petuni,5386
+cestr,茄ᶜ,0,cestr,420
 fizalid,茄ᶠ,0,fizalid,5387
 alf,茅ᴬ,0,alf,6842
 kulm,茎ᴷ,0,kulm,5377
@@ -8990,6 +9000,7 @@ melan,黑ᴹ,0,melan,1272
 sekal,黑麦,0,sekal,5930
 aplaŭd,鼓ᴬ,0,aplaŭd,reverse-alias:20261128
 timpan,鼓室,0,timpan,6799
+meteorism,鼓肠,0,meteorism,9623
 miring,鼓膜,0,miring,7374
 sorik,鼠ˢ,0,sorik,4599
 aguti,鼠ᴬ,0,aguti,4613

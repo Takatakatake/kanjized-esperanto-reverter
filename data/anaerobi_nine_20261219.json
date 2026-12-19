@@ -1,0 +1,186 @@
+{
+  "revision": "anaerobi-nine-20261219",
+  "changes": {
+    "anaerobi": {
+      "old": "无气生",
+      "current": "无ᴬ气生ᴮᴵ"
+    },
+    "arkiteu^t": {
+      "old": "贝ᴬᴿ",
+      "current": "鱼ᴬᴿᴷ"
+    },
+    "kokotrau^st": {
+      "old": "鸟ᴷᴷ",
+      "current": "雀ᴷᴷ"
+    },
+    "gip": {
+      "old": "鸟ᴳᴾ",
+      "current": "鹰ᴳᴾ"
+    },
+    "brunfelsi": {
+      "old": "木ᴮᶠ",
+      "current": "茄ᴮᴿ"
+    },
+    "cestr": {
+      "old": "木ᶜˢ",
+      "current": "茄ᶜ"
+    },
+    "meteorism": {
+      "old": "陨主义",
+      "current": "鼓肠"
+    },
+    "kuret": {
+      "old": "刮匙",
+      "current": "刮勺"
+    },
+    "manometr": {
+      "old": "压计",
+      "current": "压ᴹᴺ计ᴹ"
+    }
+  },
+  "group_counts": {
+    "刮勺": [
+      0,
+      1
+    ],
+    "刮匙": [
+      1,
+      0
+    ],
+    "压ᴹᴺ计ᴹ": [
+      0,
+      1
+    ],
+    "压计": [
+      1,
+      0
+    ],
+    "无ᴬ气生ᴮᴵ": [
+      0,
+      1
+    ],
+    "无气生": [
+      1,
+      0
+    ],
+    "木": [
+      241,
+      239
+    ],
+    "茄": [
+      14,
+      16
+    ],
+    "贝": [
+      19,
+      18
+    ],
+    "陨主义": [
+      1,
+      0
+    ],
+    "雀": [
+      13,
+      14
+    ],
+    "鱼": [
+      103,
+      104
+    ],
+    "鸟": [
+      119,
+      117
+    ],
+    "鹰": [
+      9,
+      10
+    ],
+    "鼓肠": [
+      0,
+      1
+    ]
+  },
+  "safe_reverse_aliases": {
+    "无气生": "anaerobi",
+    "贝ᴬᴿ": "arkiteu^t",
+    "鸟ᴷᴷ": "kokotrau^st",
+    "鸟ᴳᴾ": "gip",
+    "木ᴮᶠ": "brunfelsi",
+    "木ᶜˢ": "cestr",
+    "陨主义": "meteorism",
+    "刮匙": "kuret",
+    "压计": "manometr"
+  },
+  "previous_aliases": {},
+  "protected_ant": {
+    "反ᴬ": "ant",
+    "抗ᴬᴺ": "ant",
+    "抗ᴬᴺ日ᴴᴱ": "antheli",
+    "反ᴬ中ᴺᴱ子ᴼ": "antineu^tron",
+    "反ᴬ中子ᴺ": "antineu^tron",
+    "反ᴬ质ᴹ": "antimateri"
+  },
+  "canonical_sidecar_sha256": "84491b1027405d18bce4c18b1defe64a3192da8ed47bcc875f814f8edfd34a9a",
+  "baseline_monaco_sha256": "7c8df5ccd66e72031bb434c1003d4efbbcc1cd4c6fef85955994b4e677b808ba",
+  "current_monaco_sha256": "57e6240472aaa1499f66b7b9896226a98f582e3b4e5d76d68288f112d2d60ad3",
+  "current_items": 10639,
+  "group_count_documentation_changes": 513,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "anaerobi": "嫌気性の。否定を表す无ᴬと、aerobi の气生ᴮᴵを合わせる。通常の無気生の語形では n と o が残るため、逆変換でも n を重ねずに復元する。",
+    "arkiteu^t": "ダイオウイカ属。中国名「大王魷魚」の魚から連想でき、kalmar と lolig と共用できる。鱼ᴬᴿ は anarik、鱼ᴬᴷ は akantias の旧表記なので三文字の ᴬᴿᴷ で区別する。",
+    "kokotrau^st": "シメ属。アトリ科の仲間を雀で示し、代表種の中国名「锡嘴雀」と結びつける。kanari の雀ᴷを保ち、二つの k を使う。",
+    "gip": "タカ科のハゲワシの一属 Gyps。鳥一般よりも分類を思い出しやすい鹰を使い、ヒゲワシ gipaet＝鹰ᴳ と区別する。",
+    "brunfelsi": "バンマツリ属。ナス科であることを示す茄を既存の植物名と共有する。茄ᴮ は beladon。語頭の br で区別する。",
+    "cestr": "ヤコウボクなどを含む Cestrum 属。木本であることよりもナス科の共通性を重視し、空いている茄ᶜを使う。",
+    "meteorism": "鼓腸。ギリシャ語にある「膨れ」の意と腸という部位を表す。流星や思想の連想を避け、学習用の区切りを保ったままこの語に限って鼓肠と書く。",
+    "kuret": "鋭匙。刮はかき取る働き、勺はさじの形。中国の医療機器目録に併記される刮勺を使えば kuler の勺を共用でき、専用字の匙が減る。",
+    "manometr": "圧力計。mano- は圧力に関わる結合形で、手の意味とは由来が異なる。対象を压ᴹᴺ、計器を计ᴹとし、通常形の連結母音 o を残す。压ᴹ は markot。"
+  },
+  "sources": {
+    "arkiteu^t": "https://collections.culture.tw/Object?RNO=MDA3NjAxLTAwMDAx&SYSUID=139",
+    "kokotrau^st": "https://www.zhangye.gov.cn/sdj/ztzl/sdwyfgkp/202112/t20211224_768225.html",
+    "cestr": "https://w3pharm.u-shizuoka-ken.ac.jp/yakusou/BOTANY/B_GARDEN/DATA_LINK/yakoukaD.htm",
+    "brunfelsi": "https://powo.science.kew.org/taxon/328954-2",
+    "gip": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=824740",
+    "kuret": "https://amr.jinan.gov.cn/attach/-1/1804031750502541134.pdf#page=204",
+    "manometr": "https://www.cnrtl.fr/etymologie/manom%C3%A8tre",
+    "anaerobi": "https://www.cnrtl.fr/etymologie/ana%C3%A9robie",
+    "meteorism": "https://dicciomed.usal.es/palabra/meteorismo"
+  },
+  "history": [
+    "従来の読みを保ちながら、通常入力と独立語根の表示を使い分ける。anaerobia は 无ᴬn气o生ᴮᴵa、@anaerobi@a は 无ᴬ气生ᴮᴵa。どちらも新版で anaerobia と読めるようにする。",
+    "manometro は 压ᴹᴺo计ᴹo、@manometr@o は 压ᴹᴺ计ᴹo。sfigmomanometro も同様。premmetro、premometro、独立語根 man の読みを保つ。",
+    "鼓肠o と 刮勺o は新版で meteorismo、kureto を優先する。固定旧版では tamburkolbaso、skrapkulero と復元する。旧版の読みに対応する二つの複合語の用例は、Tekstaro の全128テキストと Tatoeba のエスペラント語826,730文で確認できなかった。"
+  ],
+  "retained_rationale": {},
+  "linked_reverse_forms": {
+    "无ᴬn气o生ᴮᴵ": "anaerobi",
+    "压ᴹᴺo计ᴹ": "manometr"
+  },
+  "retained": {
+    "akantias": "鲨ᴬ",
+    "anarik": "鱼ᴬᴿ",
+    "kalmar": "鱼ᴷᴹ",
+    "lolig": "鱼ᴸᴸ",
+    "gipaet": "鹰ᴳ",
+    "kanari": "雀ᴷ",
+    "beladon": "茄ᴮ",
+    "atrop": "茄ᴬᵀ",
+    "anoksi": "无ᴬ氧",
+    "aerobi": "气生ᴮᴵ",
+    "man": "手",
+    "markot": "压ᴹ",
+    "prem": "压",
+    "tensimetr": "压ᵀ计ᴹ",
+    "termometr": "热ᵀ计ᴹ",
+    "ism": "主义",
+    "meteor": "陨",
+    "kuler": "勺",
+    "skrap": "刮",
+    "tambur": "鼓",
+    "kolbas": "肠",
+    "idiotism": "习语",
+    "krek": "鸭ᴷᴷ"
+  }
+}

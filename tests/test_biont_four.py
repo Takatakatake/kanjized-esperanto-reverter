@@ -95,11 +95,12 @@ def without_learner_rows(rows, *, before_anti_series=False):
     }
     unified = [r for r in rows if r['source_line'] == 'learner-form:20261219']
     if before_anti_series:
-        # The snapshot reconstruction has already checked and removed the two new forms.
+        # The snapshot reconstruction has already checked and removed the four reviewed learner forms.
         assert not unified
     else:
-        assert len(unified) == 2
+        assert len(unified) == 4
         assert {(r['kanji'], r['esperanto']) for r in unified} == {
             ('反ᴬᴺ中ᴺᴱ子ᴼ', 'antineŭtron'), ('反ᴬᴺ质ᴹ', 'antimateri'),
+            ('无ᴬn气o生ᴮᴵ', 'anaerobi'), ('压ᴹᴺo计ᴹ', 'manometr'),
         }
     return [r for r in rows if r['source_line'] not in ('learner-form:20261206', 'learner-form:20261212', 'learner-form:20261219')]
