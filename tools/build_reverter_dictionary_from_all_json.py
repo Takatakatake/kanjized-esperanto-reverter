@@ -81,6 +81,15 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # historical/custom sources keep their own mapping. They never become Monaco
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     aliases = (
+        ("anaerobi", "无ᴬ气生ᴮᴵ", "无气生", "20261219"),
+        ("arkiteu^t", "鱼ᴬᴿᴷ", "贝ᴬᴿ", "20261219"),
+        ("kokotrau^st", "雀ᴷᴷ", "鸟ᴷᴷ", "20261219"),
+        ("gip", "鹰ᴳᴾ", "鸟ᴳᴾ", "20261219"),
+        ("brunfelsi", "茄ᴮᴿ", "木ᴮᶠ", "20261219"),
+        ("cestr", "茄ᶜ", "木ᶜˢ", "20261219"),
+        ("meteorism", "鼓肠", "陨主义", "20261219"),
+        ("kuret", "刮勺", "刮匙", "20261219"),
+        ("manometr", "压ᴹᴺ计ᴹ", "压计", "20261219"),
         ("krek", "鸭ᴷᴷ", "鸟ᴷᴿ", "20261219"),
         ("falar", "禾ᶠᴬ", "草ᶠᴬ", "20261219"),
         ("festuk", "禾ᶠˢ", "草ᶠᴱ", "20261219"),
@@ -728,6 +737,18 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
                      "source_root": reading, "source_line": "learner-form:20261212"})
     # Current anti- compounds keep their canonical full spelling as well as the earlier forms above.
     for key, reading in (("反ᴬᴺ中ᴺᴱ子ᴼ", "antineŭtron"), ("反ᴬᴺ质ᴹ", "antimateri")):
+        if key in owners:
+            raise ValueError(f"Conflicting learner form {key}")
+        rows.append({"kanji": key, "esperanto": reading, "priority": 0,
+                     "source_root": reading, "source_line": "learner-form:20261219"})
+    # Preserve the complete learner displays only. 无ᴬ already supplies an,
+    # and the medial o in the pressure gauge name links the two elements.
+    for key, reading, canonical in (
+        ("无ᴬn气o生ᴮᴵ", "anaerobi", "无ᴬ气生ᴮᴵ"),
+        ("压ᴹᴺo计ᴹ", "manometr", "压ᴹᴺ计ᴹ"),
+    ):
+        if canonical not in owners or owners[canonical]["esperanto"] != reading:
+            raise ValueError(f"Missing current spelling for {reading}")
         if key in owners:
             raise ValueError(f"Conflicting learner form {key}")
         rows.append({"kanji": key, "esperanto": reading, "priority": 0,

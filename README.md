@@ -1,3 +1,7 @@
+## 2026-12-19 · anaerobi, arkiteŭt, kokotraŭst, gip, brunfelsi, cestr, meteorism, kuret, manometr
+
+通常の 无ᴬn气o生ᴮᴵa を anaerobia、压ᴹᴺo计ᴹo を manometro に戻します。新版では 鼓肠o は meteorismo、刮勺o は kureto です。旧表記9件も復元できます。固定旧版ではそれぞれ tamburkolbaso と skrapkulero の読みを維持します。
+
 ## 2026-12-19 · krek, falar, festuk, miskant, ze, air, fle, loli, amofil, bromus, egilop, molini, falarid, misĥant, sesleri, cinodont, daktilis, elitrigi, hordelim, antoksant, andropogon, kalamagrostid, fonon, idiotism, nukleon, mezon, neŭtron
 
 新版では「习语o」を idiotismo、固定旧版では kutimlingvo に戻します。コガモは 鸭ᴷᴷ です。新版でも粒子名4件、イネ科21件と愚ᴵ主义、鸟ᴷᴿの旧表記を復元できます。中子 は mezon、中子ᴺ は neŭtron のままです。
