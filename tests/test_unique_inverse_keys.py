@@ -34,7 +34,8 @@ COMPOUND = {CURRENT: _scope['candidate_additions']['current'], OLD: _scope['cand
 assert {source: len(rows) for source, rows in COMPOUND.items()} == {CURRENT: 1, OLD: 140}
 assert all('中肠ᴱ' not in rows for rows in COMPOUND.values())
 PAIRED_I = {'无ᴬ缩ˢ': 'asistoli', '无ᴬ缩ˢi': 'asistoli', '良ᴱ声ᶠᴼ': 'eŭfoni', '良ᴱ声ᶠᴼi': 'eŭfoni'}
-NEW = {CURRENT: {**COMMON, **COMPOUND[CURRENT], **PAIRED_I}, OLD: {**COMMON, **OLD_EXTRA, **COMPOUND[OLD], "爵ᴰ": "duk"}}
+from test_chemistry_ten import COMPONENTS, WORDS
+NEW = {CURRENT: {**COMMON, **COMPOUND[CURRENT], **PAIRED_I, **COMPONENTS, **WORDS}, OLD: {**COMMON, **OLD_EXTRA, **COMPOUND[OLD], "爵ᴰ": "duk"}}
 SUFFIXES = ('', 'o', 'oj', 'on', 'ojn', 'a', 'aj', 'an', 'ajn', 'e', 'i',
             'as', 'is', 'os', 'us', 'u', 'ado', 'ita', 'ĉjo', 'ĉjoj', 'o!', 'O')
 
@@ -68,7 +69,7 @@ def test_exact_reviewed_set_existing_owners_and_previous_repairs(source):
     assert all(after[key] == value for key, value in before.items())
     idx = index(final)
     for key, owner in {**PREVIOUS[source], **NEW[source]}.items():
-        if key in PAIRED_I:  # finite list of supported endings, tested separately
+        if key in PAIRED_I or key in WORDS:  # finite list of supported endings, tested separately
             continue
         for suffix in SUFFIXES:
             assert app.convert_kanji_esperanto_to_alphabet(key + suffix, idx) == owner + suffix.lower()
@@ -146,11 +147,11 @@ def test_effective_exports_are_exact_ui_records_and_fixed_exports_remain_fixed(s
     assert app.dataframe_to_mapping_records(custom) == expected
     assert index(app.effective_mapping_records('custom', custom)) == index(expected)
     fixed, _ = app.edition_download_data(source)
-    expected_sha = ('fd182290b3d1fe81f9f40f42c1358f2b5c0e7143451aa964c0c18991f315f9d9'
+    expected_sha = ('a95d2941f7700e8c7e420a9d8f04c0a28e5136bf12d6d0b66cf70a4162dcbe18'
                     if source == CURRENT else 'eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14')
     assert hashlib.sha256(fixed).hexdigest() == expected_sha
     meta = app.source_provenance(source)
-    assert meta['inverse_compatibility_revision'] == ('current-compound-inverse-20261217-v4' if source == CURRENT else 'legacy-compound-inverse-20261120-v4')
+    assert meta['inverse_compatibility_revision'] == ('current-compound-inverse-20261219-v5' if source == CURRENT else 'legacy-compound-inverse-20261120-v4')
     for field in ('identity', 'label', 'result_filename', 'effective_dictionary_filename'):
         assert meta['inverse_compatibility_revision'] in meta[field]
         assert meta['inverse_compatibility_sha256'][:12] in meta[field]
@@ -162,15 +163,15 @@ def test_compound_additions_are_the_exact_approved_extension_and_ambiguous_key_i
     manifest = json.loads((app.ROOT/'data'/f'{edition}_inverse_aliases.json').read_bytes())
     previous = {**PREVIOUS[source], **COMMON, **({} if source == CURRENT else OLD_EXTRA)}
     pairs = {row['kanji']: row['esperanto'] for row in manifest['aliases']}
-    assert len(manifest['aliases']) == len(pairs) == (13 if source == CURRENT else 159)
+    assert len(manifest['aliases']) == len(pairs) == (36 if source == CURRENT else 159)
     assert list(pairs.items())[:len(previous)] == list(previous.items())
-    assert {key: owner for key, owner in pairs.items() if key not in previous} == ({**COMPOUND[source], **PAIRED_I} if source == CURRENT else {**COMPOUND[OLD], '爵ᴰ': 'duk'})
+    assert {key: owner for key, owner in pairs.items() if key not in previous} == ({**COMPOUND[source], **PAIRED_I, **COMPONENTS, **WORDS} if source == CURRENT else {**COMPOUND[OLD], '爵ᴰ': 'duk'})
     review = manifest['compound_review']
     assert review['source_scope']['sha256'] == _scope['scope_sha256']
     assert review['new_keys'] == list(COMPOUND[source])
     assert review['previous_alias_count'] == len(previous)
     assert review['added_alias_count'] == len(COMPOUND[source])
-    assert review['total_alias_count'] == len(pairs) - (len(PAIRED_I) if source == CURRENT else 1)
+    assert review['total_alias_count'] == len(pairs) - (len(PAIRED_I) + len(COMPONENTS) + len(WORDS) if source == CURRENT else 1)
     # The ambiguous old spelling must remain outside both closed supplements.
     assert '中肠ᴱ' not in pairs
     base = records(source) + tuple((owner,key,'0') for key,owner in previous.items())

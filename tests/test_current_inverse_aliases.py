@@ -14,8 +14,8 @@ import esperanto_converter as app
 
 CURRENT = 'pejvo-piv-20260620'
 OLD = 'pre-las-20261017'
-CURRENT_SHA = 'fd182290b3d1fe81f9f40f42c1358f2b5c0e7143451aa964c0c18991f315f9d9'
-CURRENT_TWO_SHA = 'f3c717d83df657a9f1ac8dab8c98b70e7823202889cf6df3c2abfbbb51f9e2f6'
+CURRENT_SHA = 'a95d2941f7700e8c7e420a9d8f04c0a28e5136bf12d6d0b66cf70a4162dcbe18'
+CURRENT_TWO_SHA = '81fef71354fffef12bc53454038a0d5ed7bf14187037e8dea8da863a4453544f'
 OLD_EFFECTIVE_SHA = '7401d52cb1a1373d0a4fbc932f1d48dd3c0057eb811057c442e88c281c8f27a6'
 OLD_SUPPLEMENT_SHA = 'a0b0522d50e8568a41540e9a6cc507e1547aea03273756c87ba548bd574363e2'
 SUFFIXES = ('', 'o', 'oj', 'on', 'ojn', 'a', 'aj', 'an', 'ajn', 'e', 'i', 'as', 'is', 'os', 'us', 'u', 'igi', 'igxi', 'A')
@@ -33,12 +33,12 @@ def result_save_control(at):
 def test_reviewed_current_keys_added_and_every_existing_key_retained():
     frame = app.load_dictionary_source(CURRENT)
     records = app.dataframe_to_mapping_records(frame)
-    assert len(records) == 11237
+    assert len(records) == 11240
     assert app.effective_mapping_records(CURRENT, frame) == records + tuple((root, key, '0') for key, root in app.CURRENT_INVERSE_ALIAS_PAIRS.items() if key != "远复ᴷ")
     before, after = app.build_mapping_index(frame), effective_index(CURRENT, frame)
     flat_before = {key: value for bucket in before.by_length.values() for key, value in bucket.items()}
     flat_after = {key: value for bucket in after.by_length.values() for key, value in bucket.items()}
-    assert len(flat_before) == 11237 and flat_after == dict(flat_before, **app.CURRENT_INVERSE_ALIAS_PAIRS)
+    assert len(flat_before) == 11240 and flat_after == dict(flat_before, **app.CURRENT_INVERSE_ALIAS_PAIRS)
     for key in flat_before:
         assert app.convert_kanji_esperanto_to_alphabet(key+'o', after) == app.convert_kanji_esperanto_to_alphabet(key+'o', before)
     for suffix in SUFFIXES:
@@ -116,10 +116,10 @@ def test_fixed_exports_and_effective_custom_csv_all_key_equivalence():
     raw = app.current_effective_download_data(CURRENT)
     assert raw.startswith(b'esperanto,kanji,priority\r\n')
     custom = app.read_assignment_csv(io.BytesIO(raw))
-    assert len(custom) == 11249 and effective_index('custom', custom) == effective_index(CURRENT)
+    assert len(custom) == 11275 and effective_index('custom', custom) == effective_index(CURRENT)
     meta = app.source_provenance(CURRENT)
-    assert meta['dictionary_filename'] == 'dictionary_new_bonvol-five-20261219_fd182290b3d1.csv'
-    assert meta['snippet_filename'] == 'dictionary_new_bonvol-five-20261219_fd182290b3d1_2col.csv'
+    assert meta['dictionary_filename'] == 'dictionary_new_chemistry-ten-20261219_a95d2941f770.csv'
+    assert meta['snippet_filename'] == 'dictionary_new_chemistry-ten-20261219_a95d2941f770_2col.csv'
     for field in ('identity', 'label', 'result_filename', 'effective_dictionary_filename'):
         assert meta['inverse_compatibility_revision'] in meta[field]
         assert meta['inverse_compatibility_sha256'][:12] in meta[field]
@@ -150,7 +150,7 @@ def test_ui_previous_current_result_is_not_relabelled_and_new_download_matches()
     with patch.object(app.st, 'download_button', side_effect=capture):
         at = AppTest.from_file(str(Path(app.__file__)), default_timeout=20).run()
         assert not at.exception and len(at.sidebar.selectbox[0].options) == 2
-        assert any('13件の復元補助' in item.value or '13条还原补充' in item.value for item in at.sidebar.caption)
+        assert any('36件の復元補助' in item.value or '36条还原补充' in item.value for item in at.sidebar.caption)
         assert len(at.get('download_button')) == 3
         text = '兰炎ᵀ 兰炎ᵀa 兰炎ᵀi 丸ᴼ炎ᵀo 兰o 炎o'
         at.text_area[0].set_value(text); at.button[0].click().run()
