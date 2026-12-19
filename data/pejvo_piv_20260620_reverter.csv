@@ -1436,6 +1436,7 @@ izoglos,等ᴵ语ᴳ,0,izoglos,9411
 tendenit,筋ᵀ炎ᵀ,0,tendenit,10094
 uzurpator,篡员ᴬᵀ,0,uzurpator,10182
 metrologi,米学ᴸᴳ,0,metrologi,reverse-alias:20261216
+granulom,粒ᴳᴺ瘤,0,granulom,8152
 viskozometr,粘ⱽ计ᴹ,0,viskozometr,10202
 spermatofit,精ˢ植ᶠ,0,spermatofit,reverse-alias:20261018
 spermatogenez,精ˢ源ᴳ,0,spermatogenez,reverse-alias:20261018
@@ -1519,6 +1520,7 @@ adipogenez,脂ᴬ源ᴳ,0,adipogenez,8712
 paniklit,脂ᴾ炎ᵀ,0,paniklit,9803
 sfigmografi,脉ˢ志ᴳ,0,sfigmografi,10003
 sfigmograf,脉ˢ记ᴳ,0,sfigmograf,10002
+angiom,脉ᴬᴺ瘤,0,angiom,8506
 arteriit,脉ᴬ炎ᵀ,0,arteriit,8839
 flebit,脉ᶠ炎ᵀ,0,flebit,8836
 koroidit,脉膜炎ᵀ,0,koroidit,10297
@@ -3946,7 +3948,7 @@ goliat,虫ᴳᴸ,0,goliat,2626
 glosin,虫ᴳᴺ,0,glosin,reverse-alias:20261211
 gordi,虫ᴳᴿ,0,gordi,2613
 iksod,虫ᴵᴰ,0,iksod,2595
-ikneŭmon,虫ᴵᴷ,0,ikneu^mon,2668
+ikneŭmon,虫ᴵᴷ,0,ikneu^mon,reverse-alias:20261219
 ip,虫ᴵᴾ,0,ip,reverse-alias:20261217
 ksestobi,虫ᴷˢ,0,ksestobi,reverse-alias:20261206
 karab,虫ᴷᴮ,0,karab,reverse-alias:20261213
@@ -4044,7 +4046,7 @@ helic,螺ᴴᶜ,0,helic,4391
 spiroket,螺旋体,0,spiroket,7567
 karcin,蟹ᴷᶜ,0,karcin,5834
 hemat,血ᴴᵀ,0,hemat,2087
-angiom,血管瘤,0,angiom,8506
+angiom,血管瘤,0,angiom,reverse-alias:20261219
 skistosom,血虫ˢ,0,skistosom,8069
 andant,行ᴬᴺ,0,andant,176
 komplement,补ᴷᴸ,0,komplement,5636
@@ -7527,7 +7529,7 @@ silt,粉砂,0,silt,8026
 grajn,粒ᴳ,0,grajn,210
 korpuskl,粒ᴷ,0,korpuskl,213
 partikl,粒ᴾ,0,partikl,212
-granulom,粒瘤,0,granulom,8152
+granulom,粒瘤,0,granulom,reverse-alias:20261219
 aspr,粗ᴬ,0,aspr,3447
 rasp,粗ᴿ,0,rasp,3446
 ŝrot,粗粉,0,s^rot,7245
@@ -8139,6 +8141,7 @@ falen,蛾ᶠ,0,falen,2618
 zigen,蛾ᶻ,0,zigen,2625
 sfeg,蜂ˢ,0,sfeg,2612
 burd,蜂ᴮ,0,burd,4170
+ikneŭmon,蜂ᴵ,0,ikneu^mon,2668
 krabr,蜂ᴷ,0,krabr,4168
 cinip,蜂ᶜ,0,cinip,4169
 vesp,蜂ⱽ,0,vesp,4167

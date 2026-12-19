@@ -3,6 +3,7 @@ import string
 
 import pandas as pd
 import pytest
+from test_chemistry_ten import WORDS
 import esperanto_converter as app
 
 
@@ -95,6 +96,11 @@ def old_greedy(text, idx):
 def test_all_effective_complete_keys_with_24_endings_preserve_existing_results(source):
     records = app.effective_mapping_records(source, app.load_dictionary_source(source))
     idx = app.build_mapping_index_cached(records)
+    # A reviewed complete word already contains its ending. A second ending
+    # must leave the original component reading intact. Test every suffix,
+    # including those that extend a singular to a reviewed plural or accusative.
+    complete = WORDS if source == 'pejvo-piv-20260620' else {}
+    stem_idx = app.build_mapping_index_cached(tuple(r for r in records if r[1] not in complete))
     suffixes = ('', 'o', 'oj', 'on', 'ojn', 'a', 'aj', 'an', 'ajn', 'e', 'i',
                 'as', 'is', 'os', 'us', 'u', 'ado', 'ita', 'anta', 'inta',
                 'onta', 'ilo', 'aro', 'ulo')
@@ -117,10 +123,12 @@ def test_all_effective_complete_keys_with_24_endings_preserve_existing_results(s
                 # spelling with a literal linking i. A past-tense/participle
                 # suffix from @root@ starts with its own i.
                 root = {"多ᴾ足ᴾᴼ": "polipodi", "超ᴹ心ᴾˢ": "metapsiki"}.get(key)
-                if key in components:
+                if text in complete:
+                    expected = complete[text]
+                elif key in components:
                     expected = paired_forms.get(text, components[key] + suffix)
                 elif source == 'pejvo-piv-20260620' and root and suffix in ('is', 'ita', 'inta', 'ilo'):
                     expected = root + suffix
                 else:
-                    expected = old_greedy(text, idx)
+                    expected = old_greedy(text, stem_idx)
                 assert app.convert_kanji_esperanto_to_alphabet(text, idx) == expected, text

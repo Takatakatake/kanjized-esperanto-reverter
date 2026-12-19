@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "current-compound-inverse-20261217-v4",
+  "revision": "current-compound-inverse-20261219-v5",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "bonvol-five-20261219",
-  "current_csv_sha256": "fd182290b3d1fe81f9f40f42c1358f2b5c0e7143451aa964c0c18991f315f9d9",
+  "dictionary_revision": "chemistry-ten-20261219",
+  "current_csv_sha256": "a95d2941f7700e8c7e420a9d8f04c0a28e5136bf12d6d0b66cf70a4162dcbe18",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
@@ -60,6 +60,98 @@
     {
       "kanji": "良ᴱ声ᶠᴼi",
       "esperanto": "eŭfoni"
+    },
+    {
+      "kanji": "乙ᴱᵀ",
+      "esperanto": "et"
+    },
+    {
+      "kanji": "丙ᴾᴿ",
+      "esperanto": "prop"
+    },
+    {
+      "kanji": "己ᴴ",
+      "esperanto": "heks"
+    },
+    {
+      "kanji": "甲ᴹᴱ基",
+      "esperanto": "metil"
+    },
+    {
+      "kanji": "乙ᴱᵀ基",
+      "esperanto": "etil"
+    },
+    {
+      "kanji": "丙ᴾᴿ基",
+      "esperanto": "propil"
+    },
+    {
+      "kanji": "1,2-乙ᴱᵀan二olo",
+      "esperanto": "1,2-etandiolo"
+    },
+    {
+      "kanji": "2-丙ᴾᴿen基o",
+      "esperanto": "2-propenilo"
+    },
+    {
+      "kanji": "1,2-丙ᴾᴿan二olo",
+      "esperanto": "1,2-propandiolo"
+    },
+    {
+      "kanji": "二甲ᴹᴱ氧fenolo",
+      "esperanto": "dimetoksifenolo"
+    },
+    {
+      "kanji": "二乙ᴱᵀ基morfino",
+      "esperanto": "dietilmorfino"
+    },
+    {
+      "kanji": "侧柏ano",
+      "esperanto": "tujano"
+    },
+    {
+      "kanji": "侧柏anoj",
+      "esperanto": "tujanoj"
+    },
+    {
+      "kanji": "侧柏anon",
+      "esperanto": "tujanon"
+    },
+    {
+      "kanji": "侧柏anojn",
+      "esperanto": "tujanojn"
+    },
+    {
+      "kanji": "侧柏olo",
+      "esperanto": "tujolo"
+    },
+    {
+      "kanji": "侧柏oloj",
+      "esperanto": "tujoloj"
+    },
+    {
+      "kanji": "侧柏olon",
+      "esperanto": "tujolon"
+    },
+    {
+      "kanji": "侧柏olojn",
+      "esperanto": "tujolojn"
+    },
+    {
+      "kanji": "侧柏ono",
+      "esperanto": "tujono"
+    },
+    {
+      "kanji": "侧柏onoj",
+      "esperanto": "tujonoj"
+    },
+    {
+      "kanji": "侧柏onon",
+      "esperanto": "tujonon"
+    },
+    {
+      "kanji": "侧柏onojn",
+      "esperanto": "tujonojn"
     }
   ],
   "reason": "Restore the approved observed compound renderings with a unique active original spelling, without changing forward output, assignments, identifiers, canonical CSV bytes, or existing full-key ownership. Keep the independently approved earlier supplements.",
@@ -119,5 +211,39 @@
       "良ᴱ声ᶠᴼi"
     ],
     "scope": "The two academic stems and their learner spellings with a visible final i restore the same roots. Only match standalone stems and regular noun, adjective or adverb endings. Keep an, sistol, eŭ and fon in other contexts. No new kanji or identifiers."
+  },
+  "chemistry_review": {
+    "previous_revision": "current-compound-inverse-20261217-v4",
+    "previous_manifest_sha256": "b08e78956fc3fb839acb5c5d3de351cd26b08551109b04cd127a76463d342bab",
+    "chemical_components": [
+      "乙ᴱᵀ",
+      "丙ᴾᴿ",
+      "己ᴴ",
+      "甲ᴹᴱ基",
+      "乙ᴱᵀ基",
+      "丙ᴾᴿ基"
+    ],
+    "complete_chemical_words": [
+      "1,2-乙ᴱᵀan二olo",
+      "2-丙ᴾᴿen基o",
+      "1,2-丙ᴾᴿan二olo",
+      "二甲ᴹᴱ氧fenolo",
+      "二乙ᴱᵀ基morfino"
+    ],
+    "thuja_nouns": [
+      "侧柏ano",
+      "侧柏anoj",
+      "侧柏anon",
+      "侧柏anojn",
+      "侧柏olo",
+      "侧柏oloj",
+      "侧柏olon",
+      "侧柏olojn",
+      "侧柏ono",
+      "侧柏onoj",
+      "侧柏onon",
+      "侧柏onojn"
+    ],
+    "scope": "Restore six marked components including alkyl groups inside compounds. Match the five complete chemical names and twelve learner noun forms only as standalone words. Preserve the existing tujan owner and every archived edition."
   }
 }

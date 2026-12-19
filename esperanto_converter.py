@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import string
+import unicodedata
 import csv
 import hashlib
 import io
@@ -234,6 +235,39 @@ _PAIRED_I_ROOTS = {
 _PAIRED_I_END = re.compile(r"(?:[oa]j?n?|en?)?(?![\w\u0300-\u036f])")
 
 
+# Chemical contexts can use these alternate forms within a compound.
+_CHEMICAL_COMPONENTS = {
+    "乙ᴱᵀ": "et", "丙ᴾᴿ": "prop", "己ᴴ": "heks",
+    "甲ᴹᴱ基": "metil", "乙ᴱᵀ基": "etil", "丙ᴾᴿ基": "propil",
+}
+
+# The five complete chemical names and twelve learner noun forms are
+# approved only as whole words. In particular 侧柏 and 侧柏on must retain
+# their existing tujan and tujanon readings in the reverse dictionary.
+_CHEMICAL_WORDS = {
+    "1,2-乙ᴱᵀan二olo": "1,2-etandiolo",
+    "2-丙ᴾᴿen基o": "2-propenilo",
+    "1,2-丙ᴾᴿan二olo": "1,2-propandiolo",
+    "二甲ᴹᴱ氧fenolo": "dimetoksifenolo",
+    "二乙ᴱᵀ基morfino": "dietilmorfino",
+}
+_THUJA_NOUNS = {
+    "侧柏" + part + ending: "tuj" + part + ending
+    for part in ("an", "ol", "on")
+    for ending in ("o", "oj", "on", "ojn")
+}
+_WHOLE_WORD_READINGS = {**_CHEMICAL_WORDS, **_THUJA_NOUNS}
+
+
+def _attached(text: str, pos: int) -> bool:
+    if not 0 <= pos < len(text):
+        return False
+    char = text[pos]
+    return (char.isalnum() or char in "_@%'’‐‑-\u200c\u200d"
+            or char in _IDENTIFIER_CONTINUATION_CHARS
+            or unicodedata.category(char).startswith("M"))
+
+
 CURRENT_INVERSE_ALIAS_PAIRS = {
     '兰炎ᵀ': 'orkidit',
     '盐ᴬ': 'at',
@@ -245,6 +279,8 @@ CURRENT_INVERSE_ALIAS_PAIRS = {
     '白ᴸᴱ': 'leŭk',
     '远复ᴷ': 'telekopi',
     **_PAIRED_I_ROOTS,
+    **_CHEMICAL_COMPONENTS,
+    **_WHOLE_WORD_READINGS,
 }
 
 
@@ -559,6 +595,14 @@ def convert_kanji_esperanto_to_alphabet(text: str, mapping: MappingIndex) -> str
             substring = text[i:end]
             replacement = mapping.by_length[length].get(substring)
             if replacement is None:
+                continue
+            # Restrict whole-word aliases even after exporting and reloading
+            # the effective CSV. Keep custom owners and longer matches intact.
+            if (_WHOLE_WORD_READINGS.get(substring) == replacement
+                    and mapping.by_length.get(2, {}).get("侧柏") == "tujan"
+                    and mapping.by_length.get(4, {}).get("侧柏ᵀᴼ") == "tujon"
+                    and mapping.by_length.get(3, {}).get("甲ᴹᴱ") == "met"
+                    and (_attached(text, i - 1) or _attached(text, end))):
                 continue
             # These spellings overlap an+sistol and eŭ+fon. Do not consume
             # them inside a compound or before an unreviewed ending. Enable

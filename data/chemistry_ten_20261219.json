@@ -1,0 +1,92 @@
+{
+  "revision": "chemistry-ten-20261219",
+  "changes": {
+    "angiom": {
+      "old": "血管瘤",
+      "current": "脉ᴬᴺ瘤"
+    },
+    "granulom": {
+      "old": "粒瘤",
+      "current": "粒ᴳᴺ瘤"
+    },
+    "ikneu^mon": {
+      "old": "虫ᴵᴷ",
+      "current": "蜂ᴵ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "血管瘤": "angiom",
+    "粒瘤": "granulom",
+    "虫ᴵᴷ": "ikneu^mon"
+  },
+  "previous_commit": "bonvol-five-20261219",
+  "chemistry": {
+    "乙ᴱᵀ": "et",
+    "丙ᴾᴿ": "prop",
+    "己ᴴ": "heks",
+    "甲ᴹᴱ基": "metil",
+    "乙ᴱᵀ基": "etil",
+    "丙ᴾᴿ基": "propil",
+    "1,2-乙ᴱᵀan二olo": "1,2-etandiolo",
+    "2-丙ᴾᴿen基o": "2-propenilo",
+    "1,2-丙ᴾᴿan二olo": "1,2-propandiolo",
+    "二甲ᴹᴱ氧fenolo": "dimetoksifenolo",
+    "二乙ᴱᵀ基morfino": "dietilmorfino"
+  },
+  "thuja": {
+    "侧柏ano": "tujano",
+    "侧柏anoj": "tujanoj",
+    "侧柏anon": "tujanon",
+    "侧柏anojn": "tujanojn",
+    "侧柏olo": "tujolo",
+    "侧柏oloj": "tujoloj",
+    "侧柏olon": "tujolon",
+    "侧柏olojn": "tujolojn",
+    "侧柏ono": "tujono",
+    "侧柏onoj": "tujonoj",
+    "侧柏onon": "tujonon",
+    "侧柏onojn": "tujonojn"
+  },
+  "retained": {
+    "heks": "六ᴴ",
+    "et": "小",
+    "granul": "粒ᴳᴺ",
+    "si": "己",
+    "met": "置",
+    "melo": "甲ᴹᴼ",
+    "abel": "蜂",
+    "angi": "脉ᴬᴺ",
+    "veruk": "瘤",
+    "kiras": "甲",
+    "metil": "甲ᴹ",
+    "melolont": "甲ᴹᴸ",
+    "onk": "瘤ᴼ",
+    "propil": "丙",
+    "etil": "乙",
+    "metodologi": "方法学",
+    "izopropil": "等丙",
+    "tujan": "侧柏",
+    "tujon": "侧柏ᵀᴼ"
+  },
+  "rationale": [
+    "Use the existing angi and granul spellings and the tumour component for the two newly aligned roots. Retain their earlier whole forms.",
+    "Share the wasp character for ikneŭmon and keep the old insect spelling readable.",
+    "Keep the established bare owners of the chemical symbols. Restore marked components, including their complete alkyl forms. Restrict the five specific complete chemical keys and the twelve thuja forms to whole words so adjacent readings such as tujan and tujanon remain available."
+  ],
+  "chemical_context": {
+    "met": "甲ᴹᴱ",
+    "et": "乙ᴱᵀ",
+    "prop": "丙ᴾᴿ",
+    "heks": "己ᴴ"
+  },
+  "adoption": {
+    "angiom": "angi の「脉ᴬᴺ」は血管とリンパ管の両方を表す。語末の om はここで腫瘍を表す「瘤」。通常の angiomo と独立表記をそろえ、angiveruko への誤復元を防ぐ。",
+    "granulom": "granul の「粒ᴳᴺ」と語末の om に当てる「瘤」を対応させる。肉芽腫の通常表記とそろえ、granulveruko への誤復元を防ぐ。",
+    "ikneu^mon": "PIVで第一義のヒメバチ属はハチ目。「蜂」を abel などと共用し、無印を abel に残す。マングースの意味はPIVで使用を避ける扱い。"
+  },
+  "history": [
+    "化学の炭素鎖に使う十干は残す。2026年7月の決定に基づく内容を保ち、既にほかの語根が使う甲、乙、丙、己に限り、化学用の読みを上付きで区別する。met＝甲ᴹᴱ、et＝乙ᴱᵀ、prop＝丙ᴾᴿ、heks＝己ᴴ。学習者版49見出しと学術版の接頭辞4見出しが対象。丁、戊、庚、辛、壬、癸は従来どおり。",
+    "独立語根の metil＝甲ᴹ、etil＝乙、propil＝丙と通常の met＝置、et＝小、heks＝六ᴴ は変更しない。甲の無印は kiras、己は si に残す。既存の化学判定を通った箇所のみ識別し、化学以外の読みには波及させない。",
+    "angiom と granulom は通常表記の逆変換で別語に戻ることを再検討の根拠とした。学習者版の既存の分解と、limfangiomo、granulomozo に残るラテン字の om は保つ。学術版では独立語根の変更を関連語にも反映する。"
+  ]
+}
