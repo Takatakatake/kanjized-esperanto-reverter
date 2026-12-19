@@ -322,6 +322,7 @@ predispozici,前ᴾ处ᴰᶻ,0,predispozici,10456
 prostatit,前列腺炎ᵀ,0,prostatit,9916
 dinamism,力ᴰᴵ主义,0,dinamism,9011
 dinamometr,力ᴰᴵ计ᴹ,0,dinamometr,10381
+kakofoni,劣ᴷ声ᶠᴼ,0,kakofoni,2002
 kinezopati,动ᴷᶻ病ᴾ,0,kinezopati,9464
 dekalog,十ᴰᴬ戒ᴸ,0,dekalog,8974
 dodekafon,十二声ᶠᴼ,0,dodekafon,9027
@@ -4487,7 +4488,7 @@ karas,鲤ᴷˢ,0,karas,5843
 skvaten,鲨ˢᵀ,0,skvaten,1635
 kajman,鳄ᴷᴶ,0,kajman,5742
 saksikol,鸟ˢˢ,0,saksikol,1127
-ŝtern,鸟ˢ̂,0,s^tern,1081
+ŝtern,鸟ˢ̂,0,s^tern,reverse-alias:20261219
 streptopeli,鸟ˢᴱ,0,streptopeli,reverse-alias:20261128
 sit,鸟ˢᴵ,0,sit,1046
 sterkorari,鸟ˢᴷ,0,sterkorari,1136
@@ -4594,8 +4595,8 @@ uri,鸟ᵁᴿ,0,uri,1051
 ĉeti,鸟ᶜ̂,0,c^eti,1052
 cinkl,鸟ᶜᴺ,0,cinkl,1062
 certi,鸟ᶜᴿ,0,certi,1068
-cirkaet,鸟ᶜᵀ,0,cirkaet,1107
-cirku,鸟ᶜᵁ,0,cirku,1069
+cirkaet,鸟ᶜᵀ,0,cirkaet,reverse-alias:20261219
+cirku,鸟ᶜᵁ,0,cirku,reverse-alias:20261219
 falarop,鸟ᶠᴬ,0,falarop,1040
 frankolin,鸟ᶠᴷ,0,frankolin,reverse-alias:20261217
 fulmar,鸟ᶠᴸ,0,fulmar,1089
@@ -4609,6 +4610,7 @@ kantarel,鸡油菌,0,kantarel,reverse-alias:20261201
 kvak,鸣ᴷᴷ,0,kvak,4953
 kuku,鸣ᴷᵁ,0,kuku,4957
 ĉirp,鸣ᶜ̂,0,c^irp,4951
+ŝtern,鸥ˢ̂,0,s^tern,1081
 kornik,鸦ᴷᴺ,0,kornik,5735
 teba,鸦片ᵀ,0,teba,6498
 kairin,鸭ᴷᴬ,0,kairin,1092
@@ -4618,6 +4620,7 @@ kakatu,鹦ᴷᴷ,0,kakatu,5272
 psitak,鹦ᴾˢ,0,psitak,7616
 gip,鹰ᴳᴾ,0,gip,1049
 neofron,鹰ᴺᶠ,0,neofron,1115
+cirkaet,鹰ᶜᵀ,0,cirkaet,1107
 blastocer,鹿ᴮᴸ,0,blastocer,1505
 narkotik,麻ᴺᴷ,0,narkotik,6519
 narkoz,麻ᴺᶻ,0,narkoz,6520
@@ -5567,7 +5570,7 @@ instrument,器ᴵ,0,instrument,221
 organ,器ᴼ,0,organ,218
 vaz,器ⱽ,0,vaz,219
 organizaci,器化,0,organizaci,8702
-kakofoni,噪ᴷ,0,kakofoni,2002
+kakofoni,噪ᴷ,0,kakofoni,reverse-alias:20261219
 ulul,嚎ᵁ,0,ulul,7321
 ask,囊ᴬ,0,ask,5977
 burs,囊ᴮ,0,burs,5978
@@ -6153,7 +6156,7 @@ fol,愚ᶠ,0,fol,3565
 estez,感ᴱ,0,estez,1341
 induk,感ᴵ,0,induk,1342
 sentimental,感伤,0,sentimental,7432
-bonvol,愿ᴮ,0,bonvol,989
+bonvol,愿ᴮ,0,bonvol,reverse-alias:20261219
 adaĝ,慢ᴬ,0,adag^,6342
 parodi,戏仿,0,parodi,7265
 prestidigit,戏法,0,prestidigit,7351
@@ -7843,6 +7846,7 @@ karen,船底,0,karen,6667
 dok,船渠,0,dok,6596
 eŭ,良ᴱ,0,eu^,761
 konscienc,良ᴷ,0,konscienc,759
+bonvol,良愿,0,bonvol,989
 erotik,色ᴱ,0,erotik,1225
 volupt,色ⱽ,0,volupt,1224
 eroto,色情,0,eroto,8367
@@ -8965,6 +8969,7 @@ gipaet,鹰ᴳ,0,gipaet,6102
 milv,鹰ᴹ,0,milv,6104
 niz,鹰ᴺ,0,niz,6099
 pandion,鹰ᴾ,0,pandion,6103
+cirku,鹰ᶜ,0,cirku,1069
 boac,鹿ᴮ,0,boac,reverse-alias:20261123
 dama,鹿ᴰ,0,dama,4976
 gvemul,鹿ᴳ,0,gvemul,1478
