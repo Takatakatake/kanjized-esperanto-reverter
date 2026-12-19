@@ -93,4 +93,9 @@ def without_learner_rows(rows):
     assert {(r['kanji'], r['esperanto']) for r in anti} == {
         ('反ᴬ中ᴺᴱ子ᴼ', 'antineŭtron'), ('反ᴬ中子ᴺ', 'antineŭtron'), ('反ᴬ质ᴹ', 'antimateri'),
     }
-    return [r for r in rows if r['source_line'] not in ('learner-form:20261206', 'learner-form:20261212')]
+    unified = [r for r in rows if r['source_line'] == 'learner-form:20261219']
+    assert len(unified) == 2
+    assert {(r['kanji'], r['esperanto']) for r in unified} == {
+        ('反ᴬᴺ中ᴺᴱ子ᴼ', 'antineŭtron'), ('反ᴬᴺ质ᴹ', 'antimateri'),
+    }
+    return [r for r in rows if r['source_line'] not in ('learner-form:20261206', 'learner-form:20261212', 'learner-form:20261219')]

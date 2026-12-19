@@ -81,6 +81,24 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # historical/custom sources keep their own mapping. They never become Monaco
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     aliases = (
+        ("anti", "反ᴬᴺ", "抗ᴬ", "20261219"),
+        ("antibiotik", "反ᴬᴺ生ᴮᴼ素", "抗ᴬ生ᴮᴼ布ᵀᴷ", "20261219"),
+        ("anticiklon", "反ᴬᴺ气旋", "反ᴬ气旋", "20261219"),
+        ("antifon", "反ᴬᴺ声ᶠᴼ", "反ᴬ声ᶠᴼ", "20261219"),
+        ("antifraz", "反ᴬᴺ句", "反ᴬ句", "20261219"),
+        ("antigen", "反ᴬᴺ原ᴳ", "抗ᴬ原ᴳ", "20261219"),
+        ("antikorp", "反ᴬᴺ体", "抗ᴬ体", "20261219"),
+        ("antikorpuskl", "反ᴬᴺ粒ᴷ", "反ᴬ粒ᴷ", "20261219"),
+        ("antineu^trin", "反ᴬᴺ中微子", "反ᴬ中微子", "20261219"),
+        ("antinomi", "反ᴬᴺ律ᴺ", "反ᴬ律ᴺ", "20261219"),
+        ("antipartikl", "反ᴬᴺ粒ᴾ", "反ᴬ粒ᴾ", "20261219"),
+        ("antipati", "反ᴬᴺ情", "反ᴬ情", "20261219"),
+        ("antipod", "反ᴬᴺ足ᴾᴼ", "反ᴬ足ᴾᴼ", "20261219"),
+        ("antiproton", "反ᴬᴺ质子子ᴼ", "反ᴬ质子子ᴼ", "20261219"),
+        ("antiseps", "反ᴬᴺ腐ˢ", "抗ᴬ腐ˢ", "20261219"),
+        ("antistrof", "反ᴬᴺ节ˢᵀ", "反ᴬ节ˢᵀ", "20261219"),
+        ("antitez", "反ᴬᴺ题ᵀᶻ", "反ᴬ题ᵀᶻ", "20261219"),
+        ("antitoksin", "反ᴬᴺ毒ᵀᴺ", "抗ᴬ毒ᵀᴺ", "20261219"),
         ("digitari", "禾ᴰ", "草ᴰᴳ", "20261219"),
         ("holk", "禾ᴴ", "草ᴴᴷ", "20261219"),
         ("cinozur", "禾ᶜ", "草ᶜᶻ", "20261219"),
@@ -681,6 +699,12 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
             raise ValueError(f"Conflicting learner form {key}")
         rows.append({"kanji": key, "esperanto": reading, "priority": 0,
                      "source_root": reading, "source_line": "learner-form:20261212"})
+    # Current anti- compounds keep their canonical full spelling as well as the earlier forms above.
+    for key, reading in (("反ᴬᴺ中ᴺᴱ子ᴼ", "antineŭtron"), ("反ᴬᴺ质ᴹ", "antimateri")):
+        if key in owners:
+            raise ValueError(f"Conflicting learner form {key}")
+        rows.append({"kanji": key, "esperanto": reading, "priority": 0,
+                     "source_root": reading, "source_line": "learner-form:20261219"})
     # Chemical in is word-specific. Never expose 碱ᴵ as a standalone suffix.
     for key, owner in (("麻黄", "efedr"), ("麻黄碱", "efedrin"), ("伪ᴾ", "pseŭdo"), ("女", "in")):
         if key not in owners or owners[key]["esperanto"] != owner:
