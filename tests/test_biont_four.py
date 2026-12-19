@@ -82,7 +82,7 @@ def test_old_reverse_spelling_only_for_corresponding_dictionary(root, earlier, c
         build([(root, current), ('another', earlier)])
 
 
-def without_learner_rows(rows):
+def without_learner_rows(rows, *, before_anti_series=False):
     entries = [r for r in rows if r['source_line'] == 'learner-form:20261206']
     assert len(entries) == 4
     assert {(r['kanji'], r['esperanto']) for r in entries} == {
@@ -94,8 +94,12 @@ def without_learner_rows(rows):
         ('反ᴬ中ᴺᴱ子ᴼ', 'antineŭtron'), ('反ᴬ中子ᴺ', 'antineŭtron'), ('反ᴬ质ᴹ', 'antimateri'),
     }
     unified = [r for r in rows if r['source_line'] == 'learner-form:20261219']
-    assert len(unified) == 2
-    assert {(r['kanji'], r['esperanto']) for r in unified} == {
-        ('反ᴬᴺ中ᴺᴱ子ᴼ', 'antineŭtron'), ('反ᴬᴺ质ᴹ', 'antimateri'),
-    }
+    if before_anti_series:
+        # The snapshot reconstruction has already checked and removed the two new forms.
+        assert not unified
+    else:
+        assert len(unified) == 2
+        assert {(r['kanji'], r['esperanto']) for r in unified} == {
+            ('反ᴬᴺ中ᴺᴱ子ᴼ', 'antineŭtron'), ('反ᴬᴺ质ᴹ', 'antimateri'),
+        }
     return [r for r in rows if r['source_line'] not in ('learner-form:20261206', 'learner-form:20261212', 'learner-form:20261219')]

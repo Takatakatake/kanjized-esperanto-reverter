@@ -86,7 +86,7 @@ def test_complete_snapshot_and_approved_scope():
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, KSESTOBI_CASES, '20261206')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, SORP_SIX_CASES, '20261206')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, ANTIFRAZ_THREE_CASES, '20261206')
- previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, without_learner_rows(current_other_rows), [c for c in BIONT_FOUR_CASES if c[0] != 'izopropil'], '20261206')
+ previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, without_learner_rows(current_other_rows, before_anti_series=True), [c for c in BIONT_FOUR_CASES if c[0] != 'izopropil'], '20261206')
  previous_other_rows, current_other_rows = rows_outside_restored_isopropyl(previous_other_rows, current_other_rows)
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, GEOTRUP_CASES, '20261206')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, DROMI_CASES, '20261207')
