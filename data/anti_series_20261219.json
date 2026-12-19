@@ -1,0 +1,327 @@
+{
+  "revision": "anti-series-20261219",
+  "changes": {
+    "anti": {
+      "old": "抗ᴬ",
+      "current": "反ᴬᴺ"
+    },
+    "antibiotik": {
+      "old": "抗ᴬ生ᴮᴼ布ᵀᴷ",
+      "current": "反ᴬᴺ生ᴮᴼ素"
+    },
+    "anticiklon": {
+      "old": "反ᴬ气旋",
+      "current": "反ᴬᴺ气旋"
+    },
+    "antifon": {
+      "old": "反ᴬ声ᶠᴼ",
+      "current": "反ᴬᴺ声ᶠᴼ"
+    },
+    "antifraz": {
+      "old": "反ᴬ句",
+      "current": "反ᴬᴺ句"
+    },
+    "antigen": {
+      "old": "抗ᴬ原ᴳ",
+      "current": "反ᴬᴺ原ᴳ"
+    },
+    "antikorp": {
+      "old": "抗ᴬ体",
+      "current": "反ᴬᴺ体"
+    },
+    "antikorpuskl": {
+      "old": "反ᴬ粒ᴷ",
+      "current": "反ᴬᴺ粒ᴷ"
+    },
+    "antineu^trin": {
+      "old": "反ᴬ中微子",
+      "current": "反ᴬᴺ中微子"
+    },
+    "antinomi": {
+      "old": "反ᴬ律ᴺ",
+      "current": "反ᴬᴺ律ᴺ"
+    },
+    "antipartikl": {
+      "old": "反ᴬ粒ᴾ",
+      "current": "反ᴬᴺ粒ᴾ"
+    },
+    "antipati": {
+      "old": "反ᴬ情",
+      "current": "反ᴬᴺ情"
+    },
+    "antipod": {
+      "old": "反ᴬ足ᴾᴼ",
+      "current": "反ᴬᴺ足ᴾᴼ"
+    },
+    "antiproton": {
+      "old": "反ᴬ质子子ᴼ",
+      "current": "反ᴬᴺ质子子ᴼ"
+    },
+    "antiseps": {
+      "old": "抗ᴬ腐ˢ",
+      "current": "反ᴬᴺ腐ˢ"
+    },
+    "antistrof": {
+      "old": "反ᴬ节ˢᵀ",
+      "current": "反ᴬᴺ节ˢᵀ"
+    },
+    "antitez": {
+      "old": "反ᴬ题ᵀᶻ",
+      "current": "反ᴬᴺ题ᵀᶻ"
+    },
+    "antitoksin": {
+      "old": "抗ᴬ毒ᵀᴺ",
+      "current": "反ᴬᴺ毒ᵀᴺ"
+    }
+  },
+  "group_counts": {
+    "反": [
+      4,
+      5
+    ],
+    "反ᴬᴺ中微子": [
+      0,
+      1
+    ],
+    "反ᴬᴺ体": [
+      0,
+      1
+    ],
+    "反ᴬᴺ原ᴳ": [
+      0,
+      1
+    ],
+    "反ᴬᴺ句": [
+      0,
+      1
+    ],
+    "反ᴬᴺ声ᶠᴼ": [
+      0,
+      1
+    ],
+    "反ᴬᴺ律ᴺ": [
+      0,
+      1
+    ],
+    "反ᴬᴺ情": [
+      0,
+      1
+    ],
+    "反ᴬᴺ毒ᵀᴺ": [
+      0,
+      1
+    ],
+    "反ᴬᴺ气旋": [
+      0,
+      1
+    ],
+    "反ᴬᴺ生ᴮᴼ素": [
+      0,
+      1
+    ],
+    "反ᴬᴺ粒ᴷ": [
+      0,
+      1
+    ],
+    "反ᴬᴺ粒ᴾ": [
+      0,
+      1
+    ],
+    "反ᴬᴺ腐ˢ": [
+      0,
+      1
+    ],
+    "反ᴬᴺ节ˢᵀ": [
+      0,
+      1
+    ],
+    "反ᴬᴺ质子子ᴼ": [
+      0,
+      1
+    ],
+    "反ᴬᴺ足ᴾᴼ": [
+      0,
+      1
+    ],
+    "反ᴬᴺ题ᵀᶻ": [
+      0,
+      1
+    ],
+    "反ᴬ中微子": [
+      1,
+      0
+    ],
+    "反ᴬ句": [
+      1,
+      0
+    ],
+    "反ᴬ声ᶠᴼ": [
+      1,
+      0
+    ],
+    "反ᴬ律ᴺ": [
+      1,
+      0
+    ],
+    "反ᴬ情": [
+      1,
+      0
+    ],
+    "反ᴬ气旋": [
+      1,
+      0
+    ],
+    "反ᴬ粒ᴷ": [
+      1,
+      0
+    ],
+    "反ᴬ粒ᴾ": [
+      1,
+      0
+    ],
+    "反ᴬ节ˢᵀ": [
+      1,
+      0
+    ],
+    "反ᴬ质子子ᴼ": [
+      1,
+      0
+    ],
+    "反ᴬ足ᴾᴼ": [
+      1,
+      0
+    ],
+    "反ᴬ题ᵀᶻ": [
+      1,
+      0
+    ],
+    "抗": [
+      5,
+      4
+    ],
+    "抗ᴬ体": [
+      1,
+      0
+    ],
+    "抗ᴬ原ᴳ": [
+      1,
+      0
+    ],
+    "抗ᴬ毒ᵀᴺ": [
+      1,
+      0
+    ],
+    "抗ᴬ生ᴮᴼ布ᵀᴷ": [
+      1,
+      0
+    ],
+    "抗ᴬ腐ˢ": [
+      1,
+      0
+    ]
+  },
+  "safe_reverse_aliases": {
+    "抗ᴬ": "anti",
+    "抗ᴬ生ᴮᴼ布ᵀᴷ": "antibiotik",
+    "反ᴬ气旋": "anticiklon",
+    "反ᴬ声ᶠᴼ": "antifon",
+    "反ᴬ句": "antifraz",
+    "抗ᴬ原ᴳ": "antigen",
+    "抗ᴬ体": "antikorp",
+    "反ᴬ粒ᴷ": "antikorpuskl",
+    "反ᴬ中微子": "antineu^trin",
+    "反ᴬ律ᴺ": "antinomi",
+    "反ᴬ粒ᴾ": "antipartikl",
+    "反ᴬ情": "antipati",
+    "反ᴬ足ᴾᴼ": "antipod",
+    "反ᴬ质子子ᴼ": "antiproton",
+    "抗ᴬ腐ˢ": "antiseps",
+    "反ᴬ节ˢᵀ": "antistrof",
+    "反ᴬ题ᵀᶻ": "antitez",
+    "抗ᴬ毒ᵀᴺ": "antitoksin"
+  },
+  "previous_aliases": {
+    "抗ᴬ中微子": "antineu^trin",
+    "抗ᴬ句": "antifraz",
+    "抗ᴬ声ᶠᴼ": "antifon",
+    "抗ᴬ律ᴺ": "antinomi",
+    "抗ᴬ情": "antipati",
+    "抗ᴬ旋ᶜ": "anticiklon",
+    "抗ᴬ气旋": "anticiklon",
+    "抗ᴬ粒ᴷ": "antikorpuskl",
+    "抗ᴬ粒ᴾ": "antipartikl",
+    "抗ᴬ节ˢᵀ": "antistrof",
+    "抗ᴬ质子子ᴼ": "antiproton",
+    "抗ᴬ足ᴾᴼ": "antipod",
+    "抗ᴬ题ᵀᶻ": "antitez"
+  },
+  "protected_ant": {
+    "反ᴬ": "ant",
+    "抗ᴬᴺ": "ant",
+    "抗ᴬᴺ日ᴴᴱ": "antheli",
+    "反ᴬ中ᴺᴱ子ᴼ": "antineu^tron",
+    "反ᴬ中子ᴺ": "antineu^tron",
+    "反ᴬ质ᴹ": "antimateri"
+  },
+  "canonical_sidecar_sha256": "1c6a91e2422a535ac7b0c7d47dcde9b3a1e21c0172b810631c7f1913736b79df",
+  "baseline_monaco_sha256": "6e13fa1c11a2b15166210dcbcf1769b06f1b4da1aee3bdbd0aed62105675b9bf",
+  "current_monaco_sha256": "31bc4f930c708fc83cfdb510a4aed8b9ffbb4c89f3716cf7014b45204115fde2",
+  "current_items": 10639,
+  "group_count_documentation_changes": 8,
+  "prior_displayed_group_counts": {},
+  "rationale": {
+    "anti": "対抗・反対・逆向きを表す接頭辞に「反」を共用する。異形 ant の反ᴬを守り、anti は次の子音 N を添える。無印は mal のまま。",
+    "antibiotik": "抗生物質。反ᴬᴺは anti、生命の生ᴮᴼは bio、素は中国語の抗生素に通じる物質の手掛かり。ここでの tik を布地と解さず、この語に限って素と書く。",
+    "anticiklon": "高気圧。気旋と逆の向きに回ることを反で示し、移動性高気圧でも anti の表記を保つ。",
+    "antifon": "交唱。相手の声に応答する関係を反で表し、音声の声ᶠᴼを残す。",
+    "antifraz": "反語。反対の意味を込めた言い回しを反と句で表し、anti の識別子をそろえる。",
+    "antigen": "抗原。抗体を生じさせるもの。原ᴳの字義を生かし、語頭は抗体と同じ反ᴬᴺにする。",
+    "antikorp": "抗体。日中の既成名である抗体を語釈に残し、体と組み合わせる接頭辞を反ᴬᴺにそろえる。",
+    "antipartikl": "反粒子。対をなす関係を反、粒子を粒ᴾで示す。partikl の識別子を保つ。",
+    "antikorpuskl": "反粒子の旧称。粒ᴷの K で korpuskl を示し、反ᴬᴺは antipartikl と共用する。",
+    "antineu^trin": "反ニュートリノ。中微子を保ち、反粒子の仲間と同じ反ᴬᴺを使う。",
+    "antinomi": "二律背反。相反する法則を反と律ᴺで示し、anti をほかの語と同じ識別子で読む。",
+    "antipati": "反感、嫌悪。感情を表す情を残し、反感の反を他の anti 系と共用する。",
+    "antistrof": "先の詩節に応じる対の詩節。反で応答関係を表し、節の字と strof の識別子を残す。",
+    "antitez": "反定立、対照法。反と命題を表す题ᵀᶻを組み合わせ、反対を示す anti の識別子をそろえる。",
+    "antitoksin": "抗毒素。毒ᵀᴺは toksin に対応し、毒の作用を抑える側を反ᴬᴺで示す。",
+    "antipod": "対蹠地など。地球の反対側で足が逆向きになる語源のイメージを反と足ᴾᴼに残す。",
+    "antiseps": "防腐、消毒。腐敗に対抗する意味を反と腐ˢで示す。医学用語でも anti の読みを統一する。",
+    "antiproton": "反陽子。質を表す部分と粒子の接尾要素を含む质子子ᴼを保ち、反だけに anti の識別子を付ける。"
+  },
+  "sources": {
+    "cinozur-ja": "https://flora-kanagawa2.sakura.ne.jp/fk/fk57.pdf#page=4",
+    "cinozur-zh": "https://www.iplant.cn/frps/pdf/9%282%29/090y.pdf#page=1",
+    "cinozur-ko": "https://www.yes24.com/product/goods/25689459"
+  },
+  "history": [
+    "先の見直しでは、対抗・抑制に抗、逆向きや応答に反を使い分けた。今回は同じ綴り anti を一つの表記で読み取れることを優先した。旧表記は読み取り用に保つ。",
+    "反ᴬは ant の異形を含む antarkt・antonim・antheli に残す。分詞の ant は従来どおり在。",
+    "学習者版 anti＋bio＋tik と学術版 antibiotik の境界を保つ。素はこの語の中だけの意味上の対応で、tik 単独の布ᵀᴷは変えない。"
+  ],
+  "retained_rationale": {},
+  "linked_reverse_forms": {
+    "反ᴬᴺ质ᴹ": "antimateri",
+    "反ᴬᴺ中ᴺᴱ子ᴼ": "antineu^tron"
+  },
+  "retained": {
+    "ant": "在",
+    "antarkt": "反ᴬ极ᴬ",
+    "antonim": "反ᴬ名ᴼ",
+    "antheli": "反ᴬ日ᴴᴱ",
+    "mal": "反",
+    "opon": "反ᴼ",
+    "ironi": "反ᴵ",
+    "kontra": "反ᴷ",
+    "protest": "抗",
+    "protestant": "抗ᴾᴺ",
+    "rezist": "抗ᴿ",
+    "rezistanc": "抗ᴿᴺ",
+    "bio": "生ᴮᴼ",
+    "tik": "布ᵀᴷ",
+    "cinozur": "禾ᶜ",
+    "agrostid": "禾ᴬ",
+    "element": "素",
+    "materi": "质ᴹ"
+  }
+}

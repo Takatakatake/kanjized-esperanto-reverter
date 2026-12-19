@@ -3,6 +3,7 @@ epipaleolitik,后ᴱ古ᴾ石ᴸᵀ学ᴵ
 dikromiat,二ᴰᴵ金ᴷᴿ盐ᴬ
 endokardit,内ᴱᴰ心ᴷᴬ炎ᵀ
 endoskopi,内ᴱᴰ镜ˢᴷᴱᴵ
+antineŭtron,反ᴬᴺ中ᴺᴱ子ᴼ
 epipaleolitik,后ᴱ古ᴾ石ᴸᵀ纪
 antibiotik,抗ᴬ生ᴮᴼ布ᵀᴷ
 neolitik,新ᴺᴱ石ᴸᵀ学ᴵ
@@ -19,6 +20,8 @@ diazotat,二ᴰᴵ氮ᴬ盐ᴬ
 diklorid,二ᴰᴵ氯化ᴵᴰ
 disulfid,二ᴰᴵ硫化ᴵᴰ
 sinkronoskop,共ˢ时ᴷ镜ˢᴷ
+antibiotik,反ᴬᴺ生ᴮᴼ素
+antiproton,反ᴬᴺ质子子ᴼ
 antineŭtron,反ᴬ中ᴺᴱ子ᴼ
 refleksologi,反射ᴿˢ学ᴸᴳ
 stomatoskopi,口ˢ镜ˢᴷˢᴵ
@@ -103,6 +106,12 @@ kilopod,千ᴷᴵ足ᴾᴼ
 tensiometr,压ᵀ计ᴹᵀᴼ
 diplokok,双ᴰᴾ菌ᴷᴷ
 diplopod,双ᴰᴾ足ᴾᴼ
+antineŭtrin,反ᴬᴺ中微子
+antifon,反ᴬᴺ声ᶠᴼ
+antitoksin,反ᴬᴺ毒ᵀᴺ
+antistrof,反ᴬᴺ节ˢᵀ
+antipod,反ᴬᴺ足ᴾᴼ
+antitez,反ᴬᴺ题ᵀᶻ
 antiproton,反ᴬ质子子ᴼ
 arĥeolog,古ᴬᴴ̂学家
 arkeologi,古ᴬᴼ学ᴸᴳ
@@ -326,6 +335,13 @@ tensimetri,压ᵀ测ᴹᵀ
 tensimetri,压ᵀ计ᴹᵀ
 protozo,原ᴾᵀ兽ᶻ
 protokanajl,原ᴾᵀ恶棍
+antigen,反ᴬᴺ原ᴳ
+antinomi,反ᴬᴺ律ᴺ
+anticiklon,反ᴬᴺ气旋
+antikorpuskl,反ᴬᴺ粒ᴷ
+antipartikl,反ᴬᴺ粒ᴾ
+antiseps,反ᴬᴺ腐ˢ
+antimateri,反ᴬᴺ质ᴹ
 antineŭtron,反ᴬ中子ᴺ
 antineŭtrin,反ᴬ中微子
 antifon,反ᴬ声ᶠᴼ
@@ -934,6 +950,9 @@ pakiderm,厚皮ᴾᴷ
 prototip,原ᴾᵀ型
 protoplasm,原ᴾᵀ浆
 protopter,原ᴾᵀ翅
+antikorp,反ᴬᴺ体
+antifraz,反ᴬᴺ句
+antipati,反ᴬᴺ情
 antonim,反ᴬ名ᴼ
 antinomi,反ᴬ律ᴺ
 antarkt,反ᴬ极ᴬ
@@ -2119,6 +2138,7 @@ naftil,原油基
 karoten,参ᴷ素
 ĝemin,双ᴳ̂
 brig,双帆船
+anti,反ᴬᴺ
 antifraz,反ᴬ句
 antipati,反ᴬ情
 reaktor,反应堆
