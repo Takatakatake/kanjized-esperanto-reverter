@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "anti-series-20261219",
+  "revision": "particles-poaceae-20261219",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "31bc4f930c708fc83cfdb510a4aed8b9ffbb4c89f3716cf7014b45204115fde2",
+  "monaco_all_sha256": "7c8df5ccd66e72031bb434c1003d4efbbcc1cd4c6fef85955994b4e677b808ba",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "1c6a91e2422a535ac7b0c7d47dcde9b3a1e21c0172b810631c7f1913736b79df",
+  "canonical_sidecar_sha256": "814696bd08bdd072c2e7aa6553c21ca938410b7926f595e9c8406fc3ea05ddbb",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2420,10 +2420,118 @@
     "antitoksin": {
       "old": "抗ᴬ毒ᵀᴺ",
       "current": "反ᴬᴺ毒ᵀᴺ"
+    },
+    "krek": {
+      "old": "鸟ᴷᴿ",
+      "current": "鸭ᴷᴷ"
+    },
+    "falar": {
+      "old": "草ᶠᴬ",
+      "current": "禾ᶠᴬ"
+    },
+    "festuk": {
+      "old": "草ᶠᴱ",
+      "current": "禾ᶠˢ"
+    },
+    "miskant": {
+      "old": "草ᴹᴷ",
+      "current": "禾ᴹᴷ"
+    },
+    "ze": {
+      "old": "草ᶻ",
+      "current": "禾ᶻ"
+    },
+    "air": {
+      "old": "草ᴬᴿ",
+      "current": "禾ᴬᴿ"
+    },
+    "fle": {
+      "old": "草ᶠ",
+      "current": "禾ᶠ"
+    },
+    "loli": {
+      "old": "草ᴸᴸ",
+      "current": "禾ᴸᴸ"
+    },
+    "amofil": {
+      "old": "草ᴬᶠ",
+      "current": "禾ᴬᴹ"
+    },
+    "bromus": {
+      "old": "草ᴮˢ",
+      "current": "禾ᴮ"
+    },
+    "egilop": {
+      "old": "草ᴱᴳ",
+      "current": "禾ᴱ"
+    },
+    "molini": {
+      "old": "草ᴹᴸ",
+      "current": "禾ᴹ"
+    },
+    "falarid": {
+      "old": "草ᶠᴰ",
+      "current": "禾ᶠᴿ"
+    },
+    "mish^ant": {
+      "old": "草ᴹˢ",
+      "current": "禾ᴹˢ"
+    },
+    "sesleri": {
+      "old": "草ˢˢ",
+      "current": "禾ˢ"
+    },
+    "cinodont": {
+      "old": "草ᶜᴰ",
+      "current": "禾ᶜᴺ"
+    },
+    "daktilis": {
+      "old": "草ᴰˢ",
+      "current": "禾ᴰᴷ"
+    },
+    "elitrigi": {
+      "old": "草ᴱᴵ",
+      "current": "禾ᴱᴸ"
+    },
+    "hordelim": {
+      "old": "草ᴴᴼ",
+      "current": "禾ᴴᴿ"
+    },
+    "antoksant": {
+      "old": "草ᴬᴺᵀᴼ",
+      "current": "禾ᴬᴺ"
+    },
+    "andropogon": {
+      "old": "草ᴬᴺᴰ",
+      "current": "禾ᴬᴰ"
+    },
+    "kalamagrostid": {
+      "old": "草ᴷᴳ",
+      "current": "禾ᴷ"
+    },
+    "fonon": {
+      "old": "声子",
+      "current": "声ᶠᴼ子ᴼ"
+    },
+    "idiotism": {
+      "old": "愚ᴵ主义",
+      "current": "习语"
+    },
+    "nukleon": {
+      "old": "核子",
+      "current": "核ᴺ子ᴼ"
+    },
+    "mezon": {
+      "old": "中子",
+      "current": "中子ᴼ"
+    },
+    "neu^tron": {
+      "old": "中子ᴺ",
+      "current": "中ᴺᴱ子ᴼ"
     }
   },
-  "current_csv_sha256": "7fcae63540348d275ff9b85650d56a3e34718c70e465a41ba172b5c48e2726b7",
-  "current_snippet_csv_sha256": "2a840baa0d21d7e3904974740981e556bfdf66459ac89f21435f1c2daecb8a68",
+  "current_csv_sha256": "35c8a1ebc77bd1afeed564d8e0fdabe615c11ee316552412af9bf935f8ec8b84",
+  "current_snippet_csv_sha256": "226b31899ea13c17fd70ef28bbacfd889583fcb3374fb34e4d9c27747ce5bc34",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -2966,13 +3074,40 @@
     "反ᴬ题ᵀᶻ": "antitez",
     "抗ᴬ毒ᵀᴺ": "antitoksin",
     "反ᴬᴺ质ᴹ": "antimateri",
-    "反ᴬᴺ中ᴺᴱ子ᴼ": "antineŭtron"
+    "反ᴬᴺ中ᴺᴱ子ᴼ": "antineŭtron",
+    "鸟ᴷᴿ": "krek",
+    "草ᶠᴬ": "falar",
+    "草ᶠᴱ": "festuk",
+    "草ᴹᴷ": "miskant",
+    "草ᶻ": "ze",
+    "草ᴬᴿ": "air",
+    "草ᶠ": "fle",
+    "草ᴸᴸ": "loli",
+    "草ᴬᶠ": "amofil",
+    "草ᴮˢ": "bromus",
+    "草ᴱᴳ": "egilop",
+    "草ᴹᴸ": "molini",
+    "草ᶠᴰ": "falarid",
+    "草ᴹˢ": "mish^ant",
+    "草ˢˢ": "sesleri",
+    "草ᶜᴰ": "cinodont",
+    "草ᴰˢ": "daktilis",
+    "草ᴱᴵ": "elitrigi",
+    "草ᴴᴼ": "hordelim",
+    "草ᴬᴺᵀᴼ": "antoksant",
+    "草ᴬᴺᴰ": "andropogon",
+    "草ᴷᴳ": "kalamagrostid",
+    "声子": "fonon",
+    "愚ᴵ主义": "idiotism",
+    "核子": "nukleon",
+    "中子": "mezon",
+    "中子ᴺ": "neu^tron"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11194,
+  "current_csv_count": 11221,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -3229,7 +3364,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "5424d2d75d9bb1befbc2cd094c4564bfc02a59a3",
+  "canonical_source_commit": "31778d3082d026f83d61c7cbdad5aba4ec5a2217",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -3309,5 +3444,7 @@
   "grass_nine_20261219_manifest": "data/grass_nine_20261219.json",
   "grass_nine_20261219_manifest_sha256": "1f8a62336a8345c0ddfcd25312cd6063e9caef66b0fd7b6f1fec837bf120ccba",
   "anti_series_20261219_manifest": "data/anti_series_20261219.json",
-  "anti_series_20261219_manifest_sha256": "dfd260c0e3718e3e73f35ead3546adb977c2aded2d264fd9666d08b398449192"
+  "anti_series_20261219_manifest_sha256": "dfd260c0e3718e3e73f35ead3546adb977c2aded2d264fd9666d08b398449192",
+  "particles_poaceae_20261219_manifest": "data/particles_poaceae_20261219.json",
+  "particles_poaceae_20261219_manifest_sha256": "521d08337e45bcd9d955bcb2045bc0f8dab64c2d0231778a1d7fc92dcc6f79ce"
 }

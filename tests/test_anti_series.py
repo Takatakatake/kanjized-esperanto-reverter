@@ -7,6 +7,7 @@ import json
 import pytest
 
 import esperanto_converter as app
+from test_particles_poaceae import before_particles_poaceae
 from test_biont_four import CURRENT, LEGACY, ENDINGS
 from tools.build_reverter_dictionary_from_all_json import rows_from_all_json, to_unicode_esperanto_root
 
@@ -21,7 +22,7 @@ ANTI_SERIES_CASES = tuple((key, entry["old"], entry["current"], None)
 def before_anti_series(rows):
     """Reconstitute the previous snapshot for older release tests."""
     restored = []
-    for row in rows:
+    for row in before_particles_poaceae(rows):
         root = row["source_root"]
         if row["kanji"] in LINKED:
             assert row["source_line"] == "learner-form:20261219"
@@ -44,7 +45,7 @@ def before_anti_series(rows):
 
 def test_complete_dictionary_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf8"))))
-    assert len(rows) == 11194
+    assert len(rows) == 11221
     prior = before_anti_series(rows)
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
