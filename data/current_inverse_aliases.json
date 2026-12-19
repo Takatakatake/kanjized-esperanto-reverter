@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261219-v5",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "chemistry-ten-20261219",
-  "current_csv_sha256": "a95d2941f7700e8c7e420a9d8f04c0a28e5136bf12d6d0b66cf70a4162dcbe18",
+  "dictionary_revision": "ortografi-seven-20261220",
+  "current_csv_sha256": "03ceac6a60a8840bae9862bd5c19436c31a18090a88fe522d6f3fadce4c56acc",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

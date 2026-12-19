@@ -5,6 +5,7 @@ import io
 import json
 
 import pytest
+from test_ortografi_seven import before_ortografi_seven
 import esperanto_converter as app
 
 CURRENT, LEGACY = app.CURRENT_INVERSE_SOURCE_ID, app.LEGACY_INVERSE_SOURCE_ID
@@ -26,7 +27,7 @@ WORDS = {
 def before_chemistry_ten(rows):
     changes = {k: (old, new) for k, old, new, _ in CHEMISTRY_TEN_CASES}
     before = []
-    for row in rows:
+    for row in before_ortografi_seven(rows):
         k = row["source_root"]
         if k in changes:
             old, new = changes[k]
@@ -41,7 +42,7 @@ def before_chemistry_ten(rows):
 
 def test_release_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11240
+    assert len(rows) == 11246
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
@@ -50,7 +51,7 @@ def test_release_delta():
     assert hashlib.sha256(app.legacy_effective_download_data(LEGACY)).hexdigest() == (
         "7401d52cb1a1373d0a4fbc932f1d48dd3c0057eb811057c442e88c281c8f27a6")
     meta = json.loads((app.ROOT/"data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "chemistry-ten-20261219"
+    assert meta["revision"] == "ortografi-seven-20261220"
     raw = (app.ROOT / meta["chemistry_ten_20261219_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["chemistry_ten_20261219_manifest_sha256"]
     m = json.loads(raw)
