@@ -232,6 +232,7 @@ _PAIRED_I_ROOTS = {
     "无ᴬ缩ˢ": "asistoli", "无ᴬ缩ˢi": "asistoli",
     "良ᴱ声ᶠᴼ": "eŭfoni", "良ᴱ声ᶠᴼi": "eŭfoni",
 }
+_RHINO_FORM_END = re.compile(r"(?:科ᴱ[oa]j?n?|[oa]j?n?|en?)")
 _PAIRED_I_END = re.compile(r"(?:[oa]j?n?|en?)?(?![\w\u0300-\u036f])")
 
 
@@ -596,6 +597,15 @@ def convert_kanji_esperanto_to_alphabet(text: str, mapping: MappingIndex) -> str
             replacement = mapping.by_length[length].get(substring)
             if replacement is None:
                 continue
+            # The earlier learner form also reads rin + o + angul. Prefer
+            # rinocer only as a complete rhino word or family name, including
+            # when the current dictionary is exported and reloaded.
+            if (substring == "鼻ᴿo角" and replacement == "rinocer"
+                    and mapping.by_length.get(1, {}).get("犀") == "rinocer"):
+                ending = _RHINO_FORM_END.match(text, end)
+                if (_attached(text, i - 1) or not ending
+                        or _attached(text, ending.end())):
+                    continue
             # Restrict whole-word aliases even after exporting and reloading
             # the effective CSV. Keep custom owners and longer matches intact.
             if (_WHOLE_WORD_READINGS.get(substring) == replacement

@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_rhino_six import before_rhino_six
 
 import esperanto_converter as app
 
@@ -20,7 +21,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_antlion_four(rows):
     forms = {root: (prior, new) for root, prior, new in ANTLION_FOUR_CASES}
     before = []
-    for row in rows:
+    for row in before_rhino_six(rows):
         root = row["source_root"]
         if root in forms:
             prior, new = forms[root]
@@ -35,14 +36,14 @@ def before_antlion_four(rows):
 
 def test_four_changes_and_four_earlier_forms():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11250
+    assert len(rows) == 11257
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_antlion_four(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "03ceac6a60a8840bae9862bd5c19436c31a18090a88fe522d6f3fadce4c56acc"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "antlion-four-20261220"
+    assert meta["revision"] == "rhino-six-20261220"
     raw = (app.ROOT / meta["antlion_four_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["antlion_four_manifest_sha256"]
     manifest = json.loads(raw)

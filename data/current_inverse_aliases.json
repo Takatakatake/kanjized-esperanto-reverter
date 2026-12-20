@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261219-v5",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "antlion-four-20261220",
-  "current_csv_sha256": "cfad69c73f906fe221e38e0bbc990babca27b5159aa979be6d58bf69a4b41e9f",
+  "dictionary_revision": "rhino-six-20261220",
+  "current_csv_sha256": "4bae174941d8e28e87536f61c4272d5317eebbef60451e7b5e8bdf427dc87d4f",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"

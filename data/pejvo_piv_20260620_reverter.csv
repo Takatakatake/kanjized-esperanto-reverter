@@ -503,7 +503,7 @@ astronaŭt,星ᴬ航ᴺᴬ,0,astronau^t,8856
 anakardi,木ᴬᴺᴬᴷ,0,anakardi,561
 kaskaril,木ᴷᴬˢᴷ,0,kaskaril,573
 kalam,木ᴷᴬᴸᴬ,0,kalam,592
-kameciparis,木ᴷᴬᴹᴱ,0,kameciparis,616
+kameciparis,木ᴷᴬᴹᴱ,0,kameciparis,reverse-alias:20261220
 karpen,木ᴷᴬᴿᴾ,0,karpen,386
 klerodendr,木ᴷᴸᴱᴿ,0,klerodendr,612
 kumarat,木ᴷᴹ盐ᴬ,0,kumarat,9543
@@ -1496,6 +1496,7 @@ nefropati,肾ᴺ病ᴾ,0,nefropati,9700
 piel,肾盆ᴾᴸ,0,piel,8545
 pjelit,肾盆炎ᵀ,0,pjelit,9865
 onkogen,肿瘤生ᴳ,0,onkogen,reverse-alias:20261017
+gastronomi,胃ᴳ学ᴺ,0,gastronomi,1763
 gastrokamer,胃ᴳ室ᴷ,0,gastrokamer,9201
 gastrospasm,胃ᴳ抽筋,0,gastrospasm,9206
 gastrostomi,胃ᴳ漏ˢ,0,gastrostomi,9207
@@ -1807,7 +1808,7 @@ perĉ,鱼ᴾᶜ̂,0,perc^,1575
 traĥin,鱼ᵀᴴ̂,0,trah^in,1652
 aŭk,鸟ᴬᵁ̆,0,au^k,1047
 koturn,鸟ᴷᴼᵀ,0,koturn,1151
-krakt,鸟ᴷᴿᴬ,0,krakt,1146
+krakt,鸟ᴷᴿᴬ,0,krakt,reverse-alias:20261220
 kurl,鸟ᴷᵁᴿ,0,kurl,1143
 ornitiski,鸟ᴼ坐骨,0,ornitiski,10453
 ornitolog,鸟ᴼ学家,0,ornitolog,9758
@@ -1823,6 +1824,7 @@ timpanit,鼓室炎ᵀ,0,timpanit,10134
 miringit,鼓膜炎ᵀ,0,miringit,9661
 doliĥot,鼠ᴰᴴ̂,0,dolih^ot,4626
 hidroĥer,鼠ᴴᴴ̂,0,hidroh^er,4627
+rinocer,鼻ᴿo角,0,rinocer,learner-form:20261220
 rinit,鼻ᴿ炎ᵀ,0,rinit,9960
 moloĥ,龙ᴹᴴ̂,0,moloh^,6260
 juka,龙舌兰ᴶ,0,juka,6689
@@ -2842,6 +2844,7 @@ fruktolog,果学家,0,fruktolog,9183
 fruktoz,果糖ᴼ,0,fruktoz,10388
 skafald,架ˢᴷ,0,skafald,6370
 ĉarpent,架ᶜ̂,0,c^arpent,6369
+kameciparis,柏ᴷᴹ,0,kameciparis,616
 citrat,柑盐ᴬ,0,citrat,8960
 kromosom,染色体,0,kromosom,6775
 kromatin,染色质,0,kromatin,8260
@@ -4573,16 +4576,16 @@ merĝ,鸟ᴹᴿ,0,merg^,reverse-alias:20261213
 motacil,鸟ᴹᵀ,0,motacil,1031
 nikte,鸟ᴺᴷ,0,nikte,1077
 numeni,鸟ᴺᴹ,0,numeni,1096
-nucifrag,鸟ᴺᶜ,0,nucifrag,1125
+nucifrag,鸟ᴺᶜ,0,nucifrag,reverse-alias:20261220
 neofron,鸟ᴺᶠ,0,neofron,reverse-alias:20261218
 oriol,鸟ᴼᴸ,0,oriol,1025
 otid,鸟ᴼᵀ,0,otid,1033
 ornitorink,鸟ᴼ嘴,0,ornitorink,9761
-perisore,鸟ᴾˢ,0,perisore,1126
+perisore,鸟ᴾˢ,0,perisore,reverse-alias:20261220
 platale,鸟ᴾᴬ,0,platale,1117
 perdrik,鸟ᴾᴰ,0,perdrik,reverse-alias:20261217
 pterokl,鸟ᴾᴱ,0,pterokl,1119
-pirokorak,鸟ᴾᴵ,0,pirokorak,1130
+pirokorak,鸟ᴾᴵ,0,pirokorak,reverse-alias:20261220
 pinikol,鸟ᴾᴷ,0,pinikol,reverse-alias:20261218
 pelikan,鸟ᴾᴸ,0,pelikan,1028
 palmiped,鸟ᴾᴹ,0,palmiped,1042
@@ -4621,7 +4624,9 @@ kvak,鸣ᴷᴷ,0,kvak,4953
 kuku,鸣ᴷᵁ,0,kuku,4957
 ĉirp,鸣ᶜ̂,0,c^irp,4951
 ŝtern,鸥ˢ̂,0,s^tern,1081
+krakt,鸦ᴷᴷ,0,krakt,1146
 kornik,鸦ᴷᴺ,0,kornik,5735
+pirokorak,鸦ᴾᴷ,0,pirokorak,1130
 teba,鸦片ᵀ,0,teba,6498
 kairin,鸭ᴷᴬ,0,kairin,1092
 krek,鸭ᴷᴷ,0,krek,1055
@@ -7050,7 +7055,7 @@ entuziasm,热ᴱ,0,entuziasm,3034
 term,热ᵀ,0,term,3031
 fervor,热ᶠ,0,fervor,3033
 tropik,热带,0,tropik,4900
-gastronomi,烹ᴳ,0,gastronomi,1763
+gastronomi,烹ᴳ,0,gastronomi,reverse-alias:20261220
 veld,焊ⱽ,0,veld,6204
 fen,焚风,0,fen,7896
 gudr,焦油,0,gudr,5797
@@ -8954,6 +8959,8 @@ rukul,鸣ᴿ,0,rukul,4954
 kiti,鸥ᴷ,0,kiti,1054
 lar,鸥ᴸ,0,lar,5127
 moned,鸦ᴹ,0,moned,5736
+nucifrag,鸦ᴺ,0,nucifrag,1125
+perisore,鸦ᴾ,0,perisore,1126
 frugileg,鸦ᶠ,0,frugileg,5737
 opi,鸦片,0,opi,6497
 somateri,鸭ˢ,0,somateri,1128
