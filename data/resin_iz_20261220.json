@@ -1,0 +1,73 @@
+{
+  "revision": "resin-iz-20261220",
+  "changes": {
+    "kopaiv": {
+      "old": "木ᴷᴾ",
+      "current": "脂ᴷⱽ"
+    },
+    "spam": {
+      "old": "垃圾",
+      "current": "废ˢ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "木ᴷᴾ": "kopaiv",
+    "垃圾": "spam"
+  },
+  "previous_revision": "trap-basho-20261220",
+  "retained": {
+    "kopaifer": "木ᴷᴼᴾ",
+    "gras": "脂",
+    "rezin": "脂ᴿ",
+    "kopal": "脂ᴷ",
+    "rub": "废",
+    "iz": "化",
+    "trap": "菱ᵀ",
+    "bas^o": "蕉ᴮˢ̂",
+    "simetri": "称ˢ",
+    "aklimatiz": "气候化",
+    "klimatiz": "调ᴷ"
+  },
+  "group_counts": {
+    "垃圾": [
+      1,
+      0
+    ],
+    "废": [
+      7,
+      8
+    ],
+    "木": [
+      233,
+      232
+    ],
+    "脂": [
+      10,
+      11
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {},
+  "rationale": {
+    "kopaiv": "PIV2020 で kopaivo は木から採れる樹脂性の分泌物。rezin＝脂ᴿ、kopal＝脂ᴷと同じ脂を使い、木を指す kopaifero は木ᴷᴼᴾのまま区別する。",
+    "spam": "受け手にとって不用なメッセージという点で rub＝废 と共用する。専用の垃と圾を省き、無差別な大量配信という詳しい意味は語釈で補う。"
+  },
+  "references": {
+    "キュー王立植物園・コパイバ": "https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=brazilian+copaiba",
+    "Reta Vortaro・spamo": "https://reta-vortaro.de/revo/art/spam.html"
+  },
+  "history": [
+    "前回保留した spam は今回採用。kopaivarbo、kopaivujo、spamisto にも同じ表記を用いる。",
+    "漢字一覧の iz＝化 は接尾辞の働きを示す。複合語の例から拾った「【環】集中冷暖房」は該当する単語の語釈に残す。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    }
+  }
+}

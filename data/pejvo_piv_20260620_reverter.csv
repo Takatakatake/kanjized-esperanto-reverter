@@ -2705,7 +2705,7 @@ kola,木ᴷᴸ,0,kola,369
 kumar,木ᴷᴹ,0,kumar,493
 kalun,木ᴷᴺ,0,kalun,490
 kolute,木ᴷᴼ,0,kolute,515
-kopaiv,木ᴷᴾ,0,kopaiv,426
+kopaiv,木ᴷᴾ,0,kopaiv,reverse-alias:20261220
 kornus,木ᴷᴿ,0,kornus,371
 karite,木ᴷᵀ,0,karite,512
 kus,木ᴷᵁ,0,kus,471
@@ -3397,6 +3397,7 @@ bust,胸ᴮˢ,0,bust,2144
 kompetent,能ᴷᴹ,0,kompetent,926
 ŝmalc,脂ˢ̂,0,s^malc,8555
 steat,脂ˢᵀ,0,steat,3019
+kopaiv,脂ᴷⱽ,0,kopaiv,426
 lipid,脂ᴸᴾ,0,lipid,3018
 lipoprotein,脂蛋白,0,lipoprotein,9565
 lipoliz,脂解ᴸ,0,lipoliz,9563
@@ -5676,7 +5677,7 @@ rampl,坡道,0,rampl,8632
 apik,垂ᴬ,0,apik,7440
 hipofiz,垂体,0,hipofiz,7365
 agoni,垂死,0,agoni,7910
-spam,垃圾,0,spam,8339
+spam,垃圾,0,spam,reverse-alias:20261220
 trust,垄断,0,trust,6787
 muld,型ᴹ,0,muld,3721
 krenel,垛ᴷ,0,krenel,6803
@@ -6021,6 +6022,7 @@ garaĝ,库ᴳ,0,garaĝ,3626
 remiz,库ᴿ,0,remiz,3628
 bent,底栖,0,bent,7367
 hierodul,庙奴,0,hierodul,8173
+spam,废ˢ,0,spam,8339
 abol,废ᴬ,0,abol,5184
 kasaci,废ᴷ,0,kasaci,5186
 skal,度ˢ,0,skal,3401
