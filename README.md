@@ -1,3 +1,7 @@
+## 2026-12-20 · 鸦・柏・胃ᴳ学ᴺ・犀
+
+新版では nucifrag＝鸦ᴺ、perisore＝鸦ᴾ、pirokorak＝鸦ᴾᴷ、krakt＝鸦ᴷᴷ、kameciparis＝柏ᴷᴹ、gastronomi＝胃ᴳ学ᴺ を採用しました。従来の6表記も読み取れます。犀o と 犀科ᴱoj は rinocero と rinoceredoj に戻ります。新版では旧表記の 鼻ᴿo角o と 鼻ᴿo角科ᴱoj もそれぞれ同じ語として復元します。固定旧版での読みは従来どおり rinoangulo と rinoanguledoj です。
+
 ## 2026-12-20 · goliat / partenocis / mirmeleon / litops
 
 新版は goliat＝甲ᴳᴸ、partenocis＝葡ᴾ、mirmeleon＝蚁狮、litops＝生石花。新版の蚁狮oは mirmeleono、固定旧版では formikleono に戻ります。新版でも虫ᴳᴸ・草ᴾᴬᴿᵀ・虫ᴹᴿ・草ᴸˢを元の語根に復元できます。

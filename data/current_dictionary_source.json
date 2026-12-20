@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "antlion-four-20261220",
+  "revision": "rhino-six-20261220",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "bc02f965f7434f032710ede880c1b38fd1dece2d61a1b5eddf78581c7a6095b6",
+  "monaco_all_sha256": "1cdb4bd8eb9b72afac2abb5dcc7d900835a2f262cfcca50894a382efb566b8b3",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "b358b0971ae90a7ddfaca2fc007b1dabd97b567f587f3ca3dcdd6ac6d7497048",
+  "canonical_sidecar_sha256": "c8f67e9dd38eacc184bb9ffcc771e95f1443908538c94c372c0590b2c330e92a",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2640,10 +2640,34 @@
     "litops": {
       "old": "草ᴸˢ",
       "current": "生石花"
+    },
+    "nucifrag": {
+      "old": "鸟ᴺᶜ",
+      "current": "鸦ᴺ"
+    },
+    "perisore": {
+      "old": "鸟ᴾˢ",
+      "current": "鸦ᴾ"
+    },
+    "pirokorak": {
+      "old": "鸟ᴾᴵ",
+      "current": "鸦ᴾᴷ"
+    },
+    "krakt": {
+      "old": "鸟ᴷᴿᴬ",
+      "current": "鸦ᴷᴷ"
+    },
+    "kameciparis": {
+      "old": "木ᴷᴬᴹᴱ",
+      "current": "柏ᴷᴹ"
+    },
+    "gastronomi": {
+      "old": "烹ᴳ",
+      "current": "胃ᴳ学ᴺ"
     }
   },
-  "current_csv_sha256": "cfad69c73f906fe221e38e0bbc990babca27b5159aa979be6d58bf69a4b41e9f",
-  "current_snippet_csv_sha256": "017894156ab08df17d2388d4ad32947eff702ccc60265ef8937894180986b76b",
+  "current_csv_sha256": "4bae174941d8e28e87536f61c4272d5317eebbef60451e7b5e8bdf427dc87d4f",
+  "current_snippet_csv_sha256": "d7933f528e49892e52302e31aec3d74f026df9c9307151925d470af22fc1a4ef",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -3242,13 +3266,19 @@
     "虫ᴳᴸ": "goliat",
     "草ᴾᴬᴿᵀ": "partenocis",
     "虫ᴹᴿ": "mirmeleon",
-    "草ᴸˢ": "litops"
+    "草ᴸˢ": "litops",
+    "鸟ᴺᶜ": "nucifrag",
+    "鸟ᴾˢ": "perisore",
+    "鸟ᴾᴵ": "pirokorak",
+    "鸟ᴷᴿᴬ": "krakt",
+    "木ᴷᴬᴹᴱ": "kameciparis",
+    "烹ᴳ": "gastronomi"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11250,
+  "current_csv_count": 11257,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -3505,7 +3535,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "5cde134f15f9ca2bf94bfb20dc5218f7cb7f4189",
+  "canonical_source_commit": "538dff566d20234b2e889ccab3c471501cd29044",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -3607,5 +3637,7 @@
   "ortografi_seven_manifest": "data/ortografi_seven_20261220.json",
   "ortografi_seven_manifest_sha256": "e10586108327132f036d8edaa6555104edae63d7b226f34814a911d6a302fff8",
   "antlion_four_manifest": "data/antlion_four_20261220.json",
-  "antlion_four_manifest_sha256": "06093bc541daf8a84f40938559c8765ce04d8d985fb760c7f8d05916147316f6"
+  "antlion_four_manifest_sha256": "06093bc541daf8a84f40938559c8765ce04d8d985fb760c7f8d05916147316f6",
+  "rhino_six_manifest": "data/rhino_six_20261220.json",
+  "rhino_six_manifest_sha256": "514ad44b935015dca5fd06e67f9a2af2938565019c5a7cb665736b5f6aee24ab"
 }

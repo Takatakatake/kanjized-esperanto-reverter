@@ -104,11 +104,15 @@ def test_all_effective_complete_keys_with_24_endings_preserve_existing_results(s
     suffixes = ('', 'o', 'oj', 'on', 'ojn', 'a', 'aj', 'an', 'ajn', 'e', 'i',
                 'as', 'is', 'os', 'us', 'u', 'ado', 'ita', 'anta', 'inta',
                 'onta', 'ilo', 'aro', 'ulo')
-    # These four aliases represent only reviewed whole words. For other
+    # These aliases represent only reviewed whole words. For other
     # endings, assert the pre-alias component reading, including visible i.
     paired_forms = {}
     components = {}
     if source == 'pejvo-piv-20260620':
+        # This historical learner spelling is also rin + o + angul.
+        components['鼻ᴿo角'] = 'rinoangul'
+        for ending in ('', 'o', 'oj', 'on', 'ojn', 'a', 'aj', 'an', 'ajn', 'e', 'en'):
+            paired_forms['鼻ᴿo角' + ending] = 'rinocer' + ending
         for stem, owner, prior in (('无ᴬ缩ˢ', 'asistoli', 'ansistol'),
                                    ('良ᴱ声ᶠᴼ', 'eŭfoni', 'eŭfon')):
             for visible in ('', 'i'):

@@ -103,4 +103,6 @@ def without_learner_rows(rows, *, before_anti_series=False):
             ('反ᴬᴺ中ᴺᴱ子ᴼ', 'antineŭtron'), ('反ᴬᴺ质ᴹ', 'antimateri'),
             ('无ᴬn气o生ᴮᴵ', 'anaerobi'), ('压ᴹᴺo计ᴹ', 'manometr'),
         }
-    return [r for r in rows if r['source_line'] not in ('learner-form:20261206', 'learner-form:20261212', 'learner-form:20261219')]
+    rhino = [r for r in rows if r['source_line'] == 'learner-form:20261220']
+    assert [(r['kanji'], r['esperanto']) for r in rhino] == ([] if before_anti_series else [('鼻ᴿo角', 'rinocer')])
+    return [r for r in rows if r['source_line'] not in ('learner-form:20261220', 'learner-form:20261206', 'learner-form:20261212', 'learner-form:20261219')]

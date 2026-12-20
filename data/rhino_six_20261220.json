@@ -1,0 +1,126 @@
+{
+  "revision": "rhino-six-20261220",
+  "changes": {
+    "nucifrag": {
+      "old": "鸟ᴺᶜ",
+      "current": "鸦ᴺ"
+    },
+    "perisore": {
+      "old": "鸟ᴾˢ",
+      "current": "鸦ᴾ"
+    },
+    "pirokorak": {
+      "old": "鸟ᴾᴵ",
+      "current": "鸦ᴾᴷ"
+    },
+    "krakt": {
+      "old": "鸟ᴷᴿᴬ",
+      "current": "鸦ᴷᴷ"
+    },
+    "kameciparis": {
+      "old": "木ᴷᴬᴹᴱ",
+      "current": "柏ᴷᴹ"
+    },
+    "gastronomi": {
+      "old": "烹ᴳ",
+      "current": "胃ᴳ学ᴺ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "鸟ᴺᶜ": "nucifrag",
+    "鸟ᴾˢ": "perisore",
+    "鸟ᴾᴵ": "pirokorak",
+    "鸟ᴷᴿᴬ": "krakt",
+    "木ᴷᴬᴹᴱ": "kameciparis",
+    "烹ᴳ": "gastronomi"
+  },
+  "previous_revision": "antlion-four-20261220",
+  "retained": {
+    "kupres": "柏ᴷ",
+    "nomi": "学ᴺ",
+    "nom": "名",
+    "it": "受",
+    "kuir": "烹",
+    "kulinar": "烹ᴷᴸ",
+    "rin": "鼻ᴿ",
+    "angul": "角",
+    "korn": "角ᴷ",
+    "gastr": "胃ᴳ",
+    "astronomi": "星ᴬ学ᴺ",
+    "korv": "鸦",
+    "kornik": "鸦ᴷᴺ",
+    "moned": "鸦ᴹ",
+    "frugileg": "鸦ᶠ",
+    "cipres": "柏",
+    "taksus": "柏ᵀ",
+    "rinocer": "犀",
+    "tapir": "犀ᵀ",
+    "agronomi": "农学ᴺ",
+    "gastronom": "胃ᴳ学ᴺᴼ",
+    "trilobit": "三叶ᴸ虫"
+  },
+  "group_counts": {
+    "木": [
+      237,
+      236
+    ],
+    "柏": [
+      3,
+      4
+    ],
+    "烹": [
+      3,
+      2
+    ],
+    "胃ᴳ学ᴺ": [
+      0,
+      1
+    ],
+    "鸟": [
+      112,
+      108
+    ],
+    "鸦": [
+      4,
+      8
+    ]
+  },
+  "linked_reverse_forms": {
+    "鼻ᴿo角": "rinocer"
+  },
+  "retained_rationale": {
+    "gastronom": "美食家を表し、天文学者 astronom と同様に学ᴺᴼで人を表す形を区別する。",
+    "rinocer": "サイそのものを指す犀を維持し、通常変換でも使う。鼻と角の語源分解は学習資料に残す。",
+    "trilobit": "語末 it に当てた虫は三葉虫の名称を表すこの語だけの例外。通常の it＝受 の規則を変えず、虫に識別子を足さない。"
+  },
+  "rationale": {
+    "nucifrag": "ホシガラス属 Nucifraga はカラス科。鳥類全般を表す鸟から korv と同じ鸦に絞り、識別子はᴺに短縮する。",
+    "perisore": "アカオカケス属 Perisoreus はカラス科。カケス属 Garrulus と区別し、古い同義語 krakt と鸦を共用する。",
+    "pirokorak": "ベニハシガラス属 Pyrrhocorax はカラス科。鸦を共用し、perisore のᴾと区別する。",
+    "krakt": "PIV で perisoreo の古い同義語。同じカラス科の鸦とし、kornik のᴷᴺも保つ。",
+    "kameciparis": "ヒノキ属 Chamaecyparis はヒノキ科で、中国名は扁柏属。cipres と柏を共用し、kupres のᴷを保つ。",
+    "gastronomi": "美食学・料理法。胃ᴳと学ᴺを組み合わせ、gastronom＝胃ᴳ学ᴺᴼのほか astronomi・agronomi の語形とそろえる。7月26日には版ごとの分解の違いを認め烹ᴳを保ったが、今回は独立語根でも構成を示す。"
+  },
+  "references": {
+    "カラス科": "https://www.nic.funet.fi/pub/sci/bio/life/aves/passeriformes/corvidae/index.html",
+    "アカオカケス属": "https://kotobank.jp/word/%E3%81%8B%E3%81%91%E3%81%99-3147225",
+    "ヒノキ属": "https://www.iplant.cn/foc/pdf/Cupressaceae.pdf#page=7",
+    "美食学": "https://www.cnrtl.fr/etymologie/gastronomie",
+    "サイの語源": "https://rhinos.org/blog/25-things-you-might-not-know-about-rhinos/"
+  },
+  "history": [
+    "複数の既存の割り当てで一語根を表すときは、それぞれの識別子も原則として引き継ぐ。gastronomi は gastr＝胃ᴳ と nomi＝学ᴺ で胃ᴳ学ᴺ。trilobit＝三叶ᴸ虫の虫のように、一語限りの意味を表す例外には、識別子を機械的に付けない。",
+    "通常の gastronomio、gastronomia、gastronomo は接続の o を残し、胃ᴳo学ᴺo、胃ᴳo学ᴺa、胃ᴳo学ᴺᴼo とする。@gastronomi@o は胃ᴳ学ᴺo。語義ルビは先頭の g を切り離さず、美食学と天文学を区別する。",
+    "サイの通常表記を犀o、科名を犀科ᴱoj とする。学習者版の「鼻＋角」は語源を説明する分解で、PIV の見出しは rinocer/o。語源を示す見出しと注釈は保ち、漢字表記は独立語根を用い、科の ed と語尾も保つ。鼻ᴿo角o は rinoangulo とも重なるため、角＝angul の読みは変更しない。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    }
+  }
+}

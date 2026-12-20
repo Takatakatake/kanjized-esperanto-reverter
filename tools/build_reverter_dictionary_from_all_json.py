@@ -81,6 +81,12 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # historical/custom sources keep their own mapping. They never become Monaco
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     aliases = (
+        ("nucifrag", "鸦ᴺ", "鸟ᴺᶜ", "20261220"),
+        ("perisore", "鸦ᴾ", "鸟ᴾˢ", "20261220"),
+        ("pirokorak", "鸦ᴾᴷ", "鸟ᴾᴵ", "20261220"),
+        ("krakt", "鸦ᴷᴷ", "鸟ᴷᴿᴬ", "20261220"),
+        ("kameciparis", "柏ᴷᴹ", "木ᴷᴬᴹᴱ", "20261220"),
+        ("gastronomi", "胃ᴳ学ᴺ", "烹ᴳ", "20261220"),
         ("goliat", "甲ᴳᴸ", "虫ᴳᴸ", "20261220"),
         ("partenocis", "葡ᴾ", "草ᴾᴬᴿᵀ", "20261220"),
         ("mirmeleon", "蚁狮", "虫ᴹᴿ", "20261220"),
@@ -771,6 +777,11 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
             raise ValueError(f"Conflicting learner form {key}")
         rows.append({"kanji": key, "esperanto": reading, "priority": 0,
                      "source_root": reading, "source_line": "learner-form:20261219"})
+    # Keep the old learner spelling of the rhino confined to this edition.
+    if owners.get("犀", {}).get("esperanto") != "rinocer" or "鼻ᴿo角" in owners:
+        raise ValueError("Unexpected owner of a rhinoceros spelling")
+    rows.append({"kanji": "鼻ᴿo角", "esperanto": "rinocer", "priority": 0,
+                 "source_root": "rinocer", "source_line": "learner-form:20261220"})
     # Chemical in is word-specific. Never expose 碱ᴵ as a standalone suffix.
     for key, owner in (("麻黄", "efedr"), ("麻黄碱", "efedrin"), ("伪ᴾ", "pseŭdo"), ("女", "in")):
         if key not in owners or owners[key]["esperanto"] != owner:
