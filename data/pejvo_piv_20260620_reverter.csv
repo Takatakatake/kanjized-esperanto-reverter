@@ -500,7 +500,7 @@ komatogen,昏ᴷᴹ生ᴳ,0,komatogen,9488
 astrologi,星ᴬ学ᴸᴳ,0,astrologi,8855
 astronom,星ᴬ学ᴺᴼ,0,astronom,8854
 astronaŭt,星ᴬ航ᴺᴬ,0,astronau^t,8856
-anakardi,木ᴬᴺᴬᴷ,0,anakardi,561
+anakardi,木ᴬᴺᴬᴷ,0,anakardi,reverse-alias:20261220
 kaskaril,木ᴷᴬˢᴷ,0,kaskaril,573
 kalam,木ᴷᴬᴸᴬ,0,kalam,592
 kameciparis,木ᴷᴬᴹᴱ,0,kameciparis,reverse-alias:20261220
@@ -841,6 +841,7 @@ miringotomi,鼓膜切ᵀᴹ,0,miringotomi,9662
 rinoplasti,鼻ᴿ塑ᴾᴸ,0,rinoplasti,9962
 rinologi,鼻ᴿ学ᴸᴳ,0,rinologi,9961
 rinoskopi,鼻ᴿ镜ˢᴷ,0,rinoskopi,9963
+aklimatiz,a气候化,0,aklimatiz,learner-form:20261220
 miriapod,万足ᴾᴼ,0,miriapod,9660
 trisom,三体ˢᴹ,0,trisom,10164
 trilobit,三叶ᴸ受,0,trilobit,reverse-alias:20261213
@@ -1193,7 +1194,7 @@ anamirt,木ᴬᴺᴬ,0,anamirt,455
 ardizi,木ᴬᴿᴰ,0,ardizi,383
 aŭkub,木ᴬᵁ̆,0,au^kub,416
 amelanĉ,木ᴬᶜ̂,0,amelanc^,454
-baŭhini,木ᴮᵁ̆,0,bau^hini,457
+baŭhini,木ᴮᵁ̆,0,bau^hini,reverse-alias:20261220
 eŭgeni,木ᴱᵁ̆,0,eu^geni,446
 gaŭlteri,木ᴳᵁ̆,0,gau^lteri,568
 ksiloste,木ᴷˢᴵ,0,ksiloste,576
@@ -1438,6 +1439,7 @@ tendenit,筋ᵀ炎ᵀ,0,tendenit,10094
 uzurpator,篡员ᴬᵀ,0,uzurpator,10182
 metrologi,米学ᴸᴳ,0,metrologi,reverse-alias:20261216
 granulom,粒ᴳᴺ瘤,0,granulom,8152
+kokolit,粒石ᴸᵀ,0,kokolit,8379
 viskozometr,粘ⱽ计ᴹ,0,viskozometr,10202
 spermatofit,精ˢ植ᶠ,0,spermatofit,reverse-alias:20261018
 spermatogenez,精ˢ源ᴳ,0,spermatogenez,reverse-alias:20261018
@@ -1537,6 +1539,7 @@ lienektomi,脾除ᴱᴷ,0,lienektomi,9559
 sepsemi,腐ˢ血ᴱ,0,sepsemi,9997
 parotidit,腮腺炎ᵀ,0,parotidit,9815
 lumbalgi,腰ᴸ痛ᴬ,0,lumbalgi,9573
+anakardi,腰果ᴬᴺ,0,anakardi,561
 adenit,腺ᴬ炎ᵀ,0,adenit,10219
 adenpati,腺ᴬ病ᴾ,0,adenpati,8710
 himenomicet,膜菌ᴹᶜ,0,himenomicet,9331
@@ -4119,6 +4122,7 @@ spektrograf,谱记ᴳ,0,spektrograf,10345
 antilid,豆ᴬᴺ,0,antilid,5031
 apios,豆ᴬᴾ,0,apios,5028
 azuki,豆ᴬᶻ,0,azuki,5029
+der,豆ᴰᴿ,0,der,400
 galg,豆ᴳᴸ,0,galg,5026
 genist,豆ᴳᴺ,0,genist,5015
 hedizar,豆ᴴᶻ,0,hedizar,5032
@@ -6497,7 +6501,7 @@ trimestr,期ᵀ,0,trimestr,126
 sorp,木ˢ,0,sorp,reverse-alias:20261206
 anon,木ᴬ,0,anon,402
 berberis,木ᴮ,0,berberis,376
-der,木ᴰ,0,der,400
+der,木ᴰ,0,der,reverse-alias:20261220
 evonim,木ᴱ,0,evonim,373
 gnet,木ᴳ,0,gnet,370
 heve,木ᴴ,0,heve,410
@@ -8342,6 +8346,7 @@ cereal,谷ᶜ,0,cereal,3287
 glutam,谷氨,0,glutam,7197
 skorpiur,豆ˢ,0,skorpiur,5038
 astragal,豆ᴬ,0,astragal,5023
+baŭhini,豆ᴮ,0,bau^hini,457
 desmodi,豆ᴰ,0,desmodi,5017
 guŝ,豆ᴳ,0,gus^,5009
 hedisar,豆ᴴ,0,hedisar,5018
@@ -8799,7 +8804,7 @@ pilot,领航,0,pilot,5895
 cervik,颈ᶜ,0,cervik,2023
 krin,颈毛,0,krin,8240
 ĝiraf,颈鹿,0,g^iraf,7685
-kokolit,颗石,0,kokolit,8379
+kokolit,颗石,0,kokolit,reverse-alias:20261220
 problem,题ᴾ,0,problem,3585
 farb,颜ᶠ,0,farb,1403
 kvot,额ᴷ,0,kvot,3838

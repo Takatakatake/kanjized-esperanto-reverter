@@ -1,0 +1,104 @@
+{
+  "revision": "kokolit-four-20261220",
+  "changes": {
+    "kokolit": {
+      "old": "颗石",
+      "current": "粒石ᴸᵀ"
+    },
+    "anakardi": {
+      "old": "木ᴬᴺᴬᴷ",
+      "current": "腰果ᴬᴺ"
+    },
+    "bau^hini": {
+      "old": "木ᴮᵁ̆",
+      "current": "豆ᴮ"
+    },
+    "der": {
+      "old": "木ᴰ",
+      "current": "豆ᴰᴿ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "颗石": "kokolit",
+    "木ᴬᴺᴬᴷ": "anakardi",
+    "木ᴮᵁ̆": "bau^hini",
+    "木ᴰ": "der"
+  },
+  "previous_revision": "rhino-six-20261220",
+  "retained": {
+    "er": "粒",
+    "ceratoni": "角豆ᶜ",
+    "mangifer": "芒果ᴹᶠ",
+    "lit": "床",
+    "trap": "草ᵀᴾ",
+    "bas^o": "草ᴮˢ̂",
+    "klimatiz": "调ᴷ",
+    "fab": "豆",
+    "kampec^": "豆ᴷᴹ",
+    "desmodi": "豆ᴰ",
+    "vistari": "豆ⱽ",
+    "klimat": "气候",
+    "latir": "豆ᴸᵀ",
+    "akaj^u": "腰果",
+    "karob": "角豆",
+    "mang": "芒果",
+    "spam": "垃圾",
+    "aklimatiz": "气候化",
+    "kuriterapi": "kuri疗",
+    "megalit": "巨ᴹᴱ石ᴸᵀ",
+    "pizolit": "豌石ᴸᵀ",
+    "trilobit": "三叶ᴸ虫"
+  },
+  "group_counts": {
+    "木": [
+      236,
+      233
+    ],
+    "粒石ᴸᵀ": [
+      0,
+      1
+    ],
+    "腰果": [
+      1,
+      2
+    ],
+    "豆": [
+      36,
+      38
+    ],
+    "颗石": [
+      1,
+      0
+    ]
+  },
+  "linked_reverse_forms": {
+    "a气候化": "aklimatiz"
+  },
+  "retained_rationale": {},
+  "rationale": {
+    "kokolit": "円石藻の一属と石灰質の小板。語源の粒と石を表し、pizolit と同じ石ᴸᵀを引き継ぐ。粒はこの語のための意味上の対応で、個別の印を増やさない。颗をほかの語根で使わず、粒の共用で3画と1字種を減らせる。",
+    "anakardi": "カシューナットノキ属。中国語の腰果属と実の形を手掛かりにする。mang と mangifer のように、実の akaĵu は腰果のまま、属にはᴬᴺを付ける。科の名称はウルシ科。",
+    "bau^hini": "ハカマカズラ属 Bauhinia はマメ科。木やつる植物の仲間を、フジの vistari などと同じ豆で示す。識別子はᴮに短縮。",
+    "der": "デリス属 Derris はマメ科。さやと植物の分類を思い出しやすい豆を使い、既存の desmodi＝豆ᴰと区別する。"
+  },
+  "references": {
+    "円石": "https://www.collinsdictionary.com/dictionary/english/coccolith",
+    "腰果属": "https://www.iplant.cn/z/frps/25562",
+    "Bauhinia": "https://powo.science.kew.org/taxon/327181-2",
+    "Derris": "https://powo.science.kew.org/taxon/331547-2"
+  },
+  "history": [
+    "klimatizi など空調を指す語は独立語根の调ᴷを用い、元の見出しの klimat と iz の分解は残す。気候順化の aklimatizi は学習者版で a气候化i、@aklimatiz@i は气候化i。a は否定を示す无にしない。",
+    "spam の短縮は保留。trap と baŝo は植物と修道会・人名との区別があるため、割り当てを変えず、検索の説明に両方を残す。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    }
+  }
+}

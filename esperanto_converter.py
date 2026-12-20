@@ -606,6 +606,12 @@ def convert_kanji_esperanto_to_alphabet(text: str, mapping: MappingIndex) -> str
                 word_end = ending.end() if ending else end
                 if _attached(text, i - 1) or _attached(text, word_end):
                     continue
+            # In the learner form, the initial a belongs to aklimatiz.
+            # Do not swallow an ending on a previous word or token.
+            if (substring == "a气候化" and replacement == "aklimatiz"
+                    and mapping.by_length.get(3, {}).get("气候化") == "aklimatiz"
+                    and _attached(text, i - 1)):
+                continue
             # Restrict whole-word aliases even after exporting and reloading
             # the effective CSV. Keep custom owners and longer matches intact.
             if (_WHOLE_WORD_READINGS.get(substring) == replacement
