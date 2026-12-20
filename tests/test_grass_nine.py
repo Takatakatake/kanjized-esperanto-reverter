@@ -39,7 +39,7 @@ def before_grass_nine(rows):
 
 def test_complete_dictionary_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf8"))))
-    assert len(rows) == 11246
+    assert len(rows) == 11250
     prior = before_grass_nine(rows)
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")

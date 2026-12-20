@@ -742,7 +742,7 @@ hidrokarid,草ᴴᴵᴰᴿ,0,hidrokarid,2573
 kalitrik,草ᴷᴬᴸᴵ,0,kalitrik,2474
 kampanul,草ᴷᴬᴹᴾ,0,kampanul,2252
 klemat,草ᴷᴸᴱᴹ,0,klemat,2233
-partenocis,草ᴾᴬᴿᵀ,0,partenocis,2545
+partenocis,草ᴾᴬᴿᵀ,0,partenocis,reverse-alias:20261220
 pulmonari,草ᴾᵁᴸᴹ,0,pulmonari,reverse-alias:20261206
 rutozid,草ᴿ糖ᴼ子,0,rutozid,10458
 farmakologi,药ᶠ学ᴸᴳ,0,farmakologi,9129
@@ -3102,10 +3102,12 @@ bio,生ᴮᴼ,0,bio,907
 gener,生ᴳᴿ,0,gener,908
 genotip,生ᴳ型,0,genotip,9211
 plazi,生ᴾᴸ,0,plazi,910
+litops,生石花,0,litops,2378
 brakin,甲ᴮᴷ,0,brakin,2629
 blapt,甲ᴮᴾ,0,blapt,2616
 buprest,甲ᴮᴿ,0,buprest,2648
 dermest,甲ᴰᴿ,0,dermest,2650
+goliat,甲ᴳᴸ,0,goliat,2626
 ksestobi,甲ᴷˢ,0,ksestobi,2669
 karab,甲ᴷᴮ,0,karab,2614
 kokcinel,甲ᴷᴷ,0,kokcinel,2680
@@ -3622,7 +3624,7 @@ kalceolari,草ᴷᶜ,0,kalceolari,2543
 krozofor,草ᴷᶠ,0,krozofor,2479
 kolokazi,草ᴷᶻ,0,kolokazi,reverse-alias:20261121
 kvino,草ᴷⱽ,0,kvino,2218
-litops,草ᴸˢ,0,litops,2378
+litops,草ᴸˢ,0,litops,reverse-alias:20261220
 logani,草ᴸᴬ,0,logani,2380
 labrusk,草ᴸᴮ,0,labrusk,reverse-alias:20261128
 leguzi,草ᴸᴱ,0,leguzi,2373
@@ -3949,7 +3951,7 @@ elater,虫ᴱᴸ,0,elater,2590
 elatr,虫ᴱᵀ,0,elatr,2594
 elafr,虫ᴱᶠ,0,elafr,reverse-alias:20261213
 geris,虫ᴳˢ,0,geris,2619
-goliat,虫ᴳᴸ,0,goliat,2626
+goliat,虫ᴳᴸ,0,goliat,reverse-alias:20261220
 glosin,虫ᴳᴺ,0,glosin,reverse-alias:20261211
 gordi,虫ᴳᴿ,0,gordi,2613
 iksod,虫ᴵᴰ,0,iksod,2595
@@ -3974,7 +3976,7 @@ lept,虫ᴸᴾ,0,lept,2608
 licen,虫ᴸᶜ,0,licen,reverse-alias:20261128
 makaon,虫ᴹᴷ,0,makaon,reverse-alias:20261128
 mant,虫ᴹᴺ,0,mant,2675
-mirmeleon,虫ᴹᴿ,0,mirmeleon,2602
+mirmeleon,虫ᴹᴿ,0,mirmeleon,reverse-alias:20261220
 nere,虫ᴺᴱ,0,nere,2674
 nekrofor,虫ᴺᴷ,0,nekrofor,reverse-alias:20261213
 nereid,虫ᴺᴿ,0,nereid,2637
@@ -8031,6 +8033,7 @@ decidu,落ᴰ,0,decidu,1175
 larik,落松,0,larik,6909
 ampelops,葡ᴬ,0,ampelops,4165
 labrusk,葡ᴸ,0,labrusk,2429
+partenocis,葡ᴾ,0,partenocis,2545
 uv,葡ᵁ,0,uv,8049
 uve,葡膜,0,uve,8089
 uv,葡萄,0,uv,reverse-alias:20261017
@@ -8107,6 +8110,7 @@ erozi,蚀ᴱ,0,erozi,6282
 akvafort,蚀刻,0,akvafort,8348
 alteraci,蚀变,0,alteraci,7582
 mirmekofag,蚁吞,0,mirmekofag,1444
+mirmeleon,蚁狮,0,mirmeleon,2602
 anofel,蚊ᴬ,0,anofel,4589
 kul,蚊ᴷ,0,kul,4588
 anodont,蚌ᴬ,0,anodont,4862

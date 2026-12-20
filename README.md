@@ -1,3 +1,7 @@
+## 2026-12-20 · goliat / partenocis / mirmeleon / litops
+
+新版は goliat＝甲ᴳᴸ、partenocis＝葡ᴾ、mirmeleon＝蚁狮、litops＝生石花。新版の蚁狮oは mirmeleono、固定旧版では formikleono に戻ります。新版でも虫ᴳᴸ・草ᴾᴬᴿᵀ・虫ᴹᴿ・草ᴸˢを元の語根に復元できます。
+
 ## 2026-12-20 · ortografi / parget
 
 新版の拼oはpargeto、固定旧版の拼oはortografioです。旧表記の拼ᴾoもpargetoと読めます。新版の直ᴼ志ᴳoはortografioです。角豆ᶜ、芒果ᴹᶠ、秧鸡ᴷ、秧鸡ᴾ、海豚ᶠについては以前の識別子を含む旧表記も復元できます。
