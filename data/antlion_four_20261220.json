@@ -1,0 +1,92 @@
+{
+  "revision": "antlion-four-20261220",
+  "changes": {
+    "goliat": {
+      "old": "虫ᴳᴸ",
+      "current": "甲ᴳᴸ"
+    },
+    "partenocis": {
+      "old": "草ᴾᴬᴿᵀ",
+      "current": "葡ᴾ"
+    },
+    "mirmeleon": {
+      "old": "虫ᴹᴿ",
+      "current": "蚁狮"
+    },
+    "litops": {
+      "old": "草ᴸˢ",
+      "current": "生石花"
+    }
+  },
+  "safe_reverse_aliases": {
+    "虫ᴳᴸ": "goliat",
+    "草ᴾᴬᴿᵀ": "partenocis",
+    "虫ᴹᴿ": "mirmeleon",
+    "草ᴸˢ": "litops"
+  },
+  "previous_revision": "ortografi-seven-20261220",
+  "retained": {
+    "bucer": "鸟ᴮᶜ",
+    "bukorak": "鸟ᴮᴷ",
+    "agapant": "花ᴬᴳ"
+  },
+  "retained_rationale": {
+    "bucer": "サイチョウ属。「犀」はくちばしの上の突起を連想させるものの、字を知らないと手掛かりになりにくい。犀鸟の17画と比べ、鳥を示す鸟は5画で書ける。",
+    "bukorak": "PIVでサイチョウの bucero を指す古い同義語。bucer と同じ鸟を保ち、ᴮᴷとᴮᶜで読み分ける。",
+    "agapant": "アガパンサス属。ギリシャ語に由来する「愛の花」は学名の由来を示せる一方、爱から姿を思い浮かべにくい。花一字で植物の特徴を伝え、花ᴬᴳを保つ。"
+  },
+  "rationale": {
+    "goliat": "オオツノハナムグリ属 Goliathus はコガネムシ科の甲虫。硬い上翅を連想しやすい甲を geotrup などと共用し、従来のᴳᴸを保つ。大文字の人名 Goliato は別の用法。",
+    "partenocis": "ツタ属 Parthenocissus はブドウ科で、ツタはブドウに似た小さな実を房状につける。vit、ampelops などと葡を共用し、上付きはᴾに短縮する。",
+    "mirmeleon": "ウスバカゲロウ属 Myrmeleon。学名のギリシャ語に由来する「アリ」と「ライオン」を蚁と狮で表す。同義語 formikleono とは漢字を共用し、語根の区切りはそれぞれ保つ。",
+    "litops": "リトープス属 Lithops の名は「石に似た姿」に由来する。石のような姿から花が咲くことに加え、生の5画で生きた石というイメージを伝えられる。中国語の既成名に合わせ、石花に縮めず生石花とする。"
+  },
+  "references": {
+    "goliat": "https://www.maff.go.jp/j/press/syouan/syokubo/pdf/150501-01.pdf#page=1",
+    "partenocis": "https://www.ffpri.go.jp/labs/mebaezukan/tuta.html",
+    "mirmeleon": "https://zsi.gov.in/public/PDFVolumes/occpapers/052/index.pdf#page=8",
+    "litops": "https://yllhj.beijing.gov.cn/ztxx/bjhx/bzhz/202101/t20210113_2218311.shtml",
+    "bucer": "https://www.parks.or.jp/sczoo/guide/000/000373.html",
+    "agapant": "https://www.ige.tohoku.ac.jp/prg/kanno/top/plants/agapanthus.html"
+  },
+  "history": [
+    "蚁狮o は新版で mirmeleono、固定旧版で formikleono に戻す。語根 mirmeleon と複合語 formik＋leon が同じ表記でも識別子は増やさず、複合語の分解と注釈は維持する。",
+    "新版でも虫ᴳᴸ、草ᴾᴬᴿᵀ、虫ᴹᴿ、草ᴸˢをそれぞれ元の語根に復元する。人名 Goliato は原本のラテン文字を保つ。漢字一覧の日本語語釈は人名の説明を残し、甲虫の意味を併記する。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    }
+  },
+  "group_counts": {
+    "生石花": [
+      0,
+      1
+    ],
+    "甲": [
+      31,
+      32
+    ],
+    "草": [
+      340,
+      338
+    ],
+    "葡": [
+      4,
+      5
+    ],
+    "虫": [
+      60,
+      58
+    ],
+    "蚁狮": [
+      0,
+      1
+    ]
+  }
+}

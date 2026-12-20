@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_antlion_four import before_antlion_four
 
 import esperanto_converter as app
 
@@ -23,7 +24,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_ortografi_seven(rows):
     forms = {root: (prior, new) for root, prior, new in ORTOGRAFI_SEVEN_CASES}
     before = []
-    for row in rows:
+    for row in before_antlion_four(rows):
         root = row["source_root"]
         if root in forms:
             prior, new = forms[root]
@@ -38,14 +39,14 @@ def before_ortografi_seven(rows):
 
 def test_seven_canonical_changes_and_six_safe_older_forms():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11246
+    assert len(rows) == 11250
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_ortografi_seven(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "a95d2941f7700e8c7e420a9d8f04c0a28e5136bf12d6d0b66cf70a4162dcbe18"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "ortografi-seven-20261220"
+    assert meta["revision"] == "antlion-four-20261220"
     raw = (app.ROOT / meta["ortografi_seven_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["ortografi_seven_manifest_sha256"]
     manifest = json.loads(raw)
