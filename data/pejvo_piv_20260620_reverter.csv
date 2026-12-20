@@ -275,6 +275,7 @@ dikotiledon,二ᴰᴵ子叶,0,dikotiledon,9006
 dimorf,二ᴰᴵ形ᴹ,0,dimorf,10242
 dioksid,二ᴰᴵ氧化,0,dioksid,10243
 diazot,二ᴰᴵ氮ᴬ,0,diazot,9001
+dipterokarp,二ᴰᴵ翅果,0,dipterokarp,614
 disakarid,二ᴰᴵ蔗子,0,disakarid,9017
 dimer,二ᴰᴵ链节,0,dimer,9010
 nefometr,云ᴺᶠ计ᴹ,0,nefometr,9696
@@ -1201,7 +1202,7 @@ ksiloste,木ᴷˢᴵ,0,ksiloste,576
 kastane,木ᴷᴬˢ,0,kastane,reverse-alias:20261128
 kalitris,木ᴷᴬᴸ,0,kalitris,571
 kamerops,木ᴷᴬᴹ,0,kamerops,reverse-alias:20261202
-karagan,木ᴷᴬᴿ,0,karagan,538
+karagan,木ᴷᴬᴿ,0,karagan,reverse-alias:20261220
 katalp,木ᴷᴬᵀ,0,katalp,513
 kazuaren,木ᴷᴬᶻ,0,kazuaren,574
 kenomel,木ᴷᴱᴺ,0,kenomel,540
@@ -1209,7 +1210,7 @@ kinkon,木ᴷᴵᴺ,0,kinkon,624
 klementin,木ᴷᴸᴱ,0,klementin,reverse-alias:20261120
 kokolob,木ᴷᴼᴷ,0,kokolob,541
 kombret,木ᴷᴼᴹ,0,kombret,542
-kopaifer,木ᴷᴼᴾ,0,kopaifer,575
+kopaifer,木ᴷᴼᴾ,0,kopaifer,reverse-alias:20261220
 kratag,木ᴷᴿᴬ,0,kratag,387
 krescenti,木ᴷᴿᴱ,0,krescenti,601
 kriptomeri,木ᴷᴿᴵ,0,kriptomeri,reverse-alias:20261201
@@ -1889,6 +1890,7 @@ laktoz,乳糖ᴼ,0,laktoz,10384
 bikonkav,二ᴮ凹,0,bikonkav,6052
 biplan,二ᴮ划,0,biplan,reverse-alias:20261218
 biplan,二ᴮ翼,0,biplan,6054
+binokl,二ᴮ镜,0,binokl,3897
 bident,二ᴮ齿,0,bident,8899
 dietil,二乙基,0,dietil,10426
 biceps,二头肌,0,biceps,7195
@@ -2599,7 +2601,7 @@ alternator,替具ᴬ,0,alternator,8767
 lund,月ᴸᴰ,0,lund,647
 dum,期ᴰᴹ,0,dum,123
 sasafras,木ˢˢ,0,sasafras,587
-sparti,木ˢᴬ,0,sparti,531
+sparti,木ˢᴬ,0,sparti,reverse-alias:20261220
 sorbus,木ˢᴮ,0,sorbus,530
 sapind,木ˢᴰ,0,sapind,529
 semekarp,木ˢᴱ,0,semekarp,588
@@ -2614,7 +2616,7 @@ spire,木ˢᴾ,0,spire,506
 sarak,木ˢᴿ,0,sarak,504
 strob,木ˢᵀ,0,strob,reverse-alias:20261125
 sumak,木ˢᵁ,0,sumak,508
-sofor,木ˢᶠ,0,sofor,505
+sofor,木ˢᶠ,0,sofor,reverse-alias:20261220
 sviteni,木ˢⱽ,0,sviteni,554
 angostur,木ᴬˢ,0,angostur,559
 argani,木ᴬᴬ,0,argani,434
@@ -2650,19 +2652,19 @@ brunfelsi,木ᴮᶠ,0,brunfelsi,reverse-alias:20261219
 bugenvil,木ᴮⱽ,0,bugenvil,563
 dalbergi,木ᴰᴮ,0,dalbergi,565
 deodar,木ᴰᴰ,0,deodar,reverse-alias:20261120
-delonik,木ᴰᴷ,0,delonik,462
+delonik,木ᴰᴷ,0,delonik,reverse-alias:20261220
 dileni,木ᴰᴸ,0,dileni,443
 damar,木ᴰᴹ,0,damar,422
 dipterik,木ᴰᴾ,0,dipterik,566
 drimis,木ᴰᴿ,0,drimis,444
-dipterokarp,木ᴰᵀ,0,dipterokarp,614
+dipterokarp,木ᴰᵀ,0,dipterokarp,reverse-alias:20261220
 duri,木ᴰᵁ,0,duri,406
 eskul,木ᴱˢ,0,eskul,425
 eleagn,木ᴱᴬ,0,eleagn,384
 eritroksil,木ᴱᴷ,0,eritroksil,610
 ele,木ᴱᴸ,0,ele,reverse-alias:20261202
 empetr,木ᴱᴹ,0,empetr,445
-eritren,木ᴱᴺ,0,eritren,464
+eritren,木ᴱᴺ,0,eritren,reverse-alias:20261220
 epakrid,木ᴱᴾ,0,epakrid,463
 ereti,木ᴱᴿ,0,ereti,424
 eŭkalipt,木ᴱᵀ,0,eŭkalipt,628
@@ -2680,7 +2682,7 @@ hipokastan,木ᴴˢ,0,hipokastan,608
 hidrange,木ᴴᴰ,0,hidrange,395
 hikori,木ᴴᴷ,0,hikori,448
 hamamelid,木ᴴᴸ,0,hamamelid,600
-himene,木ᴴᴹ,0,himene,449
+himene,木ᴴᴹ,0,himene,reverse-alias:20261220
 hipoman,木ᴴᴺ,0,hipoman,467
 hortensi,木ᴴᴼ,0,hortensi,396
 hipofe,木ᴴᴾ,0,hipofe,450
@@ -2704,7 +2706,7 @@ kokl,木ᴷᴷ,0,kokl,478
 kola,木ᴷᴸ,0,kola,369
 kumar,木ᴷᴹ,0,kumar,493
 kalun,木ᴷᴺ,0,kalun,490
-kolute,木ᴷᴼ,0,kolute,515
+kolute,木ᴷᴼ,0,kolute,reverse-alias:20261220
 kopaiv,木ᴷᴾ,0,kopaiv,reverse-alias:20261220
 kornus,木ᴷᴿ,0,kornus,371
 karite,木ᴷᵀ,0,karite,512
@@ -2750,7 +2752,7 @@ oleastr,木ᴼᵀ,0,oleastr,393
 psidi,木ᴾˢ,0,psidi,502
 pirakant,木ᴾᴬ,0,pirakant,584
 podokarp,木ᴾᴰ,0,podokarp,585
-pterokarp,木ᴾᴱ,0,pterokarp,604
+pterokarp,木ᴾᴱ,0,pterokarp,reverse-alias:20261220
 pirus,木ᴾᴵ,0,pirus,reverse-alias:20261128
 pajen,木ᴾᴶ,0,pajen,499
 pilokarp,木ᴾᴷ,0,pilokarp,583
@@ -2787,7 +2789,7 @@ ceratoni,木ᶜᴱ,0,ceratoni,reverse-alias:20261220
 cikas,木ᶜᴷ,0,cikas,421
 celtid,木ᶜᴸ,0,celtid,440
 cinamom,木ᶜᴺ,0,cinamom,461
-cercid,木ᶜᴿ,0,cercid,441
+cercid,木ᶜᴿ,0,cercid,reverse-alias:20261220
 celastr,木ᶜᵀ,0,celastr,460
 cercidifil,木ᶜᶠ,0,cercidifil,609
 cezalpini,木ᶜᶻ,0,cezalpini,598
@@ -4121,15 +4123,22 @@ predikativ,谓能ᴵ,0,predikativ,9909
 proverbolog,谚学家,0,proverbolog,9920
 spektrometr,谱计ᴹ,0,spektrometr,10027
 spektrograf,谱记ᴳ,0,spektrograf,10345
+sparti,豆ˢᴾ,0,sparti,531
+sofor,豆ˢᶠ,0,sofor,505
 antilid,豆ᴬᴺ,0,antilid,5031
 apios,豆ᴬᴾ,0,apios,5028
 azuki,豆ᴬᶻ,0,azuki,5029
+delonik,豆ᴰᴸ,0,delonik,462
 der,豆ᴰᴿ,0,der,400
 galg,豆ᴳᴸ,0,galg,5026
 genist,豆ᴳᴺ,0,genist,5015
+himene,豆ᴴᴹ,0,himene,449
 hedizar,豆ᴴᶻ,0,hedizar,5032
+karagan,豆ᴷᴳ,0,karagan,538
 klitori,豆ᴷᴸ,0,klitori,5033
 kampeĉ,豆ᴷᴹ,0,kampec^,5016
+kolute,豆ᴷᴼ,0,kolute,515
+kopaifer,豆ᴷᴾ,0,kopaifer,575
 koronil,豆ᴷᴿ,0,koronil,5034
 krotalari,豆ᴷᵀ,0,krotalari,5040
 lent,豆ᴸᴺ,0,lent,5010
@@ -4137,6 +4146,7 @@ lupen,豆ᴸᴾ,0,lupen,5013
 latir,豆ᴸᵀ,0,latir,6764
 leguminoz,豆ᴸᶻ,0,leguminoz,5025
 ononid,豆ᴼᴺ,0,ononid,5030
+cercid,豆ᶜᴿ,0,cercid,441
 fazeolus,豆ᶠˢ,0,fazeolus,5036
 fenugrek,豆ᶠᴺ,0,fenugrek,5037
 fazeol,豆ᶠᶻ,0,fazeol,5007
@@ -5365,6 +5375,7 @@ monomani,单狂,0,monomani,9678
 ocel,单眼,0,ocel,8116
 monoplan,单翼,0,monoplan,9683
 monoton,单调,0,monoton,10312
+monokl,单镜,0,monokl,3896
 antarkt,南ᴬ,0,antarkt,reverse-alias:20261125
 erudici,博ᴱ,0,erudici,2966
 filantropi,博爱,0,filantropi,9139
@@ -7709,6 +7720,7 @@ greg,群ᴳ,0,greg,223
 hord,群ᴴ,0,hord,224
 arkipelag,群岛,0,arkipelag,8286
 volan,羽ⱽ,0,volan,2071
+pterokarp,翅果,0,pterokarp,604
 pteraspid,翅甲,0,pteraspid,7298
 paŭt,翘嘴,0,pau^t,8249
 lop,翻ᴸ,0,lop,4057
@@ -7774,6 +7786,7 @@ spor,胞子,0,spor,6034
 aglutin,胶ᴬ,0,aglutin,3761
 kaŭĉuk,胶ᴷ,0,kaŭĉuk,3759
 mastik,胶ᴹ,0,mastik,7416
+tragant,胶ᵀ,0,tragant,2206
 steto,胸ˢ,0,steto,2145
 torak,胸ᵀ,0,torak,2146
 timus,胸腺,0,timus,8697
@@ -7961,7 +7974,7 @@ napel,草ᴺ,0,napel,2325
 ocim,草ᴼ,0,ocim,2294
 pajl,草ᴾ,0,pajl,2189
 rut,草ᴿ,0,rut,2193
-tragant,草ᵀ,0,tragant,2206
+tragant,草ᵀ,0,tragant,reverse-alias:20261220
 ulmari,草ᵁ,0,ulmari,2401
 cist,草ᶜ,0,cist,2194
 fle,草ᶠ,0,fle,reverse-alias:20261219
@@ -8352,6 +8365,7 @@ skorpiur,豆ˢ,0,skorpiur,5038
 astragal,豆ᴬ,0,astragal,5023
 baŭhini,豆ᴮ,0,bau^hini,457
 desmodi,豆ᴰ,0,desmodi,5017
+eritren,豆ᴱ,0,eritren,464
 guŝ,豆ᴳ,0,gus^,5009
 hedisar,豆ᴴ,0,hedisar,5018
 indigofer,豆ᴵ,0,indigofer,5024
@@ -8657,9 +8671,9 @@ konik,锥线,0,konik,8328
 klavikord,键弦,0,klavikord,10439
 lukan,锹甲,0,lukan,8497
 sterling,镑ˢ,0,sterling,7619
-binokl,镜ᴮ,0,binokl,3897
+binokl,镜ᴮ,0,binokl,reverse-alias:20261220
 lupe,镜ᴸ,0,lupe,3890
-monokl,镜ᴹ,0,monokl,3896
+monokl,镜ᴹ,0,monokl,reverse-alias:20261220
 reflektor,镜ᴿ,0,reflektor,3895
 teleskop,镜ᵀ,0,teleskop,reverse-alias:20261129
 estr,长ᴱ,0,estr,236

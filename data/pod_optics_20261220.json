@@ -1,0 +1,208 @@
+{
+  "revision": "pod-optics-20261220",
+  "changes": {
+    "pterokarp": {
+      "old": "木ᴾᴱ",
+      "current": "翅果"
+    },
+    "dipterokarp": {
+      "old": "木ᴰᵀ",
+      "current": "二ᴰᴵ翅果"
+    },
+    "tragant": {
+      "old": "草ᵀ",
+      "current": "胶ᵀ"
+    },
+    "monokl": {
+      "old": "镜ᴹ",
+      "current": "单镜"
+    },
+    "binokl": {
+      "old": "镜ᴮ",
+      "current": "二ᴮ镜"
+    },
+    "kopaifer": {
+      "old": "木ᴷᴼᴾ",
+      "current": "豆ᴷᴾ"
+    },
+    "karagan": {
+      "old": "木ᴷᴬᴿ",
+      "current": "豆ᴷᴳ"
+    },
+    "himene": {
+      "old": "木ᴴᴹ",
+      "current": "豆ᴴᴹ"
+    },
+    "sparti": {
+      "old": "木ˢᴬ",
+      "current": "豆ˢᴾ"
+    },
+    "cercid": {
+      "old": "木ᶜᴿ",
+      "current": "豆ᶜᴿ"
+    },
+    "delonik": {
+      "old": "木ᴰᴷ",
+      "current": "豆ᴰᴸ"
+    },
+    "eritren": {
+      "old": "木ᴱᴺ",
+      "current": "豆ᴱ"
+    },
+    "kolute": {
+      "old": "木ᴷᴼ",
+      "current": "豆ᴷᴼ"
+    },
+    "sofor": {
+      "old": "木ˢᶠ",
+      "current": "豆ˢᶠ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "木ᴾᴱ": "pterokarp",
+    "木ᴰᵀ": "dipterokarp",
+    "草ᵀ": "tragant",
+    "镜ᴹ": "monokl",
+    "镜ᴮ": "binokl",
+    "木ᴷᴼᴾ": "kopaifer",
+    "木ᴷᴬᴿ": "karagan",
+    "木ᴴᴹ": "himene",
+    "木ˢᴬ": "sparti",
+    "木ᶜᴿ": "cercid",
+    "木ᴰᴷ": "delonik",
+    "木ᴱᴺ": "eritren",
+    "木ᴷᴼ": "kolute",
+    "木ˢᶠ": "sofor"
+  },
+  "previous_revision": "resin-iz-20261220",
+  "retained": {
+    "kopaiv": "脂ᴷⱽ",
+    "spam": "废ˢ",
+    "simpati": "亲ˢ",
+    "trap": "菱ᵀ",
+    "bas^o": "蕉ᴮˢ̂",
+    "simetri": "称ˢ",
+    "gum": "胶ᴳᴹ",
+    "genist": "豆ᴳᴺ",
+    "bau^hini": "豆ᴮ",
+    "der": "豆ᴰᴿ",
+    "iz": "化",
+    "fab": "豆",
+    "gus^": "豆ᴳ",
+    "legumen": "豆ᴸ",
+    "pter": "翅",
+    "frukt": "果",
+    "mono": "单",
+    "spegul": "镜",
+    "karp": "鲤",
+    "but": "培",
+    "robini": "木ᴿᴵ",
+    "sarak": "木ˢᴿ",
+    "anagir": "木ᴬᴺ",
+    "cezalpini": "木ᶜᶻ",
+    "dalbergi": "木ᴰᴮ",
+    "hematoksil": "木ᴴᵀ",
+    "makeri": "木ᴹᴷ",
+    "miroksil": "木ᴹᴵᴿ",
+    "tipuan": "木ᵀᴵ"
+  },
+  "group_counts": {
+    "二ᴮ镜": [
+      0,
+      1
+    ],
+    "二ᴰᴵ翅果": [
+      0,
+      1
+    ],
+    "单镜": [
+      0,
+      1
+    ],
+    "木": [
+      232,
+      221
+    ],
+    "翅果": [
+      0,
+      1
+    ],
+    "胶": [
+      6,
+      7
+    ],
+    "草": [
+      336,
+      335
+    ],
+    "豆": [
+      38,
+      47
+    ],
+    "镜": [
+      8,
+      6
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {},
+  "rationale": {
+    "pterokarp": "属名のギリシャ語の pteron（翼）と karpos（果実）を翅・果に対応させ、翼のある果実を表す。魚の karp＝鲤 とは区別する。",
+    "dipterokarp": "二つの翼がある果実から、数の di-＝二ᴰᴵ と翅果を組み合わせる。フタバガキ属とマメ科の pterokarp は別属。",
+    "tragant": "トラガントゴムを表す。草よりも物質の性質が伝わる gum＝胶ᴳᴹ と共用し、上付きᵀは保つ。traganta gumo の各語にも対応させる。",
+    "monokl": "片眼鏡。mono- に单、片目用の光学器具に镜を当て、binokl と対にする。",
+    "binokl": "両眼用の眼鏡・双眼鏡。数を示す bi- の二ᴮと、光学器具を示す镜を組み合わせる。",
+    "kopaifer": "コパイバノキ属には丸い実に黒い種子と橙色の仮種皮が目立つ種があり、中国名の香漆豆属とも結び付く。樹脂 kopaiv＝脂ᴷⱽ と区別する。",
+    "karagan": "ムレスズメ属。細長い円筒形の莢（さや）が特徴で、熟すと開いて種子を飛ばす種もある。",
+    "himene": "Hymenaea 属。硬い莢と、食用にもなる種子の周りの果肉が特徴。中国名の孪叶豆属にも豆を含む。",
+    "sparti": "レダマ属。熟した莢が二つに裂け、らせん状に巻く様子が手掛かり。genist＝豆ᴳᴺともそろう。",
+    "cercid": "ハナズオウ属。平たい莢が長く残る。莢の形は、属名の由来とされる織機の杼（ひ）を思い出す手掛かりにもなる。",
+    "delonik": "ホウオウボク属。多数の種子を収める長く平たい丈夫な莢が目立つ。",
+    "eritren": "デイゴ属。種子の間でくびれる莢や、豆らしい形・色の種子が目立つ種類がある。",
+    "kolute": "Colutea 属。薄い莢が袋のように膨らむ。別名 vezikarbusto とも結び付く。",
+    "sofor": "クララ属。円柱形の莢が特徴で、数珠のように種子の間がくびれる種類もある。"
+  },
+  "references": {
+    "kopaifer・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A331514-2/general-information",
+    "karagan・長居植物園": "https://zukan.nagai-park.jp/official/20230421170843/",
+    "himene・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A22635-1/general-information",
+    "sparti・California Invasive Plant Council": "https://www.cal-ipc.org/resources/library/publications/ipcw/report79/",
+    "cercid・国際樹木学会": "https://www.treesandshrubsonline.org/articles/cercis/",
+    "delonik・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30339041-2/general-information",
+    "eritren・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30007957-2/general-information",
+    "kolute・Flora of China": "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=107734",
+    "sofor・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30012214-2/general-information"
+  },
+  "history": [
+    "7月10日に镜で共用した monokl と binokl に、片眼と両眼の違いを加える。11月14日の初回点検で木を支持した pterokarp は、語源と実の形を評価し直した。語源上の構成を漢字に示しても、辞書の語根分解は保つ。",
+    "マメ科18属のうち、莢や種子が目立つ9属で豆を共用する。豆は莢も表し、食用を示さない。残る9属は樹木の姿や材、花、樹脂などの手掛かりを引き続き木で表す。",
+    "simpati＝亲ˢ は好感を抱かせる形容詞の用法もある。共ˢ情 は引き続き比較し、今回は変更しない。",
+    "同じ表記は新版と固定旧版で読み分ける。翅果o は pterokarpo と pterfrukto、二ᴰᴵ翅果o は dipterokarpo と dipterfrukto、单镜o は monoklo と monospegulo、二ᴮ镜o は binoklo と bispegulo の順。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    }
+  }
+}
