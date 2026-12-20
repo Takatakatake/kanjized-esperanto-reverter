@@ -56,7 +56,7 @@ def test_html_recorded_source_and_edition_are_preserved(edition,mode):
 
 def test_current_revision_no_ownership_transfer_or_extra_edition():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
-    assert source['revision']=='trap-basho-20261220'
-    assert source['current_item_count']==10639 and source['current_csv_count']==11264
+    assert source['revision']=='resin-iz-20261220'
+    assert source['current_item_count']==10639 and source['current_csv_count']==11266
     assert source['reverse_only_aliases']['聪']=='inteligent'
     assert all(key not in source['ownership_transfers'] for key in ('智','智ᴵ','智ᴵᴳ','聪','淹'))
