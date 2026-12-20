@@ -1,0 +1,224 @@
+{
+  "revision": "seed-twelve-20261221",
+  "restored": [
+    "cercid",
+    "kolute",
+    "sparti"
+  ],
+  "changes": {
+    "koturn": {
+      "old": "鸟ᴷᴼᵀ",
+      "current": "野鸡ᴷ"
+    },
+    "pronom": {
+      "old": "代ᴾ",
+      "current": "代名"
+    },
+    "unison": {
+      "old": "同ᵁ",
+      "current": "同声"
+    },
+    "cinamom": {
+      "old": "木ᶜᴺ",
+      "current": "桂ᶜ"
+    },
+    "agrikultur": {
+      "old": "农ᴬᴷ",
+      "current": "农耕"
+    },
+    "anagir": {
+      "old": "木ᴬᴺ",
+      "current": "豆ᴬᴳ"
+    },
+    "sarak": {
+      "old": "木ˢᴿ",
+      "current": "豆ˢᴿ"
+    },
+    "robini": {
+      "old": "木ᴿᴵ",
+      "current": "豆ᴿ"
+    },
+    "sparti": {
+      "old": "豆ˢᴾ",
+      "current": "木ˢᴬ"
+    },
+    "kolute": {
+      "old": "豆ᴷᴼ",
+      "current": "木ᴷᴼ"
+    },
+    "cercid": {
+      "old": "豆ᶜᴿ",
+      "current": "木ᶜᴿ"
+    },
+    "strig": {
+      "old": "猫头鹰",
+      "current": "枭"
+    },
+    "otus": {
+      "old": "猫头鹰ᴼ",
+      "current": "枭ᴼ"
+    },
+    "noktu": {
+      "old": "猫头鹰ᴺ",
+      "current": "枭ᴺ"
+    },
+    "nikte": {
+      "old": "鸟ᴺᴷ",
+      "current": "枭ᴺᴷ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "鸟ᴷᴼᵀ": "koturn",
+    "代ᴾ": "pronom",
+    "同ᵁ": "unison",
+    "木ᶜᴺ": "cinamom",
+    "农ᴬᴷ": "agrikultur",
+    "木ᴬᴺ": "anagir",
+    "木ˢᴿ": "sarak",
+    "木ᴿᴵ": "robini",
+    "豆ˢᴾ": "sparti",
+    "豆ᴷᴼ": "kolute",
+    "豆ᶜᴿ": "cercid",
+    "猫头鹰": "strig",
+    "猫头鹰ᴼ": "otus",
+    "猫头鹰ᴺ": "noktu",
+    "鸟ᴺᴷ": "nikte"
+  },
+  "previous_revision": "but-simpati-20261220",
+  "retained": {
+    "bonazi": "野鸡",
+    "perdrik": "野鸡ᴾᴿ",
+    "sam": "同",
+    "son": "声",
+    "nom": "名",
+    "homofon": "同ᴴ声ᶠᴼ",
+    "kamfor": "樟",
+    "cinam": "桂",
+    "lau^r": "桂ᴸ",
+    "agr": "农",
+    "kultur": "耕",
+    "kopaifer": "豆ᴷᴾ",
+    "karagan": "豆ᴷᴳ",
+    "himene": "豆ᴴᴹ",
+    "delonik": "豆ᴰᴸ",
+    "eritren": "豆ᴱ",
+    "sofor": "豆ˢᶠ",
+    "fab": "豆",
+    "gus^": "豆ᴳ",
+    "legumen": "豆ᴸ",
+    "cezalpini": "木ᶜᶻ",
+    "dalbergi": "木ᴰᴮ",
+    "hematoksil": "木ᴴᵀ",
+    "makeri": "木ᴹᴷ",
+    "miroksil": "木ᴹᴵᴿ",
+    "tipuan": "木ᵀᴵ",
+    "simpati": "共ˢ情",
+    "but": "培"
+  },
+  "group_counts": {
+    "代": [
+      7,
+      6
+    ],
+    "代名": [
+      0,
+      1
+    ],
+    "农": [
+      2,
+      1
+    ],
+    "农耕": [
+      0,
+      1
+    ],
+    "同": [
+      5,
+      4
+    ],
+    "同声": [
+      0,
+      1
+    ],
+    "木": [
+      221,
+      220
+    ],
+    "枭": [
+      0,
+      4
+    ],
+    "桂": [
+      2,
+      3
+    ],
+    "猫头鹰": [
+      3,
+      0
+    ],
+    "野鸡": [
+      8,
+      9
+    ],
+    "鸟": [
+      108,
+      106
+    ]
+  },
+  "linked_reverse_forms": {
+    "耳猫头鹰": "orelstrig"
+  },
+  "retained_rationale": {},
+  "rationale": {
+    "koturn": "ウズラ属。キジ科の鳥をまとめる野鸡を perdrik（ヤマウズラ属）などと共用し、頭文字のᴷで区別する。飼育されるウズラも含む。",
+    "pronom": "代名詞。ラテン語 pronomen の「代わり」と「名」を示す。前置詞 pro から始まる複合語には分けず、pronom の一語根を保つ。",
+    "unison": "斉唱や斉奏で音をそろえることを同と声で示す。「異口同声」から、意見が一致する比喩も思い出せる。声は son と同じく楽器の音にも使う。",
+    "cinamom": "クスノキ属。シナモンの原料となる木を、香辛料の cinam＝桂 からたどれるようにする。樟の案も比べ、肉桂や桂皮とのつながりを優先した。属名にはᶜを付ける。",
+    "agrikultur": "農業。農地を耕す様子を agr＝农 と kultur＝耕 で示す。畜産を含む広い語義も保つ。agrokulturo＝农o耕o と区別し、agrikultur は一語根で扱う。",
+    "anagir": "Anagyris 属。大粒で硬く、つやのある種子を手掛かりにする。A. foetida には幅の広い腎形の粒がある。",
+    "sarak": "Saraca 属。平たく大きな種子が目を引く。S. asoca には一粒が長さ2〜3 cmの例がある。",
+    "robini": "ハリエンジュ属。ハリエンジュの種子は約5 mmの腎形で、斑入りの小さな豆を思わせる。属内には無地の粒もある。",
+    "sparti": "レダマ属。以前の決め手は莢の裂け方だった。小さな平たい種子だけでは他と区別しにくく、木に戻す。",
+    "kolute": "Colutea 属。袋のように膨らむのは莢の特徴で、種子の形からは連想しにくい。木に戻す。",
+    "cercid": "ハナズオウ属。枝に長く残る平たい莢を前回は重視した。粒だけを取り出したときの手掛かりは弱く、木に戻す。",
+    "strig": "フクロウ。梟の簡体字「枭」を、木の上にフクロウがとまっている姿として覚える。これは記憶の手掛かり。字源とは区別する。基本の strig には上付きを付けない。",
+    "otus": "ミミズク。フクロウを表す枭を strig と共用し、これまでの頭文字ᴼを保つ。orelstrigo＝耳枭o とも結び付く。",
+    "noktu": "コキンメフクロウ。枭に、旧表記の猫头鹰ᴺと同じᴺを付ける。nikte にも頭文字 n があるため、従来の読みを優先した。",
+    "nikte": "シロフクロウ。鳥一般を表す鸟から枭にそろえ、従来のᴺᴷを残す。複合語 neĝostrigo＝雪o枭o の接続の o も保つ。"
+  },
+  "references": {
+    "枭・漢典": "https://zdic.net/hans/%E6%9E%AD",
+    "7月26日のフクロウの記録": "_bio_final_existing_only_20260726.tsv#L349-L352"
+  },
+  "history": [
+    "7月26日の記録では、フクロウ科の otus と noktu を strig と同じ猫头鹰にそろえた。今回もこの関係を保ち、nikte を加えた4語根で「梟」の簡体字「枭」を共用する。木の上にフクロウがとまっている姿を思い浮かべると覚えやすい。これは字の形を利用した覚え方で、字源を説明するものではない。",
+    "前回比較したマメ科18属について、莢から取り出した種子の大きさ、形、色や模様に注目した。科名や莢の特徴だけでは豆を採用しない。ここでの豆は食べられることを示す印でもない。",
+    "anagir・sarak・robini を木から豆に移す。sparti・kolute・cercid は12月20日の改訂前の木と識別子を復帰させる。ほかの12属と、莢そのものを示す guŝ＝豆ᴳ は従来どおり。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    }
+  }
+}

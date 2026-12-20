@@ -81,6 +81,21 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # historical/custom sources keep their own mapping. They never become Monaco
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     aliases = (
+        ("koturn", "野鸡ᴷ", "鸟ᴷᴼᵀ", "20261221"),
+        ("pronom", "代名", "代ᴾ", "20261221"),
+        ("unison", "同声", "同ᵁ", "20261221"),
+        ("cinamom", "桂ᶜ", "木ᶜᴺ", "20261221"),
+        ("agrikultur", "农耕", "农ᴬᴷ", "20261221"),
+        ("anagir", "豆ᴬᴳ", "木ᴬᴺ", "20261221"),
+        ("sarak", "豆ˢᴿ", "木ˢᴿ", "20261221"),
+        ("robini", "豆ᴿ", "木ᴿᴵ", "20261221"),
+        ("sparti", "木ˢᴬ", "豆ˢᴾ", "20261221"),
+        ("kolute", "木ᴷᴼ", "豆ᴷᴼ", "20261221"),
+        ("cercid", "木ᶜᴿ", "豆ᶜᴿ", "20261221"),
+        ("strig", "枭", "猫头鹰", "20261221"),
+        ("otus", "枭ᴼ", "猫头鹰ᴼ", "20261221"),
+        ("noktu", "枭ᴺ", "猫头鹰ᴺ", "20261221"),
+        ("nikte", "枭ᴺᴷ", "鸟ᴺᴷ", "20261221"),
         ("simpati", "共ˢ情", "亲ˢ", "20261220"),
         ("pterokarp", "翅果", "木ᴾᴱ", "20261220"),
         ("dipterokarp", "二ᴰᴵ翅果", "木ᴰᵀ", "20261220"),
@@ -90,11 +105,8 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
         ("kopaifer", "豆ᴷᴾ", "木ᴷᴼᴾ", "20261220"),
         ("karagan", "豆ᴷᴳ", "木ᴷᴬᴿ", "20261220"),
         ("himene", "豆ᴴᴹ", "木ᴴᴹ", "20261220"),
-        ("sparti", "豆ˢᴾ", "木ˢᴬ", "20261220"),
-        ("cercid", "豆ᶜᴿ", "木ᶜᴿ", "20261220"),
         ("delonik", "豆ᴰᴸ", "木ᴰᴷ", "20261220"),
         ("eritren", "豆ᴱ", "木ᴱᴺ", "20261220"),
-        ("kolute", "豆ᴷᴼ", "木ᴷᴼ", "20261220"),
         ("sofor", "豆ˢᶠ", "木ˢᶠ", "20261220"),
         ("kopaiv", "脂ᴷⱽ", "木ᴷᴾ", "20261220"),
         ("spam", "废ˢ", "垃圾", "20261220"),
@@ -800,6 +812,15 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
             raise ValueError(f"Conflicting learner form {key}")
         rows.append({"kanji": key, "esperanto": reading, "priority": 0,
                      "source_root": reading, "source_line": "learner-form:20261219"})
+    # In the previous learner form of orelstrig, 耳猫 would match
+    # karakal before the reader reached the owl. Preserve the complete
+    # spelling in the current edition while leaving 耳猫 intact on its own.
+    if (owners.get("耳", {}).get("esperanto") != "orel"
+            or owners.get("猫头鹰", {}).get("esperanto") != "strig"
+            or "耳猫头鹰" in owners):
+        raise ValueError("Unexpected owner of the historical orelstrig spelling")
+    rows.append({"kanji": "耳猫头鹰", "esperanto": "orelstrig", "priority": 0,
+                 "source_root": "orelstrig", "source_line": "learner-form:20261221"})
     # Keep the old learner spelling of the rhino confined to this edition.
     if owners.get("犀", {}).get("esperanto") != "rinocer" or "鼻ᴿo角" in owners:
         raise ValueError("Unexpected owner of a rhinoceros spelling")

@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_seed_twelve import before_seed_twelve
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
@@ -19,7 +20,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_but_simpati(rows):
     forms = {root: (old, new) for root, old, new in BUT_SIMPATI_CASES}
     before = []
-    for row in rows:
+    for row in before_seed_twelve(rows):
         root = row["source_root"]
         if root in forms:
             prior, new = forms[root]
@@ -34,14 +35,14 @@ def before_but_simpati(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11281
+    assert len(rows) == 11294
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_but_simpati(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "6c6bc8110e0b8411e728f962faef3374e3a0511b8012972a599d29b99774504b"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "but-simpati-20261220"
+    assert meta["revision"] == "seed-twelve-20261221"
     raw = (app.ROOT / meta["but_simpati_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["but_simpati_manifest_sha256"]
     manifest = json.loads(raw)

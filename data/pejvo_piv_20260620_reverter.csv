@@ -1339,8 +1339,8 @@ filolog,爱ᶠ学家,0,filolog,9141
 patrologi,父学ᴸᴳ,0,patrologi,9819
 gingivit,牙肉炎ᵀ,0,gingivit,9234
 fizi,物理ᶠᴵ,0,fizi,4300
-noktu,猫头鹰ᴺ,0,noktu,5951
-otus,猫头鹰ᴼ,0,otus,5950
+noktu,猫头鹰ᴺ,0,noktu,reverse-alias:20261221
+otus,猫头鹰ᴼ,0,otus,reverse-alias:20261221
 aŭstralopitek,猴ᴬᵁ̆,0,au^stralopitek,7760
 raĵa,王ᴿᴶ̂,0,raj^a,2783
 ciklometr,环ᶜ计ᴹ,0,ciklometr,8953
@@ -1490,6 +1490,7 @@ cistopterid,羊齿ᶜˢ,0,cistopterid,6332
 pteraspidmorf,翅甲形ᴹ,0,pteraspidmorf,9929
 pteropod,翅足ᴾᴼ,0,pteropod,9931
 pteraspidmorf,翼甲形ᴹ,0,pteraspidmorf,reverse-alias:20261216
+orelstrig,耳猫头鹰,0,orelstrig,learner-form:20261221
 pubi,耻骨ᴾᴵ,0,pubi,6431
 enterit,肠ᴱ炎ᵀ,0,enterit,9385
 enteralgi,肠ᴱ痛ᴬ,0,enteralgi,9084
@@ -1812,7 +1813,7 @@ merluĉ,鱼ᴹᶜ̂,0,merluc^,1622
 perĉ,鱼ᴾᶜ̂,0,perc^,1575
 traĥin,鱼ᵀᴴ̂,0,trah^in,1652
 aŭk,鸟ᴬᵁ̆,0,au^k,1047
-koturn,鸟ᴷᴼᵀ,0,koturn,1151
+koturn,鸟ᴷᴼᵀ,0,koturn,reverse-alias:20261221
 krakt,鸟ᴷᴿᴬ,0,krakt,reverse-alias:20261220
 kurl,鸟ᴷᵁᴿ,0,kurl,1143
 ornitiski,鸟ᴼ坐骨,0,ornitiski,10453
@@ -2059,7 +2060,7 @@ intra,内ᴵᴿ,0,intra,114
 endokrin,内分泌,0,endokrin,6693
 militarist,军ᴹ家,0,militarist,10308
 legionel,军团菌,0,legionel,7815
-agrikultur,农ᴬᴷ,0,agrikultur,6095
+agrikultur,农ᴬᴷ,0,agrikultur,reverse-alias:20261221
 agronomi,农学ᴺ,0,agronomi,8739
 krest,冠ᴷˢ,0,krest,4508
 kalot,冠ᴷᴸ,0,kalot,4513
@@ -2602,7 +2603,7 @@ alternator,替具ᴬ,0,alternator,8767
 lund,月ᴸᴰ,0,lund,647
 dum,期ᴰᴹ,0,dum,123
 sasafras,木ˢˢ,0,sasafras,587
-sparti,木ˢᴬ,0,sparti,reverse-alias:20261220
+sparti,木ˢᴬ,0,sparti,531
 sorbus,木ˢᴮ,0,sorbus,530
 sapind,木ˢᴰ,0,sapind,529
 semekarp,木ˢᴱ,0,semekarp,588
@@ -2614,7 +2615,7 @@ simarub,木ˢᴹ,0,simarub,451
 strikn,木ˢᴺ,0,strikn,532
 strofant,木ˢᴼ,0,strofant,590
 spire,木ˢᴾ,0,spire,506
-sarak,木ˢᴿ,0,sarak,504
+sarak,木ˢᴿ,0,sarak,reverse-alias:20261221
 strob,木ˢᵀ,0,strob,reverse-alias:20261125
 sumak,木ˢᵁ,0,sumak,508
 sofor,木ˢᶠ,0,sofor,reverse-alias:20261220
@@ -2628,7 +2629,7 @@ azimen,木ᴬᴵ,0,azimen,437
 akebi,木ᴬᴷ,0,akebi,414
 albizi,木ᴬᴸ,0,albizi,430
 amirid,木ᴬᴹ,0,amirid,431
-anagir,木ᴬᴺ,0,anagir,432
+anagir,木ᴬᴺ,0,anagir,reverse-alias:20261221
 arktostafil,木ᴬᴼ,0,arktostafil,615
 artokarp,木ᴬᴾ,0,artokarp,562
 arali,木ᴬᴿ,0,arali,415
@@ -2707,7 +2708,7 @@ kokl,木ᴷᴷ,0,kokl,478
 kola,木ᴷᴸ,0,kola,369
 kumar,木ᴷᴹ,0,kumar,493
 kalun,木ᴷᴺ,0,kalun,490
-kolute,木ᴷᴼ,0,kolute,reverse-alias:20261220
+kolute,木ᴷᴼ,0,kolute,515
 kopaiv,木ᴷᴾ,0,kopaiv,reverse-alias:20261220
 kornus,木ᴷᴿ,0,kornus,371
 karite,木ᴷᵀ,0,karite,512
@@ -2767,7 +2768,7 @@ pistaci,木ᴾᶜ,0,pistaci,552
 paŭlovni,木ᴾⱽ,0,pau^lovni,582
 rusk,木ᴿˢ,0,rusk,484
 robur,木ᴿᴮ,0,robur,reverse-alias:20261127
-robini,木ᴿᴵ,0,robini,528
+robini,木ᴿᴵ,0,robini,reverse-alias:20261221
 ramn,木ᴿᴹ,0,ramn,483
 rambutan,木ᴿᵀ,0,rambutan,586
 rafi,木ᴿᶠ,0,rafi,reverse-alias:20261217
@@ -2789,8 +2790,8 @@ cedrel,木ᶜᴰ,0,cedrel,439
 ceratoni,木ᶜᴱ,0,ceratoni,reverse-alias:20261220
 cikas,木ᶜᴷ,0,cikas,421
 celtid,木ᶜᴸ,0,celtid,440
-cinamom,木ᶜᴺ,0,cinamom,461
-cercid,木ᶜᴿ,0,cercid,reverse-alias:20261220
+cinamom,木ᶜᴺ,0,cinamom,reverse-alias:20261221
+cercid,木ᶜᴿ,0,cercid,441
 celastr,木ᶜᵀ,0,celastr,460
 cercidifil,木ᶜᶠ,0,cercidifil,609
 cezalpini,木ᶜᶻ,0,cezalpini,598
@@ -2849,6 +2850,7 @@ flakurti,果ᶠᴸ,0,flakurti,1208
 framb,果ᶠᴹ,0,framb,1195
 fruktolog,果学家,0,fruktolog,9183
 fruktoz,果糖ᴼ,0,fruktoz,10388
+nikte,枭ᴺᴷ,0,nikte,1077
 skafald,架ˢᴷ,0,skafald,6370
 ĉarpent,架ᶜ̂,0,c^arpent,6369
 kameciparis,柏ᴷᴹ,0,kameciparis,616
@@ -3061,7 +3063,7 @@ skarlatin,猩红热,0,skarlatin,8404
 pekari,猪ᴾᴷ,0,pekari,2757
 eritroni,猪牙花,0,eritroni,8521
 feloid,猫ᶠᴰ,0,feloid,1739
-strig,猫头鹰,0,strig,5949
+strig,猫头鹰,0,strig,reverse-alias:20261221
 simfalang,猴ˢᴹ,0,simfalang,7758
 atel,猴ᴬᴸ,0,atel,7735
 aluat,猴ᴬᵀ,0,aluat,7740
@@ -4124,8 +4126,10 @@ predikativ,谓能ᴵ,0,predikativ,9909
 proverbolog,谚学家,0,proverbolog,9920
 spektrometr,谱计ᴹ,0,spektrometr,10027
 spektrograf,谱记ᴳ,0,spektrograf,10345
-sparti,豆ˢᴾ,0,sparti,531
+sparti,豆ˢᴾ,0,sparti,reverse-alias:20261221
+sarak,豆ˢᴿ,0,sarak,504
 sofor,豆ˢᶠ,0,sofor,505
+anagir,豆ᴬᴳ,0,anagir,432
 antilid,豆ᴬᴺ,0,antilid,5031
 apios,豆ᴬᴾ,0,apios,5028
 azuki,豆ᴬᶻ,0,azuki,5029
@@ -4138,7 +4142,7 @@ hedizar,豆ᴴᶻ,0,hedizar,5032
 karagan,豆ᴷᴳ,0,karagan,538
 klitori,豆ᴷᴸ,0,klitori,5033
 kampeĉ,豆ᴷᴹ,0,kampec^,5016
-kolute,豆ᴷᴼ,0,kolute,515
+kolute,豆ᴷᴼ,0,kolute,reverse-alias:20261221
 kopaifer,豆ᴷᴾ,0,kopaifer,575
 koronil,豆ᴷᴿ,0,koronil,5034
 krotalari,豆ᴷᵀ,0,krotalari,5040
@@ -4147,7 +4151,7 @@ lupen,豆ᴸᴾ,0,lupen,5013
 latir,豆ᴸᵀ,0,latir,6764
 leguminoz,豆ᴸᶻ,0,leguminoz,5025
 ononid,豆ᴼᴺ,0,ononid,5030
-cercid,豆ᶜᴿ,0,cercid,441
+cercid,豆ᶜᴿ,0,cercid,reverse-alias:20261221
 fazeolus,豆ᶠˢ,0,fazeolus,5036
 fenugrek,豆ᶠᴺ,0,fenugrek,5037
 fazeol,豆ᶠᶻ,0,fazeol,5007
@@ -4261,6 +4265,7 @@ barit,重晶石,0,barit,7762
 lami,野芝麻,0,lami,7325
 vici,野豌豆,0,vici,8147
 alektor,野鸡ᴬ,0,alektor,1105
+koturn,野鸡ᴷ,0,koturn,1151
 poliplektr,野鸡ᴾ,0,poliplektr,1134
 tetra,野鸡ᵀ,0,tetra,6432
 urogal,野鸡ᵁ,0,urogal,6434
@@ -4591,7 +4596,7 @@ menur,鸟ᴹᴺ,0,menur,1034
 merop,鸟ᴹᴾ,0,merop,1035
 merĝ,鸟ᴹᴿ,0,merg^,reverse-alias:20261213
 motacil,鸟ᴹᵀ,0,motacil,1031
-nikte,鸟ᴺᴷ,0,nikte,1077
+nikte,鸟ᴺᴷ,0,nikte,reverse-alias:20261221
 numeni,鸟ᴺᴹ,0,numeni,1096
 nucifrag,鸟ᴺᶜ,0,nucifrag,reverse-alias:20261220
 neofron,鸟ᴺᶠ,0,neofron,reverse-alias:20261218
@@ -4903,7 +4908,8 @@ heteronomi,他律,0,heteronomi,9298
 surogat,代ˢ,0,surogat,109
 era,代ᴱ,0,era,107
 generaci,代ᴳ,0,generaci,106
-pronom,代ᴾ,0,pronom,105
+pronom,代ᴾ,0,pronom,reverse-alias:20261221
+pronom,代名,0,pronom,105
 algebr,代数,0,algebr,6641
 metabol,代谢,0,metabol,6713
 edikt,令ᴱ,0,edikt,2044
@@ -5179,6 +5185,7 @@ oficir,军官,0,oficir,5886
 kep,军帽,0,kep,8077
 furier,军需,0,furier,8143
 kolĥoz,农社,0,kolh^oz,7792
+agrikultur,农耕,0,agrikultur,6095
 pesticid,农药,0,pesticid,7236
 diadem,冠ᴰ,0,diadem,4512
 mitr,冠ᴹ,0,mitr,4510
@@ -5509,8 +5516,9 @@ suspensori,吊带,0,suspensori,7950
 asimil,同ᴬ,0,asimil,949
 homo,同ᴴ,0,homo,947
 ident,同ᴵ,0,ident,948
-unison,同ᵁ,0,unison,950
+unison,同ᵁ,0,unison,reverse-alias:20261221
 homotop,同伦,0,homotop,8098
+unison,同声,0,unison,950
 gej,同性,0,gej,8436
 simultan,同时,0,simultan,7780
 komplic,同谋,0,komplic,8298
@@ -6621,6 +6629,8 @@ jujub,枣ᴶ,0,jujub,5611
 zizif,枣ᶻ,0,zizif,5612
 pistol,枪ᴾ,0,pistol,6530
 negund,枫ᴺ,0,negund,523
+noktu,枭ᴺ,0,noktu,5951
+otus,枭ᴼ,0,otus,5950
 stabl,架ˢ,0,stabl,6368
 trus,架ᵀ,0,trus,6367
 stip,柄ˢ,0,stip,7511
@@ -6692,6 +6702,7 @@ deklinaci,格ᴰ,0,deklinaci,3421
 latis,格ᴸ,0,latis,3420
 maksim,格言,0,maksim,8178
 laŭr,桂ᴸ,0,lau^r,5602
+cinamom,桂ᶜ,0,cinamom,461
 fram,框ᶠ,0,fram,3981
 arkiv,档ᴬ,0,arkiv,3774
 briĝ,桥牌,0,brig^,7997
@@ -8374,6 +8385,7 @@ kiker,豆ᴷ,0,kiker,5012
 legumen,豆ᴸ,0,legumen,5008
 melilot,豆ᴹ,0,melilot,5019
 onobrik,豆ᴼ,0,onobrik,5020
+robini,豆ᴿ,0,robini,528
 trigonel,豆ᵀ,0,trigonel,5039
 uleks,豆ᵁ,0,uleks,5014
 citiz,豆ᶜ,0,citiz,5011
@@ -10091,6 +10103,7 @@ branĉ,枝,0,branĉ,2941
 daktil,枣,0,daktil,5610
 fusil,枪,0,fusil,6529
 acer,枫,0,acer,7151
+strig,枭,0,strig,5949
 velk,枯,0,velk,4439
 rak,架,0,rak,6366
 ans,柄,0,ans,7510
