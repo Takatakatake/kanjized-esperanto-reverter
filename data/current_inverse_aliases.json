@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261219-v5",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "kokolit-four-20261220",
-  "current_csv_sha256": "4576acfe86a57d5a33d4c956cee1d53264ffbbfc99b5ff97dec61a809f9218a7",
+  "dictionary_revision": "trap-basho-20261220",
+  "current_csv_sha256": "360428f88e7d8e904e98c03be3c919c017b3a07b0b5e5261327f08e23d242060",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
