@@ -257,7 +257,12 @@ _THUJA_NOUNS = {
     for part in ("an", "ol", "on")
     for ending in ("o", "oj", "on", "ojn")
 }
-_WHOLE_WORD_READINGS = {**_CHEMICAL_WORDS, **_THUJA_NOUNS}
+# The chemical adjective is distinct from agricultural 培具 and the
+# existing 丁基水ᴴ氧 entry. Restrict the four readings to whole words.
+_BUTYL_ADJECTIVES = {
+    "丁基" + ending: "butil" + ending for ending in ("a", "aj", "an", "ajn")
+}
+_WHOLE_WORD_READINGS = {**_CHEMICAL_WORDS, **_THUJA_NOUNS, **_BUTYL_ADJECTIVES}
 
 
 def _attached(text: str, pos: int) -> bool:

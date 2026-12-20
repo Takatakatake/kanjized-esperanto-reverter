@@ -1,0 +1,82 @@
+{
+  "revision": "but-simpati-20261220",
+  "changes": {
+    "simpati": {
+      "old": "亲ˢ",
+      "current": "共ˢ情"
+    }
+  },
+  "safe_reverse_aliases": {
+    "亲ˢ": "simpati"
+  },
+  "previous_revision": "pod-optics-20261220",
+  "retained": {
+    "kar": "亲",
+    "intim": "亲ᴵ",
+    "parenc": "亲ᴾ",
+    "sin": "怀",
+    "simi": "猿",
+    "simpat": "交感",
+    "simetri": "称ˢ",
+    "simbioz": "共生",
+    "sinkron": "共ˢ时ᴷ",
+    "sinonim": "共ˢ名ᴼ",
+    "pati": "情",
+    "apati": "无ᴬ情",
+    "antipati": "反ᴬᴺ情",
+    "telepati": "远情",
+    "kompat": "怜",
+    "mal": "反",
+    "but": "培",
+    "buton": "扣"
+  },
+  "group_counts": {
+    "亲": [
+      4,
+      3
+    ],
+    "共ˢ情": [
+      0,
+      1
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {},
+  "rationale": {
+    "simpati": "好感や共感を抱くことを、ギリシャ語で「共に」を表す syn-（p の前で sym-）と感情を表す pathos に沿って共ˢと情で示す。sinkron・sinonim の共ˢを引き継ぎ、antipati・apati・telepati と情を共用する。"
+  },
+  "references": {
+    "simpati・ReVo": "https://reta-vortaro.de/revo/art/simpat.html",
+    "sympathy・語源": "https://www.etymonline.com/word/sympathy"
+  },
+  "history": [
+    "7月19日の病名・療法の点検では、感情を表す語と親しみを表す simpati は従前のまま残した。前回は人柄の好ましさを表す simpatia や手紙の結び simpatie via にも合う亲ˢを比較のために維持した。今回、語源と関連語の対応を優先して共ˢ情を採用した。好感を抱かせる意味も含む。",
+    "独立語根 simpati の分解と既存の注釈を保つ。ˢ は共の識別子とし、全体に別の印を足さない。旧亲ˢは引き続き simpati 用に確保する。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    }
+  }
+}
