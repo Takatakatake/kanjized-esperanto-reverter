@@ -39,7 +39,7 @@ CONTROL_READINGS = {
     '传ᵀo': 'transmisio',
     '遗传o': 'genetiko',
     '棉ᴳᴷo': '棉ᴳᴷo',
-    '柏ᴷᴹo': '柏ᴷᴹo',
+    '柏ᴷᴹᴺo': '柏ᴷᴹᴺo',
     '蝠ᴰᴷo': '蝠ᴰᴷo',
     '水苏ˢˢᴮo': 'akv苏ˢˢᴮo',
     '草ˢᵀᴬᴷo': '草ˢᵀᴬᴷo',
@@ -58,6 +58,8 @@ def test_approved_five_in_edition_and_downloads(edition):
         indexes.append(app.build_mapping_index(records))
 
     expected = dict(CONTROL_READINGS)
+    # The current edition assigns the full KM identifier to kameciparis.
+    expected['柏ᴷᴹo'] = 'kamecipariso' if edition == CURRENT else '柏ᴷᴹo'
     for root, earlier, current, legacy_reading in CASES:
         for ending in ENDINGS:
             expected[earlier + ending] = root + ending
