@@ -598,13 +598,13 @@ def convert_kanji_esperanto_to_alphabet(text: str, mapping: MappingIndex) -> str
             if replacement is None:
                 continue
             # The earlier learner form also reads rin + o + angul. Prefer
-            # rinocer only as a complete rhino word or family name, including
+            # rinocer only as a standalone root, word or family name, including
             # when the current dictionary is exported and reloaded.
             if (substring == "鼻ᴿo角" and replacement == "rinocer"
                     and mapping.by_length.get(1, {}).get("犀") == "rinocer"):
                 ending = _RHINO_FORM_END.match(text, end)
-                if (_attached(text, i - 1) or not ending
-                        or _attached(text, ending.end())):
+                word_end = ending.end() if ending else end
+                if _attached(text, i - 1) or _attached(text, word_end):
                     continue
             # Restrict whole-word aliases even after exporting and reloading
             # the effective CSV. Keep custom owners and longer matches intact.

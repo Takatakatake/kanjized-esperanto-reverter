@@ -70,7 +70,7 @@ def test_editions_and_all_exported_dictionary_formats():
                     assert convert(old + ending, mapping) == root + ending
                     if sid == CURRENT:
                         assert convert(new + ending, mapping) == root + ending
-            for ending in ("o", "oj", "on", "ojn", "a", "aj", "an", "ajn", "e", "en", "科ᴱoj", "科ᴱojn"):
+            for ending in ("", "o", "oj", "on", "ojn", "a", "aj", "an", "ajn", "e", "en", "科ᴱoj", "科ᴱojn"):
                 tail = ending.replace("科ᴱ", "ed")
                 assert convert("犀" + ending, mapping) == "rinocer" + tail
                 prior = "rinocer" if sid == CURRENT else "rinoangul"
@@ -79,5 +79,5 @@ def test_editions_and_all_exported_dictionary_formats():
                 assert convert("角 角ᴷ 鼻ᴿ 犀 犀ᵀ 名", mapping) == "angul korn rin rinocer tapir nom"
                 assert convert("胃ᴳo学ᴺo 胃ᴳo学ᴺᴼo 胃ᴳ学ᴺᴼo", mapping) == "gastronomio gastronomo gastronomo"
                 assert convert("  鼻ᴿo角o, 鼻ᴿo角科ᴱoj!\n", mapping) == "  rinocero, rinoceredoj!\n"
-                for text in ("x鼻ᴿo角o", "鼻ᴿo角ab", "鼻ᴿo角ᴷo", "鼻ᴿo角o-x", "鼻ᴿo角oĉ", "鼻ᴿo角科ᴱojnz"):
+                for text in ("x鼻ᴿo角o", "x鼻ᴿo角", "鼻ᴿo角b", "鼻ᴿo角ab", "鼻ᴿo角ᴷo", "鼻ᴿo角o-x", "鼻ᴿo角oĉ", "鼻ᴿo角科ᴱojnz"):
                     assert "rinocer" not in convert(text, mapping)
