@@ -36,14 +36,14 @@ def before_resin_iz(rows):
 
 def test_two_changes_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11280
+    assert len(rows) == 11281
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_resin_iz(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "360428f88e7d8e904e98c03be3c919c017b3a07b0b5e5261327f08e23d242060"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "pod-optics-20261220"
+    assert meta["revision"] == "but-simpati-20261220"
     raw = (app.ROOT / meta["resin_iz_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["resin_iz_manifest_sha256"]
     manifest = json.loads(raw)

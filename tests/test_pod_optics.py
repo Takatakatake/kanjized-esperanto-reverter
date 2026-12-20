@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_but_simpati import before_but_simpati
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
@@ -32,7 +33,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_pod_optics(rows):
     forms = {root: (old, new) for root, old, new in POD_OPTICS_CASES}
     before = []
-    for row in rows:
+    for row in before_but_simpati(rows):
         root = row["source_root"]
         if root in forms:
             prior, new = forms[root]
@@ -47,14 +48,14 @@ def before_pod_optics(rows):
 
 def test_fourteen_changes_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11280
+    assert len(rows) == 11281
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_pod_optics(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "015bdcb84d1ed548902eef22903263927d34cc6fb2b932cf6fb28fba359f01d3"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "pod-optics-20261220"
+    assert meta["revision"] == "but-simpati-20261220"
     raw = (app.ROOT / meta["pod_optics_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["pod_optics_manifest_sha256"]
     manifest = json.loads(raw)

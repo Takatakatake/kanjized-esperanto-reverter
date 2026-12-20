@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "pod-optics-20261220",
+  "revision": "but-simpati-20261220",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "b3df150be0bd0812bd364d05773eb9c2335cd7e47b7716c666c226ffe895b40d",
+  "monaco_all_sha256": "34ff7c23802302242270cd1cef238cefe8c3c48575f91ce0744973a0a247309c",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "77743b87b9a494b0b05a7a916c41c916273d1ae7b76ead2d6d11602906996bb0",
+  "canonical_sidecar_sha256": "7c7c24adeeeb6f8179adb1cf87cdc561eb5bd8a0e41eda5f5ac14da48d7491e4",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2752,10 +2752,14 @@
     "sofor": {
       "old": "木ˢᶠ",
       "current": "豆ˢᶠ"
+    },
+    "simpati": {
+      "old": "亲ˢ",
+      "current": "共ˢ情"
     }
   },
-  "current_csv_sha256": "6c6bc8110e0b8411e728f962faef3374e3a0511b8012972a599d29b99774504b",
-  "current_snippet_csv_sha256": "0f0919f5530dfc2834937606441a59c7ef6438e1f5a2d9b9a4117a64ed2d5cf2",
+  "current_csv_sha256": "ec838f7e5df291c8cc84144f7b08edab89f37f452d7ce6182aff2dbc8fcba1b1",
+  "current_snippet_csv_sha256": "0916b59859c92a3f472a099e38d06956967f8572d282e5b6bdb17c102510e137",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -3382,13 +3386,14 @@
     "木ᴰᴷ": "delonik",
     "木ᴱᴺ": "eritren",
     "木ᴷᴼ": "kolute",
-    "木ˢᶠ": "sofor"
+    "木ˢᶠ": "sofor",
+    "亲ˢ": "simpati"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11280,
+  "current_csv_count": 11281,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -3645,7 +3650,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "df8522c37557909676f43dbe7ce61115a78eab10",
+  "canonical_source_commit": "7d6b48dea86d07aedf97441c656ca085e19a15c8",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -3773,5 +3778,7 @@
   "resin_iz_manifest": "data/resin_iz_20261220.json",
   "resin_iz_manifest_sha256": "f8cbf37857f1328535b32e58ac0d633653c9a2cb1a72ec5f59862a86852f67a6",
   "pod_optics_manifest": "data/pod_optics_20261220.json",
-  "pod_optics_manifest_sha256": "0f87b6193f4de825fb9a84a92ef219eb0b7face09fee559cbcde01a5b36166b8"
+  "pod_optics_manifest_sha256": "0f87b6193f4de825fb9a84a92ef219eb0b7face09fee559cbcde01a5b36166b8",
+  "but_simpati_manifest": "data/but_simpati_20261220.json",
+  "but_simpati_manifest_sha256": "850bb4944fee624c03033a9edbd123d2959011c72cd10bc8ea328ea55d04f65f"
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "current-compound-inverse-20261219-v5",
+  "revision": "current-compound-inverse-20261220-v6",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "pod-optics-20261220",
-  "current_csv_sha256": "6c6bc8110e0b8411e728f962faef3374e3a0511b8012972a599d29b99774504b",
+  "dictionary_revision": "but-simpati-20261220",
+  "current_csv_sha256": "ec838f7e5df291c8cc84144f7b08edab89f37f452d7ce6182aff2dbc8fcba1b1",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
@@ -152,6 +152,22 @@
     {
       "kanji": "侧柏onojn",
       "esperanto": "tujonojn"
+    },
+    {
+      "kanji": "丁基a",
+      "esperanto": "butila"
+    },
+    {
+      "kanji": "丁基aj",
+      "esperanto": "butilaj"
+    },
+    {
+      "kanji": "丁基an",
+      "esperanto": "butilan"
+    },
+    {
+      "kanji": "丁基ajn",
+      "esperanto": "butilajn"
     }
   ],
   "reason": "Restore the approved observed compound renderings with a unique active original spelling, without changing forward output, assignments, identifiers, canonical CSV bytes, or existing full-key ownership. Keep the independently approved earlier supplements.",

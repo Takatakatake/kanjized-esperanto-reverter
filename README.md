@@ -1,3 +1,7 @@
+## 2026-12-20 · simpati・but
+
+新版では共ˢ情と以前の亲ˢをどちらも simpati に復元します。丁基a・丁基aj・丁基an・丁基ajn は独立した形容詞の場合だけ butila・butilaj・butilan・butilajn に戻します。土寄せ具の培具、ボタンの扣、丁基水ᴴ氧の読みを保ちます。
+
 ## 2026-12-20 · 翅果・胶・镜・豆
 
 新版は翅果・二ᴰᴵ翅果・胶ᵀ・单镜・二ᴮ镜と、豆を使う9属を更新しました。旧表記も復元できます。翅果o、二ᴰᴵ翅果o、单镜o、二ᴮ镜o を pterfrukto、dipterfrukto、monospegulo、bispegulo と読むときは固定旧版を選んでください。
