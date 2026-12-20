@@ -193,6 +193,12 @@ def test_current_manifest_downloads_and_group_descriptions():
     assert set(manifest['documentation_only_changes']) & particles_poaceae['changes'].keys() == poaceae_ids.keys()
     assert particles_poaceae['group_counts']['草'] == [361, 340]
     assert particles_poaceae['group_counts']['禾'] == [9, 30]
+    antlion_path = app.ROOT / source['antlion_four_manifest']
+    assert hashlib.sha256(antlion_path.read_bytes()).hexdigest() == source['antlion_four_manifest_sha256']
+    antlion = json.loads(antlion_path.read_bytes())
+    antlion_ids = {'partenocis': ('葡', 'p'), 'litops': ('生石花', 'なし')}
+    assert set(manifest['documentation_only_changes']) & antlion['changes'].keys() == antlion_ids.keys()
+    assert antlion['group_counts']['草'] == [340, 338]
     for root in manifest['documentation_only_changes']:
         expected = latest['expected_target_items'].get(root, manifest['expected_target_items'][root])
         if root in plants['expected_target_items']:
@@ -224,7 +230,8 @@ def test_current_manifest_downloads_and_group_descriptions():
         body = expected['body']
         before_kanji = expected['kanji']
         for update, identifiers in ((reviewed, new_plant_ids), (later, {'tazet': ('水仙', 't')}),
-                                   (newest, {'pecaj': ('白菜', 'なし')}), (eleven, {}), (three, {}), (eight, {'eglanteri': ('玫', 'e')}), (moth, {'martagon': ('百合', 'm'), 'dioskore': ('薯', 'd')}), (mushroom, {}), (weather, {}), (weather_now, {}), (beetle_grass_espalier, {'cimbopogon': ('香茅', 'cm')}), (reviewed_invertebrates, {}), (reviewed_nine, {}), (smilodont_parlament, {}), (taksodi, {}), (ksestobi, {}), (sorp_six, {'pulmonari': ('肺草', 'なし')}), (biont_four, {'verbezen': ('菊', 'vz')}), (grouse, {'manihot': ('薯', 'mh')}), (anti_bio, {}), (grass_nine, grass_ids), (particles_poaceae, poaceae_ids)):
+                                   (newest, {'pecaj': ('白菜', 'なし')}), (eleven, {}), (three, {}), (eight, {'eglanteri': ('玫', 'e')}), (moth, {'martagon': ('百合', 'm'), 'dioskore': ('薯', 'd')}), (mushroom, {}), (weather, {}), (weather_now, {}), (beetle_grass_espalier, {'cimbopogon': ('香茅', 'cm')}), (reviewed_invertebrates, {}), (reviewed_nine, {}), (smilodont_parlament, {}), (taksodi, {}), (ksestobi, {}), (sorp_six, {'pulmonari': ('肺草', 'なし')}), (biont_four, {'verbezen': ('菊', 'vz')}), (grouse, {'manihot': ('薯', 'mh')}), (anti_bio, {}), (grass_nine, grass_ids), (particles_poaceae, poaceae_ids),
+                                   (antlion, antlion_ids)):
             if root in identifiers:
                 assert body == update['changes'][root]['old']
                 body = update['changes'][root]['current']
