@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_kokolit_four import before_kokolit_four
 
 import esperanto_converter as app
 
@@ -22,7 +23,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_rhino_six(rows):
     forms = {root: (old, new) for root, old, new in RHINO_SIX_CASES}
     before = []
-    for row in rows:
+    for row in before_kokolit_four(rows):
         root = row["source_root"]
         if row["kanji"] == "鼻ᴿo角":
             assert row["source_line"] == "learner-form:20261220"
@@ -41,14 +42,14 @@ def before_rhino_six(rows):
 
 def test_six_changes_and_old_learner_form():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11257
+    assert len(rows) == 11262
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_rhino_six(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "cfad69c73f906fe221e38e0bbc990babca27b5159aa979be6d58bf69a4b41e9f"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "rhino-six-20261220"
+    assert meta["revision"] == "kokolit-four-20261220"
     raw = (app.ROOT / meta["rhino_six_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["rhino_six_manifest_sha256"]
     manifest = json.loads(raw)

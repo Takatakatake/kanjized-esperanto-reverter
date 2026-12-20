@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "rhino-six-20261220",
+  "revision": "kokolit-four-20261220",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "1cdb4bd8eb9b72afac2abb5dcc7d900835a2f262cfcca50894a382efb566b8b3",
+  "monaco_all_sha256": "2fb8f6b1b9a8ea75b31b63811e0aef4907f5b139f197bca16c9159b8f218e90d",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "c8f67e9dd38eacc184bb9ffcc771e95f1443908538c94c372c0590b2c330e92a",
+  "canonical_sidecar_sha256": "df6eff09d1a0ca6427e74fedcc36a0af3cf04e58949496aae24fee0281f4f662",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2664,10 +2664,26 @@
     "gastronomi": {
       "old": "烹ᴳ",
       "current": "胃ᴳ学ᴺ"
+    },
+    "kokolit": {
+      "old": "颗石",
+      "current": "粒石ᴸᵀ"
+    },
+    "anakardi": {
+      "old": "木ᴬᴺᴬᴷ",
+      "current": "腰果ᴬᴺ"
+    },
+    "bau^hini": {
+      "old": "木ᴮᵁ̆",
+      "current": "豆ᴮ"
+    },
+    "der": {
+      "old": "木ᴰ",
+      "current": "豆ᴰᴿ"
     }
   },
-  "current_csv_sha256": "4bae174941d8e28e87536f61c4272d5317eebbef60451e7b5e8bdf427dc87d4f",
-  "current_snippet_csv_sha256": "d7933f528e49892e52302e31aec3d74f026df9c9307151925d470af22fc1a4ef",
+  "current_csv_sha256": "4576acfe86a57d5a33d4c956cee1d53264ffbbfc99b5ff97dec61a809f9218a7",
+  "current_snippet_csv_sha256": "a982ea211bf5b1ffd7d8580126b2304ef8320ead1dc48225c955bdd451c4da5d",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -3272,13 +3288,17 @@
     "鸟ᴾᴵ": "pirokorak",
     "鸟ᴷᴿᴬ": "krakt",
     "木ᴷᴬᴹᴱ": "kameciparis",
-    "烹ᴳ": "gastronomi"
+    "烹ᴳ": "gastronomi",
+    "颗石": "kokolit",
+    "木ᴬᴺᴬᴷ": "anakardi",
+    "木ᴮᵁ̆": "bau^hini",
+    "木ᴰ": "der"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11257,
+  "current_csv_count": 11262,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -3535,7 +3555,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "538dff566d20234b2e889ccab3c471501cd29044",
+  "canonical_source_commit": "9bdfc05f6c5125a3de2200d9335ed1e93080f0b4",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -3639,5 +3659,7 @@
   "antlion_four_manifest": "data/antlion_four_20261220.json",
   "antlion_four_manifest_sha256": "06093bc541daf8a84f40938559c8765ce04d8d985fb760c7f8d05916147316f6",
   "rhino_six_manifest": "data/rhino_six_20261220.json",
-  "rhino_six_manifest_sha256": "514ad44b935015dca5fd06e67f9a2af2938565019c5a7cb665736b5f6aee24ab"
+  "rhino_six_manifest_sha256": "514ad44b935015dca5fd06e67f9a2af2938565019c5a7cb665736b5f6aee24ab",
+  "kokolit_four_manifest": "data/kokolit_four_20261220.json",
+  "kokolit_four_manifest_sha256": "257d4f0934bfe247ecd93bd4a9770c2f4774637e67b4e3330cb2a238763ae486"
 }

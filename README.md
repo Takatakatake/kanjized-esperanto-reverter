@@ -1,3 +1,7 @@
+## 2026-12-20 · 粒石ᴸᵀ・腰果ᴬᴺ・豆ᴮ・豆ᴰᴿ
+
+新版では kokolit＝粒石ᴸᵀ、anakardi＝腰果ᴬᴺ、baŭhini＝豆ᴮ、der＝豆ᴰᴿ を採用しました。従来の4表記も読み取れます。a气候化i と 气候化i は aklimatizi、调ᴷi は klimatizi に戻ります。
+
 ## 2026-12-20 · 鸦・柏・胃ᴳ学ᴺ・犀
 
 新版では nucifrag＝鸦ᴺ、perisore＝鸦ᴾ、pirokorak＝鸦ᴾᴷ、krakt＝鸦ᴷᴷ、kameciparis＝柏ᴷᴹ、gastronomi＝胃ᴳ学ᴺ を採用しました。従来の6表記も読み取れます。犀o と 犀科ᴱoj は rinocero と rinoceredoj に戻ります。新版では旧表記の 鼻ᴿo角o と 鼻ᴿo角科ᴱoj もそれぞれ同じ語として復元します。固定旧版での読みは従来どおり rinoangulo と rinoanguledoj です。
