@@ -1,0 +1,73 @@
+{
+  "revision": "trap-basho-20261220",
+  "changes": {
+    "trap": {
+      "old": "草ᵀᴾ",
+      "current": "菱ᵀ"
+    },
+    "bas^o": {
+      "old": "草ᴮˢ̂",
+      "current": "蕉ᴮˢ̂"
+    }
+  },
+  "safe_reverse_aliases": {
+    "草ᵀᴾ": "trap",
+    "草ᴮˢ̂": "bas^o"
+  },
+  "previous_revision": "kokolit-four-20261220",
+  "retained": {
+    "romb": "菱",
+    "lozang^": "菱ᴸ",
+    "ortoromb": "直角菱",
+    "romboedr": "菱面ᴱ",
+    "banan": "蕉",
+    "pizang": "蕉ᴾ",
+    "spam": "垃圾",
+    "simetri": "称ˢ",
+    "kokolit": "粒石ᴸᵀ",
+    "anakardi": "腰果ᴬᴺ",
+    "bau^hini": "豆ᴮ",
+    "der": "豆ᴰᴿ",
+    "aklimatiz": "气候化",
+    "klimatiz": "调ᴷ",
+    "kuriterapi": "kuri疗"
+  },
+  "group_counts": {
+    "草": [
+      338,
+      336
+    ],
+    "菱": [
+      2,
+      3
+    ],
+    "蕉": [
+      2,
+      3
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {},
+  "rationale": {
+    "trap": "7月12日には植物を示す草を選んだ。今回は和名の菱と中国語の菱属、葉の菱形を一字で結びつけられる点を優先。romb＝菱、lozanĝ＝菱ᴸと共用し、ヒシ属は菱ᵀで区別する。",
+    "bas^o": "バショウ（Musa basjoo）はバナナの仲間。日本語の芭蕉、中国語の芭蕉属を連想できる蕉を banan、pizang と共用する。6画増えるが芭を追加せず、識別子ᴮˢ̂はそのまま保つ。"
+  },
+  "references": {
+    "中国植物志・菱属": "https://www.iplant.cn/z/frps/1454",
+    "熊本大学・ヒシ": "https://www.pharm.kumamoto-u.ac.jp/gcnrs/facility/medicinal_plant_garden/flower/2018/09/post_28.html"
+  },
+  "history": [
+    "7月22日の判断を継ぎ、修道会員の trapano は trap员o。baŝoo はバショウ、Baŝoo は人名の読みを守り、baŝo（防水シート）と区別する。",
+    "漢字の適否を語義、語形、字形、共用と画数から判断し、逆変換の難易度を採否や順位に含めない。旧表記の復元は変換処理で対応する。spam の改訂は保留。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    }
+  }
+}

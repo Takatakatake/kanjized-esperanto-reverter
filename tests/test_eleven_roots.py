@@ -38,7 +38,7 @@ def before_eleven_roots(rows):
 
 def test_complete_dictionary_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf8"))))
-    assert len(rows) == 11262
+    assert len(rows) == 11264
     prior = before_eleven_roots(rows)
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")

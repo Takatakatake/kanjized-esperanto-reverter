@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_trap_basho import before_trap_basho
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
@@ -22,7 +23,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_kokolit_four(rows):
     forms = {root: (old, new) for root, old, new in KOKOLIT_FOUR_CASES}
     before = []
-    for row in rows:
+    for row in before_trap_basho(rows):
         root = row["source_root"]
         if row["kanji"] == "a气候化":
             assert row["source_line"] == "learner-form:20261220"
@@ -41,14 +42,14 @@ def before_kokolit_four(rows):
 
 def test_four_changes_and_old_learner_form():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11262
+    assert len(rows) == 11264
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_kokolit_four(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "4bae174941d8e28e87536f61c4272d5317eebbef60451e7b5e8bdf427dc87d4f"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "kokolit-four-20261220"
+    assert meta["revision"] == "trap-basho-20261220"
     raw = (app.ROOT / meta["kokolit_four_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["kokolit_four_manifest_sha256"]
     manifest = json.loads(raw)

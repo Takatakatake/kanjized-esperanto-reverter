@@ -1604,7 +1604,7 @@ atripl,草ᴬᵀᴿ,0,atripl,2223
 aŭbrieti,草ᴬᵁ̆,0,au^brieti,2455
 alĉemil,草ᴬᶜ̂,0,alc^emil,2237
 azar,草ᴬᶻᴬ,0,azar,2212
-baŝo,草ᴮˢ̂,0,bas^o,2275
+baŝo,草ᴮˢ̂,0,bas^o,reverse-alias:20261220
 eŝolzi,草ᴱˢ̂,0,es^olzi,2356
 eki,草ᴱᴷᴵ,0,eki,2211
 glaŭci,草ᴳᵁ̆,0,glau^ci,2229
@@ -1669,6 +1669,7 @@ stafilokok,葡萄球菌,0,stafilokok,reverse-alias:20261017
 sakarometri,蔗测ᴹᵀ,0,sakarometri,reverse-alias:20261216
 sakaromicet,蔗菌ᴹᶜ,0,sakaromicet,9974
 sakarometri,蔗计ᴹᵀ,0,sakarometri,9973
+baŝo,蕉ᴮˢ̂,0,bas^o,2275
 balanit,藤壶炎ᵀ,0,balanit,8882
 kaŭlerp,藻ᴷᵁ̆,0,kau^lerp,5460
 karafit,藻ᴷ植ᶠ,0,karafit,10438
@@ -3718,7 +3719,7 @@ tlasp,草ᵀᴸ,0,tlasp,2334
 tam,草ᵀᴹ,0,tam,2272
 tilandsi,草ᵀᴺ,0,tilandsi,2504
 troli,草ᵀᴼ,0,troli,2336
-trap,草ᵀᴾ,0,trap,2273
+trap,草ᵀᴾ,0,trap,reverse-alias:20261220
 trili,草ᵀᴿ,0,trili,2335
 taliktr,草ᵀᵀ,0,taliktr,2445
 tife,草ᵀᶠ,0,tife,2301
@@ -8035,6 +8036,7 @@ spinac,菠菜,0,spinac,5939
 ananas,菠萝,0,ananas,reverse-alias:20261017
 jakv,菠蜜,0,jakv,7359
 lozanĝ,菱ᴸ,0,lozang^,6344
+trap,菱ᵀ,0,trap,2273
 kloroz,萎黄,0,kloroz,8172
 rafan,萝卜,0,rafan,5310
 kazern,营ᴷ,0,kazern,6944
