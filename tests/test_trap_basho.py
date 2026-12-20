@@ -36,14 +36,14 @@ def before_trap_basho(rows):
 
 def test_two_changes_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11266
+    assert len(rows) == 11280
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_trap_basho(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "4576acfe86a57d5a33d4c956cee1d53264ffbbfc99b5ff97dec61a809f9218a7"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "resin-iz-20261220"
+    assert meta["revision"] == "pod-optics-20261220"
     raw = (app.ROOT / meta["trap_basho_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["trap_basho_manifest_sha256"]
     manifest = json.loads(raw)

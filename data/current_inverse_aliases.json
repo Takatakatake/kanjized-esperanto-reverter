@@ -2,8 +2,8 @@
   "schema_version": 1,
   "revision": "current-compound-inverse-20261219-v5",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "resin-iz-20261220",
-  "current_csv_sha256": "015bdcb84d1ed548902eef22903263927d34cc6fb2b932cf6fb28fba359f01d3",
+  "dictionary_revision": "pod-optics-20261220",
+  "current_csv_sha256": "6c6bc8110e0b8411e728f962faef3374e3a0511b8012972a599d29b99774504b",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
