@@ -1489,6 +1489,7 @@ cistopterid,羊齿ᶜˢ
 pteraspidmorf,翅甲形ᴹ
 pteropod,翅足ᴾᴼ
 pteraspidmorf,翼甲形ᴹ
+orelstrig,耳猫头鹰
 pubi,耻骨ᴾᴵ
 enterit,肠ᴱ炎ᵀ
 enteralgi,肠ᴱ痛ᴬ
@@ -2848,6 +2849,7 @@ flakurti,果ᶠᴸ
 framb,果ᶠᴹ
 fruktolog,果学家
 fruktoz,果糖ᴼ
+nikte,枭ᴺᴷ
 skafald,架ˢᴷ
 ĉarpent,架ᶜ̂
 kameciparis,柏ᴷᴹ
@@ -4124,7 +4126,9 @@ proverbolog,谚学家
 spektrometr,谱计ᴹ
 spektrograf,谱记ᴳ
 sparti,豆ˢᴾ
+sarak,豆ˢᴿ
 sofor,豆ˢᶠ
+anagir,豆ᴬᴳ
 antilid,豆ᴬᴺ
 apios,豆ᴬᴾ
 azuki,豆ᴬᶻ
@@ -4260,6 +4264,7 @@ barit,重晶石
 lami,野芝麻
 vici,野豌豆
 alektor,野鸡ᴬ
+koturn,野鸡ᴷ
 poliplektr,野鸡ᴾ
 tetra,野鸡ᵀ
 urogal,野鸡ᵁ
@@ -4903,6 +4908,7 @@ surogat,代ˢ
 era,代ᴱ
 generaci,代ᴳ
 pronom,代ᴾ
+pronom,代名
 algebr,代数
 metabol,代谢
 edikt,令ᴱ
@@ -5178,6 +5184,7 @@ oficir,军官
 kep,军帽
 furier,军需
 kolĥoz,农社
+agrikultur,农耕
 pesticid,农药
 diadem,冠ᴰ
 mitr,冠ᴹ
@@ -5510,6 +5517,7 @@ homo,同ᴴ
 ident,同ᴵ
 unison,同ᵁ
 homotop,同伦
+unison,同声
 gej,同性
 simultan,同时
 komplic,同谋
@@ -6620,6 +6628,8 @@ jujub,枣ᴶ
 zizif,枣ᶻ
 pistol,枪ᴾ
 negund,枫ᴺ
+noktu,枭ᴺ
+otus,枭ᴼ
 stabl,架ˢ
 trus,架ᵀ
 stip,柄ˢ
@@ -6691,6 +6701,7 @@ deklinaci,格ᴰ
 latis,格ᴸ
 maksim,格言
 laŭr,桂ᴸ
+cinamom,桂ᶜ
 fram,框ᶠ
 arkiv,档ᴬ
 briĝ,桥牌
@@ -8373,6 +8384,7 @@ kiker,豆ᴷ
 legumen,豆ᴸ
 melilot,豆ᴹ
 onobrik,豆ᴼ
+robini,豆ᴿ
 trigonel,豆ᵀ
 uleks,豆ᵁ
 citiz,豆ᶜ
@@ -10090,6 +10102,7 @@ branĉ,枝
 daktil,枣
 fusil,枪
 acer,枫
+strig,枭
 velk,枯
 rak,架
 ans,柄
