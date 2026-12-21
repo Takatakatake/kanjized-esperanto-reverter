@@ -1,0 +1,75 @@
+{
+  "revision": "condor-20261221",
+  "restored": [],
+  "changes": {
+    "kondor": {
+      "old": "鸟ᴷᴼ",
+      "current": "秃鹰ᴷᴺ"
+    },
+    "katart": {
+      "old": "鸟ᴷᴬ",
+      "current": "秃鹰ᴷ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "鸟ᴷᴼ": "kondor",
+    "鸟ᴷᴬ": "katart"
+  },
+  "previous_revision": "formi-nine-20261221",
+  "retained": {
+    "vultur": "秃鹰",
+    "bird": "鸟",
+    "ed": "科ᴱ",
+    "lentisk": "木ᴸˢ",
+    "neofron": "鹰ᴺᶠ"
+  },
+  "group_counts": {
+    "秃鹰": [
+      1,
+      3
+    ],
+    "鸟": [
+      106,
+      104
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {},
+  "rationale": {
+    "kondor": "コンドル。PIV は kondoro を katarto とともに新世界のハゲタカの仲間に挙げる。成鳥の頭に羽毛がほとんどないことを秃、猛禽であることを鹰で示し、vultur と秃鹰を共用する。識別子は k と次の子音 n から取る。",
+    "katart": "ヒメコンドル属（Cathartes）。PIV の説明は「アメリカの大型のハゲタカの属」。成鳥の頭の特徴と猛禽であることが伝わる秃鹰を vultur、kondor と共用し、頭文字のᴷで区別する。科名 katartedoj は ed＝科ᴱ と複数語尾 oj を保って秃鹰ᴷ科ᴱoj と書く。"
+  },
+  "references": {
+    "PIV 2020・katarto、katartedoj、kondoro": "https://vortaro.net/#katarto_kd"
+  },
+  "history": [
+    "PIV の katartedoj の項は、katarto と kondoro をともに novmondaj vulturoj（新世界のハゲタカ）の例に挙げる。秃鹰はこの共通点を表すために選んだ。中国語の正式な分類名を示すものではない。",
+    "識別子のない秃鹰は従来どおり vultur に使う。旧表記の鸟ᴷᴼと鸟ᴷᴬは、過去の文章をそれぞれ kondor と katart に読み戻せるように確保する。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    }
+  }
+}
