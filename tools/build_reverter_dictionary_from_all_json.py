@@ -81,6 +81,15 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # historical/custom sources keep their own mapping. They never become Monaco
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     aliases = (
+        ("formiat", "蚁盐ᴬ", "形盐ᴬ", "20261221"),
+        ("formiil", "蚁基ᴵ", "形基ᴵ", "20261221"),
+        ("tonk", "豆ᵀᴺ", "木ᵀᴺ", "20261221"),
+        ("elektrodinamism", "电力ᴰᴵ主义", "电力主义", "20261221"),
+        ("neologismem", "新ᴺᴱ话ᴸ主义倾", "新话主义倾", "20261221"),
+        ("au^stralopitek", "南猿", "猴ᴬᵁ̆", "20261221"),
+        ("neologism", "新ᴺᴱ话ᴸ主义", "新ᴺᴸ", "20261221"),
+        ("heve", "胶ᴴ", "木ᴴ", "20261221"),
+        ("sfinglipid", "蛾ˢ脂ᴸᴾ", "天蛾脂ᴸᴾ", "20261221"),
         ("koturn", "野鸡ᴷ", "鸟ᴷᴼᵀ", "20261221"),
         ("pronom", "代名", "代ᴾ", "20261221"),
         ("unison", "同声", "同ᵁ", "20261221"),
@@ -812,6 +821,17 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
             raise ValueError(f"Conflicting learner form {key}")
         rows.append({"kanji": key, "esperanto": reading, "priority": 0,
                      "source_root": reading, "source_line": "learner-form:20261219"})
+    # The learner edition keeps the i of form+i. Without full keys 蚁
+    # would be read as formik even in these two chemical compounds.
+    for root, canonical, body in (("formiat", "蚁盐ᴬ", "蚁i盐ᴬ"),
+                                  ("formiil", "蚁基ᴵ", "蚁i基ᴵ"),
+                                  # The previous learner form also needs an explicit key
+                                  # in plain CSV exports, which omit the 盐ᴬ supplement.
+                                  ("formiat", "蚁盐ᴬ", "形i盐ᴬ")):
+        if owners.get(canonical, {}).get("esperanto") != root or body in owners:
+            raise ValueError(f"Unexpected owner of {canonical} or {body}")
+        rows.append({"kanji": body, "esperanto": root, "priority": 0,
+                     "source_root": root, "source_line": "learner-form:20261221-formi"})
     # In the previous learner form of orelstrig, 耳猫 would match
     # karakal before the reader reached the owl. Preserve the complete
     # spelling in the current edition while leaving 耳猫 intact on its own.

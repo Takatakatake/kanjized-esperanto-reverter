@@ -1,0 +1,207 @@
+{
+  "revision": "formi-nine-20261221",
+  "restored": [],
+  "changes": {
+    "formiat": {
+      "old": "形盐ᴬ",
+      "current": "蚁盐ᴬ"
+    },
+    "formiil": {
+      "old": "形基ᴵ",
+      "current": "蚁基ᴵ"
+    },
+    "tonk": {
+      "old": "木ᵀᴺ",
+      "current": "豆ᵀᴺ"
+    },
+    "elektrodinamism": {
+      "old": "电力主义",
+      "current": "电力ᴰᴵ主义"
+    },
+    "neologismem": {
+      "old": "新话主义倾",
+      "current": "新ᴺᴱ话ᴸ主义倾"
+    },
+    "au^stralopitek": {
+      "old": "猴ᴬᵁ̆",
+      "current": "南猿"
+    },
+    "neologism": {
+      "old": "新ᴺᴸ",
+      "current": "新ᴺᴱ话ᴸ主义"
+    },
+    "heve": {
+      "old": "木ᴴ",
+      "current": "胶ᴴ"
+    },
+    "sfinglipid": {
+      "old": "天蛾脂ᴸᴾ",
+      "current": "蛾ˢ脂ᴸᴾ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "形盐ᴬ": "formiat",
+    "形基ᴵ": "formiil",
+    "木ᵀᴺ": "tonk",
+    "电力主义": "elektrodinamism",
+    "新话主义倾": "neologismem",
+    "猴ᴬᵁ̆": "au^stralopitek",
+    "新ᴺᴸ": "neologism",
+    "木ᴴ": "heve",
+    "天蛾脂ᴸᴾ": "sfinglipid"
+  },
+  "previous_revision": "seed-twelve-20261221",
+  "retained": {
+    "form": "形",
+    "formi": "草ᶠᴿ",
+    "formik": "蚁",
+    "fab": "豆",
+    "trigonel": "豆ᵀ",
+    "dipterik": "木ᴰᴾ",
+    "elektr": "电",
+    "dinamism": "力ᴰᴵ主义",
+    "dinamometr": "力ᴰᴵ计ᴹ",
+    "neo": "新ᴺᴱ",
+    "nov": "新",
+    "neolog": "新ᴺᴱ话ᴸ",
+    "ism": "主义",
+    "em": "倾",
+    "silogism": "论ˢ主义",
+    "simi": "猿",
+    "sud": "南",
+    "kaŭĉuk": "胶ᴷ",
+    "gum": "胶ᴳᴹ",
+    "tragant": "胶ᵀ",
+    "sfing": "蛾ˢ",
+    "sfinks": "人面狮",
+    "lipid": "脂ᴸᴾ",
+    "simetri": "称ˢ",
+    "trilobit": "三叶ᴸ虫"
+  },
+  "group_counts": {
+    "南猿": [
+      0,
+      1
+    ],
+    "天蛾脂ᴸᴾ": [
+      1,
+      0
+    ],
+    "形基ᴵ": [
+      1,
+      0
+    ],
+    "形盐ᴬ": [
+      1,
+      0
+    ],
+    "新": [
+      3,
+      2
+    ],
+    "新ᴺᴱ话ᴸ主义": [
+      0,
+      1
+    ],
+    "新ᴺᴱ话ᴸ主义倾": [
+      0,
+      1
+    ],
+    "新话主义倾": [
+      1,
+      0
+    ],
+    "木": [
+      220,
+      218
+    ],
+    "猴": [
+      30,
+      29
+    ],
+    "电力ᴰᴵ主义": [
+      0,
+      1
+    ],
+    "电力主义": [
+      1,
+      0
+    ],
+    "胶": [
+      7,
+      8
+    ],
+    "蚁基ᴵ": [
+      0,
+      1
+    ],
+    "蚁盐ᴬ": [
+      0,
+      1
+    ],
+    "蛾ˢ脂ᴸᴾ": [
+      0,
+      1
+    ],
+    "豆": [
+      47,
+      48
+    ]
+  },
+  "linked_reverse_forms": {
+    "蚁i盐ᴬ": "formiat",
+    "蚁i基ᴵ": "formiil",
+    "形i盐ᴬ": "formiat"
+  },
+  "retained_rationale": {},
+  "rationale": {
+    "formiat": "ギ酸塩。PIVの化学用 formi は formiko（アリ）の略。蟻酸の蚁を formik と共用し、塩を表す盐ᴬを引き継ぐ。学習者版の form＋i＋at の i は残す。",
+    "formiil": "ホルミル基。formiat と同様に蟻酸から蚁を取り、化学の基を表す基ᴵを合わせる。7月に比較した蚁酸基より短く、マオラン属の formi とも区別できる。",
+    "tonk": "トンカ豆の木。果実の中の一粒はクマリンを多く含み、加工すると独特の香りを放つ。種子そのものに特徴があるため豆を採用。豆ᵀは trigonel が使い、tonk はᵀᴺで区別する。",
+    "elektrodinamism": "動電現象、電気力学。电は電気、力は運動や力に関わる要素。dinamism＝力ᴰᴵ主义 の識別子をそのまま使い、通常形の接続母音 o を保つ。",
+    "neologismem": "新語を好んで使う傾向。neolog と同じ新ᴺᴱ话ᴸに、ism＝主义 と em＝倾を重ねる。通常の分解で使っていた上付きを一語根にも引き継ぐ。",
+    "au^stralopitek": "アウストラロピテクス。国際名の「南の猿」を sud と simi に使う南と猿で表し、中国語の南方古猿にも結び付ける。語源を覚える手掛かりである。",
+    "neologism": "新語、新語法。新しさを新ᴺᴱ、言葉を话ᴸで表し、国際語の語尾 -ism を主义で示す。従来の新ᴺᴸは短いが、neolog から neologismem へのつながりを優先する。",
+    "heve": "パラゴムノキ属。乳液からゴムを得る代表種と中国語の橡胶树属を手掛かりに、kaŭĉuk などと胶を共用する。実用的なゴムが採れるのは属内の一部の種。",
+    "sfinglipid": "スフィンゴ脂質。sfing と lipid の綴りから既存の蛾ˢと脂ᴸᴾを組み合わせ、通常表記にそろえる。化学用の sfing と昆虫は別義。中国語の鞘脂にある鞘を追加せず、天を省く。"
+  },
+  "references": {
+    "tonk・PROSEA": "https://prosea.prota4u.org/view.aspx?id=517",
+    "heve・キュー王立植物園": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:349913-1/general-information",
+    "aŭstralopitek・スミソニアン": "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-africanus",
+    "neologism・ReVo": "https://www.reta-vortaro.de/revo/art/neolog.html",
+    "formi・UCLA": "https://www.chem.ucla.edu/~harding/IGOC/F/formic_acid.html",
+    "sfing・11月29日の記録": "_instinkt_sfing_and_nine_followup_20261129.json"
+  },
+  "history": [
+    "PIVで別項の化学用 formi を確認した。化学の二語だけで蚁を使い、形を示す form と植物を指す formi の一般の表記は変えない。",
+    "11月29日に独立語根 sfinglipid は天蛾脂ᴸᴾに据え置いた。今回は明示の選択により、化学義を保ったまま上付きも含めて学習者版の蛾ˢ脂ᴸᴾとそろえた。",
+    "構成要素を共用する場合は元の識別子も使う。trilobit＝三叶ᴸ虫 の虫のような語ごとの例外にまで印を足す必要はない。読み戻しの難しさは採否の基準から外し、旧表記の復元は別に照合する。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    }
+  }
+}

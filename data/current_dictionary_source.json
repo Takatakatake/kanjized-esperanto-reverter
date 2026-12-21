@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "seed-twelve-20261221",
+  "revision": "formi-nine-20261221",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "bd92c02e828ecd99269e1413ba7c82efe597995703eb30574fc13886545c20a7",
+  "monaco_all_sha256": "e59e3ead562a4af8d86e7c963318650877552a739d21113bc4b69fb363e61c89",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "8e98d0cbc6bb5cef9d27cb2e0af4233fb9ff05334d75ac36d6ce069c366528c8",
+  "canonical_sidecar_sha256": "39ae78d8d6443f4718ab7bf63ede3ab706774e863aa1b9b328b7f522de98e3d2",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2804,10 +2804,46 @@
     "nikte": {
       "old": "鸟ᴺᴷ",
       "current": "枭ᴺᴷ"
+    },
+    "formiat": {
+      "old": "形盐ᴬ",
+      "current": "蚁盐ᴬ"
+    },
+    "formiil": {
+      "old": "形基ᴵ",
+      "current": "蚁基ᴵ"
+    },
+    "tonk": {
+      "old": "木ᵀᴺ",
+      "current": "豆ᵀᴺ"
+    },
+    "elektrodinamism": {
+      "old": "电力主义",
+      "current": "电力ᴰᴵ主义"
+    },
+    "neologismem": {
+      "old": "新话主义倾",
+      "current": "新ᴺᴱ话ᴸ主义倾"
+    },
+    "au^stralopitek": {
+      "old": "猴ᴬᵁ̆",
+      "current": "南猿"
+    },
+    "neologism": {
+      "old": "新ᴺᴸ",
+      "current": "新ᴺᴱ话ᴸ主义"
+    },
+    "heve": {
+      "old": "木ᴴ",
+      "current": "胶ᴴ"
+    },
+    "sfinglipid": {
+      "old": "天蛾脂ᴸᴾ",
+      "current": "蛾ˢ脂ᴸᴾ"
     }
   },
-  "current_csv_sha256": "e6ea70de39130b3f1a5469015b2cc24b17c6bec8304f276d3189b265dea5cbad",
-  "current_snippet_csv_sha256": "aeca920020a5e5565719acb32856f21dbacf9057998d98a099095152ac075e79",
+  "current_csv_sha256": "77ba46ee5b691b01b704d8164e1315edf1e842285a210f289c7e93fbdc5a30c3",
+  "current_snippet_csv_sha256": "1211f24c0be4a46e39bee9bd6106767eda1ab7199a1b441066684391ccb9fa1f",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -3447,13 +3483,22 @@
     "猫头鹰": "strig",
     "猫头鹰ᴼ": "otus",
     "猫头鹰ᴺ": "noktu",
-    "鸟ᴺᴷ": "nikte"
+    "鸟ᴺᴷ": "nikte",
+    "形盐ᴬ": "formiat",
+    "形基ᴵ": "formiil",
+    "木ᵀᴺ": "tonk",
+    "电力主义": "elektrodinamism",
+    "新话主义倾": "neologismem",
+    "猴ᴬᵁ̆": "au^stralopitek",
+    "新ᴺᴸ": "neologism",
+    "木ᴴ": "heve",
+    "天蛾脂ᴸᴾ": "sfinglipid"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11294,
+  "current_csv_count": 11306,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -3710,7 +3755,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "7edbe54b7473efc46cdc0d8b239a441f958c64d9",
+  "canonical_source_commit": "f2b1eb493aaa07f80f9e365044783e29dfec4014",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -3842,5 +3887,7 @@
   "but_simpati_manifest": "data/but_simpati_20261220.json",
   "but_simpati_manifest_sha256": "850bb4944fee624c03033a9edbd123d2959011c72cd10bc8ea328ea55d04f65f",
   "seed_twelve_manifest": "data/seed_twelve_20261221.json",
-  "seed_twelve_manifest_sha256": "14029e9b9ade64743b34ffe199ab02ff2cb422c83824178d7ec07d1245adfc11"
+  "seed_twelve_manifest_sha256": "14029e9b9ade64743b34ffe199ab02ff2cb422c83824178d7ec07d1245adfc11",
+  "formi_nine_manifest": "data/formi_nine_20261221.json",
+  "formi_nine_manifest_sha256": "9d148ae4ad2c9aba42b04cc155539766e0959e441e8399ec67ead7885473dd34"
 }
