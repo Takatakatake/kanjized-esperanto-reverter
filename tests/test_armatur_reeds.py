@@ -57,7 +57,7 @@ def test_no_intermediate_profile_or_ambiguous_old_spelling_aliases():
 def test_current_manifest_downloads_and_group_descriptions():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     path=app.ROOT/source['armatur_reeds_manifest'];manifest=json.loads(path.read_bytes())
-    assert source['revision']=='formi-nine-20261221'
+    assert source['revision']=='condor-20261221'
     assert manifest['revision']=='2026-10-25-armatur-reeds'
     assert manifest['changes']=={r:list(v) for r,v in CHANGES.items()}
     assert manifest['safe_reverse_aliases']=={}
@@ -193,6 +193,11 @@ def test_current_manifest_downloads_and_group_descriptions():
     assert set(manifest['documentation_only_changes']) & particles_poaceae['changes'].keys() == poaceae_ids.keys()
     assert particles_poaceae['group_counts']['草'] == [361, 340]
     assert particles_poaceae['group_counts']['禾'] == [9, 30]
+    condor_path = app.ROOT / source['condor_manifest']
+    assert hashlib.sha256(condor_path.read_bytes()).hexdigest() == source['condor_manifest_sha256']
+    condor = json.loads(condor_path.read_bytes())
+    assert not (set(manifest['documentation_only_changes']) & condor['changes'].keys())
+    assert condor['group_counts'] == {'秃鹰': [1, 3], '鸟': [106, 104]}
     formi_path = app.ROOT / source['formi_nine_manifest']
     assert hashlib.sha256(formi_path.read_bytes()).hexdigest() == source['formi_nine_manifest_sha256']
     formi = json.loads(formi_path.read_bytes())
@@ -272,7 +277,7 @@ def test_current_manifest_downloads_and_group_descriptions():
         before_kanji = expected['kanji']
         for update, identifiers in ((reviewed, new_plant_ids), (later, {'tazet': ('水仙', 't')}),
                                    (newest, {'pecaj': ('白菜', 'なし')}), (eleven, {}), (three, {}), (eight, {'eglanteri': ('玫', 'e')}), (moth, {'martagon': ('百合', 'm'), 'dioskore': ('薯', 'd')}), (mushroom, {}), (weather, {}), (weather_now, {}), (beetle_grass_espalier, {'cimbopogon': ('香茅', 'cm')}), (reviewed_invertebrates, {}), (reviewed_nine, {}), (smilodont_parlament, {}), (taksodi, {}), (ksestobi, {}), (sorp_six, {'pulmonari': ('肺草', 'なし')}), (biont_four, {'verbezen': ('菊', 'vz')}), (grouse, {'manihot': ('薯', 'mh')}), (anti_bio, {}), (grass_nine, grass_ids), (particles_poaceae, poaceae_ids),
-                                   (antlion, antlion_ids), (rhino, {}), (kokolit, {}), (trap_basho, trap_ids), (resin_iz, {}), (pod, pod_ids), (simpati, {}), (seed, {}), (formi, {})):
+                                   (antlion, antlion_ids), (rhino, {}), (kokolit, {}), (trap_basho, trap_ids), (resin_iz, {}), (pod, pod_ids), (simpati, {}), (seed, {}), (formi, {}), (condor, {})):
             if root in identifiers:
                 assert body == update['changes'][root]['old']
                 body = update['changes'][root]['current']
@@ -294,7 +299,7 @@ def test_current_manifest_downloads_and_group_descriptions():
         row = next(row for row in monaco['items'] if row['sourceRoot']==root and row['body']==body)
         assert row['documentation'] == expected_doc
     for body,root in CONTROLS.items():assert items[root]['body']==body
-    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11306
+    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11308
     for root,(_,new) in CHANGES.items():assert [r['kanji'] for r in rows if r['source_root']==root]==[new]
     full,two=app.edition_download_data(CURRENT)
     assert hashlib.sha256(full).hexdigest()==source['current_csv_sha256']

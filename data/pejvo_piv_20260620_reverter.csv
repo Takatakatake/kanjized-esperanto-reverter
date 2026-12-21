@@ -1427,6 +1427,7 @@ teokrat,神ᵀ治ᴷ,0,teokrat,10099
 deism,神主义ᴰ,0,deism,reverse-alias:20261123
 mitolog,神话学家,0,mitolog,9663
 jonosfer,离子球ˢ,0,jonosfer,9430
+kondor,秃鹰ᴷᴺ,0,kondor,1150
 galinul,秧鸡ᴳᵁ,0,galinul,8360
 stereografi,立体志ᴳ,0,stereografi,10049
 alce,立葵ᴬᶜ,0,alce,7914
@@ -3256,6 +3257,7 @@ festuk,禾ᶠˢ,0,festuk,2226
 falar,禾ᶠᴬ,0,falar,2217
 falarid,禾ᶠᴿ,0,falarid,2415
 partikular,私ᴾᵀ,0,partikular,3517
+katart,秃鹰ᴷ,0,katart,1083
 kolĉik,秋水仙,0,kolc^ik,8256
 speci,种ˢᴵ,0,speci,2091
 spec,种ˢᴾ,0,spec,2089
@@ -4578,7 +4580,7 @@ hematop,鸟ᴴᴹ,0,hematop,1113
 himantop,鸟ᴴᴺ,0,himantop,1123
 jabiru,鸟ᴶᴮ,0,jabiru,1091
 kreks,鸟ᴷˢ,0,kreks,reverse-alias:20261220
-katart,鸟ᴷᴬ,0,katart,1083
+katart,鸟ᴷᴬ,0,katart,reverse-alias:20261221
 kolibr,鸟ᴷᴮ,0,kolibr,reverse-alias:20261128
 karduel,鸟ᴷᴰ,0,karduel,reverse-alias:20261218
 karadri,鸟ᴷᴵ,0,karadri,1103
@@ -4586,7 +4588,7 @@ kokotraŭst,鸟ᴷᴷ,0,kokotrau^st,reverse-alias:20261219
 kalidr,鸟ᴷᴸ,0,kalidr,1093
 kormoran,鸟ᴷᴹ,0,kormoran,1154
 kairin,鸟ᴷᴺ,0,kairin,reverse-alias:20261201
-kondor,鸟ᴷᴼ,0,kondor,1150
+kondor,鸟ᴷᴼ,0,kondor,reverse-alias:20261221
 krek,鸟ᴷᴿ,0,krek,reverse-alias:20261219
 kiti,鸟ᴷᵀ,0,kiti,reverse-alias:20261219
 kuruk,鸟ᴷᵁ,0,kuruk,1073
