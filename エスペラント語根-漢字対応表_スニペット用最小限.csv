@@ -7,6 +7,7 @@ antineŭtron,反ᴬᴺ中ᴺᴱ子ᴼ
 epipaleolitik,后ᴱ古ᴾ石ᴸᵀ纪
 antibiotik,抗ᴬ生ᴮᴼ布ᵀᴷ
 neolitik,新ᴺᴱ石ᴸᵀ学ᴵ
+neologismem,新ᴺᴱ话ᴸ主义倾
 anaerobi,无ᴬn气o生ᴮᴵ
 traĥeotomi,气管ᵀᴴ̂切ᵀᴹ
 biontologi,生ᴮᴵ在ᴼ学ᴸᴳ
@@ -41,6 +42,7 @@ bazidiomikot,担子菌ᴹᴵᴮᴼ
 bazidiomicet,担子菌ᴹᶜᴮᴼ
 bronkoskopi,支ᴮ镜ˢᴷᴮᴵ
 neolitik,新ᴺᴱ石ᴸᵀ纪
+neologism,新ᴺᴱ话ᴸ主义
 anoksemi,无ᴬ氧ᴼᴷ血ᴱ
 abiogenez,无ᴬ生ᴮᴼ源ᴳ
 kronostratigrafi,时ᴷ层ˢᵀ志ᴳ
@@ -191,6 +193,7 @@ fiziografi,物理ᶠᴵ志ᴳ
 biologi,生ᴮᴼ学ᴸᴳ
 biometri,生ᴮᴼ测ᴹᵀ
 biometri,生ᴮᴼ计ᴹᵀ
+elektrodinamism,电力ᴰᴵ主义
 patologi,病ᴾᴬ学ᴸᴳ
 megavat,百万ᴹᴳ瓦ⱽ
 dermatologi,皮ᴰᵀ学ᴸᴳ
@@ -759,6 +762,7 @@ apendicektomi,虫垂除ᴱᴷ
 irisotomi,虹膜切ᵀᴹ
 irisektomi,虹膜除ᴱᴷ
 meringel,蛋白霜ᴹᴸ
+sfinglipid,蛾ˢ脂ᴸᴾ
 hematoz,血ᴴᵀ症ᴼ
 hemostaz,血ᴴ滞ˢᶻ
 serologi,血清学ᴸᴳ
@@ -1100,6 +1104,7 @@ heterogamet,异ᴴ配子
 izopropil,异ᴵ丙基
 gravitometr,引ᴳ计ᴹ
 elastomer,弹ᴱ链节
+formiat,形i盐ᴬ
 morfogenez,形ᴹ源ᴳ
 difeomorf,微分同胚
 mikrotom,微切ᵀᴼ
@@ -1686,6 +1691,8 @@ oksiuricid,虫ᴼᴷ杀
 apendicit,虫垂炎ᵀ
 irisit,虹膜炎ᵀ
 kaŭstik,蚀ᴷᵁ̆
+formiil,蚁i基ᴵ
+formiat,蚁i盐ᴬ
 serpentologi,蛇学ᴸᴳ
 proteid,蛋白ᴾᴰ
 araknoidit,蛛膜炎ᵀ
@@ -4024,6 +4031,8 @@ karcin,虾ᴷᶜ
 leandr,虾ᴸᴺ
 pandal,虾ᴾᴰ
 palemon,虾ᴾᴸ
+formiil,蚁基ᴵ
+formiat,蚁盐ᴬ
 akroĥord,蛇ᴬᴷ
 boa,蛇ᴮᴬ
 bungar,蛇ᴮᴺ
@@ -4150,6 +4159,7 @@ lupen,豆ᴸᴾ
 latir,豆ᴸᵀ
 leguminoz,豆ᴸᶻ
 ononid,豆ᴼᴺ
+tonk,豆ᵀᴺ
 cercid,豆ᶜᴿ
 fazeolus,豆ᶠˢ
 fenugrek,豆ᶠᴺ
@@ -5384,6 +5394,7 @@ monoplan,单翼
 monoton,单调
 monokl,单镜
 antarkt,南ᴬ
+aŭstralopitek,南猿
 erudici,博ᴱ
 filantropi,博爱
 aŭgur,占ᴬ
@@ -7795,6 +7806,7 @@ celul,胞ᶜ
 spor,胞子
 ŝakal,胡狼
 aglutin,胶ᴬ
+heve,胶ᴴ
 kaŭĉuk,胶ᴷ
 mastik,胶ᴹ
 tragant,胶ᵀ

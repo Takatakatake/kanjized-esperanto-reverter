@@ -107,4 +107,6 @@ def without_learner_rows(rows, *, before_anti_series=False):
     assert sorted(latest) == ([] if before_anti_series else [('a气候化', 'aklimatiz'), ('鼻ᴿo角', 'rinocer')])
     owls = [(r['kanji'], r['esperanto']) for r in rows if r['source_line'] == 'learner-form:20261221']
     assert owls == ([] if before_anti_series else [('耳猫头鹰', 'orelstrig')])
-    return [r for r in rows if r['source_line'] not in ('learner-form:20261221', 'learner-form:20261220', 'learner-form:20261206', 'learner-form:20261212', 'learner-form:20261219')]
+    formi = {r['kanji']: r['esperanto'] for r in rows if r['source_line'] == 'learner-form:20261221-formi'}
+    assert formi == ({} if before_anti_series else {"蚁i盐ᴬ": "formiat", "蚁i基ᴵ": "formiil", "形i盐ᴬ": "formiat"})
+    return [r for r in rows if r['source_line'] not in ('learner-form:20261221-formi', 'learner-form:20261221', 'learner-form:20261220', 'learner-form:20261206', 'learner-form:20261212', 'learner-form:20261219')]

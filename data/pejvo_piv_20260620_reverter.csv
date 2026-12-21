@@ -8,6 +8,7 @@ antineŭtron,反ᴬᴺ中ᴺᴱ子ᴼ,0,antineŭtron,learner-form:20261219
 epipaleolitik,后ᴱ古ᴾ石ᴸᵀ纪,0,epipaleolitik,9101
 antibiotik,抗ᴬ生ᴮᴼ布ᵀᴷ,0,antibiotik,reverse-alias:20261219
 neolitik,新ᴺᴱ石ᴸᵀ学ᴵ,0,neolitik,reverse-alias:20261214
+neologismem,新ᴺᴱ话ᴸ主义倾,0,neologismem,10380
 anaerobi,无ᴬn气o生ᴮᴵ,0,anaerobi,learner-form:20261219
 traĥeotomi,气管ᵀᴴ̂切ᵀᴹ,0,trah^eotomi,10152
 biontologi,生ᴮᴵ在ᴼ学ᴸᴳ,0,biontologi,8911
@@ -42,6 +43,7 @@ bazidiomikot,担子菌ᴹᴵᴮᴼ,0,bazidiomikot,8891
 bazidiomicet,担子菌ᴹᶜᴮᴼ,0,bazidiomicet,8890
 bronkoskopi,支ᴮ镜ˢᴷᴮᴵ,0,bronkoskopi,8929
 neolitik,新ᴺᴱ石ᴸᵀ纪,0,neolitik,9703
+neologism,新ᴺᴱ话ᴸ主义,0,neologism,900
 anoksemi,无ᴬ氧ᴼᴷ血ᴱ,0,anoksemi,8789
 abiogenez,无ᴬ生ᴮᴼ源ᴳ,0,abiogenez,8704
 kronostratigrafi,时ᴷ层ˢᵀ志ᴳ,0,kronostratigrafi,9532
@@ -192,6 +194,7 @@ fiziografi,物理ᶠᴵ志ᴳ,0,fiziografi,9144
 biologi,生ᴮᴼ学ᴸᴳ,0,biologi,904
 biometri,生ᴮᴼ测ᴹᵀ,0,biometri,reverse-alias:20261216
 biometri,生ᴮᴼ计ᴹᵀ,0,biometri,8909
+elektrodinamism,电力ᴰᴵ主义,0,elektrodinamism,10382
 patologi,病ᴾᴬ学ᴸᴳ,0,patologi,10320
 megavat,百万ᴹᴳ瓦ⱽ,0,megavat,10300
 dermatologi,皮ᴰᵀ学ᴸᴳ,0,dermatologi,8991
@@ -412,7 +415,7 @@ polifoni,多ᴾ声ᶠᴼ,0,polifoni,9891
 politeist,多ᴾ神ᵀ家,0,politeist,9899
 polikromi,多ᴾ色ᴷᴵ,0,polikromi,7034
 polipodi,多ᴾ足ᴾᴼ,0,polipodi,9896
-sfinglipid,天蛾脂ᴸᴾ,0,sfinglipid,10004
+sfinglipid,天蛾脂ᴸᴾ,0,sfinglipid,reverse-alias:20261221
 cefalaspidomorf,头ᶜ甲形ᴹ,0,cefalaspidomorf,8936
 cefalopod,头ᶜ足ᴾᴼ,0,cefalopod,8937
 ginekologi,女ᴳ学ᴸᴳ,0,ginekologi,9233
@@ -483,7 +486,7 @@ antagonism,敌ᴬᴺ主义,0,antagonism,8791
 pietism,敬ᴾᵀ主义,0,pietism,9849
 strabotomi,斜ˢ切ᵀᴹ,0,strabotomi,10062
 neolog,新ᴺᴱ话ᴸ,0,neolog,9704
-neologismem,新话主义倾,0,neologismem,10380
+neologismem,新话主义倾,0,neologismem,reverse-alias:20261221
 etnologi,族ᴱ学ᴸᴳ,0,etnologi,9119
 veksilologi,旗ⱽ学ᴸᴳ,0,veksilologi,10195
 akinezi,无ᴬ动ᴷᶻ,0,akinezi,8741
@@ -760,6 +763,7 @@ apendicektomi,虫垂除ᴱᴷ,0,apendicektomi,8817
 irisotomi,虹膜切ᵀᴹ,0,irisotomi,9405
 irisektomi,虹膜除ᴱᴷ,0,irisektomi,9403
 meringel,蛋白霜ᴹᴸ,0,meringel,8048
+sfinglipid,蛾ˢ脂ᴸᴾ,0,sfinglipid,10004
 hematoz,血ᴴᵀ症ᴼ,0,hematoz,9288
 hemostaz,血ᴴ滞ˢᶻ,0,hemostaz,9294
 serologi,血清学ᴸᴳ,0,serologi,9998
@@ -1101,6 +1105,7 @@ heterogamet,异ᴴ配子,0,heterogamet,9297
 izopropil,异ᴵ丙基,0,izopropil,learner-form:20261206
 gravitometr,引ᴳ计ᴹ,0,gravitometr,9258
 elastomer,弹ᴱ链节,0,elastomer,9045
+formiat,形i盐ᴬ,0,formiat,learner-form:20261221-formi
 morfogenez,形ᴹ源ᴳ,0,morfogenez,9690
 difeomorf,微分同胚,0,difeomorf,8050
 mikrotom,微切ᵀᴼ,0,mikrotom,9652
@@ -1341,7 +1346,7 @@ gingivit,牙肉炎ᵀ,0,gingivit,9234
 fizi,物理ᶠᴵ,0,fizi,4300
 noktu,猫头鹰ᴺ,0,noktu,reverse-alias:20261221
 otus,猫头鹰ᴼ,0,otus,reverse-alias:20261221
-aŭstralopitek,猴ᴬᵁ̆,0,au^stralopitek,7760
+aŭstralopitek,猴ᴬᵁ̆,0,au^stralopitek,reverse-alias:20261221
 raĵa,王ᴿᴶ̂,0,raj^a,2783
 ciklometr,环ᶜ计ᴹ,0,ciklometr,8953
 fenotip,现ᶠᴱ型,0,fenotip,9133
@@ -1358,7 +1363,7 @@ braĥin,甲ᴮᴴ̂,0,brah^in,2677
 tire,甲状ᵀᴱ,0,tire,6263
 tiroidit,甲状炎ᵀ,0,tiroidit,10141
 galvanometr,电ᴳ计ᴹ,0,galvanometr,9050
-elektrodinamism,电力主义,0,elektrodinamism,10382
+elektrodinamism,电力主义,0,elektrodinamism,reverse-alias:20261221
 elektrotipi,电型ᴱᴵ,0,elektrotipi,9054
 elektrofon,电声ᶠᴼ,0,elektrofon,9046
 elektrolit,电解ᴸᵀ,0,elektrolit,9047
@@ -1687,6 +1692,8 @@ oksiuricid,虫ᴼᴷ杀,0,oksiuricid,9395
 apendicit,虫垂炎ᵀ,0,apendicit,8818
 irisit,虹膜炎ᵀ,0,irisit,9404
 kaŭstik,蚀ᴷᵁ̆,0,kau^stik,6283
+formiil,蚁i基ᴵ,0,formiil,learner-form:20261221-formi
+formiat,蚁i盐ᴬ,0,formiat,learner-form:20261221-formi
 serpentologi,蛇学ᴸᴳ,0,serpentologi,10000
 proteid,蛋白ᴾᴰ,0,proteid,6224
 araknoidit,蛛膜炎ᵀ,0,araknoidit,8820
@@ -2444,8 +2451,8 @@ repertuar,录ᴿᴾ,0,repertuar,2886
 morfi,形ᴹᴵ,0,morfi,788
 figur,形ᶠᴳ,0,figur,784
 formal,形ᶠᴸ,0,formal,785
-formiil,形基ᴵ,0,formiil,9160
-formiat,形盐ᴬ,0,formiat,9159
+formiil,形基ᴵ,0,formiil,reverse-alias:20261221
+formiat,形盐ᴬ,0,formiat,reverse-alias:20261221
 mikrokredit,微信受,0,mikrokredit,9643
 mikrofilm,微影ᶠ,0,mikrofilm,9636
 mikroflaŭr,微植相,0,mikroflau^r,9637
@@ -2557,7 +2564,7 @@ rektifik,整ᴿᴷ,0,rektifik,975
 kursiv,斜ᴷᴿ,0,kursiv,2691
 klinometr,斜计ᴹ,0,klinometr,9469
 neo,新ᴺᴱ,0,neo,901
-neologism,新ᴺᴸ,0,neologism,900
+neologism,新ᴺᴸ,0,neologism,reverse-alias:20261221
 neornit,新鸟ᴼ,0,neornit,10448
 kvadrat,方ᴷⱽ,0,kvadrat,1533
 metodologi,方法学,0,metodologi,9624
@@ -2780,7 +2787,7 @@ tipuan,木ᵀᴵ,0,tipuan,534
 tujops,木ᵀᴶ,0,tujops,535
 taksodi,木ᵀᴷ,0,taksodi,reverse-alias:20261205
 terminali,木ᵀᴹ,0,terminali,605
-tonk,木ᵀᴺ,0,tonk,486
+tonk,木ᵀᴺ,0,tonk,reverse-alias:20261221
 telope,木ᵀᴾ,0,telope,533
 terebint,木ᵀᴿ,0,terebint,375
 tetraklin,木ᵀᵀ,0,tetraklin,606
@@ -4025,6 +4032,8 @@ karcin,虾ᴷᶜ,0,karcin,reverse-alias:20261129
 leandr,虾ᴸᴺ,0,leandr,5831
 pandal,虾ᴾᴰ,0,pandal,5833
 palemon,虾ᴾᴸ,0,palemon,5839
+formiil,蚁基ᴵ,0,formiil,9160
+formiat,蚁盐ᴬ,0,formiat,9159
 akroĥord,蛇ᴬᴷ,0,akroh^ord,3877
 boa,蛇ᴮᴬ,0,boa,3866
 bungar,蛇ᴮᴺ,0,bungar,3872
@@ -4151,6 +4160,7 @@ lupen,豆ᴸᴾ,0,lupen,5013
 latir,豆ᴸᵀ,0,latir,6764
 leguminoz,豆ᴸᶻ,0,leguminoz,5025
 ononid,豆ᴼᴺ,0,ononid,5030
+tonk,豆ᵀᴺ,0,tonk,486
 cercid,豆ᶜᴿ,0,cercid,reverse-alias:20261221
 fazeolus,豆ᶠˢ,0,fazeolus,5036
 fenugrek,豆ᶠᴺ,0,fenugrek,5037
@@ -5385,6 +5395,7 @@ monoplan,单翼,0,monoplan,9683
 monoton,单调,0,monoton,10312
 monokl,单镜,0,monokl,3896
 antarkt,南ᴬ,0,antarkt,reverse-alias:20261125
+aŭstralopitek,南猿,0,au^stralopitek,7760
 erudici,博ᴱ,0,erudici,2966
 filantropi,博爱,0,filantropi,9139
 aŭgur,占ᴬ,0,au^gur,1276
@@ -6527,7 +6538,7 @@ berberis,木ᴮ,0,berberis,376
 der,木ᴰ,0,der,reverse-alias:20261220
 evonim,木ᴱ,0,evonim,373
 gnet,木ᴳ,0,gnet,370
-heve,木ᴴ,0,heve,410
+heve,木ᴴ,0,heve,reverse-alias:20261221
 iksor,木ᴵ,0,iksor,488
 jambos,木ᴶ,0,jambos,509
 ksil,木ᴷ,0,ksil,364
@@ -7796,6 +7807,7 @@ celul,胞ᶜ,0,celul,4965
 spor,胞子,0,spor,6034
 ŝakal,胡狼,0,ŝakal,5925
 aglutin,胶ᴬ,0,aglutin,3761
+heve,胶ᴴ,0,heve,410
 kaŭĉuk,胶ᴷ,0,kaŭĉuk,3759
 mastik,胶ᴹ,0,mastik,7416
 tragant,胶ᵀ,0,tragant,2206

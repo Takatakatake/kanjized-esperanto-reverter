@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_formi_nine import before_formi_nine
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
@@ -34,7 +35,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_seed_twelve(rows):
     forms = {root: (old, new) for root, old, new in SEED_TWELVE_CASES}
     before = []
-    for row in rows:
+    for row in before_formi_nine(rows):
         if row["kanji"] == "耳猫头鹰":
             assert row["source_line"] == "learner-form:20261221"
             assert row["esperanto"] == "orelstrig"
@@ -56,14 +57,14 @@ def before_seed_twelve(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11294
+    assert len(rows) == 11306
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_seed_twelve(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "ec838f7e5df291c8cc84144f7b08edab89f37f452d7ce6182aff2dbc8fcba1b1"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "seed-twelve-20261221"
+    assert meta["revision"] == "formi-nine-20261221"
     raw = (app.ROOT / meta["seed_twelve_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["seed_twelve_manifest_sha256"]
     manifest = json.loads(raw)
