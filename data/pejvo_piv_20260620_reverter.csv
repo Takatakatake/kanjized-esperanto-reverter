@@ -1623,7 +1623,7 @@ hiperik,草ᴴᴵᴾ,0,hiperik,2244
 hormin,草ᴴᴼᴿ,0,hormin,2231
 ksantosom,草ᴷˢᴬ,0,ksantosom,2520
 kalamint,草ᴷᴬᴸ,0,kalamint,2473
-kamemor,草ᴷᴬᴹ,0,kamemor,2426
+kamemor,草ᴷᴬᴹ,0,kamemor,reverse-alias:20261224
 kardamin,草ᴷᴬᴿ,0,kardamin,2253
 katarant,草ᴷᴬᵀ,0,katarant,2475
 keirant,草ᴷᴱᴵ,0,keirant,2246
@@ -2847,6 +2847,7 @@ sorp,果ˢᴿ,0,sorp,366
 aliz,果ᴬᴸ,0,aliz,1199
 graviol,果ᴳᴸ,0,graviol,1211
 grapfrukt,果ᴳᴿ,0,grapfrukt,reverse-alias:20261216
+kamemor,果ᴷᴹ,0,kamemor,2426
 kurm,果ᴷᴿ,0,kurm,1210
 loganber,果ᴸᴳ,0,loganber,1213
 mespil,果ᴹˢ,0,mespil,1202
@@ -3072,7 +3073,7 @@ pekari,猪ᴾᴷ,0,pekari,2757
 eritroni,猪牙花,0,eritroni,8521
 feloid,猫ᶠᴰ,0,feloid,1739
 strig,猫头鹰,0,strig,reverse-alias:20261221
-simfalang,猴ˢᴹ,0,simfalang,7758
+simfalang,猴ˢᴹ,0,simfalang,reverse-alias:20261224
 atel,猴ᴬᴸ,0,atel,7735
 aluat,猴ᴬᵀ,0,aluat,7740
 galag,猴ᴳᴸ,0,galag,7747
@@ -3090,6 +3091,7 @@ pavian,猴ᴾⱽ,0,pavian,7732
 tarsi,猴ᵀᴿ,0,tarsi,7746
 cerkopitek,猴ᶜᴿ,0,cerkopitek,7759
 aktinidi,猴桃ᴬ,0,aktinidi,7349
+simfalang,猿ˢᶠ,0,simfalang,7758
 jasp,玉ᴶˢ,0,jasp,7117
 jaspis,玉ᴶᴾ,0,jaspis,7118
 raĝ,王ᴿᴬ,0,rag^,2781
@@ -3722,7 +3724,7 @@ ranunkol,草ᴿᴺ,0,ranunkol,2209
 rapunkol,草ᴿᴾ,0,rapunkol,2492
 rinant,草ᴿᵀ,0,rinant,2392
 reum,草ᴿᵁ,0,reum,2298
-raflezi,草ᴿᶠ,0,raflezi,2440
+raflezi,草ᴿᶠ,0,raflezi,reverse-alias:20261224
 rezed,草ᴿᶻ,0,rezed,2220
 taps,草ᵀˢ,0,taps,2300
 tradeskanti,草ᵀᴰ,0,tradeskanti,2555
@@ -7193,7 +7195,7 @@ konsekr,献ᴷ,0,konsekr,3672
 sajmiri,猴ˢ,0,sajmiri,7753
 aot,猴ᴬ,0,aot,7734
 entel,猴ᴱ,0,entel,7741
-gibon,猴ᴳ,0,gibon,7742
+gibon,猴ᴳ,0,gibon,reverse-alias:20261224
 hapal,猴ᴴ,0,hapal,7738
 indri,猴ᴵ,0,indri,7743
 kolob,猴ᴷ,0,kolob,7739
@@ -7204,6 +7206,7 @@ piteci,猴ᴾ,0,piteci,7749
 resus,猴ᴿ,0,resus,7737
 titi,猴ᵀ,0,titi,7736
 kiv,猴桃,0,kiv,7348
+gibon,猿ᴳ,0,gibon,7742
 susceptibl,率ˢ,0,susceptibl,3800
 jad,玉ᴶ,0,jad,7116
 oniks,玉ᴼ,0,oniks,7177
@@ -7932,6 +7935,7 @@ irid,花ᴵ,0,irid,1657
 krokus,花ᴷ,0,krokus,1674
 likorid,花ᴸ,0,likorid,1671
 primol,花ᴾ,0,primol,1664
+raflezi,花ᴿ,0,raflezi,2440
 tropeol,花ᵀ,0,tropeol,1672
 ciklamen,花ᶜ,0,ciklamen,1675
 korol,花冠,0,korol,6063
@@ -8149,7 +8153,7 @@ sifon,虹吸,0,sifon,6661
 iris,虹膜,0,iris,6455
 salikok,虾ˢ,0,salikok,5821
 armadilidi,虾ᴬ,0,armadilidi,5838
-birg,虾ᴮ,0,birg,5825
+birg,虾ᴮ,0,birg,reverse-alias:20261224
 dafni,虾ᴰ,0,dafni,5827
 gamar,虾ᴳ,0,gamar,5829
 lepad,虾ᴸ,0,lepad,5830
@@ -8234,6 +8238,7 @@ helik,螺ᴴ,0,helik,4390
 limak,螺ᴸ,0,limak,4389
 spiril,螺菌,0,spiril,7258
 lofi,蟆鱼,0,lofi,7597
+birg,蟹ᴮ,0,birg,5825
 dromi,蟹ᴰ,0,dromi,5828
 limul,蟹ᴸ,0,limul,4880
 pagur,蟹ᴾ,0,pagur,4879

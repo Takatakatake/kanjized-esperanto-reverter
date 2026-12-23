@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_raflezi_five import before_raflezi_five
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
@@ -20,7 +21,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_condor(rows):
     forms = {root: (old, new) for root, old, new in CONDOR_CASES}
     before = []
-    for row in rows:
+    for row in before_raflezi_five(rows):
         root = row["source_root"]
         if root in forms:
             prior, new = forms[root]
@@ -35,14 +36,14 @@ def before_condor(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11308
+    assert len(rows) == 11313
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_condor(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "77ba46ee5b691b01b704d8164e1315edf1e842285a210f289c7e93fbdc5a30c3"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "condor-20261221"
+    assert meta["revision"] == "raflezi-five-20261224"
     raw = (app.ROOT / meta["condor_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["condor_manifest_sha256"]
     manifest = json.loads(raw)

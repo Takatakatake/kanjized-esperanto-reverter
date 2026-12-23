@@ -35,14 +35,14 @@ def before_but_simpati(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11308
+    assert len(rows) == 11313
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_but_simpati(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "6c6bc8110e0b8411e728f962faef3374e3a0511b8012972a599d29b99774504b"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "condor-20261221"
+    assert meta["revision"] == "raflezi-five-20261224"
     raw = (app.ROOT / meta["but_simpati_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["but_simpati_manifest_sha256"]
     manifest = json.loads(raw)
