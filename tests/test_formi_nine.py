@@ -46,14 +46,14 @@ def before_formi_nine(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11313
+    assert len(rows) == 11314
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_formi_nine(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "e6ea70de39130b3f1a5469015b2cc24b17c6bec8304f276d3189b265dea5cbad"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "raflezi-five-20261224"
+    assert meta["revision"] == "naft-20261224"
     raw = (app.ROOT / meta["formi_nine_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["formi_nine_manifest_sha256"]
     manifest = json.loads(raw)

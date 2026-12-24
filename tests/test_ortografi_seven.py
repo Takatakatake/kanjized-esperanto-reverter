@@ -39,14 +39,14 @@ def before_ortografi_seven(rows):
 
 def test_seven_canonical_changes_and_six_safe_older_forms():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11313
+    assert len(rows) == 11314
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_ortografi_seven(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "a95d2941f7700e8c7e420a9d8f04c0a28e5136bf12d6d0b66cf70a4162dcbe18"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "raflezi-five-20261224"
+    assert meta["revision"] == "naft-20261224"
     raw = (app.ROOT / meta["ortografi_seven_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["ortografi_seven_manifest_sha256"]
     manifest = json.loads(raw)

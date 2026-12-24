@@ -36,14 +36,14 @@ def before_condor(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11313
+    assert len(rows) == 11314
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_condor(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "77ba46ee5b691b01b704d8164e1315edf1e842285a210f289c7e93fbdc5a30c3"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "raflezi-five-20261224"
+    assert meta["revision"] == "naft-20261224"
     raw = (app.ROOT / meta["condor_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["condor_manifest_sha256"]
     manifest = json.loads(raw)
