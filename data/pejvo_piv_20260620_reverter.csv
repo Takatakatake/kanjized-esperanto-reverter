@@ -964,6 +964,7 @@ pakiderm,厚皮ᴾᴷ,0,pakiderm,reverse-alias:20261123
 prototip,原ᴾᵀ型,0,prototip,8831
 protoplasm,原ᴾᵀ浆,0,protoplasm,9918
 protopter,原ᴾᵀ翅,0,protopter,9919
+naftil,原油基ᴵ,0,naftil,10447
 antikorp,反ᴬᴺ体,0,antikorp,8798
 antifraz,反ᴬᴺ句,0,antifraz,8796
 antipati,反ᴬᴺ情,0,antipati,8803
@@ -2167,7 +2168,7 @@ pamp,原ᴾᴾ,0,pamp,269
 primar,原ᴾᴿ,0,primar,268
 proto,原ᴾᵀ,0,proto,267
 tripanosom,原兽ᵀ,0,tripanosom,reverse-alias:20261123
-naftil,原油基,0,naftil,10447
+naftil,原油基,0,naftil,reverse-alias:20261224
 karoten,参ᴷ素,0,karoten,7255
 ĝemin,双ᴳ̂,0,g^emin,282
 brig,双帆船,0,brig,7284

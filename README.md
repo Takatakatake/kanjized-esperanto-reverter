@@ -1,3 +1,7 @@
+## 2026-12-24 · naft・naftil
+
+新版は原油基ᴵoを naftilo と読みます。旧表記の原油基oも同じ読みで復元できます。原油o と原油oloは引き続き nafto と naftolo に戻ります。
+
 ## 2026-12-24 · 蟹ᴮ・花ᴿ・果ᴷᴹ・猿ˢᶠ・猿ᴳ
 
 新版では 蟹ᴮo・花ᴿo・果ᴷᴹo・猿ˢᶠo・猿ᴳo を、それぞれ birgo・raflezio・kamemoro・simfalango・gibono に戻します。上付きなしの 蟹o・花o・果o・猿o は引き続き krabo・floro・frukto・simio と読みます。旧表記 虾ᴮo・草ᴿᶠo・草ᴷᴬᴹo・猴ˢᴹo・猴ᴳo も使えます。

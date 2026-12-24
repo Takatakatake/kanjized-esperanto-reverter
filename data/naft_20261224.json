@@ -1,0 +1,81 @@
+{
+  "revision": "naft-20261224",
+  "restored": [],
+  "changes": {
+    "naftil": {
+      "old": "原油基",
+      "current": "原油基ᴵ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "原油基": "naftil"
+  },
+  "previous_revision": "raflezi-five-20261224",
+  "retained": {
+    "naft": "原油",
+    "petrol": "岩ᴾ油",
+    "il": "具",
+    "ol": "比",
+    "baz": "基",
+    "formiil": "蚁基ᴵ",
+    "benzoil": "安息香基ᴵ",
+    "jodil": "碘基ᴵ",
+    "karbonil": "碳基ᴵ",
+    "fosforil": "磷ᶠᴿ基ᴵ",
+    "kromiil": "金ᴷᴿ基ᴵ"
+  },
+  "group_counts": {
+    "原油基": [
+      1,
+      0
+    ],
+    "原油基ᴵ": [
+      0,
+      1
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {
+    "naft": "化学の複合語でも原油の字を共用し、異なる意味は日本語の注釈で示す。"
+  },
+  "rationale": {
+    "naftil": "ナフチル基。naft はナフタレンの短縮形にも原油を使う。化学の il は formiil＝蚁基ᴵ と同じ基ᴵを引き継ぐ。ᴵは基に属し、語根全体への追加識別子はない。"
+  },
+  "references": {
+    "PIV 2020・nafto": "https://vortaro.net/#nafto_kd",
+    "PIV 2020・naftaleno": "https://vortaro.net/#naftaleno_kd",
+    "語源": "https://www.etymonline.com/word/naphthalene",
+    "ナフタレンの存在": "https://www.ncbi.nlm.nih.gov/sites/books/NBK615482/"
+  },
+  "history": [
+    "PIV 2020 の naft ①は原油、②は複合語でナフタレンを表す短縮形。ナフタレンという名前には naphtha と共通の語源があり、石油にも石炭にも含まれる。原油は語形を覚える手掛かりであり、物質の由来を原油に限定しない。新しい専用字「萘」は採用しない。",
+    "2026年8月2日には学習者版の無印の基を優先して原油基とした。今回は化学の il に対応する識別子を踏襲し、旧表記の原油基も naftil に復元できるよう残す。",
+    "naftolo は原油olo とし、化学の ol をラテン文字で残す。比較の ol＝比と区別する。学習者版の naft＋ol と学術版の naftol の区切りは保つ。naftaleno、naftalino、nafteno、Naftalio は別の独立語根で、先頭が一致しても naft として切り出さない。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    }
+  }
+}

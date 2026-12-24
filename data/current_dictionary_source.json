@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "raflezi-five-20261224",
+  "revision": "naft-20261224",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "0000e37b2230c5d8c07c3d1a7a93f3ed8f3e56ab515fd93f5dd8c180db902d30",
+  "monaco_all_sha256": "8dbf45bac632f5fafe67d92f133101f25c9e7f1b9afa565e1fdbb3b77af9f5d8",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "fb2079bce210dcd292220bf935e2cbf21468772d78df2ae405a0e229da0efa38",
+  "canonical_sidecar_sha256": "4102bc45e2e432dbd4fe8e84069a6dc79bb2140627ad5722b5bd48d12066e226",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2868,10 +2868,14 @@
     "gibon": {
       "old": "猴ᴳ",
       "current": "猿ᴳ"
+    },
+    "naftil": {
+      "old": "原油基",
+      "current": "原油基ᴵ"
     }
   },
-  "current_csv_sha256": "b251e3624264ed25494fe8598f57758eff05ef046925c56d5d71304b9d43357e",
-  "current_snippet_csv_sha256": "c402d756330a467c8b794280b3f92b63b4e740b2cd7a7632fdeb4c59773f47f1",
+  "current_csv_sha256": "1e3846d49bcfaed7e37b7c681ae74637b18152940d4fb17e026c29b145ba9686",
+  "current_snippet_csv_sha256": "eec166e40531cc84bf494f1c7dd07e1cef40d6c181a52a6506d9a3cf13d17202",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -3527,13 +3531,14 @@
     "草ᴿᶠ": "raflezi",
     "草ᴷᴬᴹ": "kamemor",
     "猴ˢᴹ": "simfalang",
-    "猴ᴳ": "gibon"
+    "猴ᴳ": "gibon",
+    "原油基": "naftil"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11313,
+  "current_csv_count": 11314,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -3790,7 +3795,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "ceeca13a5d848c496da8dc590a6e6ce24a434729",
+  "canonical_source_commit": "e6ac0b39a76ac2f17b22e351aaf4d88c0c469d17",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -3928,5 +3933,7 @@
   "condor_manifest": "data/condor_20261221.json",
   "condor_manifest_sha256": "1c8a77810329faca21c4171a9fb4bd6ef161606531fce1fbcbedf7e86d27e96d",
   "raflezi_five_manifest": "data/raflezi_five_20261224.json",
-  "raflezi_five_manifest_sha256": "9e3a6c0bdb2c48b32fd03fdf5017951f80448089dd4a983638b407574e6f9688"
+  "raflezi_five_manifest_sha256": "9e3a6c0bdb2c48b32fd03fdf5017951f80448089dd4a983638b407574e6f9688",
+  "naft_manifest": "data/naft_20261224.json",
+  "naft_manifest_sha256": "75b925004710c06bcdbc513c169381d794282e98973e6e0941998ad81e2afa46"
 }

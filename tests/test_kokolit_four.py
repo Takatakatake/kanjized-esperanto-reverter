@@ -42,14 +42,14 @@ def before_kokolit_four(rows):
 
 def test_four_changes_and_old_learner_form():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11313
+    assert len(rows) == 11314
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_kokolit_four(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "4bae174941d8e28e87536f61c4272d5317eebbef60451e7b5e8bdf427dc87d4f"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "raflezi-five-20261224"
+    assert meta["revision"] == "naft-20261224"
     raw = (app.ROOT / meta["kokolit_four_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["kokolit_four_manifest_sha256"]
     manifest = json.loads(raw)
