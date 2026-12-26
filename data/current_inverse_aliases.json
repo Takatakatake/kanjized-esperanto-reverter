@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "current-compound-inverse-20261220-v6",
+  "revision": "current-compound-inverse-20261226-v7",
   "source_id": "pejvo-piv-20260620",
   "dictionary_revision": "naft-20261224",
   "current_csv_sha256": "1e3846d49bcfaed7e37b7c681ae74637b18152940d4fb17e026c29b145ba9686",
@@ -168,6 +168,22 @@
     {
       "kanji": "丁基ajn",
       "esperanto": "butilajn"
+    },
+    {
+      "kanji": "无ᴬ动ᴷᶻio",
+      "esperanto": "akinezio"
+    },
+    {
+      "kanji": "无ᴬ动ᴷᶻioj",
+      "esperanto": "akinezioj"
+    },
+    {
+      "kanji": "无ᴬ动ᴷᶻion",
+      "esperanto": "akinezion"
+    },
+    {
+      "kanji": "无ᴬ动ᴷᶻiojn",
+      "esperanto": "akineziojn"
     }
   ],
   "reason": "Restore the approved observed compound renderings with a unique active original spelling, without changing forward output, assignments, identifiers, canonical CSV bytes, or existing full-key ownership. Keep the independently approved earlier supplements.",
@@ -261,5 +277,16 @@
       "侧柏onojn"
     ],
     "scope": "Restore six marked components including alkyl groups inside compounds. Match the five complete chemical names and twelve learner noun forms only as standalone words. Preserve the existing tujan owner and every archived edition."
+  },
+  "akinezi_review": {
+    "previous_revision": "current-compound-inverse-20261220-v6",
+    "previous_manifest_sha256": "c872793630122665c563ad4457718d786fb29d4f908e0c1a3fad1f6d93c1a68f",
+    "standalone_nouns": [
+      "无ᴬ动ᴷᶻio",
+      "无ᴬ动ᴷᶻioj",
+      "无ᴬ动ᴷᶻion",
+      "无ᴬ动ᴷᶻiojn"
+    ],
+    "scope": "Restore the learner spelling a/kinez/i/o without duplicating the visible i. Keep the compact akinezi spelling, free i-initial endings, attachments and all archived editions unchanged."
   }
 }

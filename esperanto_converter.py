@@ -262,6 +262,11 @@ _THUJA_NOUNS = {
 _BUTYL_ADJECTIVES = {
     "丁基" + ending: "butil" + ending for ending in ("a", "aj", "an", "ajn")
 }
+# The learner spelling a/kinez/i/o includes a visible i, whereas the
+# compact root already restores akinezi. Never strip i as a generic prefix.
+_AKINEZI_NOUNS = {
+    "无ᴬ动ᴷᶻi" + ending: "akinezi" + ending for ending in ("o", "oj", "on", "ojn")
+}
 _WHOLE_WORD_READINGS = {**_CHEMICAL_WORDS, **_THUJA_NOUNS, **_BUTYL_ADJECTIVES}
 
 
@@ -287,6 +292,7 @@ CURRENT_INVERSE_ALIAS_PAIRS = {
     **_PAIRED_I_ROOTS,
     **_CHEMICAL_COMPONENTS,
     **_WHOLE_WORD_READINGS,
+    **_AKINEZI_NOUNS,
 }
 
 
@@ -616,6 +622,12 @@ def convert_kanji_esperanto_to_alphabet(text: str, mapping: MappingIndex) -> str
             if (substring == "a气候化" and replacement == "aklimatiz"
                     and mapping.by_length.get(3, {}).get("气候化") == "aklimatiz"
                     and _attached(text, i - 1)):
+                continue
+            # Keep the standalone noun rule when reloading an effective CSV.
+            # A custom dictionary with another owner retains its own reading.
+            if (_AKINEZI_NOUNS.get(substring) == replacement
+                    and mapping.by_length.get(len("无ᴬ动ᴷᶻ"), {}).get("无ᴬ动ᴷᶻ") == "akinezi"
+                    and (_attached(text, i - 1) or _attached(text, end))):
                 continue
             # Restrict whole-word aliases even after exporting and reloading
             # the effective CSV. Keep custom owners and longer matches intact.
