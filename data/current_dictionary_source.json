@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "nine-20261226",
+  "revision": "dafn-20261227",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "931d256139b42148baaa3a5fac2fcadb3ebfe2aa6df46a225b33f9c01ef6b1e2",
+  "monaco_all_sha256": "d2a1cdc62667498f92c9916fe6a91d59315a8e8dae4df1f7863d401952b0a9c6",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "b4afb93a909b02e58cf4a90cfb76deef500ceab2126478a869629f96a071b941",
+  "canonical_sidecar_sha256": "d9bfd9f597fd776101c223ad08a314931903be556f1164ec59c3ed1741a0bc8f",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2908,10 +2908,14 @@
     "gnidi": {
       "old": "草ᴳᴺ",
       "current": "木ᴳᴵ"
+    },
+    "dafn": {
+      "old": "瑞香",
+      "current": "木ᴰᶠ"
     }
   },
-  "current_csv_sha256": "6c176ffbfc33e069ab5db001c3573d4f7ffb27815d4cce4414337a7c488aa1c9",
-  "current_snippet_csv_sha256": "d00efa023e820f80e87617819afcfe51240ad7c526db85a919b6dc238b52f4b4",
+  "current_csv_sha256": "ef211336b6ca990a0822b6ef870236eed4a77b5cfef491860e38126736b8444a",
+  "current_snippet_csv_sha256": "d1ded5f1ec68e86b37def95ffc8a439e6e116bbfcf8facc8b94f7b32b5dfc461",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -3577,13 +3581,14 @@
     "尘症": "konioz",
     "肺ᴾᴺ尘症": "pneu^monokonioz",
     "复数": "plural",
-    "草ᴳᴺ": "gnidi"
+    "草ᴳᴺ": "gnidi",
+    "瑞香": "dafn"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11323,
+  "current_csv_count": 11324,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -3840,7 +3845,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "269d98e8fa8ca2d0da49aba1704b454df82159a9",
+  "canonical_source_commit": "ec8b60816ce9bc47bab977846aebac5648b309da",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -3982,5 +3987,7 @@
   "naft_manifest": "data/naft_20261224.json",
   "naft_manifest_sha256": "75b925004710c06bcdbc513c169381d794282e98973e6e0941998ad81e2afa46",
   "nine_manifest": "data/nine_20261226.json",
-  "nine_manifest_sha256": "7a799443431087a0c7316cfe1d48dcd224beb07d6cd5f6e1e63f4da90c2e8355"
+  "nine_manifest_sha256": "7a799443431087a0c7316cfe1d48dcd224beb07d6cd5f6e1e63f4da90c2e8355",
+  "dafn_manifest": "data/dafn_20261227.json",
+  "dafn_manifest_sha256": "3955908658fd2288d23fced6e3df4b1dbddc28bcd497d1dcb86fd820cf726ca2"
 }

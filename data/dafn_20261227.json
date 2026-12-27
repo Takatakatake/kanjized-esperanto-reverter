@@ -1,0 +1,87 @@
+{
+  "revision": "dafn-20261227",
+  "restored": [],
+  "changes": {
+    "dafn": {
+      "old": "瑞香",
+      "current": "木ᴰᶠ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "瑞香": "dafn"
+  },
+  "previous_revision": "nine-20261226",
+  "retained": {
+    "fenik": "棕ᶠ",
+    "pau^s": "复ᴾ",
+    "mezere": "木ᴹᶻ",
+    "gnidi": "木ᴳᴵ",
+    "der": "豆ᴰᴿ",
+    "strig": "枭",
+    "otus": "枭ᴼ",
+    "noktu": "枭ᴺ",
+    "nikte": "枭ᴺᴷ",
+    "guf": "枭ᴳ",
+    "flog": "棕ᶠᴸ",
+    "biceps": "二ᴮ头肌",
+    "diod": "二ᴰᴵ极管",
+    "mikoz": "菌ᴹ症ᴼ",
+    "konioz": "尘症ᴼ",
+    "pneu^monokonioz": "肺ᴾᴺ尘症ᴼ",
+    "plural": "复ᴾᴸ"
+  },
+  "group_counts": {
+    "木": [
+      218,
+      219
+    ],
+    "瑞香": [
+      1,
+      0
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {
+    "der": "現在は豆ᴰᴿ。旧表記の木ᴰも引き続き der を指す。",
+    "gnidi": "同属の低木に木を用いる。",
+    "mezere": "同属の木の既存表記を保護する。"
+  },
+  "rationale": {
+    "dafn": "ジンチョウゲ属。旧表記の瑞香には既成名の利点があるが、「瑞」はこの語根にしか使わず、植物の特徴を示しにくい。gnidi・mezere と同じ木を用い、18画と1字種を減らす。旧 der の木ᴰを保護するため木ᴰᶠとする。"
+  },
+  "references": {
+    "Daphne gnidium": "https://www.rhs.org.uk/plants/5323/daphne-gnidium/details",
+    "PIV 2020": "https://vortaro.net/"
+  },
+  "history": [
+    "前回は瑞香を保留としていた。中国語の属名「瑞香属」と旧表記の読みを資料に残し、今回は同属の低木と木を共用する。",
+    "漢字本体は22画から4画に減る。瑞の使用は1語根から0に減り、香は他の語根で引き続き使う。",
+    "注釈と既存の語根分解を保つ。旧表記の瑞香o は新旧とも dafno に戻す。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    }
+  }
+}

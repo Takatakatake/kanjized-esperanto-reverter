@@ -2676,6 +2676,7 @@ dipterik,木ᴰᴾ,0,dipterik,566
 drimis,木ᴰᴿ,0,drimis,444
 dipterokarp,木ᴰᵀ,0,dipterokarp,reverse-alias:20261220
 duri,木ᴰᵁ,0,duri,406
+dafn,木ᴰᶠ,0,dafn,7814
 eskul,木ᴱˢ,0,eskul,425
 eleagn,木ᴱᴬ,0,eleagn,384
 eritroksil,木ᴱᴷ,0,eritroksil,610
@@ -7254,7 +7255,7 @@ citr,琴ᶜ,0,citr,5288
 fortepian,琴ᶠ,0,fortepian,5291
 violon,琴ⱽ,0,violon,5289
 tetr,琴鸡,0,tetr,7972
-dafn,瑞香,0,dafn,7814
+dafn,瑞香,0,dafn,reverse-alias:20261227
 seki,瓜ˢ,0,seki,5236
 brioni,瓜ᴮ,0,brioni,5238
 ekbali,瓜ᴱ,0,ekbali,5240
