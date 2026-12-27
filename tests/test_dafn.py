@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_logi_seven import before_logi_seven
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
@@ -19,7 +20,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_dafn(rows):
     forms = {root: (old, new) for root, old, new in DAFN_CASES}
     before = []
-    for row in rows:
+    for row in before_logi_seven(rows):
         root = row["source_root"]
         if root in forms:
             prior, new = forms[root]
@@ -34,14 +35,14 @@ def before_dafn(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11324
+    assert len(rows) == 11331
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_dafn(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "6c176ffbfc33e069ab5db001c3573d4f7ffb27815d4cce4414337a7c488aa1c9"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "dafn-20261227"
+    assert meta["revision"] == "logi-20261227"
     raw = (app.ROOT / meta["dafn_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["dafn_manifest_sha256"]
     manifest = json.loads(raw)
