@@ -216,6 +216,7 @@ krimologi,罪ᴷᴿ学ᴸᴳ
 otologi,耳ᴼᵀ学ᴸᴳ
 otoskop,耳ᴼᵀ镜ˢᴷ
 pneŭmonologi,肺ᴾᴺ学ᴸᴳ
+pneŭmonokonioz,肺ᴾᴺ尘症ᴼ
 pneŭmonektomi,肺ᴾᴺ除ᴱᴷ
 gasteromicet,胃ᴳᴱ菌ᴹᶜ
 gastrenterit,胃ᴳ肠ᴱ炎ᵀ
@@ -275,6 +276,7 @@ divalent,二ᴰᴵ价ⱽ
 diploid,二ᴰᴵ倍ᴾ
 dikotiledon,二ᴰᴵ子叶
 dimorf,二ᴰᴵ形ᴹ
+diod,二ᴰᴵ极管
 dioksid,二ᴰᴵ氧化
 diazot,二ᴰᴵ氮ᴬ
 dipterokarp,二ᴰᴵ翅果
@@ -867,6 +869,7 @@ mamografi,乳ᴹ志ᴳ
 mamalgi,乳ᴹ痛ᴬ
 mastoidit,乳突炎ᵀ
 bikonveks,二ᴮ凸ᴷ
+biceps,二ᴮ头肌
 bigami,二ᴮ配ᴳ
 bimetal,二ᴮ金ᴹ
 dipter,二ᴰᴵ翅
@@ -1666,6 +1669,7 @@ baktericid,菌ᴮᴬ杀
 bakteriofaĝ,菌ᴮ吞ᶠ
 bakteriolog,菌ᴮ学家
 mikolog,菌ᴹ学家
+mikoz,菌ᴹ症ᴼ
 mikobakteri,菌ᴹ菌ᴮ
 pleŭrot,菌ᴾᵁ̆
 fungologi,菌学ᴸᴳ
@@ -2299,6 +2303,7 @@ procesor,处理器
 prepar,备ᴾᴾ
 kompleks,复ᴷˢ
 komplik,复ᴷᴹ
+plural,复ᴾᴸ
 restaŭr,复ᴿˢ
 reprograf,复ᴿᴿ
 recidiv,复ᴿᶜ
@@ -2382,6 +2387,7 @@ radioterapi,射ᴿ疗
 minor,小ᴹᴿ
 serenad,小夜曲
 vikun,小羊驼
+konioz,尘症ᴼ
 uro,尿ᵁᴼ
 karbamid,尿素ᴷ
 urinometr,尿计ᴹ
@@ -2681,6 +2687,7 @@ eŭkalipt,木ᴱᵀ
 efedr,木ᴱᶠ
 grosulari,木ᴳˢ
 gardeni,木ᴳᴱ
+gnidi,木ᴳᴵ
 gink,木ᴳᴷ
 glediĉi,木ᴳᴸ
 grumiŝam,木ᴳᴹ
@@ -2891,6 +2898,7 @@ meĥan,械ᴹᴺ
 inspekt,检ᴵᴺ
 lazaret,检疫院
 rafi,棕ᴿᶠ
+flog,棕ᶠᴸ
 ŝed,棚ˢ̂
 barak,棚ᴮᴿ
 fitoterapi,植ᶠ疗
@@ -6644,6 +6652,7 @@ jujub,枣ᴶ
 zizif,枣ᶻ
 pistol,枪ᴾ
 negund,枫ᴺ
+guf,枭ᴳ
 noktu,枭ᴺ
 otus,枭ᴼ
 stabl,架ˢ

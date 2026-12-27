@@ -1,0 +1,199 @@
+{
+  "revision": "nine-20261226",
+  "restored": [],
+  "changes": {
+    "guf": {
+      "old": "鸟ᴳᶠ",
+      "current": "枭ᴳ"
+    },
+    "flog": {
+      "old": "木ᶠ",
+      "current": "棕ᶠᴸ"
+    },
+    "biceps": {
+      "old": "二头肌",
+      "current": "二ᴮ头肌"
+    },
+    "diod": {
+      "old": "二极管",
+      "current": "二ᴰᴵ极管"
+    },
+    "mikoz": {
+      "old": "菌症",
+      "current": "菌ᴹ症ᴼ"
+    },
+    "konioz": {
+      "old": "尘症",
+      "current": "尘症ᴼ"
+    },
+    "pneu^monokonioz": {
+      "old": "肺ᴾᴺ尘症",
+      "current": "肺ᴾᴺ尘症ᴼ"
+    },
+    "plural": {
+      "old": "复数",
+      "current": "复ᴾᴸ"
+    },
+    "gnidi": {
+      "old": "草ᴳᴺ",
+      "current": "木ᴳᴵ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "鸟ᴳᶠ": "guf",
+    "木ᶠ": "flog",
+    "二头肌": "biceps",
+    "二极管": "diod",
+    "菌症": "mikoz",
+    "尘症": "konioz",
+    "肺ᴾᴺ尘症": "pneu^monokonioz",
+    "复数": "plural",
+    "草ᴳᴺ": "gnidi"
+  },
+  "previous_revision": "naft-20261224",
+  "retained": {
+    "fenik": "棕ᶠ",
+    "pau^s": "复ᴾ",
+    "dafn": "瑞香",
+    "mezere": "木ᴹᶻ",
+    "singular": "单ˢ",
+    "dual": "双ᴰ",
+    "mono": "单",
+    "ripet": "复",
+    "strig": "枭",
+    "otus": "枭ᴼ",
+    "noktu": "枭ᴺ",
+    "nikte": "枭ᴺᴷ",
+    "palm": "棕",
+    "miko": "菌ᴹ",
+    "pneu^mon": "肺ᴾᴺ",
+    "polv": "尘",
+    "di": "神",
+    "bi": "生ᴮᴵ",
+    "oz": "富ᴼ"
+  },
+  "group_counts": {
+    "二ᴮ头肌": [
+      0,
+      1
+    ],
+    "二ᴰᴵ极管": [
+      0,
+      1
+    ],
+    "二头肌": [
+      1,
+      0
+    ],
+    "二极管": [
+      1,
+      0
+    ],
+    "复": [
+      11,
+      12
+    ],
+    "复数": [
+      1,
+      0
+    ],
+    "尘症": [
+      1,
+      0
+    ],
+    "尘症ᴼ": [
+      0,
+      1
+    ],
+    "枭": [
+      4,
+      5
+    ],
+    "棕": [
+      7,
+      8
+    ],
+    "肺ᴾᴺ尘症": [
+      1,
+      0
+    ],
+    "肺ᴾᴺ尘症ᴼ": [
+      0,
+      1
+    ],
+    "草": [
+      333,
+      332
+    ],
+    "菌ᴹ症ᴼ": [
+      0,
+      1
+    ],
+    "菌症": [
+      1,
+      0
+    ],
+    "鸟": [
+      104,
+      103
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {
+    "fenik": "以前から使用してきた棕ᶠを保護する。",
+    "pau^s": "従来の复ᴾと旧文の読みを守り、新たに加わる plural にᴾᴸを付ける。",
+    "dafn": "今回は保留。瑞香には既成名と花の香りを示す利点がある。「瑞」単独の意味と共用の価値は引き続き検討する。"
+  },
+  "rationale": {
+    "guf": "ワシミミズク。フクロウ科であり、枭の上に鳥、下に木を見る覚え方と合う。strig、otus、noktu、nikte と共用。",
+    "biceps": "二頭筋。bi- を biplan、binokl と同じ二ᴮとし、頭と筋を残す。",
+    "diod": "ダイオード。di- の二ᴰᴵを dipter などと合わせる。极は電極。管は中国語の既成名を保つ部分。",
+    "mikoz": "真菌症。miko の菌ᴹと、病名で用いる症ᴼを組み合わせる。",
+    "konioz": "粉じんによる病気。尘は粉じんの意。病名の症ᴼを使う。毒参を表す別語根 koni と区別。",
+    "pneu^monokonioz": "じん肺。肺ᴾᴺと尘症ᴼ。学習者版では接続母音を残し、koniozの見出しとして集計。",
+    "flog": "Phloga は現在 Dypsis の異名。ヤシ科。PIVの第1義を採る。自動で入れ替わる fenik の 棕ᶠ を優先して保護する。",
+    "plural": "文法上の複数。singular の单ˢ、dual の双ᴰと並ぶ一字の复を使い、13画減らす。paŭs の复ᴾを保護し、plural は复ᴾᴸとする。",
+    "gnidi": "Daphne gnidium は常緑低木。同属の mezere＝木ᴹᶻと同じ木を使い、草から5画減らす。既存の木の識別子も維持する。"
+  },
+  "references": {
+    "ワシミミズク": "https://www.city.sendai.jp/zoo/animals/birds/fukuro/089.html",
+    "Phloga": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:31425-1",
+    "Dypsis": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:31225-1",
+    "Daphne gnidium": "https://www.rhs.org.uk/plants/5323/daphne-gnidium/details",
+    "biceps": "https://www.oxfordlearnersdictionaries.com/us/definition/english/biceps",
+    "diode": "https://www.oxfordlearnersdictionaries.com/us/definition/english/diode",
+    "pneumoconiosis": "https://www.ahdictionary.com/word/search.html?q=pneumoconiosis",
+    "PIV 2020": "https://vortaro.net/"
+  },
+  "history": [
+    "独立語根を既存の要素から組み立てる際は、この意味で既に使われている上付き識別子を各要素に残す。語ごとの例外に機械的に付けない。今回、語中・語尾の識別子を引き継ぐ5語根は漢字本体と画数を保つ。",
+    "既存の単数と双数を生かして、単数・双数・複数を单ˢ・双ᴰ・复ᴾᴸとする。無印の单と复はそれぞれ mono と ripet が引き続き用いる。",
+    "既存の語根分解と注釈は保存する。通常形の pneŭmonokoniozo は肺ᴾᴺo尘症ᴼo、独立語根を指定した @pneŭmonokonioz@o は肺ᴾᴺ尘症ᴼo。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    }
+  }
+}

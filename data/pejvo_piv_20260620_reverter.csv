@@ -217,6 +217,7 @@ krimologi,罪ᴷᴿ学ᴸᴳ,0,krimologi,9515
 otologi,耳ᴼᵀ学ᴸᴳ,0,otologi,9785
 otoskop,耳ᴼᵀ镜ˢᴷ,0,otoskop,9787
 pneŭmonologi,肺ᴾᴺ学ᴸᴳ,0,pneu^monologi,9880
+pneŭmonokonioz,肺ᴾᴺ尘症ᴼ,0,pneu^monokonioz,10412
 pneŭmonektomi,肺ᴾᴺ除ᴱᴷ,0,pneu^monektomi,9877
 gasteromicet,胃ᴳᴱ菌ᴹᶜ,0,gasteromicet,9194
 gastrenterit,胃ᴳ肠ᴱ炎ᵀ,0,gastrenterit,9197
@@ -276,6 +277,7 @@ divalent,二ᴰᴵ价ⱽ,0,divalent,9023
 diploid,二ᴰᴵ倍ᴾ,0,diploid,9012
 dikotiledon,二ᴰᴵ子叶,0,dikotiledon,9006
 dimorf,二ᴰᴵ形ᴹ,0,dimorf,10242
+diod,二ᴰᴵ极管,0,diod,8160
 dioksid,二ᴰᴵ氧化,0,dioksid,10243
 diazot,二ᴰᴵ氮ᴬ,0,diazot,9001
 dipterokarp,二ᴰᴵ翅果,0,dipterokarp,614
@@ -685,7 +687,7 @@ arĥipelag,群岛ᴬᴴ̂,0,arh^ipelag,8287
 otit,耳ᴼᵀ炎ᵀ,0,otit,9784
 otalgi,耳ᴼᵀ痛ᴬ,0,otalgi,9783
 ileit,肠ᴵᴸ炎ᵀ,0,ileit,9386
-pneŭmonokonioz,肺ᴾᴺ尘症,0,pneu^monokonioz,10412
+pneŭmonokonioz,肺ᴾᴺ尘症,0,pneu^monokonioz,reverse-alias:20261226
 pneŭmonit,肺ᴾᴺ炎ᵀ,0,pneu^monit,9879
 pneŭmonopati,肺ᴾᴺ病ᴾ,0,pneu^monopati,9881
 nefrologi,肾ᴺ学ᴸᴳ,0,nefrologi,9699
@@ -868,6 +870,7 @@ mamografi,乳ᴹ志ᴳ,0,mamografi,9591
 mamalgi,乳ᴹ痛ᴬ,0,mamalgi,9589
 mastoidit,乳突炎ᵀ,0,mastoidit,9594
 bikonveks,二ᴮ凸ᴷ,0,bikonveks,6053
+biceps,二ᴮ头肌,0,biceps,7195
 bigami,二ᴮ配ᴳ,0,bigami,10235
 bimetal,二ᴮ金ᴹ,0,bimetal,8900
 dipter,二ᴰᴵ翅,0,dipter,9016
@@ -1667,6 +1670,7 @@ baktericid,菌ᴮᴬ杀,0,baktericid,8872
 bakteriofaĝ,菌ᴮ吞ᶠ,0,bakteriofag^,8874
 bakteriolog,菌ᴮ学家,0,bakteriolog,8877
 mikolog,菌ᴹ学家,0,mikolog,8875
+mikoz,菌ᴹ症ᴼ,0,mikoz,7679
 mikobakteri,菌ᴹ菌ᴮ,0,mikobakteri,10375
 pleŭrot,菌ᴾᵁ̆,0,pleu^rot,reverse-alias:20261201
 fungologi,菌学ᴸᴳ,0,fungologi,8879
@@ -1903,8 +1907,8 @@ biplan,二ᴮ翼,0,biplan,6054
 binokl,二ᴮ镜,0,binokl,3897
 bident,二ᴮ齿,0,bident,8899
 dietil,二乙基,0,dietil,10426
-biceps,二头肌,0,biceps,7195
-diod,二极管,0,diod,8160
+biceps,二头肌,0,biceps,reverse-alias:20261226
+diod,二极管,0,diod,reverse-alias:20261226
 dimetoksi,二甲氧,0,dimetoksi,10427
 nef,云ᴺᶠ,0,nef,1800
 pentametr,五ᴾ米,0,pentametr,9826
@@ -2300,6 +2304,7 @@ procesor,处理器,0,procesor,8401
 prepar,备ᴾᴾ,0,prepar,1813
 kompleks,复ᴷˢ,0,kompleks,2790
 komplik,复ᴷᴹ,0,komplik,2789
+plural,复ᴾᴸ,0,plural,5900
 restaŭr,复ᴿˢ,0,restau^r,2792
 reprograf,复ᴿᴿ,0,reprograf,2797
 recidiv,复ᴿᶜ,0,recidiv,2796
@@ -2383,6 +2388,7 @@ radioterapi,射ᴿ疗,0,radioterapi,8750
 minor,小ᴹᴿ,0,minor,184
 serenad,小夜曲,0,serenad,7813
 vikun,小羊驼,0,vikun,8332
+konioz,尘症ᴼ,0,konioz,10413
 uro,尿ᵁᴼ,0,uro,4908
 karbamid,尿素ᴷ,0,karbamid,6446
 urinometr,尿计ᴹ,0,urinometr,10176
@@ -2682,6 +2688,7 @@ eŭkalipt,木ᴱᵀ,0,eŭkalipt,628
 efedr,木ᴱᶠ,0,efedr,reverse-alias:20261216
 grosulari,木ᴳˢ,0,grosulari,reverse-alias:20261121
 gardeni,木ᴳᴱ,0,gardeni,627
+gnidi,木ᴳᴵ,0,gnidi,2318
 gink,木ᴳᴷ,0,gink,620
 glediĉi,木ᴳᴸ,0,gledic^i,466
 grumiŝam,木ᴳᴹ,0,grumis^am,468
@@ -2892,6 +2899,7 @@ meĥan,械ᴹᴺ,0,meh^an,4127
 inspekt,检ᴵᴺ,0,inspekt,3343
 lazaret,检疫院,0,lazaret,8161
 rafi,棕ᴿᶠ,0,rafi,482
+flog,棕ᶠᴸ,0,flog,407
 ŝed,棚ˢ̂,0,s^ed,4255
 barak,棚ᴮᴿ,0,barak,4253
 fitoterapi,植ᶠ疗,0,fitoterapi,9143
@@ -3599,7 +3607,7 @@ globulari,草ᴳᴮ,0,globulari,2260
 glekom,草ᴳᴷ,0,glekom,2230
 galeops,草ᴳᴸ,0,galeops,2418
 gomb,草ᴳᴹ,0,gomb,2285
-gnidi,草ᴳᴺ,0,gnidi,2318
+gnidi,草ᴳᴺ,0,gnidi,reverse-alias:20261226
 glosopterid,草ᴳᴾ,0,glosopterid,2553
 gesneri,草ᴳᴿ,0,gesneri,2419
 gratiol,草ᴳᵀ,0,gratiol,2422
@@ -4574,7 +4582,7 @@ gastornit,鸟ᴳˢ,0,gastornit,1045
 galinag,鸟ᴳᴺ,0,galinag,1111
 gip,鸟ᴳᴾ,0,gip,reverse-alias:20261219
 glareol,鸟ᴳᴿ,0,glareol,1041
-guf,鸟ᴳᶠ,0,guf,1141
+guf,鸟ᴳᶠ,0,guf,reverse-alias:20261226
 hipsipet,鸟ᴴˢ,0,hipsipet,1156
 ĥaradri,鸟ᴴ̂,0,h^aradri,1152
 himantopod,鸟ᴴᴰ,0,himantopod,1137
@@ -5763,7 +5771,7 @@ kopi,复ᴷ,0,kopi,2788
 paŭs,复ᴾ,0,pau^s,2791
 faksimil,复ᶠ,0,faksimil,2794
 renesanc,复兴,0,renesanc,7249
-plural,复数,0,plural,5900
+plural,复数,0,plural,reverse-alias:20261226
 resurekt,复活,0,resurekt,7990
 ekster,外ᴱ,0,ekster,87
 heterodin,外差,0,heterodin,8005
@@ -5961,7 +5969,7 @@ apeks,尖ᴬ,0,apeks,3160
 kuspid,尖ᴷ,0,kuspid,3161
 kriĉ,尖叫,0,kric^,8345
 ogiv,尖拱,0,ogiv,7404
-konioz,尘症,0,konioz,10413
+konioz,尘症,0,konioz,reverse-alias:20261226
 empen,尾ᴱ,0,empen,3912
 kulas,尾ᴷ,0,kulas,3911
 pis,尿ᴾ,0,pis,4907
@@ -6555,7 +6563,7 @@ ro,木ᴿ,0,ro,398
 tili,木ᵀ,0,tili,367
 ulm,木ᵁ,0,ulm,619
 ceib,木ᶜ,0,ceib,405
-flog,木ᶠ,0,flog,407
+flog,木ᶠ,0,flog,reverse-alias:20261226
 zelkov,木ᶻ,0,zelkov,536
 viburn,木ⱽ,0,viburn,372
 ŝtip,木块,0,ŝtip,5948
@@ -6645,6 +6653,7 @@ jujub,枣ᴶ,0,jujub,5611
 zizif,枣ᶻ,0,zizif,5612
 pistol,枪ᴾ,0,pistol,6530
 negund,枫ᴺ,0,negund,523
+guf,枭ᴳ,0,guf,1141
 noktu,枭ᴺ,0,noktu,5951
 otus,枭ᴼ,0,otus,5950
 stabl,架ˢ,0,stabl,6368
@@ -8072,7 +8081,7 @@ verticili,菌ⱽ,0,verticili,5563
 hif,菌丝,0,hif,8167
 fungicid,菌杀,0,fungicid,8871
 mikoriz,菌根,0,mikoriz,5539
-mikoz,菌症,0,mikoz,7679
+mikoz,菌症,0,mikoz,reverse-alias:20261226
 sabelik,菜ˢ,0,sabelik,3084
 artiŝok,菜ᴬ,0,artis^ok,3085
 brasik,菜ᴮ,0,brasik,3082
