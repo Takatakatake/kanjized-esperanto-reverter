@@ -196,6 +196,7 @@ biometri,生ᴮᴼ测ᴹᵀ,0,biometri,reverse-alias:20261216
 biometri,生ᴮᴼ计ᴹᵀ,0,biometri,8909
 elektrodinamism,电力ᴰᴵ主义,0,elektrodinamism,10382
 patologi,病ᴾᴬ学ᴸᴳ,0,patologi,10320
+leŭkemi,白ᴸᴱ血ᴱ病,0,leu^kemi,8414
 megavat,百万ᴹᴳ瓦ⱽ,0,megavat,10300
 dermatologi,皮ᴰᵀ学ᴸᴳ,0,dermatologi,8991
 oftalmologi,目ᴼᶠ学ᴸᴳ,0,oftalmologi,9732
@@ -396,6 +397,7 @@ periskop,围ᴾ镜ˢᴷ,0,periskop,9835
 ikonologi,圣像学ᴸᴳ,0,ikonologi,reverse-alias:20261216
 ikonostaz,圣像滞ˢᶻ,0,ikonostaz,reverse-alias:20261216
 ikonoskop,圣像镜ˢᴷ,0,ikonoskop,reverse-alias:20261216
+ontologi,在ᴼ学ᴸᴳ,0,ontologi,9746
 geologi,地ᴳ学ᴸᴳ,0,geologi,9221
 geometr,地ᴳ测ᴹᴱ,0,geometr,reverse-alias:20261216
 geometri,地ᴳ测ᴹᵀ,0,geometri,reverse-alias:20261216
@@ -552,6 +554,7 @@ hidrometri,水ᴴ测ᴹᵀ,0,hidrometri,reverse-alias:20261216
 hidrosulfit,水ᴴ硫盐ᴵ,0,hidrosulfit,9325
 hidrometri,水ᴴ计ᴹᵀ,0,hidrometri,9321
 sedimentologi,沉ˢ学ᴸᴳ,0,sedimentologi,9982
+metodologi,法ᴹ学ᴸᴳ,0,metodologi,9624
 speleolog,洞ˢᴾ学家,0,speleolog,10031
 reologi,流ᴿ学ᴸᴳ,0,reologi,9953
 eĥin,海胆ᴱᴴ̂,0,eh^in,7082
@@ -1929,6 +1932,7 @@ sfinks,人面狮,0,sfinks,7658
 vendet,仇ⱽᴰ,0,vendet,5410
 dielektrik,介电ᴰ,0,dielektrik,6635
 altruist,他ᴬ家,0,altruist,8774
+heteronomi,他律ᴺ,0,heteronomi,9298
 kakt,仙人掌,0,kakt,5815
 agent,代ᴬᴳ,0,agent,104
 prokur,代ᴾᴷ,0,prokur,108
@@ -2345,7 +2349,7 @@ kardamom,姜ᴷᴰ,0,kardamom,7099
 aboc,字ᴬᴮ,0,aboc,3101
 ekzistencial,存ᴱᴺ,0,ekzistencial,1868
 konservativ,存ᴷᵀ,0,konservativ,1867
-ontologi,存在学,0,ontologi,9746
+ontologi,存在学,0,ontologi,reverse-alias:20261227
 logi,学ᴸᴳ,0,logi,850
 lingvistik,学ᴸᴺ,0,lingvistik,853
 kosmolog,宇学家,0,kosmolog,9507
@@ -2575,7 +2579,7 @@ neo,新ᴺᴱ,0,neo,901
 neologism,新ᴺᴸ,0,neologism,reverse-alias:20261221
 neornit,新鸟ᴼ,0,neornit,10448
 kvadrat,方ᴷⱽ,0,kvadrat,1533
-metodologi,方法学,0,metodologi,9624
+metodologi,方法学,0,metodologi,reverse-alias:20261227
 galen,方铅矿,0,galen,8454
 giro,旋ᴳᴼ,0,giro,6115
 piruet,旋ᴾᴿ,0,piruet,reverse-alias:20261112
@@ -3176,7 +3180,7 @@ karcinom,癌ᴷᴿ,0,karcinom,4795
 kancerogen,癌生ᴳ,0,kancerogen,9435
 katarakt,白内障,0,katarakt,8529
 albumin,白蛋白,0,albumin,6928
-leŭkemi,白血病,0,leu^kemi,8414
+leŭkemi,白血病,0,leu^kemi,reverse-alias:20261227
 hektogram,百ᴴ克,0,hektogram,9275
 hektolitr,百ᴴ升,0,hektolitr,9276
 hektometr,百ᴴ米,0,hektometr,9277
@@ -3409,6 +3413,7 @@ pulmit,肺炎ᵀ,0,pulmit,9878
 turgesk,胀ᵀˢ,0,turgesk,6077
 gaster,胃ᴳᴱ,0,gaster,3559
 stomakit,胃炎ᵀ,0,stomakit,9199
+notakant,背刺ᴬ,0,notakant,8122
 embriolog,胚学家,0,embriolog,9062
 embrifit,胚植ᶠ,0,embrifit,9058
 embrigenez,胚源ᴳ,0,embrigenez,9060
@@ -4197,6 +4202,7 @@ kvestor,财务官,0,kvestor,7609
 respons,责ᴿˢ,0,respons,3214
 proton,质子子,0,proton,reverse-alias:20261217
 ŝakr,贩ˢ̂,0,s^akr,5585
+anemi,贫血ᴱ,0,anemi,6809
 deprec,贬ᴰᴾ,0,deprec,7290
 konsistenc,贯ᴷᴺ,0,konsistenc,6237
 afrank,贴ᴬᴿ,0,afrank,4182
@@ -4928,7 +4934,7 @@ sil,仓ˢ,0,sil,3468
 hamstr,仓鼠,0,hamstr,6662
 altru,他ᴬ,0,altru,695
 ili,他们,0,ili,675
-heteronomi,他律,0,heteronomi,9298
+heteronomi,他律,0,heteronomi,reverse-alias:20261227
 surogat,代ˢ,0,surogat,109
 era,代ᴱ,0,era,107
 generaci,代ᴳ,0,generaci,106
@@ -5164,7 +5170,7 @@ serval,兽ˢ,0,serval,reverse-alias:20261211
 animal,兽ᴬ,0,animal,1440
 ding,兽ᴰ,0,ding,reverse-alias:20261129
 ekv,兽ᴱ,0,ekv,reverse-alias:20261129
-gaŭr,兽ᴳ,0,gau^r,1458
+gaŭr,兽ᴳ,0,gau^r,reverse-alias:20261227
 hin,兽ᴴ,0,hin,1455
 izatis,兽ᴵ,0,izatis,reverse-alias:20261120
 kiang,兽ᴷ,0,kiang,reverse-alias:20261129
@@ -5311,7 +5317,7 @@ spron,刺ˢ,0,spron,3147
 dorn,刺ᴰ,0,dorn,3146
 lancin,刺ᴸ,0,lancin,3149
 bajonet,刺刀,0,bajonet,7083
-notakant,刺背,0,notakant,8122
+notakant,刺背,0,notakant,reverse-alias:20261227
 knid,刺胞,0,knid,7650
 kard,刺草,0,kard,6079
 gasteroste,刺鱼,0,gasteroste,7515
@@ -7143,6 +7149,7 @@ lamen,片ᴸ,0,lamen,1285
 skist,片岩,0,skist,6591
 format,版ᶠ,0,format,4743
 gingiv,牙肉,0,gingiv,7175
+gaŭr,牛ᴳ,0,gau^r,1458
 oks,牛ᴼ,0,oks,2139
 poefag,牛ᴾ,0,poefag,2140
 zebu,牛ᶻ,0,zebu,2138
@@ -8458,7 +8465,7 @@ interpelaci,质询,0,interpelaci,5803
 kolport,贩ᴷ,0,kolport,5586
 vor,贪食,0,vor,6278
 slum,贫区,0,slum,8053
-anemi,贫血,0,anemi,6809
+anemi,贫血,0,anemi,reverse-alias:20261227
 aristokrat,贵ᴬ,0,aristokrat,4638
 patrici,贵ᴾ,0,patrici,4637
 premium,费ᴾ,0,premium,1236

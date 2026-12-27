@@ -1,0 +1,172 @@
+{
+  "revision": "logi-20261227",
+  "restored": [],
+  "changes": {
+    "metodologi": {
+      "old": "方法学",
+      "current": "法ᴹ学ᴸᴳ"
+    },
+    "ontologi": {
+      "old": "存在学",
+      "current": "在ᴼ学ᴸᴳ"
+    },
+    "leu^kemi": {
+      "old": "白血病",
+      "current": "白ᴸᴱ血ᴱ病"
+    },
+    "gau^r": {
+      "old": "兽ᴳ",
+      "current": "牛ᴳ"
+    },
+    "heteronomi": {
+      "old": "他律",
+      "current": "他律ᴺ"
+    },
+    "anemi": {
+      "old": "贫血",
+      "current": "贫血ᴱ"
+    },
+    "notakant": {
+      "old": "刺背",
+      "current": "背刺ᴬ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "方法学": "metodologi",
+    "存在学": "ontologi",
+    "白血病": "leu^kemi",
+    "兽ᴳ": "gau^r",
+    "他律": "heteronomi",
+    "贫血": "anemi",
+    "刺背": "notakant"
+  },
+  "previous_revision": "dafn-20261227",
+  "retained": {
+    "lagop": "鸟ᴸᴳ",
+    "lagopod": "鸟ᴸᴰ",
+    "metod": "法ᴹ",
+    "ont": "将",
+    "leu^ko": "白ᴸ",
+    "emi": "血ᴱ",
+    "nomi": "学ᴺ",
+    "hetero": "异ᴴ",
+    "an": "员",
+    "biontologi": "生ᴮᴵ在ᴼ学ᴸᴳ",
+    "paleontologi": "古ᴾ在ᴼ学ᴸᴳ",
+    "ontogenez": "在ᴼ源ᴳ",
+    "antinomi": "反ᴬᴺ律ᴺ",
+    "akant": "草ᴬᴷ",
+    "akantocefal": "刺ᴬ头ᶜ",
+    "dafn": "木ᴰᶠ"
+  },
+  "group_counts": {
+    "他律": [
+      1,
+      0
+    ],
+    "他律ᴺ": [
+      0,
+      1
+    ],
+    "兽": [
+      33,
+      32
+    ],
+    "刺背": [
+      1,
+      0
+    ],
+    "在ᴼ学ᴸᴳ": [
+      0,
+      1
+    ],
+    "存在学": [
+      1,
+      0
+    ],
+    "方法学": [
+      1,
+      0
+    ],
+    "法ᴹ学ᴸᴳ": [
+      0,
+      1
+    ],
+    "牛": [
+      4,
+      5
+    ],
+    "白ᴸᴱ血ᴱ病": [
+      0,
+      1
+    ],
+    "白血病": [
+      1,
+      0
+    ],
+    "背刺ᴬ": [
+      0,
+      1
+    ],
+    "贫血": [
+      1,
+      0
+    ],
+    "贫血ᴱ": [
+      0,
+      1
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {
+    "lagop": "ライチョウ属。日中の既成名「雷鳥」は悪天候のときに姿を現すという和名由来の一説を思い出す助けになる。一方、属名 Lagopus は羽毛に覆われた足指を「ウサギの足」に見立てたもの。雷はこの形態や語源を表さず、鸟一字なら13画を省ける。",
+    "lagopod": "lagop と同じ属を指す。鳥一字と既存の識別子を維持する。"
+  },
+  "rationale": {
+    "metodologi": "方法論。metod＝法ᴹ と logi＝学ᴸᴳ をそのままつなぐ。7月19日には法律の学問との混同を避けて方を補ったが、今回は法ᴹで jur＝法 と区別する。",
+    "ontologi": "存在論。存在義の ont＝在ᴼ と logi＝学ᴸᴳ をそのままつなぐ。7月19日に在学中との混同を避けて補った存を外す。未来分詞の ont は従来どおり将。",
+    "leu^kemi": "白血病。leŭk＝白ᴸᴱ と emi＝血ᴱ を踏襲。leŭko＝白ᴸ とは区別する。病は既成名を完成するためにこの語だけに添えるので無印。",
+    "heteronomi": "他律。7月19日に採った訳語を残し、規範義の nomi に antinomi と同じ律ᴺを使う。異なる字に意訳した他には异ᴴの印を移さない。",
+    "anemi": "貧血。日中の既成名を保ち、emi の血ᴱを共用。欠乏を示す贫に无ᴬの印を移さない。",
+    "notakant": "ソコギス属。背びれに並ぶ棘を学名の背＋棘の順に置く。棘は akantocefal と同じ刺ᴬを用い、書き留める not＝记ᴺ とは区別する。",
+    "gau^r": "ガウルはウシ属。獣一般よりも牛に特徴がよく表れ、11画から4画になる。bov＝牛 との区別にはᴳを使う。"
+  },
+  "references": {
+    "和名の由来の一説": "https://www.biodic.go.jp/center/news/pdf/news38.pdf#page=11",
+    "語源（ソコギス属）": "https://etyfish.org/notacanthidae/",
+    "ガウル": "https://www.mammaldiversity.org/taxon/1006260/",
+    "ライチョウ": "https://www.env.go.jp/nature/kisho/hogozoushoku/raicho.html",
+    "PIV 2020": "https://vortaro.net/"
+  },
+  "history": [
+    "7月19日の方法学・存在学は、法学・在学の別義との混同を避けるための補いだった。今回は構成要素をそのまま使うときに元の識別子を踏襲する。別の表現に変えた部分にまで元の印を移さない。方法ᴹ学ᴸᴳ・存在ᴼ学ᴸᴳは採用しない。",
+    "学習者版の接続母音 o と語根分解は維持する。通常は法ᴹo学ᴸᴳo・在ᴼo学ᴸᴳo。独立した語根を指定すると法ᴹ学ᴸᴳo・在ᴼ学ᴸᴳo。",
+    "7月19日の元記録を保ちながら今回の決定を優先し、旧原表と表示の異なった3語根は現行原表にも反映する。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    }
+  }
+}
