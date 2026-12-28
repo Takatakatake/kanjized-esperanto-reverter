@@ -108,6 +108,7 @@ endokrinologi,内分泌学ᴸᴳ,0,endokrinologi,9077
 provirus,前ᴾᴼ毒ⱽᴿ,0,provirus,9923
 prostatektomi,前列腺除ᴱᴷ,0,prostatektomi,9915
 dekapod,十ᴰᴬ足ᴾᴼ,0,dekapod,8976
+dodekafoni,十二声ᶠᴼi,0,dodekafoni,9028
 duodenit,十二指肠炎ᵀ,0,duodenit,10377
 kilopod,千ᴷᴵ足ᴾᴼ,0,kilopod,9462
 manometr,压ᴹᴺo计ᴹ,0,manometr,learner-form:20261219
@@ -334,7 +335,7 @@ dinamism,力ᴰᴵ主义,0,dinamism,9011
 dinamometr,力ᴰᴵ计ᴹ,0,dinamometr,10381
 kakofoni,劣ᴷ声ᶠᴼ,0,kakofoni,2002
 kinezopati,动ᴷᶻ病ᴾ,0,kinezopati,9464
-dekalog,十ᴰᴬ戒ᴸ,0,dekalog,8974
+dekalog,十ᴰᴬ戒ᴸ,0,dekalog,reverse-alias:20261228
 dodekafon,十二声ᶠᴼ,0,dodekafon,9027
 dodekaedr,十二面ᴱᴰ,0,dodekaedr,reverse-alias:20261123
 kilobit,千ᴷᴵ位ᴮ,0,kilobit,9459
@@ -466,6 +467,7 @@ kardioid,心ᴷᴰ似ᴼ,0,kardioid,9443
 kardiolog,心ᴷᴰ学家,0,kardiolog,9445
 kardiopati,心ᴷᴰ病ᴾ,0,kardiopati,9449
 kardiograf,心ᴷᴰ记ᴳ,0,kardiograf,10283
+psikiatri,心ᴾˢ医i,0,psikiatri,7431
 psikolog,心ᴾˢ学家,0,psikolog,9444
 psikopati,心ᴾˢ病ᴾ,0,psikopati,9448
 psikoz,心ᴾˢ症ᴼ,0,psikoz,9927
@@ -560,6 +562,7 @@ hidrosulfit,水ᴴ硫盐ᴵ,0,hidrosulfit,9325
 hidrometri,水ᴴ计ᴹᵀ,0,hidrometri,9321
 sedimentologi,沉ˢ学ᴸᴳ,0,sedimentologi,9982
 metodologi,法ᴹ学ᴸᴳ,0,metodologi,9624
+dakriocistit,泪囊ᶜ炎ᵀ,0,dakriocistit,8961
 speleolog,洞ˢᴾ学家,0,speleolog,10031
 reologi,流ᴿ学ᴸᴳ,0,reologi,9953
 eĥin,海胆ᴱᴴ̂,0,eh^in,7082
@@ -764,6 +767,7 @@ rutozid,草ᴿ糖ᴼ子,0,rutozid,10458
 farmakologi,药ᶠ学ᴸᴳ,0,farmakologi,9129
 bakteriologi,菌ᴮ学ᴸᴳ,0,bakteriologi,8881
 mikologi,菌ᴹ学ᴸᴳ,0,mikologi,8878
+mikoriz,菌ᴹ根ᴿᶻ,0,mikoriz,5539
 uveit,葡萄膜炎ᵀ,0,uveit,reverse-alias:20261017
 indigozid,蓝ᴵ糖ᴼ子,0,indigozid,10436
 bangific,藻ᴮ藻ᶠᶜ,0,bangific,10373
@@ -801,6 +805,7 @@ metastaz,超ᴹ滞ˢᶻ,0,metastaz,9621
 hiperestezi,超感ᴱᴴᴵ,0,hiperestezi,9335
 taksimetr,车ᵀᴷ计ᴹ,0,taksimetr,10080
 kondrom,软骨ᴷᴺ瘤,0,kondrom,9494
+telefoni,远声ᶠᴼi,0,telefoni,10355
 teleaŭtograf,远自ᴬ记ᴳ,0,teleau^tograf,10466
 diktafon,述ᴰ声ᶠᴼ,0,diktafon,9008
 adaptometri,适ᴬ测ᴹᵀ,0,adaptometri,reverse-alias:20261216
@@ -850,8 +855,9 @@ hipsogram,高ᴴ图ᴳᴹ,0,hipsogram,9357
 hipsometri,高ᴴ测ᴹᵀ,0,hipsometri,reverse-alias:20261216
 hipsometri,高ᴴ计ᴹᵀ,0,hipsometri,8772
 altimetr,高计ᴹᴬᴵ,0,altimetr,8769
+iĥtiosaŭr,鱼ᴵᴴ̂龙,0,ih^tiosau^r,7806
 iktiolog,鱼ᴵᴷ学家,0,iktiolog,9378
-iĥtiosaŭr,鱼龙ᴵᴴ̂,0,ih^tiosau^r,7806
+iĥtiosaŭr,鱼龙ᴵᴴ̂,0,ih^tiosau^r,reverse-alias:20261228
 ornitologi,鸟ᴼ学ᴸᴳ,0,ornitologi,9759
 ornitopod,鸟ᴼ足ᴾᴼ,0,ornitopod,9760
 miringotomi,鼓膜切ᵀᴹ,0,miringotomi,9662
@@ -885,6 +891,7 @@ biceps,二ᴮ头肌,0,biceps,7195
 bigami,二ᴮ配ᴳ,0,bigami,10235
 bimetal,二ᴮ金ᴹ,0,bimetal,8900
 dipter,二ᴰᴵ翅,0,dipter,9016
+dikro,二ᴰᴵ色,0,dikro,7468
 hiponim,亚名ᴺᴵ,0,hiponim,9350
 hipostaz,亚滞ˢᶻ,0,hipostaz,9352
 meten,亚甲ᴹᴺ,0,meten,8007
@@ -948,6 +955,7 @@ mobiliz,动ᴹᴮ化,0,mobiliz,10310
 ĥemi,化学ᴴ̂,0,ĥemi,4114
 dekagram,十ᴰᴬ克,0,dekagram,8972
 dekalitr,十ᴰᴬ升,0,dekalitr,8973
+dekalog,十ᴰᴬ戒,0,dekalog,8974
 dekametr,十ᴰᴬ米,0,dekametr,8975
 duoden,十二指肠,0,duoden,7254
 dodekaedr,十二面ᴱ,0,dodekaedr,9026
@@ -1061,7 +1069,7 @@ polisakarid,多ᴾ蔗子,0,polisakarid,10329
 poligami,多ᴾ配ᴳ,0,poligami,10325
 polimer,多ᴾ链节,0,polimer,10326
 poliedr,多ᴾ面ᴱ,0,poliedr,9890
-polikro,多色ᴾᴼ,0,polikro,7541
+polikro,多色ᴾᴼ,0,polikro,reverse-alias:20261228
 maĵor,大ᴹᴶ̂,0,maj^or,797
 glicine,大豆ᴳᴱ,0,glicine,6217
 aspartat,天冬盐ᴬ,0,aspartat,8851
@@ -1130,7 +1138,8 @@ mikrolit,微石ᴸᵀ,0,mikrolit,9645
 mikrokok,微菌ᴷᴷ,0,mikrokok,9641
 mikrobreĉi,微角砾岩,0,mikrobrec^i,9635
 mikroskop,微镜ˢᴷ,0,mikroskop,10305
-psikiatri,心医ᴾᴵ,0,psikiatri,7431
+psikiatr,心ᴾˢ医,0,psikiatr,7430
+psikiatri,心医ᴾᴵ,0,psikiatri,reverse-alias:20261228
 seksolog,性ˢ学家,0,seksolog,9989
 venere,性病ⱽᴱ,0,venere,7124
 spirometri,息测ᴹᵀ,0,spirometri,reverse-alias:20261216
@@ -1189,6 +1198,7 @@ analfabet,无ᴬ字ᴬ,0,analfabet,10222
 amorf,无ᴬ形ᴹ,0,amorf,10221
 agrafi,无ᴬ志ᴳ,0,agrafi,8737
 anestez,无ᴬ感ᴱ,0,anestez,10223
+anastigmat,无ᴬ散光,0,anastigmat,8449
 anhidr,无ᴬ水ᴴ,0,anhidr,8787
 apetal,无ᴬ瓣ᴾ,0,apetal,8819
 aseps,无ᴬ腐ˢ,0,aseps,8848
@@ -1322,7 +1332,7 @@ benzinometr,汽油计ᴹ,0,benzinometr,8892
 sedimentolog,沉ˢ学家,0,sedimentolog,9981
 oleosom,油体ˢᴹ,0,oleosom,9738
 metodik,法ᴹ学ᴵ,0,metodik,1990
-dakriocistit,泪囊炎ᵀ,0,dakriocistit,8961
+dakriocistit,泪囊炎ᵀ,0,dakriocistit,reverse-alias:20261228
 oceanologi,洋学ᴸᴳ,0,oceanologi,9729
 ekinozo,海胆兽ᶻ,0,ekinozo,10428
 perkolator,浸ᴾ具ᴬ,0,perkolator,9839
@@ -1492,6 +1502,7 @@ histolog,织ᴴ学家,0,histolog,9359
 histogenez,织ᴴ源ᴳ,0,histogenez,9358
 finiŝ,终ᶠˢ̂,0,finis^,779
 ekonomik,经济ᴱᴷ,0,ekonomik,3646
+bibliofili,经爱ᶠi,0,bibliofili,8895
 tuberkuloz,结ᵀ症ᴼ,0,tuberkuloz,10353
 ftizolog,结核学家,0,ftizolog,9185
 kojlostomi,结肠漏ˢ,0,kojlostomi,9476
@@ -1835,6 +1846,7 @@ seriol,鱼ˢᴱᴿ,0,seriol,1653
 arkiteŭt,鱼ᴬᴿᴷ,0,arkiteu^t,4865
 anĉov,鱼ᴬᶜ̂,0,anc^ov,1568
 iĥtio,鱼ᴵᴴ̂,0,ih^tio,1648
+iktiosaŭr,鱼ᴵᴷ龙,0,iktiosau^r,7805
 leŭcisk,鱼ᴸᵁ̆,0,leu^cisk,1633
 merluĉ,鱼ᴹᶜ̂,0,merluc^,1622
 perĉ,鱼ᴾᶜ̂,0,perc^,1575
@@ -2145,7 +2157,7 @@ kemiterapi,化学疗,0,kemiterapi,9456
 deka,十ᴰᴬ,0,deka,151
 decimal,十ᴰᶜ,0,decimal,152
 novembr,十一月,0,novembr,361
-dodekafoni,十二声,0,dodekafoni,9028
+dodekafoni,十二声,0,dodekafoni,reverse-alias:20261228
 decembr,十二月,0,decembr,362
 kilo,千ᴷᴵ,0,kilo,137
 parvenu,升ᴾⱽ,0,parvenu,3461
@@ -2260,6 +2272,7 @@ anhel,喘ᴬᴺ,0,anhel,7559
 erupt,喷ᴱᵀ,0,erupt,4783
 metonimi,喻ᴹᴺ,0,metonimi,6037
 ŝuŝ,嘶ˢ̂,0,s^us^,7061
+organizaci,器ᴼ化,0,organizaci,8702
 cisticerk,囊尾虫,0,cisticerk,8219
 kvaternar,四ᴷᵀ,0,kvaternar,134
 aglomer,团ᴬᴸ,0,aglomer,1884
@@ -2330,6 +2343,7 @@ ksen,外ᴷˢ,0,ksen,91
 plur,多ᴾᴿ,0,plur,887
 politeknik,多ᴾ技,0,politeknik,9900
 polipter,多ᴾ翅,0,polipter,10328
+polikro,多ᴾ色,0,polikro,7541
 poliklinik,多ᴾ诊,0,poliklinik,9892
 piment,多香果,0,piment,7965
 violonĉel,大提琴,0,violonc^el,6844
@@ -2602,7 +2616,7 @@ anoksi,无ᴬ氧,0,anoksi,8790
 nihil,无ᴺᴴ,0,nihil,78
 senestez,无感ᴱ,0,senestez,10224
 anarkist,无政家,0,anarkist,8780
-anastigmat,无散光,0,anastigmat,8449
+anastigmat,无散光,0,anastigmat,reverse-alias:20261228
 anaerobi,无气生,0,anaerobi,reverse-alias:20261219
 fig,无花果,0,fig,5772
 dimanĉ,日ᴰᴹ,0,dimanĉ,360
@@ -2994,6 +3008,7 @@ metodik,法ᴹᴷ,0,metodik,reverse-alias:20261227
 blaz,泡ᴮᴸ,0,blaz,5468
 ondometr,波计ᴹ,0,ondometr,9742
 ŝlim,泥ˢ̂,0,s^lim,4543
+dakriocist,泪囊ᶜ,0,dakriocist,8106
 jalap,泻块根,0,jalap,8374
 oceanolog,洋学家,0,oceanolog,9728
 oceanografi,洋志ᴳ,0,oceanografi,9727
@@ -3260,6 +3275,7 @@ societ,社ˢᵀ,0,societ,3545
 sociolog,社学家,0,sociolog,10023
 atavism,祖主义,0,atavism,8858
 teist,神ᵀ家,0,teist,8970
+teozof,神ᵀ智,0,teozof,8607
 deism,神主义,0,deism,8969
 deist,神家ᴰ,0,deist,reverse-alias:20261123
 mitomani,神话狂,0,mitomani,10309
@@ -4908,7 +4924,7 @@ fakt,事ᶠ,0,fakt,690
 dut,二度,0,dut,7174
 februar,二月,0,februar,643
 ditionat,二硫,0,ditionat,9022
-dikro,二色,0,dikro,7468
+dikro,二色,0,dikro,reverse-alias:20261228
 binar,二进,0,binar,8189
 duet,二重,0,duet,7811
 binom,二项,0,binom,8238
@@ -5655,7 +5671,7 @@ aparat,器ᴬ,0,aparat,220
 instrument,器ᴵ,0,instrument,221
 organ,器ᴼ,0,organ,218
 vaz,器ⱽ,0,vaz,219
-organizaci,器化,0,organizaci,8702
+organizaci,器化,0,organizaci,reverse-alias:20261228
 kakofoni,噪ᴷ,0,kakofoni,reverse-alias:20261219
 ulul,嚎ᵁ,0,ulul,7321
 ask,囊ᴬ,0,ask,5977
@@ -6181,7 +6197,7 @@ heraldik,徽ᴴ,0,heraldik,5685
 kokard,徽ᴷ,0,kokard,5687
 mens,心ᴹ,0,mens,832
 psikologi,心ᴾ,0,psikologi,reverse-alias:20261217
-psikiatr,心医,0,psikiatr,7430
+psikiatr,心医,0,psikiatr,reverse-alias:20261228
 karpel,心皮,0,karpel,7505
 kardiografi,心记,0,kardiografi,10284
 stoik,忍ˢ,0,stoik,3137
@@ -6958,7 +6974,7 @@ skoli,注ˢ,0,skoli,1436
 glos,注ᴳ,0,glos,1435
 injekt,注ᴵ,0,injekt,1433
 komentari,注ᴷ,0,komentari,1434
-dakriocist,泪囊,0,dakriocist,8106
+dakriocist,泪囊,0,dakriocist,reverse-alias:20261228
 diare,泻ᴰ,0,diare,6274
 lagun,泻湖,0,lagun,6692
 alism,泽泻,0,alism,8425
@@ -7515,7 +7531,7 @@ numen,神ᴺ,0,numen,2856
 providenc,神ᴾ,0,providenc,2855
 apoteoz,神化,0,apoteoz,8183
 deist,神家,0,deist,8971
-teozof,神智,0,teozof,8607
+teozof,神智,0,teozof,reverse-alias:20261228
 dajmon,神灵,0,dajmon,7710
 nerv,神经,0,nerv,4633
 mit,神话,0,mit,6284
@@ -7700,7 +7716,7 @@ terminal,终端,0,terminal,7925
 varp,经ⱽ,0,varp,6170
 longitud,经度,0,longitud,5871
 ekonomi,经济,0,ekonomi,3645
-bibliofili,经爱,0,bibliofili,8895
+bibliofili,经爱,0,bibliofili,reverse-alias:20261228
 bibliomani,经狂,0,bibliomani,8898
 skolastik,经院,0,skolastik,8336
 lanug,绒ᴸ,0,lanug,5969
@@ -8103,7 +8119,7 @@ cetrari,菌ᶜ,0,cetrari,5531
 verticili,菌ⱽ,0,verticili,5563
 hif,菌丝,0,hif,8167
 fungicid,菌杀,0,fungicid,8871
-mikoriz,菌根,0,mikoriz,5539
+mikoriz,菌根,0,mikoriz,reverse-alias:20261228
 mikoz,菌症,0,mikoz,reverse-alias:20261226
 sabelik,菜ˢ,0,sabelik,3084
 artiŝok,菜ᴬ,0,artis^ok,3085
@@ -8568,7 +8584,7 @@ import,进ᴵ,0,import,3188
 apoge,远ᴬ,0,apoge,5997
 hipermetrop,远ᴴ,0,hipermetrop,reverse-alias:20261128
 lontan,远ᴸ,0,lontan,5999
-telefoni,远声,0,telefoni,10355
+telefoni,远声,0,telefoni,reverse-alias:20261228
 telekopi,远复,0,telekopi,reverse-alias:20261217
 ekspedici,远征,0,ekspedici,8428
 telepati,远情,0,telepati,10093
@@ -9000,7 +9016,7 @@ fraj,鱼卵,0,fraj,reverse-alias:20261017
 alvus,鱼苗,0,alvus,8395
 tenar,鱼际,0,tenar,8351
 torped,鱼雷,0,torped,6543
-iktiosaŭr,鱼龙,0,iktiosau^r,7805
+iktiosaŭr,鱼龙,0,iktiosau^r,reverse-alias:20261228
 ciprin,鲤ᶜ,0,ciprin,5842
 skval,鲨ˢ,0,skval,5197
 akantias,鲨ᴬ,0,akantias,1637

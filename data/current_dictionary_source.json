@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "inherit9-20261228",
+  "revision": "short16-20261228",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "1d372b919d687cfc6f210b935ea8858f91f1afd2e815c6cd5f326e5ab8fcf799",
+  "monaco_all_sha256": "9ccd2163e00030f25252926b4468499316be973178065ef51c801ff9df7398fd",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "e750c77e1836a3aafec6dcfb99511381dfcfa2d4693328a04bb03e83d5c5cf9e",
+  "canonical_sidecar_sha256": "1095ec10cacc3e7b18344c793d367eafbe4bd7405f04f0625c6238e79dc1ec62",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -1058,8 +1058,8 @@
       "current": "厘米"
     },
     "mikoriz": {
-      "old": "菌ᴹᶻ",
-      "current": "菌根"
+      "old": "菌根",
+      "current": "菌ᴹ根ᴿᶻ"
     },
     "ding": {
       "old": "兽ᴰ",
@@ -3000,10 +3000,70 @@
     "dietil": {
       "old": "二乙基",
       "current": "二ᴰᴵ乙ᴱᵀ基ᴵ"
+    },
+    "anastigmat": {
+      "old": "无散光",
+      "current": "无ᴬ散光"
+    },
+    "psikiatr": {
+      "old": "心医",
+      "current": "心ᴾˢ医"
+    },
+    "psikiatri": {
+      "old": "心医ᴾᴵ",
+      "current": "心ᴾˢ医i"
+    },
+    "teozof": {
+      "old": "神智",
+      "current": "神ᵀ智"
+    },
+    "dakriocist": {
+      "old": "泪囊",
+      "current": "泪囊ᶜ"
+    },
+    "dakriocistit": {
+      "old": "泪囊炎ᵀ",
+      "current": "泪囊ᶜ炎ᵀ"
+    },
+    "telefoni": {
+      "old": "远声",
+      "current": "远声ᶠᴼi"
+    },
+    "dodekafoni": {
+      "old": "十二声",
+      "current": "十二声ᶠᴼi"
+    },
+    "bibliofili": {
+      "old": "经爱",
+      "current": "经爱ᶠi"
+    },
+    "organizaci": {
+      "old": "器化",
+      "current": "器ᴼ化"
+    },
+    "dikro": {
+      "old": "二色",
+      "current": "二ᴰᴵ色"
+    },
+    "polikro": {
+      "old": "多色ᴾᴼ",
+      "current": "多ᴾ色"
+    },
+    "iktiosau^r": {
+      "old": "鱼龙",
+      "current": "鱼ᴵᴷ龙"
+    },
+    "ih^tiosau^r": {
+      "old": "鱼龙ᴵᴴ̂",
+      "current": "鱼ᴵᴴ̂龙"
+    },
+    "dekalog": {
+      "old": "十ᴰᴬ戒ᴸ",
+      "current": "十ᴰᴬ戒"
     }
   },
-  "current_csv_sha256": "0a32f54b81112ef549fe91ab1aae471b2e92eb2a46909d66736e5e560a56c2fb",
-  "current_snippet_csv_sha256": "06acd831e59f3f9471aa616cbe8222347b6ff00524eb080669e7c590fcc5919a",
+  "current_csv_sha256": "47769c0b38a718acda5720c813abff52b8a6b80b4195a01c50ae274f0a757739",
+  "current_snippet_csv_sha256": "e36f61251c19c899105149a5015073206c65127806709436408420913e7a2857",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -3692,13 +3752,29 @@
     "柳基盐ᴬ": "salikilat",
     "丁基水ᴴ氧": "butilhidroksi",
     "二甲氧": "dimetoksi",
-    "二乙基": "dietil"
+    "二乙基": "dietil",
+    "无散光": "anastigmat",
+    "菌根": "mikoriz",
+    "心医": "psikiatr",
+    "心医ᴾᴵ": "psikiatri",
+    "神智": "teozof",
+    "泪囊": "dakriocist",
+    "泪囊炎ᵀ": "dakriocistit",
+    "远声": "telefoni",
+    "十二声": "dodekafoni",
+    "经爱": "bibliofili",
+    "器化": "organizaci",
+    "二色": "dikro",
+    "多色ᴾᴼ": "polikro",
+    "鱼龙": "iktiosau^r",
+    "鱼龙ᴵᴴ̂": "ih^tiosau^r",
+    "十ᴰᴬ戒ᴸ": "dekalog"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11346,
+  "current_csv_count": 11362,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -3955,7 +4031,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "f011419a755b2c47b1aa413c18d5bb928d6b51b9",
+  "canonical_source_commit": "71833ca2866903f5fe15a1efa3966a7766056a59",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -4109,5 +4185,7 @@
   "heir_manifest": "data/heir_20261227.json",
   "heir_manifest_sha256": "c518ab18438b6dd9bdd823ab303ae732ce7b94ecb0a0a1d5d0db763c7f292d0f",
   "inherit9_manifest": "data/inherit9_20261228.json",
-  "inherit9_manifest_sha256": "563fb47a5a47bc71f1ddaf53d03d3719bd707160f15e445dfe713fc0ce7c5adf"
+  "inherit9_manifest_sha256": "563fb47a5a47bc71f1ddaf53d03d3719bd707160f15e445dfe713fc0ce7c5adf",
+  "short16_manifest": "data/short16_20261228.json",
+  "short16_manifest_sha256": "e28944112f43f09453a61a02c0c01bbec9094e5baf56dda73bfc2dcfdb53f254"
 }
