@@ -1,0 +1,163 @@
+{
+  "revision": "heir-20261227",
+  "restored": [],
+  "changes": {
+    "metodik": {
+      "old": "法ᴹᴷ",
+      "current": "法ᴹ学ᴵ"
+    },
+    "metoksi": {
+      "old": "甲氧",
+      "current": "甲ᴹᴱ氧"
+    },
+    "etoksi": {
+      "old": "乙氧",
+      "current": "乙ᴱᵀ氧"
+    },
+    "eritropoezin": {
+      "old": "红生素",
+      "current": "红ᴱ生ᴾ素"
+    },
+    "hermafrodit": {
+      "old": "两ᴴ性ᴬᶠ",
+      "current": "两性"
+    },
+    "vulkaniz": {
+      "old": "硫ⱽ化",
+      "current": "硫化"
+    }
+  },
+  "safe_reverse_aliases": {
+    "法ᴹᴷ": "metodik",
+    "甲氧": "metoksi",
+    "乙氧": "etoksi",
+    "红生素": "eritropoezin",
+    "两ᴴ性ᴬᶠ": "hermafrodit",
+    "硫ⱽ化": "vulkaniz"
+  },
+  "previous_revision": "logi-20261227",
+  "retained": {
+    "metod": "法ᴹ",
+    "ik": "学ᴵ",
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "heteronomi": "他律ᴺ",
+    "notakant": "背刺ᴬ",
+    "gau^r": "牛ᴳ",
+    "lagop": "鸟ᴸᴳ",
+    "lagopod": "鸟ᴸᴰ",
+    "eritropoez": "红ᴱ生ᴾ",
+    "oksi": "氧",
+    "sulf": "硫",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "di": "神",
+    "il": "具",
+    "etil": "乙",
+    "propil": "丙",
+    "metil": "甲ᴹ",
+    "ambaŭ": "两",
+    "seks": "性ˢ"
+  },
+  "group_counts": {
+    "两ᴴ性ᴬᶠ": [
+      1,
+      0
+    ],
+    "两性": [
+      0,
+      1
+    ],
+    "乙ᴱᵀ氧": [
+      0,
+      1
+    ],
+    "乙氧": [
+      1,
+      0
+    ],
+    "法": [
+      4,
+      3
+    ],
+    "法ᴹ学ᴵ": [
+      0,
+      1
+    ],
+    "甲ᴹᴱ氧": [
+      0,
+      1
+    ],
+    "甲氧": [
+      1,
+      0
+    ],
+    "硫ⱽ化": [
+      1,
+      0
+    ],
+    "硫化": [
+      0,
+      1
+    ],
+    "红ᴱ生ᴾ素": [
+      0,
+      1
+    ],
+    "红生素": [
+      1,
+      0
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {},
+  "rationale": {
+    "metodik": "方法論。metod の法ᴹと学問を表す ik の学ᴵをつなぐ。法ᴹ学ᴵo という従来の学習者版表示を踏襲し、metodologi＝法ᴹ学ᴸᴳと区別する。",
+    "metoksi": "メトキシ基。化学用 met＝甲ᴹᴱ と oksi＝氧を組み合わせ、met/oksi/o の表記に合わせる。グアヤコールという誤った日本語語釈も直す。",
+    "etoksi": "エトキシ基。化学用 et＝乙ᴱᵀ と oksi＝氧を組み合わせ、et/oksi/o の表記に合わせる。",
+    "eritropoezin": "エリスロポエチン。既存の eritropoez＝红ᴱ生ᴾに物質を示す素を添える。素はこの語での意訳で、in に新しい印を割り当てない。学習者版の eritr/o/poez/in/o は接続母音と分節を保つ。",
+    "hermafrodit": "両性を備えること。神名に由来する herm と afrodit がそれぞれ「両」と「性」を意味するわけではない。10月17日に付けた印を外し、語全体を两性と表す。ambaŭ/seks/a の两性ˢaと区別する。",
+    "vulkaniz": "ゴムを加硫する。硫は処理に使う硫黄に由来し、vulkan 自体に硫黄という意味はない。語ごとの意訳として硫化とする。火山の vulkan と硫化物の sulfid＝硫化ᴵᴰ は維持する。"
+  },
+  "references": {
+    "hermafrodit": "https://www.cnrtl.fr/etymologie/hermaphrodite",
+    "vulkaniz": "https://www.cnrtl.fr/etymologie/vulcaniser",
+    "PIV 2020": "https://vortaro.net/"
+  },
+  "history": [
+    "同じ漢字を同じ意味で引き継ぐ成分の識別子は保つ。語全体を訳すために便宜上対応させた字には、その語だけの印を足さない。",
+    "慣用的な訳語である两性と硫化では学習者版の分節を保ったまま、当該8見出しの印も取り除く。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    },
+    "硫化": {
+      "current": "vulkaniz",
+      "legacy": "sulfid"
+    }
+  }
+}

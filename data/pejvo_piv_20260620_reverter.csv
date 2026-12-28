@@ -264,7 +264,7 @@ superpozici,上ˢᴾ位ᴾ,0,superpozici,10077
 agnostikism,不可知主义,0,agnostikism,10376
 sterilizator,不育化具ᴬ,0,sterilizator,10055
 orientalism,东ᴼᴸ主义,0,orientalism,9750
-hermafrodit,两ᴴ性ᴬᶠ,0,hermafrodit,6777
+hermafrodit,两ᴴ性ᴬᶠ,0,hermafrodit,reverse-alias:20261227
 individualism,个ᴵᴸ主义,0,individualism,9391
 neŭtron,中ᴺᴱ子ᴼ,0,neu^tron,10304
 mezolitik,中石ᴸᵀ纪,0,mezolitik,9629
@@ -679,6 +679,7 @@ glukemi,糖ᴳᴸ血ᴱ,0,glukemi,9247
 glukoliz,糖ᴳᴸ解ᴸ,0,glukoliz,10265
 genealogi,系ᴳ学ᴸᴳ,0,genealogi,9210
 filogenez,系ᶠᴸ源ᴳ,0,filogenez,9140
+eritropoezin,红ᴱ生ᴾ素,0,eritropoezin,9105
 eritrocit,红ᴱ胞ᶜᴵ,0,eritrocit,7229
 histologi,织ᴴ学ᴸᴳ,0,histologi,10272
 ftizologi,结核学ᴸᴳ,0,ftizologi,9186
@@ -869,6 +870,7 @@ pontifik,主祭ᴾᴺ,0,pontifik,7224
 aortit,主脉炎ᵀ,0,aortit,8816
 hedonism,乐ᴴ主义,0,hedonism,9269
 optimist,乐ᴼᴾ家,0,optimist,9270
+etoksi,乙ᴱᵀ氧,0,etoksi,9120
 mamografi,乳ᴹ志ᴳ,0,mamografi,9591
 mamalgi,乳ᴹ痛ᴬ,0,mamalgi,9589
 mastoidit,乳突炎ᵀ,0,mastoidit,9594
@@ -1313,6 +1315,7 @@ postulat,求ᴾˢ被,0,postulat,9908
 benzinometr,汽油计ᴹ,0,benzinometr,8892
 sedimentolog,沉ˢ学家,0,sedimentolog,9981
 oleosom,油体ˢᴹ,0,oleosom,9738
+metodik,法ᴹ学ᴵ,0,metodik,1990
 dakriocistit,泪囊炎ᵀ,0,dakriocistit,8961
 oceanologi,洋学ᴸᴳ,0,oceanologi,9729
 ekinozo,海胆兽ᶻ,0,ekinozo,10428
@@ -1367,6 +1370,7 @@ biont,生ᴮᴵ将,0,biont,reverse-alias:20261206
 bioterapi,生ᴮᴼ疗,0,bioterapi,8913
 fiziolog,生理学家,0,fiziolog,9145
 braĥin,甲ᴮᴴ̂,0,brah^in,2677
+metoksi,甲ᴹᴱ氧,0,metoksi,8484
 tire,甲状ᵀᴱ,0,tire,6263
 tiroidit,甲状炎ᵀ,0,tiroidit,10141
 galvanometr,电ᴳ计ᴹ,0,galvanometr,9050
@@ -2979,7 +2983,7 @@ oleometr,油计ᴹ,0,oleometr,9737
 dominant,治ᴰ在,0,dominant,10246
 krati,治ᴷᴵ,0,krati,1327
 regi,治ᴿᴵ,0,regi,1325
-metodik,法ᴹᴷ,0,metodik,1990
+metodik,法ᴹᴷ,0,metodik,reverse-alias:20261227
 blaz,泡ᴮᴸ,0,blaz,5468
 ondometr,波计ᴹ,0,ondometr,9742
 ŝlim,泥ˢ̂,0,s^lim,4543
@@ -3220,7 +3224,7 @@ silici,硅ˢᴵ,0,silici,6023
 silik,硅ˢᴷ,0,silik,6022
 sulfin,硫ˢᴺ,0,sulfin,5993
 sulfur,硫ˢᴿ,0,sulfur,5991
-vulkaniz,硫ⱽ化,0,vulkaniz,10416
+vulkaniz,硫ⱽ化,0,vulkaniz,reverse-alias:20261227
 sulfat,硫盐ᴬ,0,sulfat,10073
 sulfit,硫盐ᴵ,0,sulfit,10074
 konstat,确ᴷˢ,0,konstat,679
@@ -3344,7 +3348,7 @@ spalir,系ˢᴾ,0,spalir,reverse-alias:20261203
 vegan,素ⱽᴺ,0,vegan,3778
 akumulator,累具ᴬ,0,akumulator,8472
 rizofor,红树ᴿ,0,rizofor,8164
-eritropoezin,红生素,0,eritropoezin,9105
+eritropoezin,红生素,0,eritropoezin,reverse-alias:20261227
 fibrit,纤炎ᵀ,0,fibrit,10406
 fibrin,纤蛋白,0,fibrin,7601
 konvenci,约ᴷⱽ,0,konvenci,4539
@@ -4841,6 +4845,7 @@ vepr,丛ⱽ,0,vepr,5964
 faden,丝ᶠ,0,faden,2975
 mitoz,丝分,0,mitoz,8138
 filari,丝虫,0,filari,7418
+hermafrodit,两性,0,hermafrodit,6777
 amfibi,两栖,0,amfibi,6819
 aŭster,严ᴬ,0,au^ster,2813
 drakon,严ᴰ,0,drakon,2812
@@ -4870,7 +4875,7 @@ plezur,乐ᴾ,0,plezur,2065
 moviment,乐章,0,moviment,8662
 meloman,乐迷,0,meloman,8111
 multiplik,乘ᴹ,0,multiplik,978
-etoksi,乙氧,0,etoksi,9120
+etoksi,乙氧,0,etoksi,reverse-alias:20261227
 septembr,九月,0,septembr,637
 nek,也不,0,nek,703
 idiotism,习语,0,idiotism,9376
@@ -7306,7 +7311,7 @@ nekrofor,甲ᴺ,0,nekrofor,2670
 tenebri,甲ᵀ,0,tenebri,2656
 cetoni,甲ᶜ,0,cetoni,2630
 ferdek,甲板,0,ferdek,6149
-metoksi,甲氧,0,metoksi,8484
+metoksi,甲氧,0,metoksi,reverse-alias:20261227
 tiroid,甲状,0,tiroid,6262
 bateri,电ᴮ,0,bateri,3348
 galvan,电ᴳ,0,galvan,3350
@@ -7462,6 +7467,7 @@ bankrot,破产,0,bankrot,6473
 sabot,破坏,0,sabot,7037
 sial,硅铝,0,sial,8575
 tionat,硫ᵀ,0,tionat,5992
+vulkaniz,硫化,0,vulkaniz,10416
 skler,硬ˢ,0,skler,5338
 dur,硬ᴰ,0,dur,5337
 hard,硬ᴴ,0,hard,5336
