@@ -4,6 +4,7 @@ import string
 import pandas as pd
 import pytest
 from test_chemistry_ten import WORDS
+from test_inherit9 import OLD_CHEMICAL_NOUNS
 import esperanto_converter as app
 
 
@@ -101,7 +102,7 @@ def test_all_effective_complete_keys_with_24_endings_preserve_existing_results(s
     # including those that extend a singular to a reviewed plural or accusative.
     butyl = {"丁基" + ending: "butil" + ending for ending in ("a", "aj", "an", "ajn")}
     akinezi = {"无ᴬ动ᴷᶻi" + end: "akinezi" + end for end in ("o", "oj", "on", "ojn")}
-    complete = {**WORDS, **butyl, **akinezi} if source == 'pejvo-piv-20260620' else {}
+    complete = {**WORDS, **butyl, **akinezi, **OLD_CHEMICAL_NOUNS} if source == 'pejvo-piv-20260620' else {}
     stem_idx = app.build_mapping_index_cached(tuple(r for r in records if r[1] not in complete))
     # The four adjectives are exact words in the current edition.
     # With another ending, both editions retain the component reading.
