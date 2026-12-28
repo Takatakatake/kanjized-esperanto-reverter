@@ -82,7 +82,10 @@ def test_editions_and_all_exported_dictionary_formats():
                     reading = to_unicode_esperanto_root(root) + ending
                     if sid == CURRENT:
                         assert convert(old + ending, mapping) == reading
-                        assert convert(new + ending, mapping) == reading
+                        if root == "organizaci" and ending in ("i", "as", "is", "os", "us", "u"):
+                            assert convert(new + ending, mapping) == "organiz" + ending
+                        else:
+                            assert convert(new + ending, mapping) == reading
                     else:
                         fixed = {"远声": "telefon", "十二声": "dodekafon", "经爱": "bibliofil", "菌根": "fungradik"}
                         # The archived full and minimal CSVs precede the fixed app's 炎ᵀ compatibility reading.
@@ -99,3 +102,31 @@ def test_editions_and_all_exported_dictionary_formats():
                 ):
                     assert convert(value, mapping) == wanted
             assert convert("硫化o", mapping) == ("vulkanizo" if sid == CURRENT else "sulfido")
+
+
+def test_learner_organiz_and_independent_organizaci():
+    convert = app.convert_kanji_esperanto_to_alphabet
+    for sid in (CURRENT, LEGACY):
+        base = app.load_dictionary_source(sid)
+        active = app.build_mapping_index_cached(app.effective_mapping_records(sid, base))
+        download = app.current_effective_download_data if sid == CURRENT else app.legacy_effective_download_data
+        for raw in (None, *app.edition_download_data(sid), download(sid)):
+            mapping = active if raw is None else app.build_mapping_index(app.read_assignment_csv(io.BytesIO(raw)))
+            for ending in ("", "o", "oj", "on", "ojn", "a", "aj", "an", "ajn", "e", "en"):
+                owner = "organizaci" if sid == CURRENT else "organiz"
+                assert convert("器ᴼ化" + ending, mapping) == owner + ending
+                assert convert("器化" + ending, mapping) == "organizaci" + ending
+            if sid == LEGACY:
+                continue
+            for tail in ("态ᴬ", "物", "行", "在", "家", "受", "成"):
+                for ending in ("", "o", "oj", "on", "ojn", "a", "aj", "an", "ajn", "e", "en", "i", "as", "is", "os", "us", "u"):
+                    word = tail + ending
+                    assert convert("器ᴼ化" + word, mapping) == "organiz" + convert(word, mapping)
+            for ending in ("i", "as", "is", "os", "us", "u"):
+                assert convert("器ᴼ化" + ending.upper(), mapping) == "organiz" + ending
+            for form in ("共器ᴼ化i", "不器ᴼ化受aj", "条约器ᴼ化物o", "罪ᴷᴿ器ᴼ化物on", "反器ᴼ化is", "再器ᴼ化成os"):
+                assert convert(form, mapping) == convert(form.replace("器ᴼ化", "组ᴼᴿ"), mapping)
+            for word in ("ix", "ismo", "受ᴸo", "物品o", "家oX"):
+                assert convert("器ᴼ化" + word, mapping) == "organizaci" + convert(word, mapping)
+    custom = app.build_mapping_index_cached((("custom", "器ᴼ化", "0"),))
+    assert convert("器ᴼ化i", custom) == "customi"

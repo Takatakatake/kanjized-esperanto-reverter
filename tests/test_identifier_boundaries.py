@@ -140,6 +140,8 @@ def test_all_effective_complete_keys_with_24_endings_preserve_existing_results(s
                 root = {"多ᴾ足ᴾᴼ": "polipodi", "超ᴹ心ᴾˢ": "metapsiki"}.get(key)
                 if text in complete:
                     expected = complete[text]
+                elif source == 'pejvo-piv-20260620' and key == '器ᴼ化' and suffix in ('i', 'as', 'is', 'os', 'us', 'u'):
+                    expected = 'organiz' + suffix
                 elif key in components:
                     expected = paired_forms.get(text, components[key] + suffix)
                 elif source == 'pejvo-piv-20260620' and root and suffix in ('is', 'ita', 'inta', 'ilo'):
