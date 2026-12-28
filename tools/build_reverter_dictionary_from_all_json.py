@@ -81,6 +81,23 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # historical/custom sources keep their own mapping. They never become Monaco
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     aliases = (
+        ("radiofoni", "射ᴿ声ᶠᴼi", "射ᴿ声ᶠᴼᴿᴵ", "20261228"),
+        ("stereofoni", "立体声ᶠᴼi", "立体声ᶠᴼˢᴵ", "20261228"),
+        ("endoskopi", "内ᴱᴰ镜ˢᴷi", "内ᴱᴰ镜ˢᴷᴱᴵ", "20261228"),
+        ("mikroskopi", "微镜ˢᴷi", "微镜ˢᴷᴹᴵ", "20261228"),
+        ("bronkoskopi", "支ᴮ镜ˢᴷi", "支ᴮ镜ˢᴷᴮᴵ", "20261228"),
+        ("ezofagoskopi", "食管镜ˢᴷi", "食管镜ˢᴷᴱᴵ", "20261228"),
+        ("faringoskopi", "咽镜ˢᴷi", "咽镜ˢᴷᶠᴵ", "20261228"),
+        ("gastroskopi", "胃ᴳ镜ˢᴷi", "胃ᴳ镜ˢᴷᴳᴵ", "20261228"),
+        ("oftalmoskopi", "目ᴼᶠ镜ˢᴷi", "目ᴼᶠ镜ˢᴷᴼᴵ", "20261228"),
+        ("otoskopi", "耳ᴼᵀ镜ˢᴷi", "耳ᴼᵀ镜ˢᴷᴼᴵ", "20261228"),
+        ("rektumoskopi", "直肠镜ˢᴷi", "直肠镜ˢᴷᴿᴵ", "20261228"),
+        ("spektroskopi", "谱镜ˢᴷi", "谱镜ˢᴷˢᴵ", "20261228"),
+        ("stereoskopi", "立体镜ˢᴷi", "立体镜ˢᴷˢᴵ", "20261228"),
+        ("stomatoskopi", "口ˢ镜ˢᴷi", "口ˢ镜ˢᴷˢᴵ", "20261228"),
+        ("stroboskopi", "闪ˢ镜ˢᴷi", "闪ˢ镜ˢᴷˢᴵ", "20261228"),
+        ("hiperestezi", "超感ᴱi", "超感ᴱᴴᴵ", "20261228"),
+        ("ekvizet", "马ᴱ尾", "问荆", "20261228"),
         ("anastigmat", "无ᴬ散光", "无散光", "20261228"),
         ("mikoriz", "菌ᴹ根ᴿᶻ", "菌根", "20261228"),
         ("psikiatr", "心ᴾˢ医", "心医", "20261228"),

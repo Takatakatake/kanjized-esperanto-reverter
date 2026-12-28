@@ -1,0 +1,329 @@
+{
+  "revision": "lens17-20261228",
+  "restored": [],
+  "changes": {
+    "radiofoni": {
+      "old": "射ᴿ声ᶠᴼᴿᴵ",
+      "current": "射ᴿ声ᶠᴼi"
+    },
+    "stereofoni": {
+      "old": "立体声ᶠᴼˢᴵ",
+      "current": "立体声ᶠᴼi"
+    },
+    "endoskopi": {
+      "old": "内ᴱᴰ镜ˢᴷᴱᴵ",
+      "current": "内ᴱᴰ镜ˢᴷi"
+    },
+    "mikroskopi": {
+      "old": "微镜ˢᴷᴹᴵ",
+      "current": "微镜ˢᴷi"
+    },
+    "bronkoskopi": {
+      "old": "支ᴮ镜ˢᴷᴮᴵ",
+      "current": "支ᴮ镜ˢᴷi"
+    },
+    "ezofagoskopi": {
+      "old": "食管镜ˢᴷᴱᴵ",
+      "current": "食管镜ˢᴷi"
+    },
+    "faringoskopi": {
+      "old": "咽镜ˢᴷᶠᴵ",
+      "current": "咽镜ˢᴷi"
+    },
+    "gastroskopi": {
+      "old": "胃ᴳ镜ˢᴷᴳᴵ",
+      "current": "胃ᴳ镜ˢᴷi"
+    },
+    "oftalmoskopi": {
+      "old": "目ᴼᶠ镜ˢᴷᴼᴵ",
+      "current": "目ᴼᶠ镜ˢᴷi"
+    },
+    "otoskopi": {
+      "old": "耳ᴼᵀ镜ˢᴷᴼᴵ",
+      "current": "耳ᴼᵀ镜ˢᴷi"
+    },
+    "rektumoskopi": {
+      "old": "直肠镜ˢᴷᴿᴵ",
+      "current": "直肠镜ˢᴷi"
+    },
+    "spektroskopi": {
+      "old": "谱镜ˢᴷˢᴵ",
+      "current": "谱镜ˢᴷi"
+    },
+    "stereoskopi": {
+      "old": "立体镜ˢᴷˢᴵ",
+      "current": "立体镜ˢᴷi"
+    },
+    "stomatoskopi": {
+      "old": "口ˢ镜ˢᴷˢᴵ",
+      "current": "口ˢ镜ˢᴷi"
+    },
+    "stroboskopi": {
+      "old": "闪ˢ镜ˢᴷˢᴵ",
+      "current": "闪ˢ镜ˢᴷi"
+    },
+    "hiperestezi": {
+      "old": "超感ᴱᴴᴵ",
+      "current": "超感ᴱi"
+    },
+    "ekvizet": {
+      "old": "问荆",
+      "current": "马ᴱ尾"
+    }
+  },
+  "safe_reverse_aliases": {
+    "射ᴿ声ᶠᴼᴿᴵ": "radiofoni",
+    "立体声ᶠᴼˢᴵ": "stereofoni",
+    "内ᴱᴰ镜ˢᴷᴱᴵ": "endoskopi",
+    "微镜ˢᴷᴹᴵ": "mikroskopi",
+    "支ᴮ镜ˢᴷᴮᴵ": "bronkoskopi",
+    "食管镜ˢᴷᴱᴵ": "ezofagoskopi",
+    "咽镜ˢᴷᶠᴵ": "faringoskopi",
+    "胃ᴳ镜ˢᴷᴳᴵ": "gastroskopi",
+    "目ᴼᶠ镜ˢᴷᴼᴵ": "oftalmoskopi",
+    "耳ᴼᵀ镜ˢᴷᴼᴵ": "otoskopi",
+    "直肠镜ˢᴷᴿᴵ": "rektumoskopi",
+    "谱镜ˢᴷˢᴵ": "spektroskopi",
+    "立体镜ˢᴷˢᴵ": "stereoskopi",
+    "口ˢ镜ˢᴷˢᴵ": "stomatoskopi",
+    "闪ˢ镜ˢᴷˢᴵ": "stroboskopi",
+    "超感ᴱᴴᴵ": "hiperestezi",
+    "问荆": "ekvizet"
+  },
+  "previous_revision": "short16-20261228",
+  "retained": {
+    "ĉeval": "马",
+    "ekv": "马ᴱ",
+    "ekvivalent": "等ᴱᴷ",
+    "vost": "尾",
+    "sent": "感",
+    "estez": "感ᴱ",
+    "hiper": "超",
+    "anestez": "无ᴬ感ᴱ",
+    "hipoestez": "亚感ᴱ",
+    "estezometr": "感ᴱ计ᴹ",
+    "telefon": "远声ᶠᴼ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "psikiatri": "心ᴾˢ医i",
+    "simetri": "称ˢ",
+    "radiofon": "射ᴿ声ᶠᴼ",
+    "stereofon": "立体声ᶠᴼ",
+    "endoskop": "内ᴱᴰ镜ˢᴷ",
+    "mikroskop": "微镜ˢᴷ",
+    "bronkoskop": "支ᴮ镜ˢᴷ",
+    "ezofagoskop": "食管镜ˢᴷ",
+    "faringoskop": "咽镜ˢᴷ",
+    "gastroskop": "胃ᴳ镜ˢᴷ",
+    "oftalmoskop": "目ᴼᶠ镜ˢᴷ",
+    "otoskop": "耳ᴼᵀ镜ˢᴷ",
+    "rektumoskop": "直肠镜ˢᴷ",
+    "spektroskop": "谱镜ˢᴷ",
+    "stereoskop": "立体镜ˢᴷ",
+    "stomatoskop": "口ˢ镜ˢᴷ",
+    "stroboskop": "闪ˢ镜ˢᴷ",
+    "hiperestez": "超感ᴱ"
+  },
+  "group_counts": {
+    "内ᴱᴰ镜ˢᴷ": [
+      2,
+      1
+    ],
+    "内ᴱᴰ镜ˢᴷi": [
+      0,
+      1
+    ],
+    "口ˢ镜ˢᴷ": [
+      2,
+      1
+    ],
+    "口ˢ镜ˢᴷi": [
+      0,
+      1
+    ],
+    "咽镜ˢᴷ": [
+      2,
+      1
+    ],
+    "咽镜ˢᴷi": [
+      0,
+      1
+    ],
+    "射ᴿ声ᶠᴼ": [
+      2,
+      1
+    ],
+    "射ᴿ声ᶠᴼi": [
+      0,
+      1
+    ],
+    "微镜ˢᴷ": [
+      2,
+      1
+    ],
+    "微镜ˢᴷi": [
+      0,
+      1
+    ],
+    "支ᴮ镜ˢᴷ": [
+      2,
+      1
+    ],
+    "支ᴮ镜ˢᴷi": [
+      0,
+      1
+    ],
+    "目ᴼᶠ镜ˢᴷ": [
+      2,
+      1
+    ],
+    "目ᴼᶠ镜ˢᴷi": [
+      0,
+      1
+    ],
+    "直肠镜ˢᴷ": [
+      2,
+      1
+    ],
+    "直肠镜ˢᴷi": [
+      0,
+      1
+    ],
+    "立体声ᶠᴼ": [
+      2,
+      1
+    ],
+    "立体声ᶠᴼi": [
+      0,
+      1
+    ],
+    "立体镜ˢᴷ": [
+      2,
+      1
+    ],
+    "立体镜ˢᴷi": [
+      0,
+      1
+    ],
+    "耳ᴼᵀ镜ˢᴷ": [
+      2,
+      1
+    ],
+    "耳ᴼᵀ镜ˢᴷi": [
+      0,
+      1
+    ],
+    "胃ᴳ镜ˢᴷ": [
+      2,
+      1
+    ],
+    "胃ᴳ镜ˢᴷi": [
+      0,
+      1
+    ],
+    "谱镜ˢᴷ": [
+      2,
+      1
+    ],
+    "谱镜ˢᴷi": [
+      0,
+      1
+    ],
+    "超感ᴱ": [
+      2,
+      1
+    ],
+    "超感ᴱi": [
+      0,
+      1
+    ],
+    "闪ˢ镜ˢᴷ": [
+      2,
+      1
+    ],
+    "闪ˢ镜ˢᴷi": [
+      0,
+      1
+    ],
+    "问荆": [
+      1,
+      0
+    ],
+    "食管镜ˢᴷ": [
+      2,
+      1
+    ],
+    "食管镜ˢᴷi": [
+      0,
+      1
+    ],
+    "马ᴱ尾": [
+      0,
+      1
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {
+    "ekv": "ĉeval の马との区別を保つ。",
+    "estez": "sent の感との区別を保つ。"
+  },
+  "rationale": {
+    "radiofoni": "無線電話・ラジオ放送。射ᴿ は電波を放つこと、声ᶠᴼ は音声。radiofon は受信機。radiofon の 射ᴿ声ᶠᴼ に小文字の i を添える。",
+    "stereofoni": "立体音響。立は立ち上がる方向、体は空間的な形。立体で stereo、声ᶠᴼ は音。stereofon は装置。stereofon の 立体声ᶠᴼ に小文字の i を添える。",
+    "endoskopi": "内視鏡検査。内ᴱᴰ が内部を見ることを示す。 镜ˢᴷ は観察器。endoskop の 内ᴱᴰ镜ˢᴷ に小文字の i を添える。",
+    "mikroskopi": "顕微鏡による観察。微で小さいものを拡大して見ることを示す。 镜ˢᴷ は観察器。mikroskop の 微镜ˢᴷ に小文字の i を添える。",
+    "bronkoskopi": "気管支鏡検査。支ᴮ は枝分かれした気管支。 镜ˢᴷ は観察器。bronkoskop の 支ᴮ镜ˢᴷ に小文字の i を添える。",
+    "ezofagoskopi": "食道鏡検査。食は食べ物、管はその通り道。食管で食道。 镜ˢᴷ は観察器。ezofagoskop の 食管镜ˢᴷ に小文字の i を添える。",
+    "faringoskopi": "咽頭鏡検査。咽で観察する咽頭を指す。 镜ˢᴷ は観察器。faringoskop の 咽镜ˢᴷ に小文字の i を添える。",
+    "gastroskopi": "胃鏡検査。胃ᴳ は観察する胃。 镜ˢᴷ は観察器。gastroskop の 胃ᴳ镜ˢᴷ に小文字の i を添える。",
+    "oftalmoskopi": "検眼鏡による検査。目ᴼᶠ は観察する眼。 镜ˢᴷ は観察器。oftalmoskop の 目ᴼᶠ镜ˢᴷ に小文字の i を添える。",
+    "otoskopi": "耳鏡検査。耳ᴼᵀ は耳の意味の ot。将然受動分詞は別義。 镜ˢᴷ は観察器。otoskop の 耳ᴼᵀ镜ˢᴷ に小文字の i を添える。",
+    "rektumoskopi": "直腸鏡検査。直と腸で観察する直腸を示す。 镜ˢᴷ は観察器。rektumoskop の 直肠镜ˢᴷ に小文字の i を添える。",
+    "spektroskopi": "分光学・分光法。谱は光などを分けて得るスペクトル。 镜ˢᴷ は観察器。spektroskop の 谱镜ˢᴷ に小文字の i を添える。",
+    "stereoskopi": "立体視法。立と体で奥行きのある立体を示す。 镜ˢᴷ は観察器。stereoskop の 立体镜ˢᴷ に小文字の i を添える。",
+    "stomatoskopi": "口腔鏡で調べる方法。口ˢ が口の中を指す。 镜ˢᴷ は観察器。stomatoskop の 口ˢ镜ˢᴷ に小文字の i を添える。",
+    "stroboskopi": "断続光による観察法。闪ˢ で短い発光の繰り返しを想起する。 镜ˢᴷ は観察器。stroboskop の 闪ˢ镜ˢᴷ に小文字の i を添える。",
+    "hiperestezi": "知覚過敏。無印の感は sent が使い、感覚を示す estez には感ᴱがある。hiperestez＝超感ᴱをそのまま使い、同義の別語形を小文字の i で示す。",
+    "ekvizet": "トクサ属。学名 Equisetum の equus（馬）と seta（剛毛）に由来する。無印の马は ĉeval、馬の意味の ekv は马ᴱを使う。尾は英名 horsetail にも表れる馬の尾の姿を示す意訳。剛毛を直接訳した字ではない。中国名の问荆はスギナを指す。"
+  },
+  "references": {
+    "直前の16語根の判断": "_short16_20261228.json",
+    "トクサ属の語源": "https://plants.sdsu.edu/sdpls/plants/Equisetum_arvense/",
+    "問荊の指す植物": "https://zwy.njucm.edu.cn/2019/0628/c4723a53401/pagem.htm"
+  },
+  "history": [
+    "上付きは同じ意味の構成要素を引き継ぐために使う。既に無印を別の語根が使う場合は、対応する語根の識別子まで含める。ekvizet では馬に当たる部分を ekv と同じ扱いにする。ekvivalent 等の「等しい」を示す ekvi とは区別する。語根分解は従来どおり。",
+    "前回 telefoni などで採用した方式を、対になる語根がある音声2語と観察・検査13語、知覚過敏に適用。前回の対照例 radiofoni・stereofoni は今回の採用により更新。器具名の表記は保つ。逆変換の都合で識別子を追加しない。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    },
+    "硫化": {
+      "current": "vulkaniz",
+      "legacy": "sulfid"
+    }
+  }
+}
