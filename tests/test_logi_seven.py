@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_heir import before_heir
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
@@ -25,7 +26,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_logi_seven(rows):
     forms = {root: (old, new) for root, old, new in LOGI_SEVEN_CASES}
     before = []
-    for row in rows:
+    for row in before_heir(rows):
         root = row["source_root"]
         if root in forms:
             prior, new = forms[root]
@@ -40,14 +41,14 @@ def before_logi_seven(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11331
+    assert len(rows) == 11337
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_logi_seven(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "ef211336b6ca990a0822b6ef870236eed4a77b5cfef491860e38126736b8444a"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "logi-20261227"
+    assert meta["revision"] == "heir-20261227"
     raw = (app.ROOT / meta["logi_seven_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["logi_seven_manifest_sha256"]
     manifest = json.loads(raw)
