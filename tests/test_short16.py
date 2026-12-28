@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_lens17 import before_lens17
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
@@ -34,7 +35,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_short16(rows):
     forms = {root: (old, new) for root, old, new in SHORT16_CASES}
     before = []
-    for row in rows:
+    for row in before_lens17(rows):
         root = row["source_root"]
         if root in forms and (root, row["kanji"]) != ("mikoriz", "菌ᴹᶻ"):
             prior, new = forms[root]
@@ -49,14 +50,14 @@ def before_short16(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11362
+    assert len(rows) == 11379
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_short16(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "0a32f54b81112ef549fe91ab1aae471b2e92eb2a46909d66736e5e560a56c2fb"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "short16-20261228"
+    assert meta["revision"] == "lens17-20261228"
     raw = (app.ROOT / meta["short16_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["short16_manifest_sha256"]
     manifest = json.loads(raw)
