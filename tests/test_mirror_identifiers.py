@@ -77,7 +77,7 @@ from build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
 MANIFEST=json.loads((app.ROOT/'data/mirror-identifiers-20261017.json').read_text(encoding='utf-8'))
 # Later reviewed body; retain the original mirror ledger and its internal LG identifier.
-LATER_CURRENT_BODIES = {'mikrobologi': '微生物学ᴸᴳ', 'agorafobi':'场ᴬ怕ᶠ', 'hidrofobi':'水ᴴ怕ᶠ', 'ksenofobi':'外ᴷˢ怕ᶠ', 'hidrofob':'水ᴴ怕ᶠᴼ', 'ksenofob':'外ᴷˢ怕ᶠᴼ', 'simptomologi':'症学ᴸᴳ'}
+LATER_CURRENT_BODIES = {'hermafrodit': '两性', 'mikrobologi': '微生物学ᴸᴳ', 'agorafobi':'场ᴬ怕ᶠ', 'hidrofobi':'水ᴴ怕ᶠ', 'ksenofobi':'外ᴷˢ怕ᶠ', 'hidrofob':'水ᴴ怕ᶠᴼ', 'ksenofob':'外ᴷˢ怕ᶠᴼ', 'simptomologi':'症学ᴸᴳ'}
 
 
 def index(source):
@@ -115,9 +115,9 @@ def test_legacy_bytes_and_exact_reviewed_scope():
     for r in new:byroot.setdefault(r['source_root'],set()).add(r['kanji'])
     for change in MANIFEST['changes']:
         assert LATER_CURRENT_BODIES.get(change['root'], change['current']) in byroot[change['root']]
-        # Only the two confirmed legacy export keys are restored in this release.
+        # Two legacy exports plus the later, explicitly reinstated canonical 两性.
         if change['old'] != change['current']:
-            approved_owner = {'古学ᴾ': 'paleontologi', '古学家ᴾ': 'paleontolog'}.get(change['old'])
+            approved_owner = {'古学ᴾ': 'paleontologi', '古学家ᴾ': 'paleontolog', '两性': 'hermafrodit'}.get(change['old'])
             assert (change['old'] in byroot[change['root']]) == (approved_owner == change['root'])
 
 
