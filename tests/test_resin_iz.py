@@ -7,6 +7,7 @@ from test_pod_optics import before_pod_optics
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
+from test_free114 import reviewed
 import esperanto_converter as app
 
 
@@ -63,9 +64,9 @@ def test_editions_and_all_exported_dictionary_formats():
             for ending in ("", "o", "oj", "on", "ojn", "a", "aj", "an", "ajn", "e", "i", "as", "is", "os", "us", "u", "ita"):
                 for root, old, new in RESIN_IZ_CASES:
                     reading = to_unicode_esperanto_root(root) + ending
-                    assert convert(old + ending, mapping) == reading
+                    assert convert(old + ending, mapping) == reviewed(sid, old + ending, reading)
                     if sid == CURRENT:
-                        assert convert(new + ending, mapping) == reading
+                        assert convert(new + ending, mapping) == reviewed(sid, new + ending, reading)
 
             for ending in ("o", "on", "oj", "ojn"):
                 for old, new, root in (
@@ -73,11 +74,11 @@ def test_editions_and_all_exported_dictionary_formats():
                     ("木ᴷᴾ器", "脂ᴷⱽ器", "kopaivuj"),
                     ("垃圾家", "废ˢ家", "spamist"),
                 ):
-                    assert convert(old + ending, mapping) == root + ending
+                    assert convert(old + ending, mapping) == (root.replace("kopaiv", "katalp") if sid == CURRENT else root) + ending
                     if sid == CURRENT:
                         assert convert(new + ending, mapping) == root + ending
             if sid == CURRENT:
-                assert convert("脂ᴷⱽo 废ˢoJ 木ᴷᴾO 垃圾ojn", mapping) == "kopaivo spamoj kopaivo spamojn"
+                assert convert("脂ᴷⱽo 废ˢoJ 木ᴷᴾO 垃圾ojn", mapping) == "kopaivo spamoj katalpo spamojn"
                 assert convert("木ᴷᴼᴾo 脂o 脂ᴿo 脂ᴷo 废o", mapping) == "kopaifero graso rezino kopalo rubo"
                 assert convert("脂ᴷⱽᴶo 废ˢᵀo", mapping) == "脂ᴷⱽᴶo 废ˢᵀo"
             else:

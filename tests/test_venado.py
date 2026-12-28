@@ -3,6 +3,7 @@ import io
 
 import pytest
 
+from test_free114 import reviewed
 import esperanto_converter as app
 from test_biont_four import CURRENT, LEGACY, ENDINGS
 from tools.build_reverter_dictionary_from_all_json import rows_from_all_json
@@ -67,7 +68,7 @@ def test_current_and_archived_spellings_in_every_download(edition):
     for index in indexes:
         for spelling, reading in expected.items():
             for ending in ENDINGS:
-                assert app.convert_kanji_esperanto_to_alphabet(spelling + ending, index) == reading + ending
+                assert app.convert_kanji_esperanto_to_alphabet(spelling + ending, index) == reviewed(edition, spelling, reading) + ending
 
 
 @pytest.mark.parametrize('root,earlier,current,legacy', VENADO_CASES)

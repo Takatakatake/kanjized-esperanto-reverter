@@ -6,6 +6,7 @@ import json
 
 import pytest
 
+from test_free114 import reviewed
 import esperanto_converter as app
 from test_grass_nine import before_grass_nine
 from test_biont_four import CURRENT, LEGACY, ENDINGS
@@ -73,7 +74,7 @@ def test_lookup_and_every_download(edition):
     for index in indexes:
         for body, root in expected.items():
             for suffix in ENDINGS:
-                assert app.convert_kanji_esperanto_to_alphabet(body + suffix, index) == root + suffix
+                assert app.convert_kanji_esperanto_to_alphabet(body + suffix, index) == reviewed(edition, body, root) + suffix
 
 
 @pytest.mark.parametrize("root,earlier,current,unused", AVIATION_SIX_CASES)

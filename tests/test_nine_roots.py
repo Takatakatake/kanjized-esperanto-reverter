@@ -7,6 +7,7 @@ from test_dafn import before_dafn
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
+from test_free114 import reviewed
 import esperanto_converter as app
 
 
@@ -59,7 +60,11 @@ def test_assignment_change_and_original_snapshot():
         root: {"old": prior, "current": new} for root, prior, new in NINE_CASES}
     assert manifest["linked_reverse_forms"] == {}
     for root, old_form, new_form in NINE_CASES:
-        assert meta["reverse_only_aliases"][old_form] == root
+        if reviewed(CURRENT, old_form, root) != root:
+            assert old_form not in meta["reverse_only_aliases"]
+            assert meta["reassigned_historical_readings"][old_form]["previous"] == root
+        else:
+            assert meta["reverse_only_aliases"][old_form] == root
         assert new_form not in meta["reverse_only_aliases"]
 
 
@@ -74,12 +79,12 @@ def test_editions_and_all_exported_dictionary_formats():
                 for root, old, new in NINE_CASES:
                     reading = to_unicode_esperanto_root(root) + ending
                     if sid == CURRENT:
-                        assert convert(old + ending, mapping) == reading
-                        assert convert(new + ending, mapping) == reading
+                        assert convert(old + ending, mapping) == reviewed(sid, old + ending, reading)
+                        assert convert(new + ending, mapping) == reviewed(sid, new + ending, reading)
                     elif root == "pneu^monokonioz":
                         assert convert(old + ending, mapping) == "pneŭmonkonioz" + ending
                     else:
-                        assert convert(old + ending, mapping) == reading
+                        assert convert(old + ending, mapping) == reviewed(sid, old + ending, reading)
             assert convert("肺ᴾᴺo尘症o 复数主义o 复ᴾo 瑞香o 单ˢo 双ᴰo", mapping) == "pneŭmonokoniozo pluralismo paŭso dafno singularo dualo"
             if sid == CURRENT:
                 assert convert("棕ᶠo 棕ᶠᴸo 复ᴾᴸ主义o 肺ᴾᴺo尘症ᴼo", mapping) == "feniko flogo pluralismo pneŭmonokoniozo"

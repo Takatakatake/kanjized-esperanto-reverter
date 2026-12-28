@@ -2,6 +2,7 @@ from functools import lru_cache
 import io
 
 import pytest
+from test_free114 import reviewed
 import esperanto_converter as app
 from tools.build_reverter_dictionary_from_all_json import rows_from_all_json
 
@@ -31,7 +32,7 @@ def test_roots_endings_and_historical_readings(edition, ending):
     else:
         pairs["堤"] = "ĝet"
     for key, owner in pairs.items():
-        assert app.convert_kanji_esperanto_to_alphabet(key + ending, index(edition)) == owner + ending
+        assert app.convert_kanji_esperanto_to_alphabet(key + ending, index(edition)) == reviewed(edition, key, owner) + ending
 
 @pytest.mark.parametrize("edition", [CURRENT, LEGACY])
 def test_longer_identifiers_are_not_consumed(edition):

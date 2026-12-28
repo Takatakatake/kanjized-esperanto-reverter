@@ -2,6 +2,7 @@
 from functools import lru_cache
 import io
 import pytest
+from test_free114 import reviewed
 import esperanto_converter as app
 from tools.build_reverter_dictionary_from_all_json import rows_from_all_json
 
@@ -31,7 +32,7 @@ def test_edition_and_downloads_restore_whole_roots(edition):
     for idx in indexes:
         for key, root in wanted.items():
             for ending in ('', 'o', 'ojn', 'a', 'ajn', 'e', 'i', 'as', 'IS', 'os', 'igi', 'isto'):
-                assert app.convert_kanji_esperanto_to_alphabet(key + ending, idx) == root + ending.lower()
+                assert app.convert_kanji_esperanto_to_alphabet(key + ending, idx) == reviewed(edition, key, root) + ending.lower()
         assert app.convert_kanji_esperanto_to_alphabet('驯鹿ᴷᴿo', idx) == 'dres鹿ᴷᴿo'
         # 鹿ᴮᴸ now denotes blastocer. Only the fixed dictionary still lacks this key.
         expected = 'dresblastocero' if edition == CURRENT else 'dres鹿ᴮᴸo'

@@ -7,6 +7,7 @@ from test_trap_basho import before_trap_basho
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
+from test_free114 import reviewed
 import esperanto_converter as app
 
 
@@ -69,9 +70,9 @@ def test_editions_and_all_exported_dictionary_formats():
             for ending in ("", "o", "oj", "on", "ojn", "a", "aj", "an", "ajn", "e", "i", "as", "is", "os", "us", "u", "ita"):
                 for root, old, new in KOKOLIT_FOUR_CASES:
                     reading = to_unicode_esperanto_root(root) + ending
-                    assert convert(old + ending, mapping) == reading
+                    assert convert(old + ending, mapping) == reviewed(sid, old + ending, reading)
                     if sid == CURRENT:
-                        assert convert(new + ending, mapping) == reading
+                        assert convert(new + ending, mapping) == reviewed(sid, new + ending, reading)
                 assert convert("气候化" + ending, mapping) == "aklimatiz" + ending
                 assert convert("调ᴷ" + ending, mapping) == "klimatiz" + ending
                 owner = "aklimatiz" if sid == CURRENT else "aaklimatiz"

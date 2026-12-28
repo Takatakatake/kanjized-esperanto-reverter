@@ -67,7 +67,10 @@ def test_assignment_change_and_original_snapshot():
     assert manifest["linked_reverse_forms"] == {}
     for root, old_form, new_form in SHORT16_CASES:
         assert meta["reverse_only_aliases"][old_form] == root
-        assert new_form not in meta["reverse_only_aliases"]
+        if root in ("psikiatr", "psikiatri"):
+            assert meta["reverse_only_aliases"][new_form] == root
+        else:
+            assert new_form not in meta["reverse_only_aliases"]
 
 
 def test_editions_and_all_exported_dictionary_formats():

@@ -7,6 +7,7 @@ from test_condor import before_condor
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
+from test_free114 import reviewed
 import esperanto_converter as app
 
 
@@ -62,7 +63,11 @@ def test_assignment_change_and_original_snapshot():
         root: {"old": prior, "current": new} for root, prior, new in FORMI_NINE_CASES}
     assert manifest["linked_reverse_forms"] == {"蚁i盐ᴬ": "formiat", "蚁i基ᴵ": "formiil", "形i盐ᴬ": "formiat"}
     for root, old_form, new_form in FORMI_NINE_CASES:
-        assert meta["reverse_only_aliases"][old_form] == root
+        if reviewed(CURRENT, old_form, root) != root:
+            assert old_form not in meta["reverse_only_aliases"]
+            assert meta["reassigned_historical_readings"][old_form]["previous"] == root
+        else:
+            assert meta["reverse_only_aliases"][old_form] == root
         assert new_form not in meta["reverse_only_aliases"]
 
 
@@ -77,8 +82,8 @@ def test_editions_and_all_exported_dictionary_formats():
                 for root, old, new in FORMI_NINE_CASES:
                     reading = to_unicode_esperanto_root(root) + ending
                     if sid == CURRENT:
-                        assert convert(old + ending, mapping) == reading
-                        assert convert(new + ending, mapping) == reading
+                        assert convert(old + ending, mapping) == reviewed(sid, old + ending, reading)
+                        assert convert(new + ending, mapping) == reviewed(sid, new + ending, reading)
                     else:
                         # The fixed release predates the marked chemical suffixes.
                         prior = {"formiat": "form盐ᴬ" if position in (1, 2) else "format", "formiil": "formil"}

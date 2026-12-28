@@ -7,6 +7,7 @@ from test_formi_nine import before_formi_nine
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
+from test_free114 import reviewed
 import esperanto_converter as app
 
 
@@ -74,7 +75,11 @@ def test_assignment_change_and_original_snapshot():
     assert manifest["linked_reverse_forms"] == {"耳猫头鹰": "orelstrig"}
     assert set(manifest["restored"]) == RESTORED_TREES
     for root, old_form, new_form in SEED_TWELVE_CASES:
-        assert meta["reverse_only_aliases"][old_form] == root
+        if reviewed(CURRENT, old_form, root) != root:
+            assert old_form not in meta["reverse_only_aliases"]
+            assert meta["reassigned_historical_readings"][old_form]["previous"] == root
+        else:
+            assert meta["reverse_only_aliases"][old_form] == root
         assert new_form not in meta["reverse_only_aliases"]
 
 
@@ -90,11 +95,11 @@ def test_editions_and_all_exported_dictionary_formats():
                     reading = to_unicode_esperanto_root(root) + ending
                     # The fixed edition predates the intermediate three 豆 spellings.
                     if sid == CURRENT or root not in RESTORED_TREES:
-                        assert convert(old + ending, mapping) == reading
+                        assert convert(old + ending, mapping) == reviewed(sid, old + ending, reading)
                     else:
                         assert convert(old + ending, mapping) == old + ending
                     if sid == CURRENT or root in RESTORED_TREES:
-                        assert convert(new + ending, mapping) == reading
+                        assert convert(new + ending, mapping) == reviewed(sid, new + ending, reading)
                     elif root in {"strig", "otus", "noktu", "nikte"}:
                         assert convert(new + ending, mapping) == new + ending
                 if sid == CURRENT:
