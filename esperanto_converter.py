@@ -267,6 +267,25 @@ _BUTYL_ADJECTIVES = {
 _AKINEZI_NOUNS = {
     "无ᴬ动ᴷᶻi" + ending: "akinezi" + ending for ending in ("o", "oj", "on", "ojn")
 }
+# Historical learner spellings of eleven chemical nouns only. Keep 基
+# as baz everywhere else, including bare stems and longer compounds.
+_PRE_DIIL_CHEMICAL_NOUNS = {
+    stem + ending: root + ending
+    for stem, root in (
+        ("alk基", "alkil"),
+        ("二ᴮfen基", "bifenil"),
+        ("fen基", "fenil"),
+        ("nitrozo基", "nitrozoil"),
+        ("酸模基", "okzalil"),
+        ("pirid基", "piridil"),
+        ("sulfon基", "sulfonil"),
+        ("硫ˢᴿ基", "sulfuril"),
+        ("fen基alanin", "fenilalanin"),
+        ("fen基benzen", "fenilbenzen"),
+        ("多ᴾ氯二ᴮfen基", "poliklorbifenil"),
+    )
+    for ending in ("o", "oj", "on", "ojn")
+}
 _WHOLE_WORD_READINGS = {**_CHEMICAL_WORDS, **_THUJA_NOUNS, **_BUTYL_ADJECTIVES}
 
 
@@ -293,6 +312,7 @@ CURRENT_INVERSE_ALIAS_PAIRS = {
     **_CHEMICAL_COMPONENTS,
     **_WHOLE_WORD_READINGS,
     **_AKINEZI_NOUNS,
+    **_PRE_DIIL_CHEMICAL_NOUNS,
 }
 
 
@@ -627,6 +647,11 @@ def convert_kanji_esperanto_to_alphabet(text: str, mapping: MappingIndex) -> str
             # A custom dictionary with another owner retains its own reading.
             if (_AKINEZI_NOUNS.get(substring) == replacement
                     and mapping.by_length.get(len("无ᴬ动ᴷᶻ"), {}).get("无ᴬ动ᴷᶻ") == "akinezi"
+                    and (_attached(text, i - 1) or _attached(text, end))):
+                continue
+            # The supplement is also downloadable. Keep its word boundaries
+            # on re-import without changing user-defined readings.
+            if (_PRE_DIIL_CHEMICAL_NOUNS.get(substring) == replacement
                     and (_attached(text, i - 1) or _attached(text, end))):
                 continue
             # Restrict whole-word aliases even after exporting and reloading

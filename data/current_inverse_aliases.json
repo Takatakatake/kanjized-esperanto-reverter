@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "revision": "current-compound-inverse-20261226-v7",
+  "revision": "current-compound-inverse-20261228-v8",
   "source_id": "pejvo-piv-20260620",
-  "dictionary_revision": "heir-20261227",
-  "current_csv_sha256": "62921928e5718aeaa83547c7dacc49f62df71557db9ddb3c5b843bc2b2d21a3a",
+  "dictionary_revision": "inherit9-20261228",
+  "current_csv_sha256": "0a32f54b81112ef549fe91ab1aae471b2e92eb2a46909d66736e5e560a56c2fb",
   "required_canonical_owner": {
     "kanji": "丸ᴼ炎ᵀ",
     "esperanto": "orkidit"
@@ -184,6 +184,182 @@
     {
       "kanji": "无ᴬ动ᴷᶻiojn",
       "esperanto": "akineziojn"
+    },
+    {
+      "kanji": "alk基o",
+      "esperanto": "alkilo"
+    },
+    {
+      "kanji": "alk基oj",
+      "esperanto": "alkiloj"
+    },
+    {
+      "kanji": "alk基on",
+      "esperanto": "alkilon"
+    },
+    {
+      "kanji": "alk基ojn",
+      "esperanto": "alkilojn"
+    },
+    {
+      "kanji": "二ᴮfen基o",
+      "esperanto": "bifenilo"
+    },
+    {
+      "kanji": "二ᴮfen基oj",
+      "esperanto": "bifeniloj"
+    },
+    {
+      "kanji": "二ᴮfen基on",
+      "esperanto": "bifenilon"
+    },
+    {
+      "kanji": "二ᴮfen基ojn",
+      "esperanto": "bifenilojn"
+    },
+    {
+      "kanji": "fen基o",
+      "esperanto": "fenilo"
+    },
+    {
+      "kanji": "fen基oj",
+      "esperanto": "feniloj"
+    },
+    {
+      "kanji": "fen基on",
+      "esperanto": "fenilon"
+    },
+    {
+      "kanji": "fen基ojn",
+      "esperanto": "fenilojn"
+    },
+    {
+      "kanji": "nitrozo基o",
+      "esperanto": "nitrozoilo"
+    },
+    {
+      "kanji": "nitrozo基oj",
+      "esperanto": "nitrozoiloj"
+    },
+    {
+      "kanji": "nitrozo基on",
+      "esperanto": "nitrozoilon"
+    },
+    {
+      "kanji": "nitrozo基ojn",
+      "esperanto": "nitrozoilojn"
+    },
+    {
+      "kanji": "酸模基o",
+      "esperanto": "okzalilo"
+    },
+    {
+      "kanji": "酸模基oj",
+      "esperanto": "okzaliloj"
+    },
+    {
+      "kanji": "酸模基on",
+      "esperanto": "okzalilon"
+    },
+    {
+      "kanji": "酸模基ojn",
+      "esperanto": "okzalilojn"
+    },
+    {
+      "kanji": "pirid基o",
+      "esperanto": "piridilo"
+    },
+    {
+      "kanji": "pirid基oj",
+      "esperanto": "piridiloj"
+    },
+    {
+      "kanji": "pirid基on",
+      "esperanto": "piridilon"
+    },
+    {
+      "kanji": "pirid基ojn",
+      "esperanto": "piridilojn"
+    },
+    {
+      "kanji": "sulfon基o",
+      "esperanto": "sulfonilo"
+    },
+    {
+      "kanji": "sulfon基oj",
+      "esperanto": "sulfoniloj"
+    },
+    {
+      "kanji": "sulfon基on",
+      "esperanto": "sulfonilon"
+    },
+    {
+      "kanji": "sulfon基ojn",
+      "esperanto": "sulfonilojn"
+    },
+    {
+      "kanji": "硫ˢᴿ基o",
+      "esperanto": "sulfurilo"
+    },
+    {
+      "kanji": "硫ˢᴿ基oj",
+      "esperanto": "sulfuriloj"
+    },
+    {
+      "kanji": "硫ˢᴿ基on",
+      "esperanto": "sulfurilon"
+    },
+    {
+      "kanji": "硫ˢᴿ基ojn",
+      "esperanto": "sulfurilojn"
+    },
+    {
+      "kanji": "fen基alanino",
+      "esperanto": "fenilalanino"
+    },
+    {
+      "kanji": "fen基alaninoj",
+      "esperanto": "fenilalaninoj"
+    },
+    {
+      "kanji": "fen基alaninon",
+      "esperanto": "fenilalaninon"
+    },
+    {
+      "kanji": "fen基alaninojn",
+      "esperanto": "fenilalaninojn"
+    },
+    {
+      "kanji": "fen基benzeno",
+      "esperanto": "fenilbenzeno"
+    },
+    {
+      "kanji": "fen基benzenoj",
+      "esperanto": "fenilbenzenoj"
+    },
+    {
+      "kanji": "fen基benzenon",
+      "esperanto": "fenilbenzenon"
+    },
+    {
+      "kanji": "fen基benzenojn",
+      "esperanto": "fenilbenzenojn"
+    },
+    {
+      "kanji": "多ᴾ氯二ᴮfen基o",
+      "esperanto": "poliklorbifenilo"
+    },
+    {
+      "kanji": "多ᴾ氯二ᴮfen基oj",
+      "esperanto": "poliklorbifeniloj"
+    },
+    {
+      "kanji": "多ᴾ氯二ᴮfen基on",
+      "esperanto": "poliklorbifenilon"
+    },
+    {
+      "kanji": "多ᴾ氯二ᴮfen基ojn",
+      "esperanto": "poliklorbifenilojn"
     }
   ],
   "reason": "Restore the approved observed compound renderings with a unique active original spelling, without changing forward output, assignments, identifiers, canonical CSV bytes, or existing full-key ownership. Keep the independently approved earlier supplements.",
@@ -288,5 +464,23 @@
       "无ᴬ动ᴷᶻiojn"
     ],
     "scope": "Restore the learner spelling a/kinez/i/o without duplicating the visible i. Keep the compact akinezi spelling, free i-initial endings, attachments and all archived editions unchanged."
+  },
+  "diil_review": {
+    "previous_revision": "current-compound-inverse-20261226-v7",
+    "previous_manifest_sha256": "0edf803d584a3f6d20dcb56d9cfc07722bc4d0d0738b1365ea760615dc1cf3a6",
+    "noun_stems": {
+      "alk基": "alkil",
+      "二ᴮfen基": "bifenil",
+      "fen基": "fenil",
+      "nitrozo基": "nitrozoil",
+      "酸模基": "okzalil",
+      "pirid基": "piridil",
+      "sulfon基": "sulfonil",
+      "硫ˢᴿ基": "sulfuril",
+      "fen基alanin": "fenilalanin",
+      "fen基benzen": "fenilbenzen",
+      "多ᴾ氯二ᴮfen基": "poliklorbifenil"
+    },
+    "scope": "Restore only standalone historical chemical nouns ending in o, oj, on or ojn. Preserve baz for unmarked 基, other endings, attachments, unreviewed words and all fixed legacy readings."
   }
 }

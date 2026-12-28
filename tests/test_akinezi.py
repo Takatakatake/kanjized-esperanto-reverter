@@ -13,7 +13,7 @@ def effective(source):
 
 def test_akinezi_standalone_nouns_and_reloaded_export():
     source = app.CURRENT_INVERSE_SOURCE_ID
-    assert len(app.CURRENT_INVERSE_ALIAS_PAIRS) == 40 + len(NOUNS)
+    assert len(app.CURRENT_INVERSE_ALIAS_PAIRS) == 40 + len(NOUNS) + 44
     assert {k: app.CURRENT_INVERSE_ALIAS_PAIRS[k] for k in NOUNS} == NOUNS
     rows = effective(source)
     exported = app.read_assignment_csv(io.BytesIO(app.current_effective_download_data(source)))

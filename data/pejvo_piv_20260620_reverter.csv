@@ -1,6 +1,7 @@
 esperanto,kanji,priority,source_root,source_line
 otorinolaringologi,耳ᴼᵀ鼻ᴿ喉ᴸ学ᴸᴳ,0,otorinolaringologi,9786
 epipaleolitik,后ᴱ古ᴾ石ᴸᵀ学ᴵ,0,epipaleolitik,reverse-alias:20261214
+dietil,二ᴰᴵ乙ᴱᵀ基ᴵ,0,dietil,10426
 dikromiat,二ᴰᴵ金ᴷᴿ盐ᴬ,0,dikromiat,9007
 endokardit,内ᴱᴰ心ᴷᴬ炎ᵀ,0,endokardit,9076
 endoskopi,内ᴱᴰ镜ˢᴷᴱᴵ,0,endoskopi,6056
@@ -21,6 +22,7 @@ trigonometri,三角ᵀᴿ测ᴹᵀ,0,trigonometri,reverse-alias:20261216
 trigonometri,三角ᵀᴿ计ᴹᵀ,0,trigonometri,7354
 diazotat,二ᴰᴵ氮ᴬ盐ᴬ,0,diazotat,9002
 diklorid,二ᴰᴵ氯化ᴵᴰ,0,diklorid,9005
+dimetoksi,二ᴰᴵ甲ᴹᴱ氧,0,dimetoksi,10427
 disulfid,二ᴰᴵ硫化ᴵᴰ,0,disulfid,9021
 sinkronoskop,共ˢ时ᴷ镜ˢᴷ,0,sinkronoskop,10012
 antibiotik,反ᴬᴺ生ᴮᴼ素,0,antibiotik,8793
@@ -83,6 +85,7 @@ stroboskopi,闪ˢ镜ˢᴷˢᴵ,0,stroboskopi,10066
 ezofagoskopi,食管镜ˢᴷᴱᴵ,0,ezofagoskopi,9124
 medolopati,髓ᴹᴰ病ᴾᴹᴼ,0,medolopati,9600
 iĥtiopterig,鱼ᴵᴴ̂翅ᴾᴳ,0,ih^tiopterig,10434
+butilhidroksi,丁基ᴵ水ᴴ氧,0,butilhidroksi,10423
 mezolitik,中o石ᴸᵀ纪,0,mezolitik,reverse-alias:20261214
 mezolitik,中石ᴸᵀ学ᴵ,0,mezolitik,reverse-alias:20261214
 bimetalism,二ᴮ金ᴹ主义,0,bimetalism,8901
@@ -258,7 +261,7 @@ iĥtiolog,鱼ᴵᴴ̂学家,0,ih^tiolog,9377
 iktiologi,鱼ᴵᴷ学ᴸᴳ,0,iktiologi,9384
 iktiopterig,鱼ᴵᴷ翅ᴾᴳ,0,iktiopterig,10435
 kuriterapi,kuri疗,0,kuriterapi,9544
-butilhidroksi,丁基水ᴴ氧,0,butilhidroksi,10423
+butilhidroksi,丁基水ᴴ氧,0,butilhidroksi,reverse-alias:20261228
 deltoid,三角洲似ᴼ,0,deltoid,reverse-alias:20261218
 superpozici,上ˢᴾ位ᴾ,0,superpozici,10077
 agnostikism,不可知主义,0,agnostikism,10376
@@ -441,6 +444,7 @@ radioskopi,射ᴿ镜ˢᴷ,0,radioskopi,9943
 urolog,尿ᵁᴼ学家,0,urolog,10179
 urografi,尿ᵁᴼ志ᴳ,0,urografi,10178
 urinat,尿酸盐ᵁᴺ,0,urinat,8188
+uratemi,尿酸盐血ᴱ,0,uratemi,10171
 stratigrafi,层ˢᵀ志ᴳ,0,stratigrafi,10064
 stratigraf,层ˢᵀ记ᴳ,0,stratigraf,10063
 eksponometr,展ᴱᴺ计ᴹ,0,eksponometr,9035
@@ -524,6 +528,7 @@ paroksism,极ᴾᴷ主义,0,paroksism,9814
 polarografi,极ᴾᴿ志ᴳ,0,polarografi,9884
 polarimetr,极ᴾᴿ计ᴹ,0,polarimetr,9882
 polarograf,极ᴾᴿ记ᴳ,0,polarograf,9883
+salikilat,柳基ᴵ盐ᴬ,0,salikilat,10459
 dendrologi,树ᴰ学ᴸᴳ,0,dendrologi,8822
 trombocit,栓ᵀ胞ᶜᴵ,0,trombocit,10166
 trombektomi,栓ᵀ除ᴱᴷ,0,trombektomi,10165
@@ -681,6 +686,7 @@ genealogi,系ᴳ学ᴸᴳ,0,genealogi,9210
 filogenez,系ᶠᴸ源ᴳ,0,filogenez,9140
 eritropoezin,红ᴱ生ᴾ素,0,eritropoezin,9105
 eritrocit,红ᴱ胞ᶜᴵ,0,eritrocit,7229
+fibrinogen,纤蛋白生ᴳ,0,fibrinogen,9135
 histologi,织ᴴ学ᴸᴳ,0,histologi,10272
 ftizologi,结核学ᴸᴳ,0,ftizologi,9186
 kojlektomi,结肠除ᴱᴷ,0,kojlektomi,9475
@@ -1090,7 +1096,7 @@ radiograf,射ᴿ记ᴳ,0,radiograf,10335
 urinologi,尿学ᴸᴳ,0,urinologi,10175
 ureat,尿素盐ᴬ,0,ureat,10172
 ureemi,尿素血ᴱ,0,ureemi,10173
-uratemi,尿酸盐血,0,uratemi,10171
+uratemi,尿酸盐血,0,uratemi,reverse-alias:20261228
 urinoskopi,尿镜ˢᴷ,0,urinoskopi,10177
 pekan,山核桃ᴾ,0,pekan,7660
 montenegr,山黑ᴺᴱ,0,montenegr,9689
@@ -1247,7 +1253,7 @@ raŭf,架ᴿᵁ̆,0,rau^f,6372
 ĉasi,架ᶜ̂ˢ,0,c^asi,6371
 sekestr,查封ˢˢ,0,sekestr,6976
 sekvestraci,查封ˢᶜ,0,sekvestraci,6977
-salikilat,柳基盐ᴬ,0,salikilat,10459
+salikilat,柳基盐ᴬ,0,salikilat,reverse-alias:20261228
 salikozid,柳糖ᴼ子,0,salikozid,10460
 disel,柴油ᴰˢ,0,disel,6555
 arbologi,树学ᴸᴳ,0,arbologi,8821
@@ -1477,7 +1483,7 @@ glikogenoliz,糖原解ᴸ,0,glikogenoliz,9242
 genealog,系ᴳ学家,0,genealog,9209
 eritropoez,红ᴱ生ᴾ,0,eritropoez,9104
 eritroblast,红ᴱ胚ᴮ,0,eritroblast,9103
-fibrinogen,纤蛋白生,0,fibrinogen,9135
+fibrinogen,纤蛋白生,0,fibrinogen,reverse-alias:20261228
 fibroskop,纤镜ˢᴷ,0,fibroskop,9137
 hierarĥi,级ᴴᴴ̂,0,hierarh^i,1898
 mediastinit,纵隔炎ᵀ,0,mediastinit,9595
@@ -1769,6 +1775,7 @@ diaterm,通ᴰ热ᵀ,0,diaterm,8999
 diametr,通ᴰ计ᴹ,0,diametr,10241
 takimetr,速ᵀ计ᴹ,0,takimetr,9946
 takigraf,速ᵀ记ᴳ,0,takigraf,10078
+taoism,道ᵀ主义,0,taoism,10081
 gametofit,配子植ᶠ,0,gametofit,9191
 gametogenez,配子源ᴳ,0,gametogenez,10400
 vinologi,酒学ᴸᴳ,0,vinologi,10201
@@ -1913,10 +1920,10 @@ biplan,二ᴮ划,0,biplan,reverse-alias:20261218
 biplan,二ᴮ翼,0,biplan,6054
 binokl,二ᴮ镜,0,binokl,3897
 bident,二ᴮ齿,0,bident,8899
-dietil,二乙基,0,dietil,10426
+dietil,二乙基,0,dietil,reverse-alias:20261228
 biceps,二头肌,0,biceps,reverse-alias:20261226
 diod,二极管,0,diod,reverse-alias:20261226
-dimetoksi,二甲氧,0,dimetoksi,10427
+dimetoksi,二甲氧,0,dimetoksi,reverse-alias:20261228
 nef,云ᴺᶠ,0,nef,1800
 pentametr,五ᴾ米,0,pentametr,9826
 lentan,五色梅,0,lentan,7898
@@ -3237,6 +3244,7 @@ karbonil,碳基ᴵ,0,karbonil,9440
 karbonat,碳盐ᴬ,0,karbonat,10282
 magnetofon,磁ᴹᶠ,0,magnetofon,reverse-alias:20261213
 magnetostring,磁勒ˢ,0,magnetostring,9578
+magneton,磁子ᴼ,0,magneton,9575
 magnetosfer,磁球ˢ,0,magnetosfer,9576
 magnetometr,磁计ᴹ,0,magnetometr,9574
 magnetit,磁铁矿,0,magnetit,10409
@@ -4276,7 +4284,8 @@ akomod,适ᴬᴷ,0,akomod,2903
 proskripci,逐ᴾᴾ,0,proskripci,6769
 ŝerc,逗ˢ̂,0,ŝerc,3862
 rapidometr,速计ᴹ,0,rapidometr,9945
-taoism,道主义,0,taoism,10081
+taoist,道ᵀ家,0,taoist,10082
+taoism,道主义,0,taoism,reverse-alias:20261228
 perversi,邪ᴾᴵ,0,perversi,7566
 filateli,邮ᶠᴵ,0,filateli,reverse-alias:20261129
 parcial,部ᴾᶜ,0,parcial,1282
@@ -7487,7 +7496,7 @@ stele,碑ˢ,0,stele,5250
 jodoform,碘形,0,jodoform,9428
 sod,碱ˢ,0,sod,5865
 alkal,碱ᴬ,0,alkal,5866
-magneton,磁子,0,magneton,9575
+magneton,磁子,0,magneton,reverse-alias:20261228
 erod,磨ᴱ,0,erod,3300
 polur,磨ᴾ,0,polur,3298
 fajl,磨ᶠ,0,fajl,3299
@@ -8603,7 +8612,7 @@ bulvard,道ᴮ,0,bulvard,4094
 drom,道ᴰ,0,drom,4096
 tao,道ᵀ,0,tao,4095
 rekvizit,道具,0,rekvizit,8516
-taoist,道家,0,taoist,10082
+taoist,道家,0,taoist,reverse-alias:20261228
 genetik,遗传,0,genetik,6820
 enurez,遗尿,0,enurez,7720
 relikv,遗物,0,relikv,7161
