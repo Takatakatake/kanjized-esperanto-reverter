@@ -23,7 +23,7 @@ def index(edition):
 @pytest.mark.parametrize('suffix', SUFFIXES)
 def test_new_invitation_and_both_nefrit_senses_restore_same_spelling(suffix):
     idx=index(CURRENT)
-    for key,root in [('招','invit'),('邀','invit'),(MINERAL,'nefrit'),(MEDICAL,'nefrit'),('软玉','molgem'),('招魂','nekromanci')]:
+    for key,root in [('招','invit'),('邀','invit'),(MINERAL,'nefrit'),(MEDICAL,'nefrit'),('软玉','nefrit'),('招魂','nekromanci')]:
         assert app.convert_kanji_esperanto_to_alphabet(key+suffix,idx)==root+suffix
 
 @pytest.mark.parametrize('suffix', SUFFIXES)
@@ -63,7 +63,7 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     data=json.loads((app.ROOT/'data/monaco_source_20261017.json').read_bytes())
     senses=json.loads((app.ROOT/'data/explicit_sense_assignments_20261111.json').read_bytes())
-    assert source['revision']=='lens17-20261228'
+    assert source['revision']=='free114-20261229'
     assert len(data['items'])==source['current_item_count']==10639
     assert [x['body'] for x in data['items'] if x['sourceRoot']=='nefrit']==[MEDICAL]
     ordinary=rows_from_all_json(data)
