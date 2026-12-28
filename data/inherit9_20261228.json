@@ -1,0 +1,224 @@
+{
+  "revision": "inherit9-20261228",
+  "restored": [],
+  "changes": {
+    "magneton": {
+      "old": "磁子",
+      "current": "磁子ᴼ"
+    },
+    "uratemi": {
+      "old": "尿酸盐血",
+      "current": "尿酸盐血ᴱ"
+    },
+    "fibrinogen": {
+      "old": "纤蛋白生",
+      "current": "纤蛋白生ᴳ"
+    },
+    "taoism": {
+      "old": "道主义",
+      "current": "道ᵀ主义"
+    },
+    "taoist": {
+      "old": "道家",
+      "current": "道ᵀ家"
+    },
+    "salikilat": {
+      "old": "柳基盐ᴬ",
+      "current": "柳基ᴵ盐ᴬ"
+    },
+    "butilhidroksi": {
+      "old": "丁基水ᴴ氧",
+      "current": "丁基ᴵ水ᴴ氧"
+    },
+    "dimetoksi": {
+      "old": "二甲氧",
+      "current": "二ᴰᴵ甲ᴹᴱ氧"
+    },
+    "dietil": {
+      "old": "二乙基",
+      "current": "二ᴰᴵ乙ᴱᵀ基ᴵ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "磁子": "magneton",
+    "尿酸盐血": "uratemi",
+    "纤蛋白生": "fibrinogen",
+    "道主义": "taoism",
+    "道家": "taoist",
+    "柳基盐ᴬ": "salikilat",
+    "丁基水ᴴ氧": "butilhidroksi",
+    "二甲氧": "dimetoksi",
+    "二乙基": "dietil"
+  },
+  "previous_revision": "heir-20261227",
+  "retained": {
+    "metod": "法ᴹ",
+    "ik": "学ᴵ",
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "metodik": "法ᴹ学ᴵ",
+    "metoksi": "甲ᴹᴱ氧",
+    "etoksi": "乙ᴱᵀ氧",
+    "eritropoezin": "红ᴱ生ᴾ素",
+    "hermafrodit": "两性",
+    "vulkaniz": "硫化",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "heteronomi": "他律ᴺ",
+    "notakant": "背刺ᴬ",
+    "gau^r": "牛ᴳ",
+    "lagop": "鸟ᴸᴳ",
+    "lagopod": "鸟ᴸᴰ",
+    "eritropoez": "红ᴱ生ᴾ",
+    "oksi": "氧",
+    "sulf": "硫",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "di": "神",
+    "il": "具",
+    "etil": "乙",
+    "propil": "丙",
+    "metil": "甲ᴹ",
+    "ambaŭ": "两",
+    "seks": "性ˢ",
+    "magnet": "磁",
+    "on": "分",
+    "urat": "尿酸盐",
+    "emi": "血ᴱ",
+    "fibrin": "纤蛋白",
+    "gen": "生ᴳ",
+    "tao": "道ᵀ",
+    "ism": "主义",
+    "ist": "家",
+    "salik": "柳",
+    "at": "被",
+    "but": "培",
+    "hidr": "水ᴴ",
+    "hidroksi": "水ᴴ氧"
+  },
+  "group_counts": {
+    "丁基ᴵ水ᴴ氧": [
+      0,
+      1
+    ],
+    "丁基水ᴴ氧": [
+      1,
+      0
+    ],
+    "二ᴰᴵ乙ᴱᵀ基ᴵ": [
+      0,
+      1
+    ],
+    "二ᴰᴵ甲ᴹᴱ氧": [
+      0,
+      1
+    ],
+    "二乙基": [
+      1,
+      0
+    ],
+    "二甲氧": [
+      1,
+      0
+    ],
+    "尿酸盐血": [
+      1,
+      0
+    ],
+    "尿酸盐血ᴱ": [
+      0,
+      1
+    ],
+    "柳基ᴵ盐ᴬ": [
+      0,
+      1
+    ],
+    "柳基盐ᴬ": [
+      1,
+      0
+    ],
+    "磁子": [
+      1,
+      0
+    ],
+    "磁子ᴼ": [
+      0,
+      1
+    ],
+    "纤蛋白生": [
+      1,
+      0
+    ],
+    "纤蛋白生ᴳ": [
+      0,
+      1
+    ],
+    "道ᵀ主义": [
+      0,
+      1
+    ],
+    "道ᵀ家": [
+      0,
+      1
+    ],
+    "道主义": [
+      1,
+      0
+    ],
+    "道家": [
+      1,
+      0
+    ]
+  },
+  "linked_reverse_forms": {},
+  "retained_rationale": {},
+  "rationale": {
+    "magneton": "磁子。magnet の磁と、物理用語の on に使う子ᴼを合わせる。学習者版の magnet/on/o と同じ印を独立語根でも保つ。",
+    "uratemi": "血中の尿酸。尿酸塩の urat＝尿酸盐に、血液を表す emi＝血ᴱを添える。urat はまとまった表記として引き継ぐ。",
+    "fibrinogen": "フィブリノゲン。fibrin の纤蛋白と、生成に関わる gen の生ᴳを組み合わせる。語中の o は接続母音で、独立語根の漢字には足さない。",
+    "taoism": "道教。tao の道ᵀと ism の主义を組み合わせ、道そのものを指す tao と同じ印を保つ。",
+    "taoist": "道教の信奉者、道士。tao の道ᵀに人を表す ist の家を合わせる。taoism と同じ道ᵀを引き継ぐ。",
+    "salikilat": "サリチル酸塩。salik の柳に、化学基の il＝基ᴵ、塩の at＝盐ᴬを合わせる。学習者版の salik/il/at/o とそろえる。",
+    "butilhidroksi": "化学用語のブチルヒドロキシ。but の丁、化学基の il＝基ᴵ、水酸基の hidroksi＝水ᴴ氧を合わせる。水ᴴの印を保ち、基にも既存の印を戻す。",
+    "dimetoksi": "メトキシ基が二つあることを表す。数を表す di＝二ᴰᴵに、採用済みの metoksi＝甲ᴹᴱ氧を合わせる。前回は学習者版だけを更新し、独立語根は保留していた。",
+    "dietil": "エチル基が二つあることを表す。化学の di＝二ᴰᴵ、et＝乙ᴱᵀ、il＝基ᴵを合わせる。前回は学習者版だけを更新し、独立語根は保留していた。"
+  },
+  "references": {
+    "前回の学習者版32見出し": "_diil_20261228.json",
+    "メトキシ基など6語根の判断": "_heir_20261227.json"
+  },
+  "history": [
+    "前回は化学用の di・il が現れる学習者版の32見出しに範囲を限り、独立語根の dimetoksi と dietil は別に判断するため保留した。今回は両者を含む独立語根9件の承認を受け、同じ成分を同じ意味で使う箇所に限って識別子を継承した。",
+    "学習者版の語根分解は全件維持する。分節した語と独立語根で同じ字面になっても、それだけを理由に識別子を追加しない。"
+  ],
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    },
+    "硫化": {
+      "current": "vulkaniz",
+      "legacy": "sulfid"
+    }
+  }
+}

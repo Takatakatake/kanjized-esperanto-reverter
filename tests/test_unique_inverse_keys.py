@@ -37,6 +37,8 @@ PAIRED_I = {'无ᴬ缩ˢ': 'asistoli', '无ᴬ缩ˢi': 'asistoli', '良ᴱ声ᶠ
 from test_chemistry_ten import COMPONENTS, WORDS as CHEMISTRY_WORDS
 WORDS = {**CHEMISTRY_WORDS, **{"丁基" + end: "butil" + end for end in ("a", "aj", "an", "ajn")}}
 WORDS.update({"无ᴬ动ᴷᶻi" + end: "akinezi" + end for end in ("o", "oj", "on", "ojn")})
+from test_inherit9 import OLD_CHEMICAL_NOUNS
+WORDS.update(OLD_CHEMICAL_NOUNS)
 NEW = {CURRENT: {**COMMON, **COMPOUND[CURRENT], **PAIRED_I, **COMPONENTS, **WORDS}, OLD: {**COMMON, **OLD_EXTRA, **COMPOUND[OLD], "爵ᴰ": "duk"}}
 SUFFIXES = ('', 'o', 'oj', 'on', 'ojn', 'a', 'aj', 'an', 'ajn', 'e', 'i',
             'as', 'is', 'os', 'us', 'u', 'ado', 'ita', 'ĉjo', 'ĉjoj', 'o!', 'O')
@@ -149,11 +151,11 @@ def test_effective_exports_are_exact_ui_records_and_fixed_exports_remain_fixed(s
     assert app.dataframe_to_mapping_records(custom) == expected
     assert index(app.effective_mapping_records('custom', custom)) == index(expected)
     fixed, _ = app.edition_download_data(source)
-    expected_sha = ('62921928e5718aeaa83547c7dacc49f62df71557db9ddb3c5b843bc2b2d21a3a'
+    expected_sha = ('0a32f54b81112ef549fe91ab1aae471b2e92eb2a46909d66736e5e560a56c2fb'
                     if source == CURRENT else 'eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14')
     assert hashlib.sha256(fixed).hexdigest() == expected_sha
     meta = app.source_provenance(source)
-    assert meta['inverse_compatibility_revision'] == ('current-compound-inverse-20261226-v7' if source == CURRENT else 'legacy-compound-inverse-20261120-v4')
+    assert meta['inverse_compatibility_revision'] == ('current-compound-inverse-20261228-v8' if source == CURRENT else 'legacy-compound-inverse-20261120-v4')
     for field in ('identity', 'label', 'result_filename', 'effective_dictionary_filename'):
         assert meta['inverse_compatibility_revision'] in meta[field]
         assert meta['inverse_compatibility_sha256'][:12] in meta[field]
@@ -165,7 +167,7 @@ def test_compound_additions_are_the_exact_approved_extension_and_ambiguous_key_i
     manifest = json.loads((app.ROOT/'data'/f'{edition}_inverse_aliases.json').read_bytes())
     previous = {**PREVIOUS[source], **COMMON, **({} if source == CURRENT else OLD_EXTRA)}
     pairs = {row['kanji']: row['esperanto'] for row in manifest['aliases']}
-    assert len(manifest['aliases']) == len(pairs) == (44 if source == CURRENT else 159)
+    assert len(manifest['aliases']) == len(pairs) == (88 if source == CURRENT else 159)
     assert list(pairs.items())[:len(previous)] == list(previous.items())
     assert {key: owner for key, owner in pairs.items() if key not in previous} == ({**COMPOUND[source], **PAIRED_I, **COMPONENTS, **WORDS} if source == CURRENT else {**COMPOUND[OLD], '爵ᴰ': 'duk'})
     review = manifest['compound_review']
