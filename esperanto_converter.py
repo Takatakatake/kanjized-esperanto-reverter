@@ -608,6 +608,30 @@ def build_mapping_index_cached(records: tuple[tuple[str, str, str], ...]) -> Map
 build_mapping_index_cached.clear = _build_mapping_index_payload_cached.clear
 
 
+# 器ᴼ化 alone or with a nominal/adjectival ending is organizaci.
+# With a verb ending or a documented derivation, prefer organ + iz;
+# 器ᴼ化态ᴬ then consumes aci only once. Restrict to the paired mappings
+# so the frozen edition and custom dictionaries keep their own owners.
+_ORGANIZ_TAIL = re.compile(
+    r"(?:[aiou]s|[iu]|(?:态ᴬ|物|行|在|家|受|成)(?:[aiou]s|[oa]j?n?|en?|[iu])?)"
+)
+_ORGANIZ_PREFIXES = ("共", "再", "反", "不", "罪ᴷᴿ", "条约")
+
+
+def _learner_organiz(text: str, start: int, end: int, mapping: MappingIndex) -> bool:
+    tail = _ORGANIZ_TAIL.match(text, end)
+    if not tail or _attached(text, tail.end()):
+        return False
+    if _attached(text, start - 1) and not any(
+        text.endswith(part, 0, start) and not _attached(text, start - len(part) - 1)
+        for part in _ORGANIZ_PREFIXES
+    ):
+        return False
+    return (mapping.by_length.get(2, {}).get("器ᴼ") == "organ"
+            and mapping.by_length.get(1, {}).get("化") == "iz"
+            and mapping.by_length.get(3, {}).get("组ᴼᴿ") == "organiz")
+
+
 def convert_kanji_esperanto_to_alphabet(text: str, mapping: MappingIndex) -> str:
     # Make the ASCII portion case-insensitive so uppercased correlative suffix vowels still
     # match (e.g. 全O -> ĉio, not the base 全 -> integro). The output is fully lowercased anyway.
@@ -627,6 +651,9 @@ def convert_kanji_esperanto_to_alphabet(text: str, mapping: MappingIndex) -> str
             substring = text[i:end]
             replacement = mapping.by_length[length].get(substring)
             if replacement is None:
+                continue
+            if (substring == "器ᴼ化" and replacement == "organizaci"
+                    and _learner_organiz(text, i, end, mapping)):
                 continue
             # The earlier learner form also reads rin + o + angul. Prefer
             # rinocer only as a standalone root, word or family name, including

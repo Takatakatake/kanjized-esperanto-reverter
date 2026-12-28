@@ -151,7 +151,7 @@ def test_effective_exports_are_exact_ui_records_and_fixed_exports_remain_fixed(s
     assert app.dataframe_to_mapping_records(custom) == expected
     assert index(app.effective_mapping_records('custom', custom)) == index(expected)
     fixed, _ = app.edition_download_data(source)
-    expected_sha = ('0a32f54b81112ef549fe91ab1aae471b2e92eb2a46909d66736e5e560a56c2fb'
+    expected_sha = ('47769c0b38a718acda5720c813abff52b8a6b80b4195a01c50ae274f0a757739'
                     if source == CURRENT else 'eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14')
     assert hashlib.sha256(fixed).hexdigest() == expected_sha
     meta = app.source_provenance(source)

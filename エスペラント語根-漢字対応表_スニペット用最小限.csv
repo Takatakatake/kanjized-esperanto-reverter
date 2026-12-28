@@ -107,6 +107,7 @@ endokrinologi,内分泌学ᴸᴳ
 provirus,前ᴾᴼ毒ⱽᴿ
 prostatektomi,前列腺除ᴱᴷ
 dekapod,十ᴰᴬ足ᴾᴼ
+dodekafoni,十二声ᶠᴼi
 duodenit,十二指肠炎ᵀ
 kilopod,千ᴷᴵ足ᴾᴼ
 manometr,压ᴹᴺo计ᴹ
@@ -465,6 +466,7 @@ kardioid,心ᴷᴰ似ᴼ
 kardiolog,心ᴷᴰ学家
 kardiopati,心ᴷᴰ病ᴾ
 kardiograf,心ᴷᴰ记ᴳ
+psikiatri,心ᴾˢ医i
 psikolog,心ᴾˢ学家
 psikopati,心ᴾˢ病ᴾ
 psikoz,心ᴾˢ症ᴼ
@@ -559,6 +561,7 @@ hidrosulfit,水ᴴ硫盐ᴵ
 hidrometri,水ᴴ计ᴹᵀ
 sedimentologi,沉ˢ学ᴸᴳ
 metodologi,法ᴹ学ᴸᴳ
+dakriocistit,泪囊ᶜ炎ᵀ
 speleolog,洞ˢᴾ学家
 reologi,流ᴿ学ᴸᴳ
 eĥin,海胆ᴱᴴ̂
@@ -763,6 +766,7 @@ rutozid,草ᴿ糖ᴼ子
 farmakologi,药ᶠ学ᴸᴳ
 bakteriologi,菌ᴮ学ᴸᴳ
 mikologi,菌ᴹ学ᴸᴳ
+mikoriz,菌ᴹ根ᴿᶻ
 uveit,葡萄膜炎ᵀ
 indigozid,蓝ᴵ糖ᴼ子
 bangific,藻ᴮ藻ᶠᶜ
@@ -800,6 +804,7 @@ metastaz,超ᴹ滞ˢᶻ
 hiperestezi,超感ᴱᴴᴵ
 taksimetr,车ᵀᴷ计ᴹ
 kondrom,软骨ᴷᴺ瘤
+telefoni,远声ᶠᴼi
 teleaŭtograf,远自ᴬ记ᴳ
 diktafon,述ᴰ声ᶠᴼ
 adaptometri,适ᴬ测ᴹᵀ
@@ -849,6 +854,7 @@ hipsogram,高ᴴ图ᴳᴹ
 hipsometri,高ᴴ测ᴹᵀ
 hipsometri,高ᴴ计ᴹᵀ
 altimetr,高计ᴹᴬᴵ
+iĥtiosaŭr,鱼ᴵᴴ̂龙
 iktiolog,鱼ᴵᴷ学家
 iĥtiosaŭr,鱼龙ᴵᴴ̂
 ornitologi,鸟ᴼ学ᴸᴳ
@@ -884,6 +890,7 @@ biceps,二ᴮ头肌
 bigami,二ᴮ配ᴳ
 bimetal,二ᴮ金ᴹ
 dipter,二ᴰᴵ翅
+dikro,二ᴰᴵ色
 hiponim,亚名ᴺᴵ
 hipostaz,亚滞ˢᶻ
 meten,亚甲ᴹᴺ
@@ -947,6 +954,7 @@ mobiliz,动ᴹᴮ化
 ĥemi,化学ᴴ̂
 dekagram,十ᴰᴬ克
 dekalitr,十ᴰᴬ升
+dekalog,十ᴰᴬ戒
 dekametr,十ᴰᴬ米
 duoden,十二指肠
 dodekaedr,十二面ᴱ
@@ -1129,6 +1137,7 @@ mikrolit,微石ᴸᵀ
 mikrokok,微菌ᴷᴷ
 mikrobreĉi,微角砾岩
 mikroskop,微镜ˢᴷ
+psikiatr,心ᴾˢ医
 psikiatri,心医ᴾᴵ
 seksolog,性ˢ学家
 venere,性病ⱽᴱ
@@ -1188,6 +1197,7 @@ analfabet,无ᴬ字ᴬ
 amorf,无ᴬ形ᴹ
 agrafi,无ᴬ志ᴳ
 anestez,无ᴬ感ᴱ
+anastigmat,无ᴬ散光
 anhidr,无ᴬ水ᴴ
 apetal,无ᴬ瓣ᴾ
 aseps,无ᴬ腐ˢ
@@ -1491,6 +1501,7 @@ histolog,织ᴴ学家
 histogenez,织ᴴ源ᴳ
 finiŝ,终ᶠˢ̂
 ekonomik,经济ᴱᴷ
+bibliofili,经爱ᶠi
 tuberkuloz,结ᵀ症ᴼ
 ftizolog,结核学家
 kojlostomi,结肠漏ˢ
@@ -1834,6 +1845,7 @@ seriol,鱼ˢᴱᴿ
 arkiteŭt,鱼ᴬᴿᴷ
 anĉov,鱼ᴬᶜ̂
 iĥtio,鱼ᴵᴴ̂
+iktiosaŭr,鱼ᴵᴷ龙
 leŭcisk,鱼ᴸᵁ̆
 merluĉ,鱼ᴹᶜ̂
 perĉ,鱼ᴾᶜ̂
@@ -2259,6 +2271,7 @@ anhel,喘ᴬᴺ
 erupt,喷ᴱᵀ
 metonimi,喻ᴹᴺ
 ŝuŝ,嘶ˢ̂
+organizaci,器ᴼ化
 cisticerk,囊尾虫
 kvaternar,四ᴷᵀ
 aglomer,团ᴬᴸ
@@ -2329,6 +2342,7 @@ ksen,外ᴷˢ
 plur,多ᴾᴿ
 politeknik,多ᴾ技
 polipter,多ᴾ翅
+polikro,多ᴾ色
 poliklinik,多ᴾ诊
 piment,多香果
 violonĉel,大提琴
@@ -2993,6 +3007,7 @@ metodik,法ᴹᴷ
 blaz,泡ᴮᴸ
 ondometr,波计ᴹ
 ŝlim,泥ˢ̂
+dakriocist,泪囊ᶜ
 jalap,泻块根
 oceanolog,洋学家
 oceanografi,洋志ᴳ
@@ -3259,6 +3274,7 @@ societ,社ˢᵀ
 sociolog,社学家
 atavism,祖主义
 teist,神ᵀ家
+teozof,神ᵀ智
 deism,神主义
 deist,神家ᴰ
 mitomani,神话狂

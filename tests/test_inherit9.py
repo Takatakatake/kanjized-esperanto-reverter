@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+from test_short16 import before_short16
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
@@ -27,7 +28,7 @@ LEGACY = app.LEGACY_INVERSE_SOURCE_ID
 def before_inherit9(rows):
     forms = {root: (old, new) for root, old, new in INHERIT9_CASES}
     before = []
-    for row in rows:
+    for row in before_short16(rows):
         root = row["source_root"]
         if root in forms:
             prior, new = forms[root]
@@ -42,14 +43,14 @@ def before_inherit9(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11346
+    assert len(rows) == 11362
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_inherit9(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "62921928e5718aeaa83547c7dacc49f62df71557db9ddb3c5b843bc2b2d21a3a"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "inherit9-20261228"
+    assert meta["revision"] == "short16-20261228"
     raw = (app.ROOT / meta["inherit9_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["inherit9_manifest_sha256"]
     manifest = json.loads(raw)
