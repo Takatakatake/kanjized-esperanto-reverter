@@ -223,6 +223,18 @@ def test_current_manifest_downloads_and_group_descriptions():
     logi = json.loads(logi_path.read_bytes())
     assert set(manifest['documentation_only_changes']).isdisjoint(logi['changes'])
     assert logi['group_counts']['兽'] == [33, 32] and logi['group_counts']['牛'] == [4, 5]
+    naut30_path = app.ROOT / source['naut30_manifest']
+    assert hashlib.sha256(naut30_path.read_bytes()).hexdigest() == source['naut30_manifest_sha256']
+    naut30 = json.loads(naut30_path.read_bytes())
+    assert set(manifest['documentation_only_changes']).isdisjoint(naut30['changes'])
+    assert naut30['group_counts'] == {
+        '木': [219, 215], '鱼': [104, 103], '矛尾鱼': [1, 2],
+        '红ᴱ木ᴷ': [0, 1], '血ᴴᵀ木ᴷ': [0, 1], '足ᴾᴼ果': [0, 1], '面包果': [0, 1],
+    }
+    for group, (_, count) in naut30['group_counts'].items():
+        members = [r for r in monaco['items'] if r['kanji'] == group]
+        assert len(members) == count
+        assert all(f'\nグループ数: {count}\n' in r['documentation'] for r in members)
     dafn_path = app.ROOT / source['dafn_manifest']
     assert hashlib.sha256(dafn_path.read_bytes()).hexdigest() == source['dafn_manifest_sha256']
     dafn = json.loads(dafn_path.read_bytes())
@@ -328,7 +340,7 @@ def test_current_manifest_downloads_and_group_descriptions():
         before_kanji = expected['kanji']
         for update, identifiers in ((reviewed, new_plant_ids), (later, {'tazet': ('水仙', 't')}),
                                    (newest, {'pecaj': ('白菜', 'なし')}), (eleven, {}), (three, {}), (eight, {'eglanteri': ('玫', 'e')}), (moth, {'martagon': ('百合', 'm'), 'dioskore': ('薯', 'd')}), (mushroom, {}), (weather, {}), (weather_now, {}), (beetle_grass_espalier, {'cimbopogon': ('香茅', 'cm')}), (reviewed_invertebrates, {}), (reviewed_nine, {}), (smilodont_parlament, {}), (taksodi, {}), (ksestobi, {}), (sorp_six, {'pulmonari': ('肺草', 'なし')}), (biont_four, {'verbezen': ('菊', 'vz')}), (grouse, {'manihot': ('薯', 'mh')}), (anti_bio, {}), (grass_nine, grass_ids), (particles_poaceae, poaceae_ids),
-                                   (antlion, antlion_ids), (rhino, {}), (kokolit, {}), (trap_basho, trap_ids), (resin_iz, {}), (pod, pod_ids), (simpati, {}), (seed, {}), (formi, {}), (condor, {}), (raflezi, raflezi_ids), (naft, {}), (nine, nine_ids), (dafn, {}), (logi, {}), (heir, {}), (inherit, {}), (short16, {}), (lens17, {})):
+                                   (antlion, antlion_ids), (rhino, {}), (kokolit, {}), (trap_basho, trap_ids), (resin_iz, {}), (pod, pod_ids), (simpati, {}), (seed, {}), (formi, {}), (condor, {}), (raflezi, raflezi_ids), (naft, {}), (nine, nine_ids), (dafn, {}), (logi, {}), (heir, {}), (inherit, {}), (short16, {}), (lens17, {}), (naut30, {})):
             if root in identifiers:
                 assert body == update['changes'][root]['old']
                 body = update['changes'][root]['current']
