@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_photo3 import before_photo3
 import esperanto_converter as app
 
 PRIOR = {'三角ᵀᴿ计ᴹᵀ': {'esperanto': 'trigonometri', 'kanji': '三角ᵀᴿ计ᴹᵀ', 'priority': '0', 'source_root': 'trigonometri', 'source_line': '7354'}, '三角ᵀᴿ': {'esperanto': 'trigon', 'kanji': '三角ᵀᴿ', 'priority': '0', 'source_root': 'trigon', 'source_line': '7355'}, '马河ᴾ': {'esperanto': 'hipopotam', 'kanji': '马河ᴾ', 'priority': '0', 'source_root': 'hipopotam', 'source_line': '9351'}, '马狮鹰': {'esperanto': 'hipogrif', 'kanji': '马狮鹰', 'priority': '0', 'source_root': 'hipogrif', 'source_line': '9347'}, '马道ᴰ': {'esperanto': 'hipodrom', 'kanji': '马道ᴰ', 'priority': '0', 'source_root': 'hipodrom', 'source_line': '9343'}, '二硫': {'esperanto': 'ditionat', 'kanji': '二硫', 'priority': '0', 'source_root': 'ditionat', 'source_line': '9022'}, '四硫': {'esperanto': 'tetrationat', 'kanji': '四硫', 'priority': '0', 'source_root': 'tetrationat', 'source_line': '10132'}, '无液': {'esperanto': 'aneroid', 'kanji': '无液', 'priority': '0', 'source_root': 'aneroid', 'source_line': '8179'}, '马栗': {'esperanto': 'hipokaŝtan', 'kanji': '马栗', 'priority': '0', 'source_root': 'hipokas^tan', 'source_line': '9348'}}
 NEW_KEYS = set(['三角o计ᴹᵀ', '三角计ᴹᵀ', '二ᴰᴵ硫ᵀ', '四ᵀᴬ硫ᵀ', '无ᴬ液', '马ᴴ栗', '马ᴴ河ᴾ', '马ᴴ狮鹰', '马ᴴ道ᴰ'])
 
 def before_hipo9(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_photo3(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("s^", "ŝ") for r,x in reviewed["changes"].items()}
     assert owners.pop("三角") == "trigon"
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners | reviewed["linked_reverse_forms"]
+    rows = before_photo3(rows)
     assert len(rows) == len(expected) == 11431
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 
