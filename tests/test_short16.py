@@ -50,14 +50,14 @@ def before_short16(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11433
+    assert len(rows) == 11468
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_short16(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "0a32f54b81112ef549fe91ab1aae471b2e92eb2a46909d66736e5e560a56c2fb"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "photo3-20261229"
+    assert meta["revision"] == "fag29-20261229"
     raw = (app.ROOT / meta["short16_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["short16_manifest_sha256"]
     manifest = json.loads(raw)

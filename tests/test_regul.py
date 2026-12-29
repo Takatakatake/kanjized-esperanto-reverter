@@ -51,7 +51,7 @@ def test_current_and_archived_spellings_in_every_download(edition):
     expected['热ᵀ规使'] = 'termoregulig' if edition == CURRENT else 'termregulig'
     expected['热ᵀ计ᴹ'] = 'termometr' if edition == CURRENT else 'termmetr'
     for root, earlier, current, legacy in REGUL_CASES:
-        expected[earlier] = root
+        expected[earlier] = 'arkiteŭt' if earlier == '鱼ᴬᴷ' and edition == CURRENT else root
         expected[current] = root if edition == CURRENT else legacy
     for index in indexes:
         for spelling, reading in expected.items():

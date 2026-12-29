@@ -151,11 +151,11 @@ def test_effective_exports_are_exact_ui_records_and_fixed_exports_remain_fixed(s
     assert app.dataframe_to_mapping_records(custom) == expected
     assert index(app.effective_mapping_records('custom', custom)) == index(expected)
     fixed, _ = app.edition_download_data(source)
-    expected_sha = ('a836ab4e0df7716ab934e8182eb772fc223ca2255de2d3095f01344ac0c8aafb'
+    expected_sha = ('c2b8bc8671ace79c3ca597eca79cedc6514e64995235f04a6ab50533faa73372'
                     if source == CURRENT else 'eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14')
     assert hashlib.sha256(fixed).hexdigest() == expected_sha
     meta = app.source_provenance(source)
-    assert meta['inverse_compatibility_revision'] == ('current-compound-inverse-20261229-v12' if source == CURRENT else 'legacy-compound-inverse-20261120-v4')
+    assert meta['inverse_compatibility_revision'] == ('current-compound-inverse-20261229-v13' if source == CURRENT else 'legacy-compound-inverse-20261120-v4')
     for field in ('identity', 'label', 'result_filename', 'effective_dictionary_filename'):
         assert meta['inverse_compatibility_revision'] in meta[field]
         assert meta['inverse_compatibility_sha256'][:12] in meta[field]

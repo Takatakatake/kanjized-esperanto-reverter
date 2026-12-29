@@ -45,7 +45,7 @@ def before_anaerobi_nine(rows):
 
 def test_complete_dictionary_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf8"))))
-    assert len(rows) == 11433
+    assert len(rows) == 11468
     prior = before_anaerobi_nine(rows)
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
@@ -72,7 +72,7 @@ def test_lookup_and_every_download(edition):
         expected.update(MANIFEST["protected_ant"])
         expected.update(LINKED)
         expected.update({"脉ˢo压ᴹᴺo计ᴹ": "sfigmomanometr", "脉ˢo压ᴹᴺ计ᴹ": "sfigmomanometr",
-                         "鱼ᴬᴷ": "akantias", "反气o生ᴮᴵ": "malaerobi"})
+                         "鱼ᴬᴷ": "arkiteŭt", "反气o生ᴮᴵ": "malaerobi"})
         expected.update({v["current"]: k for k, v in CHANGES.items()})
         expected.update({body: root for root, body in MANIFEST["retained"].items()})
     for index in indexes:
