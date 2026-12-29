@@ -1,0 +1,699 @@
+{
+  "revision": "naut30-20261230",
+  "restored": [],
+  "changes": {
+    "hematoksil": {
+      "old": "木ᴴᵀ",
+      "current": "血ᴴᵀ木ᴷ"
+    },
+    "eritroksil": {
+      "old": "木ᴱᴷ",
+      "current": "红ᴱ木ᴷ"
+    },
+    "podokarp": {
+      "old": "木ᴾᴰ",
+      "current": "足ᴾᴼ果"
+    },
+    "latimeri": {
+      "old": "鱼ᴸᵀ",
+      "current": "矛尾鱼ᴸ"
+    },
+    "artokarp": {
+      "old": "木ᴬᴾ",
+      "current": "面包果"
+    },
+    "hortensi": {
+      "old": "木ᴴᴼ",
+      "current": "木ᴴᵀ"
+    },
+    "eŭkalipt": {
+      "old": "木ᴱᵀ",
+      "current": "木ᴱᴷ"
+    },
+    "palisandr": {
+      "old": "木ᴾᴬ",
+      "current": "木ᴾᴰ"
+    }
+  },
+  "safe_reverse_aliases": {
+    "鱼ᴸᵀ": "latimeri",
+    "木ᴬᴾ": "artokarp",
+    "木ᴴᴼ": "hortensi",
+    "木ᴱᵀ": "eŭkalipt",
+    "木ᴾᴬ": "palisandr"
+  },
+  "previous_revision": "fag29-20261229",
+  "retained": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "antrop": "人ᴬ",
+    "ornit": "鸟ᴼ",
+    "bird": "鸟",
+    "helio": "日ᴴ",
+    "graf": "记ᴳ",
+    "grafi": "志ᴳ",
+    "hom": "人",
+    "alomorf": "异ᴬᴸ形ᴹ",
+    "der": "豆ᴰᴿ",
+    "psik": "心ᴾ",
+    "kilo": "千ᴷ",
+    "bi": "生ᴮ",
+    "heliograf": "日ᴴ记ᴳ",
+    "heliografi": "日ᴴ志ᴳ",
+    "mizantrop": "厌人ᴬ",
+    "dinornit": "恐鸟ᴼ",
+    "epiornit": "隆鸟ᴼ",
+    "hesperornit": "黄昏鸟ᴼ",
+    "alotrop": "异ᴬᴸ形",
+    "ditionat": "二ᴰᴵ硫ᵀ",
+    "tetrationat": "四ᵀᴬ硫ᵀ",
+    "aneroid": "无ᴬ液",
+    "hipodrom": "马ᴴ道ᴰ",
+    "hipogrif": "马ᴴ狮鹰",
+    "hipokas^tan": "马ᴴ栗",
+    "hipopotam": "马ᴴ河ᴾ",
+    "trigon": "三角",
+    "trigonometri": "三角计ᴹᵀ",
+    "iluminaci": "照ᴵᶜ",
+    "fotografi": "拍志ᴳ",
+    "fot": "拍",
+    "nov": "新",
+    "neo": "新ᴺᴱ",
+    "fotograf": "拍记ᴳ",
+    "ilumin": "照",
+    "neornit": "新ᴺᴱ鸟ᴼ",
+    "arkiteu^t": "鱼ᴬᴷ",
+    "micen": "茸ᴹ",
+    "foliot": "茸ᶠ",
+    "entolom": "茸ᴱ",
+    "strofari": "茸ˢ",
+    "volvariel": "茸ⱽ",
+    "bakteriofag": "菌ᴮ吞ᶠᴳ",
+    "fagocit": "吞ᶠᴳ胞ᶜᴵ",
+    "antropofag": "人ᴬ吞ᶠᴳ",
+    "makrofag": "宏ᴹ吞ᶠᴳ",
+    "fototipi": "拍型i",
+    "elektrotipi": "电型i",
+    "hektar": "百ᴴ亩",
+    "anuri": "无ᴬ尿ᵁᴿ",
+    "albuminuri": "白蛋白尿ᵁᴿ",
+    "azoturi": "氮ᴬ尿ᵁᴿ",
+    "fosfaturi": "磷盐ᴬ尿ᵁᴿ",
+    "glukuri": "糖ᴳᴸ尿ᵁᴿ",
+    "glukozuri": "糖ᴳ尿ᵁᴿ",
+    "mirmekofag": "蚁吞ᶠᴳ",
+    "anatomi": "剖i",
+    "demagogi": "煽动i",
+    "difeomorfi": "微分同胚i",
+    "filozofi": "哲i",
+    "homoteti": "位似i",
+    "homotopi": "同伦i",
+    "kirurgi": "外科i",
+    "pedagogi": "教ᴾi",
+    "neu^rokirurgi": "神经ᴺᵁ̆外科i",
+    "lign": "木",
+    "ksil": "木ᴷ",
+    "hemat": "血ᴴᵀ",
+    "eritr": "红ᴱ",
+    "sang": "血",
+    "ruĝ": "红",
+    "ksilofon": "木ᴷ声ᶠᴼ",
+    "hematopod": "血ᴴᵀ足ᴾᴼ",
+    "eritrocit": "红ᴱ胞ᶜᴵ",
+    "pod": "足ᴾᴼ",
+    "hemo": "血ᴴ",
+    "hemoliz": "血ᴴ解ᴸ",
+    "hemostaz": "血ᴴ滞ˢᶻ",
+    "pterokarp": "翅果",
+    "dipterokarp": "二ᴰᴵ翅果",
+    "karp": "鲤",
+    "frukt": "果",
+    "pan": "面包",
+    "celakant": "矛尾鱼"
+  },
+  "group_counts": {
+    "木": [
+      219,
+      215
+    ],
+    "矛尾鱼": [
+      1,
+      2
+    ],
+    "红ᴱ木ᴷ": [
+      0,
+      1
+    ],
+    "血ᴴᵀ木ᴷ": [
+      0,
+      1
+    ],
+    "足ᴾᴼ果": [
+      0,
+      1
+    ],
+    "面包果": [
+      0,
+      1
+    ],
+    "鱼": [
+      104,
+      103
+    ]
+  },
+  "linked_reverse_forms": {},
+  "previous_aliases": {
+    "木ᴾᴬᴸ": "palisandr"
+  },
+  "retained_rationale": {
+    "simetri": "つり合う形から対称を連想できる。無印の称は pretend。"
+  },
+  "rationale": {
+    "hematoksil": "ログウッド属。属名 Haematoxylum の由来である血のような赤い心材を、hemat の血ᴴᵀ と ksil の木ᴷ で表す。普通語の sang＝血、結合形 hemo＝血ᴴ と区別し、hematopod などと同じ hemat を使う。学習者版の色素名 hematoksilino にも引き継ぐ。",
+    "eritroksil": "コカ属。属名 Erythroxylum の「赤い木」に合わせ、eritr の红ᴱ と ksil の木ᴷ を組み合わせる。",
+    "hortensi": "アジサイ。木を共用し、hematoksil から移った木ᴴᵀを現役の語根の優先順に従い使用する。",
+    "eŭkalipt": "ユーカリ属。木を共用し、eritroksil から移った木ᴱᴷを現役の語根の優先順に従い使用する。",
+    "artokarp": "パンノキ属。学名 Artocarpus が意味するパンと果実を、pan と同じ面包、植物名の karp を表す果で示す。panarbo の面包树と区別し、属全体を表す。",
+    "podokarp": "マキ属。属名 Podocarpus は種子のつけ根がふくらむ姿を足と果実に見立てたもの。pod の足ᴾᴼ と pterokarp などの果を使う。裸子植物なので、果は学名の比喩を表す。",
+    "latimeri": "ラティメリア属。中国語の矛尾鱼属に合わせ、celakant の矛尾鱼を共用する。無印を celakant に残し、頭文字の ᴸ で区別する。",
+    "palisandr": "紫檀・紫檀材。podokarp の変更で空いた木ᴾᴰを現役の語根の優先順に従って再利用する。"
+  },
+  "references": {
+    "直前の決定": "_fag29_20261229.json",
+    "マキ属": "https://zukan.nagai-park.jp/official/20220205140816/",
+    "パンノキ属": "https://ntbg.org/breadfruit/about-breadfruit/species/",
+    "矛尾魚": "https://sdr.cas.cn/zcgz/gjfg/202306/W020230629684948519872.pdf#page=42",
+    "ログウッド属": "https://www.mobot.org/mobot/latindict/keyDetail.aspx?keyWord=xyl",
+    "コカ属": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2883"
+  },
+  "history": [
+    "既存の成分を同じ意味で組み合わせるときは識別子も受け継ぐ。普通語 sang は血。hemoliz と hemostaz にある hemo は血ᴴ、hematopod と hematoz にある hemat は血ᴴᵀ。hematoksil は後者を使う。",
+    "果は pterokarp と dipterokarp でも用いる植物名の成分。魚を表す karp＝鲤 の識別子は持ち込まない。どの属名も既存の一語根を維持する。",
+    "旧識別子は再利用する。木ᴴᵀo は新版で hortensio、固定旧版で hematoksilo。木ᴱᴷo は新版で eŭkalipto、固定旧版で eritroksilo。木ᴾᴰo は新版で palisandro、固定旧版で podokarpo。"
+  ],
+  "composite_readings": {
+    "血ᴴᵀ木ᴷin": "hematoksilin"
+  },
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    },
+    "硫化": {
+      "current": "vulkaniz",
+      "legacy": "sulfid"
+    },
+    "草ᴷᴬᴹ": {
+      "current": "kampanul",
+      "legacy": "kamemor",
+      "previous": "kamemor"
+    },
+    "草ᴾᶜ": {
+      "current": "patienc",
+      "legacy": "pecaj",
+      "previous": "pecaj"
+    },
+    "猴ᴳ": {
+      "current": "galag",
+      "legacy": "gibon",
+      "previous": "gibon"
+    },
+    "鱼ˢⱽ": {
+      "current": "salvelen",
+      "legacy": "skvaten",
+      "previous": "skvaten"
+    },
+    "木ᴷˢ": {
+      "current": "kvasi",
+      "legacy": "kupres",
+      "previous": "kupres"
+    },
+    "鸟ᴱ": {
+      "current": "emu",
+      "legacy": "elani",
+      "previous": "elani"
+    },
+    "草ᴴᴼ": {
+      "current": "hidrokarit",
+      "legacy": "hordelim",
+      "previous": "hordelim"
+    },
+    "虫ᴰ": {
+      "current": "demodeks",
+      "legacy": "ditisk",
+      "previous": "ditisk"
+    },
+    "草ᴹᴸ": {
+      "current": "mirabil",
+      "legacy": "molini",
+      "previous": "molini"
+    },
+    "兽ᴰ": {
+      "current": "dazipod",
+      "legacy": "ding",
+      "previous": "ding"
+    },
+    "木ᴷᴬˢ": {
+      "current": "kaskaril",
+      "legacy": "kastane",
+      "previous": "kastane"
+    },
+    "木ˢ": {
+      "current": "simarub",
+      "legacy": "sorp",
+      "previous": "sorp"
+    },
+    "木ᴾᴿ": {
+      "current": "pilokarp",
+      "legacy": "pinastr",
+      "previous": "pinastr"
+    },
+    "木ᴹᴵ": {
+      "current": "miroksil",
+      "legacy": "miristik",
+      "previous": "miristik"
+    },
+    "草ᴱᴵ": {
+      "current": "eki",
+      "legacy": "elitrigi",
+      "previous": "elitrigi"
+    },
+    "草ᶠᴵ": {
+      "current": "filant",
+      "legacy": "fikari",
+      "previous": "fikari"
+    },
+    "鸟ᴷᴿ": {
+      "current": "kuruk",
+      "legacy": "krek",
+      "previous": "krek"
+    },
+    "虫ᵀ": {
+      "current": "tipul",
+      "legacy": "tine",
+      "previous": "tine"
+    },
+    "草ᴴᴷ": {
+      "current": "helikoni",
+      "legacy": "holk",
+      "previous": "holk"
+    },
+    "草ᶠᴷ": {
+      "current": "fikari",
+      "legacy": "floks",
+      "previous": "floks"
+    },
+    "虫ᴳ": {
+      "current": "gordi",
+      "legacy": "geotrup",
+      "previous": "geotrup"
+    },
+    "草ᶻ": {
+      "current": "zigofil",
+      "legacy": "ze",
+      "previous": "ze"
+    },
+    "木ᴷᴬ": {
+      "current": "kalam",
+      "legacy": "kvasi",
+      "previous": "kvasi"
+    },
+    "木ᶠ": {
+      "current": "foradendr",
+      "legacy": "flog",
+      "previous": "flog"
+    },
+    "鸟ᴾᴺ": {
+      "current": "ptilonorink",
+      "legacy": "pronel",
+      "previous": "pronel"
+    },
+    "草ᴬᴿ": {
+      "current": "arum",
+      "legacy": "air",
+      "previous": "air"
+    },
+    "药ᴬ": {
+      "current": "anter",
+      "legacy": "apotek",
+      "previous": "apotek"
+    },
+    "草ˢˢ": {
+      "current": "sansevier",
+      "legacy": "sesleri",
+      "previous": "sesleri"
+    },
+    "草ᴹᴵ": {
+      "current": "miozot",
+      "legacy": "mirabil",
+      "previous": "mirabil"
+    },
+    "鱼ˢᴸ": {
+      "current": "sterled",
+      "legacy": "salvelen",
+      "previous": "salvelen"
+    },
+    "木ᴹᴱ": {
+      "current": "meli",
+      "legacy": "metroksil",
+      "previous": "metroksil"
+    },
+    "草ᶠ": {
+      "current": "floks",
+      "legacy": "fle",
+      "previous": "fle"
+    },
+    "兽ᴹ": {
+      "current": "marmoz",
+      "legacy": "mirmekofag",
+      "previous": "mirmekofag"
+    },
+    "鸟ᴷᵁ": {
+      "current": "kurl",
+      "legacy": "kuruk",
+      "previous": "kuruk"
+    },
+    "草ᴴᴱᴸ": {
+      "current": "helode",
+      "legacy": "heliantem",
+      "previous": "heliantem"
+    },
+    "草ᴾᴬ": {
+      "current": "paroniki",
+      "legacy": "patienc",
+      "previous": "patienc"
+    },
+    "鹿ᴮ": {
+      "current": "blastocer",
+      "legacy": "boac",
+      "previous": "boac"
+    },
+    "木ᴷᴱ": {
+      "current": "kenomel",
+      "legacy": "kubeb",
+      "previous": "kubeb"
+    },
+    "鱼ˢᴱ": {
+      "current": "seriol",
+      "legacy": "sterled",
+      "previous": "sterled"
+    },
+    "菌ᴸ": {
+      "current": "lecide",
+      "legacy": "lakari",
+      "previous": "lakari"
+    },
+    "木ᴬᴱ": {
+      "current": "aleŭrit",
+      "legacy": "alatern",
+      "previous": "alatern"
+    },
+    "菌ᴷ": {
+      "current": "kandid",
+      "legacy": "klatr",
+      "previous": "klatr"
+    },
+    "木ᴾᴬ": {
+      "current": "palisandr",
+      "legacy": "pirakant",
+      "previous": "pirakant"
+    },
+    "音ᶠ": {
+      "current": "fonet",
+      "legacy": "fonetik",
+      "previous": "fonetik"
+    },
+    "千ᴷ": {
+      "current": "kilo",
+      "legacy": "kilometr",
+      "previous": "kilometr"
+    },
+    "木ᴷᴸᴱ": {
+      "current": "klerodendr",
+      "legacy": "klementin",
+      "previous": "klementin"
+    },
+    "木ᴾᴷ": {
+      "current": "pirakant",
+      "legacy": "pilokarp",
+      "previous": "pilokarp"
+    },
+    "木ᴰ": {
+      "current": "duri",
+      "legacy": "der",
+      "previous": "der"
+    },
+    "虫ᶜ": {
+      "current": "cerkari",
+      "legacy": "cece",
+      "previous": "cece"
+    },
+    "木ᴴ": {
+      "current": "hikori",
+      "legacy": "heve",
+      "previous": "heve"
+    },
+    "草ᵀ": {
+      "current": "tam",
+      "legacy": "tragant",
+      "previous": "tragant"
+    },
+    "草ᴬᴹ": {
+      "current": "armeri",
+      "legacy": "arum",
+      "previous": "arum"
+    },
+    "女ᶠ": {
+      "current": "femin",
+      "legacy": "feminism",
+      "previous": "feminism"
+    },
+    "木ᴬᴺ": {
+      "current": "antiar",
+      "legacy": "anagir",
+      "previous": "anagir"
+    },
+    "草ᴴᴱ": {
+      "current": "hiperik",
+      "legacy": "helikoni",
+      "previous": "helikoni"
+    },
+    "悲ᵀ": {
+      "current": "tragik",
+      "legacy": "tragedi",
+      "previous": "tragedi"
+    },
+    "木ᴷᴬᴿ": {
+      "current": "karpen",
+      "legacy": "karagan",
+      "previous": "karagan"
+    },
+    "草ᴴᴬ": {
+      "current": "heliantem",
+      "legacy": "hidrokarit",
+      "previous": "hidrokarit"
+    },
+    "兽ᴼ": {
+      "current": "okapi",
+      "legacy": "otari",
+      "previous": "otari"
+    },
+    "声ᶠ": {
+      "current": "foni",
+      "legacy": "fonograf",
+      "previous": "fonograf"
+    },
+    "木ᴷᴾ": {
+      "current": "katalp",
+      "legacy": "kopaiv",
+      "previous": "kopaiv"
+    },
+    "菌ᴾ": {
+      "current": "parmeli",
+      "legacy": "peziz",
+      "previous": "peziz"
+    },
+    "兽ᴷ": {
+      "current": "koendu",
+      "legacy": "kiang",
+      "previous": "kiang"
+    },
+    "鸟ᴾᴿ": {
+      "current": "pronel",
+      "legacy": "pirul",
+      "previous": "pirul"
+    },
+    "兽ᴳ": {
+      "current": "genot",
+      "legacy": "gaŭr",
+      "previous": "gau^r"
+    },
+    "代ᴾ": {
+      "current": "prokur",
+      "legacy": "pronom",
+      "previous": "pronom"
+    },
+    "兽ᴱ": {
+      "current": "ekidn",
+      "legacy": "ekv",
+      "previous": "ekv"
+    },
+    "木ᴬᵀ": {
+      "current": "alatern",
+      "legacy": "antiar",
+      "previous": "antiar"
+    },
+    "草ᴾᴵ": {
+      "current": "pulsatil",
+      "legacy": "paroniki",
+      "previous": "paroniki"
+    },
+    "生ᴮ": {
+      "current": "bi",
+      "legacy": "biologi",
+      "previous": "biologi"
+    },
+    "虫ᴼ": {
+      "current": "oksiur",
+      "legacy": "ojstr",
+      "previous": "ojstr"
+    },
+    "草ᴬᴱ": {
+      "current": "arenari",
+      "legacy": "armeri",
+      "previous": "armeri"
+    },
+    "心ᴾ": {
+      "current": "psik",
+      "legacy": "psikologi",
+      "previous": "psikologi"
+    },
+    "报ᵀ": {
+      "current": "telegram",
+      "legacy": "telegraf",
+      "previous": "telegraf"
+    },
+    "虫ᴹ": {
+      "current": "mant",
+      "legacy": "melo",
+      "previous": "melo"
+    },
+    "菌ᴿ": {
+      "current": "rokcel",
+      "legacy": "rusul",
+      "previous": "rusul"
+    },
+    "木ᴹᵀ": {
+      "current": "miristik",
+      "legacy": "mangostan",
+      "previous": "mangostan"
+    },
+    "草ᴸᴸ": {
+      "current": "lobeli",
+      "legacy": "loli",
+      "previous": "loli"
+    },
+    "兽ᴾ": {
+      "current": "procion",
+      "legacy": "pudu",
+      "previous": "pudu"
+    },
+    "菌ᴬ": {
+      "current": "arke",
+      "legacy": "astre",
+      "previous": "astre"
+    },
+    "照": {
+      "current": "ilumin",
+      "legacy": "fotograf",
+      "previous": "fotograf"
+    },
+    "鱼ᴬᴷ": {
+      "current": "arkiteŭt",
+      "legacy": "akantias",
+      "previous": "akantias"
+    },
+    "木ᴴᵀ": {
+      "current": "hortensi",
+      "legacy": "hematoksil",
+      "previous": "hematoksil"
+    },
+    "木ᴱᴷ": {
+      "current": "eŭkalipt",
+      "legacy": "eritroksil",
+      "previous": "eritroksil"
+    },
+    "木ᴾᴰ": {
+      "current": "palisandr",
+      "legacy": "podokarp",
+      "previous": "podokarp"
+    }
+  }
+}

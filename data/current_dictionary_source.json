@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "fag29-20261229",
+  "revision": "naut30-20261230",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "172e31633544d7367174f5449e5cbc38a3900979927f15d0276a04b320cd3fe1",
+  "monaco_all_sha256": "f3ecd4d3a6449fb8757dd614242cf5705fe64e1cc544927827c32032da8390bb",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "57a7b15a8e792ba8df9a2801dd1d975366ca8c87972e14b5e2cbd6f3432db65e",
+  "canonical_sidecar_sha256": "c8821078535dcd46bb7583f5d65868c44ccb3ecf411fc0fe7ae6de1b79b676de",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -3294,8 +3294,8 @@
       "current": "菌ᴷ"
     },
     "palisandr": {
-      "old": "木ᴾᴬᴸ",
-      "current": "木ᴾᴬ"
+      "old": "木ᴾᴬ",
+      "current": "木ᴾᴰ"
     },
     "fonet": {
       "old": "音ᶠᴼ",
@@ -3688,10 +3688,38 @@
     "neu^rokirurgi": {
       "old": "神经ᴺᵁ̆外科",
       "current": "神经ᴺᵁ̆外科i"
+    },
+    "hematoksil": {
+      "old": "木ᴴᵀ",
+      "current": "血ᴴᵀ木ᴷ"
+    },
+    "eritroksil": {
+      "old": "木ᴱᴷ",
+      "current": "红ᴱ木ᴷ"
+    },
+    "podokarp": {
+      "old": "木ᴾᴰ",
+      "current": "足ᴾᴼ果"
+    },
+    "latimeri": {
+      "old": "鱼ᴸᵀ",
+      "current": "矛尾鱼ᴸ"
+    },
+    "artokarp": {
+      "old": "木ᴬᴾ",
+      "current": "面包果"
+    },
+    "hortensi": {
+      "old": "木ᴴᴼ",
+      "current": "木ᴴᵀ"
+    },
+    "eŭkalipt": {
+      "old": "木ᴱᵀ",
+      "current": "木ᴱᴷ"
     }
   },
-  "current_csv_sha256": "c2b8bc8671ace79c3ca597eca79cedc6514e64995235f04a6ab50533faa73372",
-  "current_snippet_csv_sha256": "13abbea6ff5da56a897028b5f59ef0d20b74014a25b52c044a8f85364c91a53d",
+  "current_csv_sha256": "476207e82bdfbf91805b4a2112f9f7615f3f5306ed3f7b8063a15099235c1e55",
+  "current_snippet_csv_sha256": "0ee3772245f6ad5a47b0b5a9286a84ec83f31045f4c2ea25369460221bb973f7",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -4494,13 +4522,18 @@
     "同伦ᴴᴵ": "homotopi",
     "外科ᴷᴵ": "kirurgi",
     "教ᴾᴵ": "pedagogi",
-    "神经ᴺᵁ̆外科": "neu^rokirurgi"
+    "神经ᴺᵁ̆外科": "neu^rokirurgi",
+    "鱼ᴸᵀ": "latimeri",
+    "木ᴬᴾ": "artokarp",
+    "木ᴴᴼ": "hortensi",
+    "木ᴱᵀ": "eŭkalipt",
+    "木ᴾᴬ": "palisandr"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11468,
+  "current_csv_count": 11473,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -4757,7 +4790,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "02be2d7941456f2bdf68c01fe7ad87879fa36c3d",
+  "canonical_source_commit": "e7a7fc61ce9284894c31d01bf9315a27897973db",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -5284,6 +5317,21 @@
       "current": "arkiteŭt",
       "legacy": "akantias",
       "previous": "akantias"
+    },
+    "木ᴴᵀ": {
+      "current": "hortensi",
+      "legacy": "hematoksil",
+      "previous": "hematoksil"
+    },
+    "木ᴱᴷ": {
+      "current": "eŭkalipt",
+      "legacy": "eritroksil",
+      "previous": "eritroksil"
+    },
+    "木ᴾᴰ": {
+      "current": "palisandr",
+      "legacy": "podokarp",
+      "previous": "podokarp"
     }
   },
   "ortografi_seven_manifest": "data/ortografi_seven_20261220.json",
@@ -5335,5 +5383,7 @@
   "photo3_manifest": "data/photo3_20261229.json",
   "photo3_manifest_sha256": "1a090dfd328d64cea94acfaf1f3064ccd8431aa8978648d0255a9d4d59df3dab",
   "fag29_manifest": "data/fag29_20261229.json",
-  "fag29_manifest_sha256": "fd699992d4cc1fae539a141360c13fdb9c40d2dadf7fc6b500afff1b84e61e7c"
+  "fag29_manifest_sha256": "fd699992d4cc1fae539a141360c13fdb9c40d2dadf7fc6b500afff1b84e61e7c",
+  "naut30_manifest": "data/naut30_20261230.json",
+  "naut30_manifest_sha256": "b36215e5dcfda1a57a1c26980577014604fa10f92b661f6e68d4ee85134fa44a"
 }

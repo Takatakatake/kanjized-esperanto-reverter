@@ -825,6 +825,7 @@ irisotomi,虹膜切ᵀᴹ,0,irisotomi,9405
 irisektomi,虹膜除ᴱᴷ,0,irisektomi,9403
 meringel,蛋白霜ᴹᴸ,0,meringel,8048
 sfinglipid,蛾ˢ脂ᴸᴾ,0,sfinglipid,10004
+hematoksil,血ᴴᵀ木ᴷ,0,hematoksil,611
 hematoz,血ᴴᵀ症ᴼ,0,hematoz,9288
 hemostaz,血ᴴ滞ˢᶻ,0,hemostaz,9294
 serologi,血清学ᴸᴳ,0,serologi,9998
@@ -1313,7 +1314,7 @@ mangostan,木ᴹᴬᴺ,0,mangostan,602
 meli,木ᴹᴱᴸ,0,meli,reverse-alias:20261229
 miroksil,木ᴹᴵᴿ,0,miroksil,reverse-alias:20261229
 melaleŭk,木ᴹᵁ̆,0,melaleu^k,579
-palisandr,木ᴾᴬᴸ,0,palisandr,reverse-alias:20261229
+palisandr,木ᴾᴬᴸ,0,palisandr,reverse-alias:20261230
 paŭlini,木ᴾᵁ̆,0,pau^lini,550
 ramonĉ,木ᴿᶜ̂,0,ramonc^,527
 tibuŝen,木ᵀˢ̂,0,tibus^en,557
@@ -1489,6 +1490,7 @@ aŭtent,真ᴬᵁ̆,0,au^tent,1398
 tarzit,眼板炎ᵀ,0,tarzit,10084
 aspid,眼镜蛇ᴬ,0,aspid,8307
 nufar,睡莲ᴺᶠ,0,nufar,8463
+latimeri,矛尾鱼ᴸ,0,latimeri,1638
 ŝort,短裤ˢ̂,0,s^ort,6652
 amiant,石棉ᴬᴹ,0,amiant,8416
 gipsofil,石膏爱ᶠ,0,gipsofil,9235
@@ -1553,6 +1555,7 @@ glukozemi,糖ᴳ血ᴱ,0,glukozemi,9248
 glikogenogenez,糖原源ᴳ,0,glikogenogenez,9241
 glikogenoliz,糖原解ᴸ,0,glikogenoliz,9242
 genealog,系ᴳ学家,0,genealog,9209
+eritroksil,红ᴱ木ᴷ,0,eritroksil,610
 eritropoez,红ᴱ生ᴾ,0,eritropoez,9104
 eritroblast,红ᴱ胚ᴮ,0,eritroblast,9103
 fibrinogen,纤蛋白生,0,fibrinogen,reverse-alias:20261228
@@ -1837,6 +1840,7 @@ metafaz,超ᴹ相ᶠ,0,metafaz,9617
 metatars,超ᴹ足根,0,metatars,9622
 hiperestezi,超感ᴱi,0,hiperestezi,9335
 transformator,越形具ᴬ,0,transformator,10155
+podokarp,足ᴾᴼ果,0,podokarp,585
 tarsalgi,足根痛ᴬ,0,tarsalgi,10083
 kondr,软骨ᴷᴺ,0,kondr,6887
 telekinez,远动ᴷᶻ,0,telekinez,10088
@@ -2763,7 +2767,7 @@ albizi,木ᴬᴸ,0,albizi,430
 amirid,木ᴬᴹ,0,amirid,431
 antiar,木ᴬᴺ,0,antiar,433
 arktostafil,木ᴬᴼ,0,arktostafil,615
-artokarp,木ᴬᴾ,0,artokarp,562
+artokarp,木ᴬᴾ,0,artokarp,reverse-alias:20261230
 arali,木ᴬᴿ,0,arali,415
 alatern,木ᴬᵀ,0,alatern,452
 aŭkume,木ᴬᵁ,0,au^kume,435
@@ -2796,13 +2800,13 @@ duri,木ᴰᵁ,0,duri,reverse-alias:20261229
 dafn,木ᴰᶠ,0,dafn,7814
 eskul,木ᴱˢ,0,eskul,425
 eleagn,木ᴱᴬ,0,eleagn,384
-eritroksil,木ᴱᴷ,0,eritroksil,610
+eŭkalipt,木ᴱᴷ,0,eŭkalipt,628
 ele,木ᴱᴸ,0,ele,reverse-alias:20261202
 empetr,木ᴱᴹ,0,empetr,445
 eritren,木ᴱᴺ,0,eritren,reverse-alias:20261220
 epakrid,木ᴱᴾ,0,epakrid,463
 ereti,木ᴱᴿ,0,ereti,424
-eŭkalipt,木ᴱᵀ,0,eŭkalipt,628
+eŭkalipt,木ᴱᵀ,0,eŭkalipt,reverse-alias:20261230
 efedr,木ᴱᶠ,0,efedr,reverse-alias:20261216
 grosulari,木ᴳˢ,0,grosulari,reverse-alias:20261121
 gardeni,木ᴳᴱ,0,gardeni,627
@@ -2820,10 +2824,10 @@ hikori,木ᴴᴷ,0,hikori,reverse-alias:20261229
 hamamelid,木ᴴᴸ,0,hamamelid,600
 himene,木ᴴᴹ,0,himene,reverse-alias:20261220
 hipoman,木ᴴᴺ,0,hipoman,467
-hortensi,木ᴴᴼ,0,hortensi,396
+hortensi,木ᴴᴼ,0,hortensi,reverse-alias:20261230
 hipofe,木ᴴᴾ,0,hipofe,450
 hur,木ᴴᴿ,0,hur,469
-hematoksil,木ᴴᵀ,0,hematoksil,611
+hortensi,木ᴴᵀ,0,hortensi,396
 ilici,木ᴵᴸ,0,ilici,381
 jasmen,木ᴶˢ,0,jasmen,385
 ĵaŭd,木ᴶ̂,0,ĵaŭd,365
@@ -2886,8 +2890,8 @@ oleandr,木ᴼᴸ,0,oleandr,392
 opul,木ᴼᴾ,0,opul,481
 oleastr,木ᴼᵀ,0,oleastr,393
 psidi,木ᴾˢ,0,psidi,502
-palisandr,木ᴾᴬ,0,palisandr,630
-podokarp,木ᴾᴰ,0,podokarp,585
+palisandr,木ᴾᴬ,0,palisandr,reverse-alias:20261230
+palisandr,木ᴾᴰ,0,palisandr,630
 pterokarp,木ᴾᴱ,0,pterokarp,reverse-alias:20261220
 pirus,木ᴾᴵ,0,pirus,reverse-alias:20261128
 pajen,木ᴾᴶ,0,pajen,499
@@ -4540,6 +4544,7 @@ sedativ,静ˢᴰ,0,sedativ,1366
 kalm,静ᴷᴸ,0,kalm,1368
 kvi,静ᴷⱽ,0,kvi,1367
 spaget,面ˢᴾ,0,spaget,4406
+artokarp,面包果,0,artokarp,562
 fonet,音ᶠᴼ,0,fonet,reverse-alias:20261229
 fonetist,音ᶠ家,0,fonetist,9151
 klimaks,顶ᴷᴷ,0,klimaks,1940
@@ -4647,7 +4652,7 @@ labrak,鱼ᴸᴷ,0,labrak,1654
 lolig,鱼ᴸᴸ,0,lolig,4851
 lamn,鱼ᴸᴹ,0,lamn,reverse-alias:20261213
 lampetr,鱼ᴸᴾ,0,lampetr,1632
-latimeri,鱼ᴸᵀ,0,latimeri,1638
+latimeri,鱼ᴸᵀ,0,latimeri,reverse-alias:20261230
 leptocefal,鱼ᴸᶜ,0,leptocefal,1645
 misgurn,鱼ᴹˢ,0,misgurn,1588
 mugil,鱼ᴹᴳ,0,mugil,1566
