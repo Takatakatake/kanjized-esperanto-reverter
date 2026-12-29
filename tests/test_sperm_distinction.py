@@ -69,7 +69,7 @@ def test_complete_snapshot_and_approved_scope():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  oldrows=list(csv.DictReader(io.StringIO(app.PRE_SPERM_DISTINCTION_20261018_CSV.read_text(encoding='utf-8'))))
  newrows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))))
- assert len(oldrows)==10670 and len(newrows)==11433
+ assert len(oldrows)==10670 and len(newrows)==11468
  previous_other_rows, current_other_rows = rows_outside_verified_changes(oldrows, before_meter(before_ephedra(before_anti(before_pouch(before_anti_bio(before_logi_eight(newrows)))))), NOV28_CHANGES, '20261128')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, NOV29_CHANGES, '20261129')
  previous_other_rows, current_other_rows = rows_outside_verified_changes(previous_other_rows, current_other_rows, [c for c in NOV29_ELEVEN if c[0] != 'stratus'], '20261129')
@@ -127,6 +127,8 @@ def test_complete_snapshot_and_approved_scope():
  for r in newrows:assert app.convert_kanji_esperanto_to_alphabet(r['kanji'],now)==r['esperanto']
  assert [r['kanji'] for r in oldrows if r['source_root'] not in ({'bedaŭr','raŭk','buf','lofi','aŭtomat','au^tomaci'}|({'mikrob','mikrobicid','mikrobologi','diafragm'}|({'tril','sfinks','alcion','alced'}|({'anksi'}|({'ŝtip','pensi','sankci'}|({'almenaŭ','forniks','karen','naŭz'}|({'armatur','arund','donak','androzac','armoraci','diktamn'}|({'letargi'}|({'madz','tribord'}|({'s^malc','sfeg','simuli'}|(({'klarion','stal','fuz','ligatur','eu^fori','sofism','hibisk','slum','mastik','ekspektor','kokle','arbitr','eklektik','kalejdoskop','streb','vind','steg','fotel','deprim','kompuls','langvor','setl','infest','frog','mitoz','kariokinez','ambl','spekulativ','invit','nefrit','vermic^el','pivot','piruet','admir','aprez','inteligent','inund','diluv','masaĝ','paŭz','gajn','sor','sakristi','sambuk','svarm','beton','ego','egoist','rekrut','grenat','ŝaŭm','ampol','kvorum','desegn','piktur','flan','aline','ekvator','halofit','deodar','duk','mug','izatis','klementin','hektar','dig','g^et','ĝet','korsak','hematit','kolokazi','kolokasi','orcin','grosulari','unci','fenikopter','polen','otari','pakiderm','polenolog','polenologi','polenoz','deism','deist','dodekaedr','kseroftalmi','metapsiki','pedofili','polifoni','polipodi','tripanosom','impertinent','supermarkt','manat','dugong','rosmar','universitat','boac','karibu','apotek','banjan','koriz','knot','farmaci','eksterm','kari','karton','kanin','tanka','tenis','antarkt','strob','miceli','bradip','robur','au^rikulari','futbal','negund','citron','pumili','labrusk','dafodil','kontralt','aplaŭd','satelit','licen','bibliotek','kastane','hipermetrop','kalson','streptopeli','malus','kolibr','unau^','mebl','gosipi','kupres','desmod','stakis','legend'}|{'instig', 'karoten', 'psilofit', 'panak', 'pense', 'karot', 'pasiflor', 'ginseng', 'delic', 'delekt', 'elegi'})|{'agorafobi','fob','fobi','hidrofob','hidrofobi','ksenofob','ksenofobi','simptom','simptomologi','sozi'}))))))))))) and app.convert_kanji_esperanto_to_alphabet(r['kanji'],now)!=reviewed(app.CURRENT_INVERSE_SOURCE_ID, r['kanji'], r['esperanto'])]==['三角', '精ˢ', '野鸡', '妆', '拼', '照']
  assert app.convert_kanji_esperanto_to_alphabet('照o', old) == 'fotografo'
+ assert app.convert_kanji_esperanto_to_alphabet('鱼ᴬᴷo', old) == 'akantiaso'
+ assert app.convert_kanji_esperanto_to_alphabet('鱼ᴬᴷo 鲨ᴬo', now) == 'arkiteŭto akantiaso'
  assert app.convert_kanji_esperanto_to_alphabet('照o 照ᴵo 拍记ᴳo', now) == 'ilumino ilumino fotografo'
  assert app.convert_kanji_esperanto_to_alphabet('拼o 拼ᴾo',now)=='pargeto pargeto'
  assert app.convert_kanji_esperanto_to_alphabet('拼o',old)=='ortografio'
@@ -139,7 +141,7 @@ def test_aliases_reject_conflicts_and_current_source_is_pinned():
  source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
  rows=current_rows_from_all_json(data)
  assert len(data['items'])==source['current_item_count']==10639
- assert len(rows)==source['current_csv_count']==11433
+ assert len(rows)==source['current_csv_count']==11468
  assert [(r['kanji'],r['esperanto']) for r in rows if r['kanji']=='精ˢ']==[('精ˢ','silf')]
  assert '精ˢ' not in source['reverse_only_aliases']
  assert [r['body'] for r in data['items'] if r['sourceRoot']=='spermatozo']==['精子ˢᶻ']

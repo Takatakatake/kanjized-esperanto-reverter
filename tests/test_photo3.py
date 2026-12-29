@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_fag29 import before_fag29
 import esperanto_converter as app
 
 PRIOR = {'新鸟ᴼ': {'esperanto': 'neornit', 'kanji': '新鸟ᴼ', 'priority': '0', 'source_root': 'neornit', 'source_line': '10448'}, '照ᴵ': {'esperanto': 'ilumin', 'kanji': '照ᴵ', 'priority': '0', 'source_root': 'ilumin', 'source_line': '3755'}, '照': {'esperanto': 'fotograf', 'kanji': '照', 'priority': '0', 'source_root': 'fotograf', 'source_line': '3754'}}
 NEW_KEYS = set(['拍记ᴳ', '新ᴺᴱ鸟ᴼ'])
 
 def before_photo3(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_fag29(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("s^", "ŝ") for r,x in reviewed["changes"].items()}
     assert owners == {"照":"ilumin", "拍记ᴳ":"fotograf", "新ᴺᴱ鸟ᴼ":"neornit"}
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners | reviewed["linked_reverse_forms"]
+    rows = before_fag29(rows)
     assert len(rows) == len(expected) == 11433
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 

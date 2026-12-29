@@ -1,4 +1,7 @@
+hemoglobinuri,hemoglobin尿ᵁᴿ
+hemoglobinuri,hemoglobin尿
 otorinolaringologi,耳ᴼᵀ鼻ᴿ喉ᴸ学ᴸᴳ
+acetonuri,aceton尿ᵁᴿ
 epipaleolitik,后ᴱ古ᴾ石ᴸᵀ学ᴵ
 dietil,二ᴰᴵ乙ᴱᵀ基ᴵ
 dikromiat,二ᴰᴵ金ᴷᴿ盐ᴬ
@@ -14,10 +17,12 @@ anaerobi,无ᴬn气o生ᴮᴵ
 traĥeotomi,气管ᵀᴴ̂切ᵀᴹ
 biontologi,生ᴮᴵ在ᴼ学ᴸᴳ
 oftalmoskopi,目ᴼᶠ镜ˢᴷᴼᴵ
+neŭrokirurgi,神经ᴺᵁ̆外科i
 neŭrologi,神经ᴺᵁ̆学ᴸᴳ
 granulocitemi,粒ᴳᴺ胞ᶜᴵ血ᴱ
 otoskopi,耳ᴼᵀ镜ˢᴷᴼᴵ
 kromolitografi,色ᴷᴹ石ᴸᵀ志ᴳ
+acetonuri,aceton尿
 trigonometri,三角ᵀᴿ测ᴹᵀ
 trigonometri,三角ᵀᴿ计ᴹᵀ
 diazotat,二ᴰᴵ氮ᴬ盐ᴬ
@@ -135,6 +140,7 @@ arkeopterig,古ᴬᴼ翅ᴾᴳ
 paleontologi,古ᴾᴺ学ᴸᴳ
 paleontolog,古ᴾ在ᴼ学家
 paleolitik,古ᴾ石ᴸᵀ纪
+fagocit,吞ᶠᴳ胞ᶜᴵ
 faringoskopi,咽镜ˢᴷᶠᴵ
 tetragram,四ᵀᴬ字ᴳᴹ
 gramofon,图ᴳᴹ声ᶠᴼ
@@ -210,6 +216,7 @@ biometri,生ᴮᴼ计ᴹᵀ
 elektrodinamism,电力ᴰᴵ主义
 patologi,病ᴾᴬ学ᴸᴳ
 leŭkemi,白ᴸᴱ血ᴱ病
+albuminuri,白蛋白尿ᵁᴿ
 megavat,百万ᴹᴳ瓦ⱽ
 dermatologi,皮ᴰᵀ学ᴸᴳ
 oftalmologi,目ᴼᶠ学ᴸᴳ
@@ -221,6 +228,7 @@ litologi,石ᴸᵀ学ᴸᴳ
 litoskop,石ᴸᵀ镜ˢᴷ
 mineralogi,矿ᴹᴵ学ᴸᴳ
 siliciid,硅ˢᴵ化ᴵᴰ
+fosfaturi,磷盐ᴬ尿ᵁᴿ
 neŭrom,神经ᴺᵁ̆瘤
 neŭropter,神经ᴺᵁ̆翅
 stereofoni,立体声ᶠᴼi
@@ -229,6 +237,7 @@ pedofilio,童ᴾ爱ᶠio
 semiologi,符ˢᴱ学ᴸᴳ
 polenologi,粉ᴾᴺ学ᴸᴳ
 granulocit,粒ᴳᴺ胞ᶜᴵ
+glukuri,糖ᴳᴸ尿ᵁᴿ
 papirolog,纸草ᴾᴬ学家
 krimologi,罪ᴷᴿ学ᴸᴳ
 otologi,耳ᴼᵀ学ᴸᴳ
@@ -310,6 +319,7 @@ pentagram,五ᴾ图ᴳᴹ
 hipokondr,亚软骨ᴷᴺ
 simpatektomi,交感除ᴱᴷ
 akuŝologi,产ᴬ学ᴸᴳ
+antropofag,人ᴬ吞ᶠᴳ
 antropologi,人ᴬ学ᴸᴳ
 antropometri,人ᴬ测ᴹᵀ
 antropometri,人ᴬ计ᴹᵀ
@@ -402,6 +412,7 @@ homologi,同ᴴ学ᴸᴳ
 homomorfi,同ᴴ形ᴹᴵ
 homokromi,同ᴴ色ᴷᴵ
 monarĥ,君主ᴹᴴ̂
+fagocit,吞o胞ᶜᴵ
 pacifism,和ᴾᶠ主义
 faringoskopi,咽镜ˢᴷi
 laringotomi,喉ᴸ切ᵀᴹ
@@ -451,6 +462,7 @@ ginekologi,女ᴳ学ᴸᴳ
 feminism,女ᶠᴱ主义
 ekzistencialism,存ᴱᴺ主义
 benzoil,安息香基ᴵ
+makrofag,宏ᴹ吞ᶠᴳ
 makropod,宏ᴹ足ᴾᴼ
 makroskop,宏ᴹ镜ˢᴷ
 parazitologi,寄生学ᴸᴳ
@@ -483,6 +495,7 @@ alopati,异ᴬᴸ病ᴾ
 gravitometri,引ᴳ测ᴹᵀ
 gravitometri,引ᴳ计ᴹᵀ
 morfologi,形ᴹ学ᴸᴳ
+difeomorfi,微分同胚i
 mikroorganism,微器ᴼ主义
 mikroskopi,微镜ˢᴷi
 kardioid,心ᴷᴰ似ᴼ
@@ -526,6 +539,7 @@ etnologi,族ᴱ学ᴸᴳ
 veksilologi,旗ⱽ学ᴸᴳ
 akinezi,无ᴬ动ᴷᶻ
 afoni,无ᴬ声ᶠᴼ
+anuri,无ᴬ尿ᵁᴿ
 anaerobi,无ᴬ气生ᴮ
 ateist,无ᴬ神ᵀ家
 akromat,无ᴬ色ᴷᴿ
@@ -580,6 +594,7 @@ fluorid,气ᶠ化ᴵᴰ
 klimatologi,气候学ᴸᴳ
 traĥe,气管ᵀᴴ̂
 trakeotomi,气管切ᵀᴹ
+azoturi,氮ᴬ尿ᵁᴿ
 hidrofon,水ᴴ声ᶠᴼ
 hidrologi,水ᴴ学ᴸᴳ
 hidrofob,水ᴴ怕ᶠᴼ
@@ -712,6 +727,7 @@ spermogoni,精液源ᴳᴼ
 glukogenez,糖ᴳᴸ源ᴳ
 glukemi,糖ᴳᴸ血ᴱ
 glukoliz,糖ᴳᴸ解ᴸ
+glukozuri,糖ᴳ尿ᵁᴿ
 genealogi,系ᴳ学ᴸᴳ
 filogenez,系ᶠᴸ源ᴳ
 eritropoezin,红ᴱ生ᴾ素
@@ -792,6 +808,7 @@ partenocis,草ᴾᴬᴿᵀ
 pulmonari,草ᴾᵁᴸᴹ
 rutozid,草ᴿ糖ᴼ子
 farmakologi,药ᶠ学ᴸᴳ
+bakteriofag,菌ᴮ吞ᶠᴳ
 bakteriologi,菌ᴮ学ᴸᴳ
 mikologi,菌ᴹ学ᴸᴳ
 mikoriz,菌ᴹ根ᴿᶻ
@@ -925,6 +942,7 @@ hiponim,亚名ᴺᴵ
 hipostaz,亚滞ˢᶻ
 meten,亚甲ᴹᴺ
 hipotez,亚题ᵀᶻ
+antropofag,人ᴬo吞
 antropoid,人ᴬ似ᴼ
 antropolog,人ᴬ学家
 antropomorf,人ᴬ形ᴹ
@@ -1734,6 +1752,7 @@ eŭpatori,菊ᴱᵁ̆
 leŭkant,菊ᴸᵁ̆
 taĝet,菊ᵀᴳ̂
 aŭrikulari,菌ᴬᵁ̆
+bakteriofag,菌ᴮo吞
 baktericid,菌ᴮᴬ杀
 bakteriofaĝ,菌ᴮ吞ᶠ
 bakteriolog,菌ᴮ学家
@@ -1768,6 +1787,7 @@ irisit,虹膜炎ᵀ
 kaŭstik,蚀ᴷᵁ̆
 formiil,蚁i基ᴵ
 formiat,蚁i盐ᴬ
+mirmekofag,蚁吞ᶠᴳ
 serpentologi,蛇学ᴸᴳ
 proteid,蛋白ᴾᴰ
 araknoidit,蛛膜炎ᵀ
@@ -2043,6 +2063,7 @@ kompani,伴ᴷᴹ
 kompan,伴ᴷᴼ
 kamarad,伴ᴷᴿ
 ekstens,伸ᴱᴷ
+homoteti,位似i
 som,体ˢᴹ
 somat,体ˢᵀ
 rezidu,余ᴿᶻ
@@ -2294,6 +2315,7 @@ konform,合ᴷᴺ
 kombinaci,合ᴷᶜ
 korus,合唱ᴷ
 homopter,同ᴴ翅
+homotopi,同伦i
 izotop,同位素
 nominal,名ᴺᴺ
 heliant,向日葵
@@ -2397,6 +2419,7 @@ ekto,外ᴱᴷ
 ekt,外ᴱᵀ
 ekzo,外ᴱᶻ
 ksen,外ᴷˢ
+kirurgi,外科i
 plur,多ᴾᴿ
 politeknik,多ᴾ技
 polipter,多ᴾ翅
@@ -2617,6 +2640,7 @@ kramf,抽筋ᴷ
 konvulsiterapi,抽风疗
 trakci,拉ᵀᴷ
 fotogravur,拍刻ᴳ
+fototipi,拍型i
 fotografi,拍志ᴳ
 fotogliptik,拍玉雕
 fotograf,拍记ᴳ
@@ -2647,6 +2671,7 @@ polit,政ᴾᴼ
 politikolog,政学家
 efekt,效ᴱᵀ
 antagon,敌ᴬᴺ
+pedagogi,教ᴾi
 pedagogi,教ᴾᴵ
 dispers,散ᴰᴾ
 distr,散ᴰᵀ
@@ -3152,6 +3177,7 @@ furor,热ᶠᴿ
 kulinar,烹ᴷᴸ
 fokusterapi,焦点疗
 iluminaci,照ᴵᶜ
+demagogi,煽动i
 fuz,燃ᶠᶻ
 reptili,爬虫ᴿ
 patri,父ᴾᴵ
@@ -3248,6 +3274,7 @@ cicindel,甲ᶜᶜ
 elektronik,电ᴱᴺ
 galvanoterapi,电ᴳ疗
 elektrovalent,电价ⱽ
+elektrotipi,电型i
 elektron,电子ᴼ
 elektroliz,电解ᴸ
 elektrometr,电计ᴹ
@@ -3270,6 +3297,7 @@ kancerogen,癌生ᴳ
 katarakt,白内障
 albumin,白蛋白
 leŭkemi,白血病
+hektar,百ᴴ亩
 hektogram,百ᴴ克
 hektolitr,百ᴴ升
 hektometr,百ᴴ米
@@ -4586,7 +4614,7 @@ surmulet,鱼ˢᵀ
 sturg,鱼ˢᵁ
 salvelen,鱼ˢⱽ
 aland,鱼ᴬᴰ
-akantias,鱼ᴬᴷ
+arkiteŭt,鱼ᴬᴷ
 aloz,鱼ᴬᴸ
 acipenser,鱼ᴬᴾ
 anarik,鱼ᴬᴿ
@@ -5432,6 +5460,7 @@ prelud,前奏
 premis,前提
 spad,剑ˢ
 rapir,剑ᴿ
+anatomi,剖i
 skeĉ,剧ˢ
 dram,剧ᴰ
 komedi,剧ᴷ
@@ -5713,6 +5742,7 @@ laŭt,响ᴸ
 raŭk,哑ᴿ
 pantomim,哑剧
 halter,哑铃
+filozofi,哲i
 grunt,哼ᴳ
 solfeĝ,唱名
 peg,啄木
@@ -8097,16 +8127,21 @@ kulm,茎ᴷ
 sazank,茶ˢ
 kameli,茶ᴷ
 mate,茶ᴹ
+strofari,茸ˢ
 astre,茸ᴬ
 bolet,茸ᴮ
+entolom,茸ᴱ
 geastr,茸ᴳ
 hidn,茸ᴴ
 inocib,茸ᴵ
 klatr,茸ᴷ
 lakari,茸ᴸ
+micen,茸ᴹ
 peziz,茸ᴾ
 rusul,茸ᴿ
 truf,茸ᵀ
+foliot,茸ᶠ
+volvariel,茸ⱽ
 skiz,草ˢ
 alo,草ᴬ
 betel,草ᴮ

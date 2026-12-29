@@ -41,7 +41,7 @@ def test_actual_normal_and_localised_outputs_and_downloads(edition):
         ("干ᴷ目ᴼᶠiojn", "kseroftalmiojn"), ("童ᴾ爱ᶠio", "pedofilio"),
         ("多ᴾ声ᶠᴼian", "polifonian"), ("超ᴹ心ᴾˢio", "metapsikio"),
         ("多ᴾ足ᴾᴼio", "polipodio"), ("超ᴹ心ᴾˢi", "metapsiki"),
-        ("多ᴾ足ᴾᴼi", "polipodi"), ("百ᴴ亩o", "hektoaro"), ("花粉ᴾo", "florpulvoro"),
+        ("多ᴾ足ᴾᴼi", "polipodi"), ("百ᴴ亩o", "hektaro" if edition == CURRENT else "hektoaro"), ("花粉ᴾo", "florpulvoro"),
         ("厚皮ᴾo", "dikpelto"), ("蛋奶o", "flano")
     ]
     if edition == CURRENT:

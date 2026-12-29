@@ -1,0 +1,959 @@
+{
+  "revision": "fag29-20261229",
+  "restored": [],
+  "changes": {
+    "arkiteu^t": {
+      "old": "鱼ᴬᴿᴷ",
+      "current": "鱼ᴬᴷ"
+    },
+    "micen": {
+      "old": "茸ᴹᴺ",
+      "current": "茸ᴹ"
+    },
+    "foliot": {
+      "old": "茸ᶠᴸ",
+      "current": "茸ᶠ"
+    },
+    "entolom": {
+      "old": "茸ᴱᴺ",
+      "current": "茸ᴱ"
+    },
+    "strofari": {
+      "old": "茸ˢᵀ",
+      "current": "茸ˢ"
+    },
+    "volvariel": {
+      "old": "茸ⱽᴸ",
+      "current": "茸ⱽ"
+    },
+    "bakteriofag": {
+      "old": "菌ᴮ吞",
+      "current": "菌ᴮ吞ᶠᴳ"
+    },
+    "fagocit": {
+      "old": "吞胞ᶜᴵ",
+      "current": "吞ᶠᴳ胞ᶜᴵ"
+    },
+    "antropofag": {
+      "old": "人ᴬ吞",
+      "current": "人ᴬ吞ᶠᴳ"
+    },
+    "makrofag": {
+      "old": "宏ᴹ吞",
+      "current": "宏ᴹ吞ᶠᴳ"
+    },
+    "fototipi": {
+      "old": "拍型ᶠᴵ",
+      "current": "拍型i"
+    },
+    "elektrotipi": {
+      "old": "电型ᴱᴵ",
+      "current": "电型i"
+    },
+    "hektar": {
+      "old": "百亩",
+      "current": "百ᴴ亩"
+    },
+    "anuri": {
+      "old": "无ᴬ尿",
+      "current": "无ᴬ尿ᵁᴿ"
+    },
+    "albuminuri": {
+      "old": "白蛋白尿",
+      "current": "白蛋白尿ᵁᴿ"
+    },
+    "azoturi": {
+      "old": "氮ᴬ尿",
+      "current": "氮ᴬ尿ᵁᴿ"
+    },
+    "fosfaturi": {
+      "old": "磷盐ᴬ尿",
+      "current": "磷盐ᴬ尿ᵁᴿ"
+    },
+    "glukuri": {
+      "old": "糖ᴳᴸ尿",
+      "current": "糖ᴳᴸ尿ᵁᴿ"
+    },
+    "glukozuri": {
+      "old": "糖ᴳ尿",
+      "current": "糖ᴳ尿ᵁᴿ"
+    },
+    "mirmekofag": {
+      "old": "蚁吞",
+      "current": "蚁吞ᶠᴳ"
+    },
+    "anatomi": {
+      "old": "剖ᴬᴵ",
+      "current": "剖i"
+    },
+    "demagogi": {
+      "old": "煽动ᴰᴵ",
+      "current": "煽动i"
+    },
+    "difeomorfi": {
+      "old": "微分同胚ᴰᴵ",
+      "current": "微分同胚i"
+    },
+    "filozofi": {
+      "old": "哲ᶠᴵ",
+      "current": "哲i"
+    },
+    "homoteti": {
+      "old": "位似ᴴᴵ",
+      "current": "位似i"
+    },
+    "homotopi": {
+      "old": "同伦ᴴᴵ",
+      "current": "同伦i"
+    },
+    "kirurgi": {
+      "old": "外科ᴷᴵ",
+      "current": "外科i"
+    },
+    "pedagogi": {
+      "old": "教ᴾᴵ",
+      "current": "教ᴾi"
+    },
+    "neu^rokirurgi": {
+      "old": "神经ᴺᵁ̆外科",
+      "current": "神经ᴺᵁ̆外科i"
+    }
+  },
+  "safe_reverse_aliases": {
+    "鱼ᴬᴿᴷ": "arkiteu^t",
+    "茸ᴹᴺ": "micen",
+    "茸ᶠᴸ": "foliot",
+    "茸ᴱᴺ": "entolom",
+    "茸ˢᵀ": "strofari",
+    "茸ⱽᴸ": "volvariel",
+    "菌ᴮ吞": "bakteriofag",
+    "吞胞ᶜᴵ": "fagocit",
+    "人ᴬ吞": "antropofag",
+    "宏ᴹ吞": "makrofag",
+    "拍型ᶠᴵ": "fototipi",
+    "电型ᴱᴵ": "elektrotipi",
+    "百亩": "hektar",
+    "无ᴬ尿": "anuri",
+    "白蛋白尿": "albuminuri",
+    "氮ᴬ尿": "azoturi",
+    "磷盐ᴬ尿": "fosfaturi",
+    "糖ᴳᴸ尿": "glukuri",
+    "糖ᴳ尿": "glukozuri",
+    "蚁吞": "mirmekofag",
+    "剖ᴬᴵ": "anatomi",
+    "煽动ᴰᴵ": "demagogi",
+    "微分同胚ᴰᴵ": "difeomorfi",
+    "哲ᶠᴵ": "filozofi",
+    "位似ᴴᴵ": "homoteti",
+    "同伦ᴴᴵ": "homotopi",
+    "外科ᴷᴵ": "kirurgi",
+    "教ᴾᴵ": "pedagogi",
+    "神经ᴺᵁ̆外科": "neu^rokirurgi"
+  },
+  "previous_revision": "photo3-20261229",
+  "retained": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "antrop": "人ᴬ",
+    "ornit": "鸟ᴼ",
+    "bird": "鸟",
+    "helio": "日ᴴ",
+    "graf": "记ᴳ",
+    "grafi": "志ᴳ",
+    "hom": "人",
+    "alomorf": "异ᴬᴸ形ᴹ",
+    "der": "豆ᴰᴿ",
+    "psik": "心ᴾ",
+    "kilo": "千ᴷ",
+    "bi": "生ᴮ",
+    "heliograf": "日ᴴ记ᴳ",
+    "heliografi": "日ᴴ志ᴳ",
+    "mizantrop": "厌人ᴬ",
+    "dinornit": "恐鸟ᴼ",
+    "epiornit": "隆鸟ᴼ",
+    "hesperornit": "黄昏鸟ᴼ",
+    "alotrop": "异ᴬᴸ形",
+    "ditionat": "二ᴰᴵ硫ᵀ",
+    "tetrationat": "四ᵀᴬ硫ᵀ",
+    "aneroid": "无ᴬ液",
+    "hipodrom": "马ᴴ道ᴰ",
+    "hipogrif": "马ᴴ狮鹰",
+    "hipokas^tan": "马ᴴ栗",
+    "hipopotam": "马ᴴ河ᴾ",
+    "trigon": "三角",
+    "trigonometri": "三角计ᴹᵀ",
+    "iluminaci": "照ᴵᶜ",
+    "fotografi": "拍志ᴳ",
+    "fot": "拍",
+    "nov": "新",
+    "neo": "新ᴺᴱ",
+    "fotograf": "拍记ᴳ",
+    "ilumin": "照",
+    "neornit": "新ᴺᴱ鸟ᴼ",
+    "akantias": "鲨ᴬ",
+    "fag": "树ᶠ",
+    "fag^": "吞ᶠ",
+    "bakteriofag^": "菌ᴮ吞ᶠ",
+    "ingest": "吞ᴵ",
+    "glut": "吞",
+    "ur": "原牛",
+    "uri": "鸟ᵁᴿ",
+    "urin": "尿",
+    "uro": "尿ᵁᴼ",
+    "hekto": "百ᴴ",
+    "ar": "群",
+    "fototip": "拍型",
+    "elektrotip": "电型",
+    "anatom": "剖",
+    "demagog": "煽动",
+    "difeomorf": "微分同胚",
+    "filozof": "哲",
+    "homotet": "位似",
+    "homotop": "同伦",
+    "kirurg": "外科",
+    "pedagog": "教ᴾ",
+    "ornitorink": "鸟ᴼ嘴",
+    "endosmoz": "内渗",
+    "sialogen": "唾生ᴳ"
+  },
+  "group_counts": {
+    "人ᴬ吞": [
+      1,
+      0
+    ],
+    "人ᴬ吞ᶠᴳ": [
+      0,
+      1
+    ],
+    "位似": [
+      2,
+      1
+    ],
+    "位似i": [
+      0,
+      1
+    ],
+    "剖": [
+      2,
+      1
+    ],
+    "剖i": [
+      0,
+      1
+    ],
+    "同伦": [
+      2,
+      1
+    ],
+    "同伦i": [
+      0,
+      1
+    ],
+    "吞ᶠᴳ胞ᶜᴵ": [
+      0,
+      1
+    ],
+    "吞胞ᶜᴵ": [
+      1,
+      0
+    ],
+    "哲": [
+      2,
+      1
+    ],
+    "哲i": [
+      0,
+      1
+    ],
+    "外科": [
+      3,
+      2
+    ],
+    "外科i": [
+      0,
+      1
+    ],
+    "宏ᴹ吞": [
+      1,
+      0
+    ],
+    "宏ᴹ吞ᶠᴳ": [
+      0,
+      1
+    ],
+    "微分同胚": [
+      2,
+      1
+    ],
+    "微分同胚i": [
+      0,
+      1
+    ],
+    "拍型": [
+      2,
+      1
+    ],
+    "拍型i": [
+      0,
+      1
+    ],
+    "教": [
+      5,
+      4
+    ],
+    "教ᴾi": [
+      0,
+      1
+    ],
+    "无ᴬ尿": [
+      1,
+      0
+    ],
+    "无ᴬ尿ᵁᴿ": [
+      0,
+      1
+    ],
+    "氮ᴬ尿": [
+      1,
+      0
+    ],
+    "氮ᴬ尿ᵁᴿ": [
+      0,
+      1
+    ],
+    "煽动": [
+      2,
+      1
+    ],
+    "煽动i": [
+      0,
+      1
+    ],
+    "电型": [
+      2,
+      1
+    ],
+    "电型i": [
+      0,
+      1
+    ],
+    "白蛋白尿": [
+      1,
+      0
+    ],
+    "白蛋白尿ᵁᴿ": [
+      0,
+      1
+    ],
+    "百ᴴ亩": [
+      0,
+      1
+    ],
+    "百亩": [
+      1,
+      0
+    ],
+    "磷盐ᴬ尿": [
+      1,
+      0
+    ],
+    "磷盐ᴬ尿ᵁᴿ": [
+      0,
+      1
+    ],
+    "神经ᴺᵁ̆外科": [
+      1,
+      0
+    ],
+    "神经ᴺᵁ̆外科i": [
+      0,
+      1
+    ],
+    "糖ᴳᴸ尿": [
+      1,
+      0
+    ],
+    "糖ᴳᴸ尿ᵁᴿ": [
+      0,
+      1
+    ],
+    "糖ᴳ尿": [
+      1,
+      0
+    ],
+    "糖ᴳ尿ᵁᴿ": [
+      0,
+      1
+    ],
+    "菌ᴮ吞": [
+      1,
+      0
+    ],
+    "菌ᴮ吞ᶠᴳ": [
+      0,
+      1
+    ],
+    "蚁吞": [
+      1,
+      0
+    ],
+    "蚁吞ᶠᴳ": [
+      0,
+      1
+    ]
+  },
+  "linked_reverse_forms": {
+    "菌ᴮo吞": "bakteriofag",
+    "吞o胞ᶜᴵ": "fagocit",
+    "人ᴬo吞": "antropofag",
+    "aceton尿ᵁᴿ": "acetonuri",
+    "hemoglobin尿ᵁᴿ": "hemoglobinuri",
+    "aceton尿": "acetonuri",
+    "hemoglobin尿": "hemoglobinuri"
+  },
+  "previous_aliases": {
+    "贝ᴬᴿ": "arkiteu^t",
+    "菌ᴹᴺ": "micen",
+    "菌ᶠᴸ": "foliot",
+    "菌ᴱᴺ": "entolom",
+    "菌ˢᵀ": "strofari",
+    "菌ⱽᴸ": "volvariel",
+    "公顷": "hektar",
+    "百亩ᴴ": "hektar"
+  },
+  "retained_rationale": {
+    "simetri": "つり合う形から対称を連想できる。無印の称は pretend。"
+  },
+  "rationale": {
+    "arkiteu^t": "ダイオウイカ。現役の魚の割り当てで空いた 鱼ᴬᴷ を使用する。旧版の akantias の読みは固定旧版に残す。新しい akantias は鲨ᴬ。",
+    "micen": "茸の共用を保ち、現役の同字群で空いている頭文字 ᴹ に短縮する。旧識別子の永久欠番は設けない。",
+    "foliot": "茸の共用を保ち、現役の同字群で空いている頭文字 ᶠ に短縮する。旧識別子の永久欠番は設けない。",
+    "entolom": "茸の共用を保ち、現役の同字群で空いている頭文字 ᴱ に短縮する。旧識別子の永久欠番は設けない。",
+    "strofari": "茸の共用を保ち、現役の同字群で空いている頭文字 ˢ に短縮する。旧識別子の永久欠番は設けない。",
+    "volvariel": "茸の共用を保ち、現役の同字群で空いている頭文字 ⱽ に短縮する。旧識別子の永久欠番は設けない。",
+    "bakteriofag": "細菌を侵すファージ。「食べる」を示す結合形 fag の吞ᶠᴳを継承する。ブナの fag＝树ᶠ、異綴り faĝ＝吞ᶠ と区別する。",
+    "fagocit": "食細胞。「食べる」を示す結合形 fag の吞ᶠᴳを継承する。ブナの fag＝树ᶠ、異綴り faĝ＝吞ᶠ と区別する。",
+    "antropofag": "人を食べるもの。「食べる」を示す結合形 fag の吞ᶠᴳを継承する。ブナの fag＝树ᶠ、異綴り faĝ＝吞ᶠ と区別する。",
+    "makrofag": "大食細胞。「食べる」を示す結合形 fag の吞ᶠᴳを継承する。ブナの fag＝树ᶠ、異綴り faĝ＝吞ᶠ と区別する。",
+    "mirmekofag": "オオアリクイ。「食べる」を示す結合形 fag の吞ᶠᴳを継承する。12月19日決定の蚁と吞の順を保ち、科名にも適用する。語根は一つのまま。",
+    "fototipi": "fototip の表記 拍型 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "elektrotipi": "elektrotip の表記 电型 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "anuri": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "albuminuri": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "azoturi": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "fosfaturi": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "glukuri": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "glukozuri": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "anatomi": "anatom の表記 剖 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "demagogi": "demagog の表記 煽动 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "difeomorfi": "difeomorf の表記 微分同胚 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "filozofi": "filozof の表記 哲 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "homoteti": "homotet の表記 位似 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "homotopi": "homotop の表記 同伦 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "kirurgi": "kirurg の表記 外科 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "pedagogi": "pedagog の表記 教ᴾ を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "neu^rokirurgi": "脳神経外科。神经ᴺᵁ̆ に、今回の kirurgi＝外科i を組み合わせる。連結母音を含む学習者版の分け方も保つ。",
+    "hektar": "ヘクタール。百倍を表す hekto の百ᴴを継承し、面積単位 ar の亩と合わせる。"
+  },
+  "references": {
+    "直前の決定": "_photo3_20261229.json",
+    "オオアリクイの決定": "_grasses_and_animals_followup_20261219.json",
+    "結合形の識別子": "_context_identifier_sidecar.tsv"
+  },
+  "history": [
+    "既存の語根・結合形を同じ意味で使うときは、その意味の識別子まで継承する。語全体の意訳や個別の当て字には付け足さない。逆変換の難易度や旧版での使用は採否の根拠にしない。",
+    "無印の吞は glut。食べる意味の fag には吞ᶠᴳを継承する。sang/o/fag/o は赤い葉のブナで、血/o/树ᶠ/o を保つ。旧記録の makr/o/fag/o は既存の学習者版の makro/fag/o にそろえる。",
+    "非語頭の uri は一まとまりで尿ᵁᴿ。独立登録の6件と学習者版の aceton/uri/o、hemoglobin/uri/o に適用し、学術版の未割当は保つ。",
+    "語幹に添える i は語形の一部。表示と識別子を分けて扱う。魚と茸の6件は現役の割り当てで再利用できる短い識別子にする。"
+  ],
+  "composite_readings": {
+    "神经ᴺᵁ̆o外科i": "neu^rokirurgi"
+  },
+  "reassigned": {
+    "拼": {
+      "current": "parget",
+      "legacy": "ortografi"
+    },
+    "蚁狮": {
+      "current": "mirmeleon",
+      "legacy": "formikleon"
+    },
+    "翅果": {
+      "current": "pterokarp",
+      "legacy": "pterfrukt"
+    },
+    "二ᴰᴵ翅果": {
+      "current": "dipterokarp",
+      "legacy": "dipterfrukt"
+    },
+    "单镜": {
+      "current": "monokl",
+      "legacy": "monospegul"
+    },
+    "二ᴮ镜": {
+      "current": "binokl",
+      "legacy": "bispegul"
+    },
+    "硫化": {
+      "current": "vulkaniz",
+      "legacy": "sulfid"
+    },
+    "草ᴷᴬᴹ": {
+      "current": "kampanul",
+      "legacy": "kamemor",
+      "previous": "kamemor"
+    },
+    "草ᴾᶜ": {
+      "current": "patienc",
+      "legacy": "pecaj",
+      "previous": "pecaj"
+    },
+    "猴ᴳ": {
+      "current": "galag",
+      "legacy": "gibon",
+      "previous": "gibon"
+    },
+    "鱼ˢⱽ": {
+      "current": "salvelen",
+      "legacy": "skvaten",
+      "previous": "skvaten"
+    },
+    "木ᴷˢ": {
+      "current": "kvasi",
+      "legacy": "kupres",
+      "previous": "kupres"
+    },
+    "鸟ᴱ": {
+      "current": "emu",
+      "legacy": "elani",
+      "previous": "elani"
+    },
+    "草ᴴᴼ": {
+      "current": "hidrokarit",
+      "legacy": "hordelim",
+      "previous": "hordelim"
+    },
+    "虫ᴰ": {
+      "current": "demodeks",
+      "legacy": "ditisk",
+      "previous": "ditisk"
+    },
+    "草ᴹᴸ": {
+      "current": "mirabil",
+      "legacy": "molini",
+      "previous": "molini"
+    },
+    "兽ᴰ": {
+      "current": "dazipod",
+      "legacy": "ding",
+      "previous": "ding"
+    },
+    "木ᴷᴬˢ": {
+      "current": "kaskaril",
+      "legacy": "kastane",
+      "previous": "kastane"
+    },
+    "木ˢ": {
+      "current": "simarub",
+      "legacy": "sorp",
+      "previous": "sorp"
+    },
+    "木ᴾᴿ": {
+      "current": "pilokarp",
+      "legacy": "pinastr",
+      "previous": "pinastr"
+    },
+    "木ᴹᴵ": {
+      "current": "miroksil",
+      "legacy": "miristik",
+      "previous": "miristik"
+    },
+    "草ᴱᴵ": {
+      "current": "eki",
+      "legacy": "elitrigi",
+      "previous": "elitrigi"
+    },
+    "草ᶠᴵ": {
+      "current": "filant",
+      "legacy": "fikari",
+      "previous": "fikari"
+    },
+    "鸟ᴷᴿ": {
+      "current": "kuruk",
+      "legacy": "krek",
+      "previous": "krek"
+    },
+    "虫ᵀ": {
+      "current": "tipul",
+      "legacy": "tine",
+      "previous": "tine"
+    },
+    "草ᴴᴷ": {
+      "current": "helikoni",
+      "legacy": "holk",
+      "previous": "holk"
+    },
+    "草ᶠᴷ": {
+      "current": "fikari",
+      "legacy": "floks",
+      "previous": "floks"
+    },
+    "虫ᴳ": {
+      "current": "gordi",
+      "legacy": "geotrup",
+      "previous": "geotrup"
+    },
+    "草ᶻ": {
+      "current": "zigofil",
+      "legacy": "ze",
+      "previous": "ze"
+    },
+    "木ᴷᴬ": {
+      "current": "kalam",
+      "legacy": "kvasi",
+      "previous": "kvasi"
+    },
+    "木ᶠ": {
+      "current": "foradendr",
+      "legacy": "flog",
+      "previous": "flog"
+    },
+    "鸟ᴾᴺ": {
+      "current": "ptilonorink",
+      "legacy": "pronel",
+      "previous": "pronel"
+    },
+    "草ᴬᴿ": {
+      "current": "arum",
+      "legacy": "air",
+      "previous": "air"
+    },
+    "药ᴬ": {
+      "current": "anter",
+      "legacy": "apotek",
+      "previous": "apotek"
+    },
+    "草ˢˢ": {
+      "current": "sansevier",
+      "legacy": "sesleri",
+      "previous": "sesleri"
+    },
+    "草ᴹᴵ": {
+      "current": "miozot",
+      "legacy": "mirabil",
+      "previous": "mirabil"
+    },
+    "鱼ˢᴸ": {
+      "current": "sterled",
+      "legacy": "salvelen",
+      "previous": "salvelen"
+    },
+    "木ᴹᴱ": {
+      "current": "meli",
+      "legacy": "metroksil",
+      "previous": "metroksil"
+    },
+    "草ᶠ": {
+      "current": "floks",
+      "legacy": "fle",
+      "previous": "fle"
+    },
+    "兽ᴹ": {
+      "current": "marmoz",
+      "legacy": "mirmekofag",
+      "previous": "mirmekofag"
+    },
+    "鸟ᴷᵁ": {
+      "current": "kurl",
+      "legacy": "kuruk",
+      "previous": "kuruk"
+    },
+    "草ᴴᴱᴸ": {
+      "current": "helode",
+      "legacy": "heliantem",
+      "previous": "heliantem"
+    },
+    "草ᴾᴬ": {
+      "current": "paroniki",
+      "legacy": "patienc",
+      "previous": "patienc"
+    },
+    "鹿ᴮ": {
+      "current": "blastocer",
+      "legacy": "boac",
+      "previous": "boac"
+    },
+    "木ᴷᴱ": {
+      "current": "kenomel",
+      "legacy": "kubeb",
+      "previous": "kubeb"
+    },
+    "鱼ˢᴱ": {
+      "current": "seriol",
+      "legacy": "sterled",
+      "previous": "sterled"
+    },
+    "菌ᴸ": {
+      "current": "lecide",
+      "legacy": "lakari",
+      "previous": "lakari"
+    },
+    "木ᴬᴱ": {
+      "current": "aleŭrit",
+      "legacy": "alatern",
+      "previous": "alatern"
+    },
+    "菌ᴷ": {
+      "current": "kandid",
+      "legacy": "klatr",
+      "previous": "klatr"
+    },
+    "木ᴾᴬ": {
+      "current": "palisandr",
+      "legacy": "pirakant",
+      "previous": "pirakant"
+    },
+    "音ᶠ": {
+      "current": "fonet",
+      "legacy": "fonetik",
+      "previous": "fonetik"
+    },
+    "千ᴷ": {
+      "current": "kilo",
+      "legacy": "kilometr",
+      "previous": "kilometr"
+    },
+    "木ᴷᴸᴱ": {
+      "current": "klerodendr",
+      "legacy": "klementin",
+      "previous": "klementin"
+    },
+    "木ᴾᴷ": {
+      "current": "pirakant",
+      "legacy": "pilokarp",
+      "previous": "pilokarp"
+    },
+    "木ᴰ": {
+      "current": "duri",
+      "legacy": "der",
+      "previous": "der"
+    },
+    "虫ᶜ": {
+      "current": "cerkari",
+      "legacy": "cece",
+      "previous": "cece"
+    },
+    "木ᴴ": {
+      "current": "hikori",
+      "legacy": "heve",
+      "previous": "heve"
+    },
+    "草ᵀ": {
+      "current": "tam",
+      "legacy": "tragant",
+      "previous": "tragant"
+    },
+    "草ᴬᴹ": {
+      "current": "armeri",
+      "legacy": "arum",
+      "previous": "arum"
+    },
+    "女ᶠ": {
+      "current": "femin",
+      "legacy": "feminism",
+      "previous": "feminism"
+    },
+    "木ᴬᴺ": {
+      "current": "antiar",
+      "legacy": "anagir",
+      "previous": "anagir"
+    },
+    "草ᴴᴱ": {
+      "current": "hiperik",
+      "legacy": "helikoni",
+      "previous": "helikoni"
+    },
+    "悲ᵀ": {
+      "current": "tragik",
+      "legacy": "tragedi",
+      "previous": "tragedi"
+    },
+    "木ᴷᴬᴿ": {
+      "current": "karpen",
+      "legacy": "karagan",
+      "previous": "karagan"
+    },
+    "草ᴴᴬ": {
+      "current": "heliantem",
+      "legacy": "hidrokarit",
+      "previous": "hidrokarit"
+    },
+    "兽ᴼ": {
+      "current": "okapi",
+      "legacy": "otari",
+      "previous": "otari"
+    },
+    "声ᶠ": {
+      "current": "foni",
+      "legacy": "fonograf",
+      "previous": "fonograf"
+    },
+    "木ᴷᴾ": {
+      "current": "katalp",
+      "legacy": "kopaiv",
+      "previous": "kopaiv"
+    },
+    "菌ᴾ": {
+      "current": "parmeli",
+      "legacy": "peziz",
+      "previous": "peziz"
+    },
+    "兽ᴷ": {
+      "current": "koendu",
+      "legacy": "kiang",
+      "previous": "kiang"
+    },
+    "鸟ᴾᴿ": {
+      "current": "pronel",
+      "legacy": "pirul",
+      "previous": "pirul"
+    },
+    "兽ᴳ": {
+      "current": "genot",
+      "legacy": "gaŭr",
+      "previous": "gau^r"
+    },
+    "代ᴾ": {
+      "current": "prokur",
+      "legacy": "pronom",
+      "previous": "pronom"
+    },
+    "兽ᴱ": {
+      "current": "ekidn",
+      "legacy": "ekv",
+      "previous": "ekv"
+    },
+    "木ᴬᵀ": {
+      "current": "alatern",
+      "legacy": "antiar",
+      "previous": "antiar"
+    },
+    "草ᴾᴵ": {
+      "current": "pulsatil",
+      "legacy": "paroniki",
+      "previous": "paroniki"
+    },
+    "生ᴮ": {
+      "current": "bi",
+      "legacy": "biologi",
+      "previous": "biologi"
+    },
+    "虫ᴼ": {
+      "current": "oksiur",
+      "legacy": "ojstr",
+      "previous": "ojstr"
+    },
+    "草ᴬᴱ": {
+      "current": "arenari",
+      "legacy": "armeri",
+      "previous": "armeri"
+    },
+    "心ᴾ": {
+      "current": "psik",
+      "legacy": "psikologi",
+      "previous": "psikologi"
+    },
+    "报ᵀ": {
+      "current": "telegram",
+      "legacy": "telegraf",
+      "previous": "telegraf"
+    },
+    "虫ᴹ": {
+      "current": "mant",
+      "legacy": "melo",
+      "previous": "melo"
+    },
+    "菌ᴿ": {
+      "current": "rokcel",
+      "legacy": "rusul",
+      "previous": "rusul"
+    },
+    "木ᴹᵀ": {
+      "current": "miristik",
+      "legacy": "mangostan",
+      "previous": "mangostan"
+    },
+    "草ᴸᴸ": {
+      "current": "lobeli",
+      "legacy": "loli",
+      "previous": "loli"
+    },
+    "兽ᴾ": {
+      "current": "procion",
+      "legacy": "pudu",
+      "previous": "pudu"
+    },
+    "菌ᴬ": {
+      "current": "arke",
+      "legacy": "astre",
+      "previous": "astre"
+    },
+    "照": {
+      "current": "ilumin",
+      "legacy": "fotograf",
+      "previous": "fotograf"
+    },
+    "鱼ᴬᴷ": {
+      "current": "arkiteŭt",
+      "legacy": "akantias",
+      "previous": "akantias"
+    }
+  }
+}

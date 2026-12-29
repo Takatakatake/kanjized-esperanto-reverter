@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "photo3-20261229",
+  "revision": "fag29-20261229",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "a234e4a960db76f8c09c87dbf4c19405e1c16413c0feba720ef7954452b78013",
+  "monaco_all_sha256": "172e31633544d7367174f5449e5cbc38a3900979927f15d0276a04b320cd3fe1",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "e320d5e1fb9b5321b9c088ea33d2f45be7941dfc1332a729fc9e1f6eadab0b91",
+  "canonical_sidecar_sha256": "57a7b15a8e792ba8df9a2801dd1d975366ca8c87972e14b5e2cbd6f3432db65e",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -674,8 +674,8 @@
       "current": "橘ᴷ"
     },
     "hektar": {
-      "old": "百亩ᴴ",
-      "current": "百亩"
+      "old": "百亩",
+      "current": "百ᴴ亩"
     },
     "korsak": {
       "old": "兽ᴷˢ",
@@ -1190,16 +1190,16 @@
       "current": "茸ᴮⱽ"
     },
     "entolom": {
-      "old": "菌ᴱᴺ",
-      "current": "茸ᴱᴺ"
+      "old": "茸ᴱᴺ",
+      "current": "茸ᴱ"
     },
     "fistulin": {
       "old": "菌ᶠᵀ",
       "current": "茸ᶠᵀ"
     },
     "foliot": {
-      "old": "菌ᶠᴸ",
-      "current": "茸ᶠᴸ"
+      "old": "茸ᶠᴸ",
+      "current": "茸ᶠ"
     },
     "geastr": {
       "old": "菌ᴳ",
@@ -1314,8 +1314,8 @@
       "current": "茸ᴿ"
     },
     "strofari": {
-      "old": "菌ˢᵀ",
-      "current": "茸ˢᵀ"
+      "old": "茸ˢᵀ",
+      "current": "茸ˢ"
     },
     "trikolom": {
       "old": "菌ᵀᴷ",
@@ -1326,16 +1326,16 @@
       "current": "茸ᵀ"
     },
     "volvariel": {
-      "old": "菌ⱽᴸ",
-      "current": "茸ⱽᴸ"
+      "old": "茸ⱽᴸ",
+      "current": "茸ⱽ"
     },
     "c^ampinjon": {
       "old": "菌ᶜ̂",
       "current": "茸ᶜ̂"
     },
     "micen": {
-      "old": "菌ᴹᴺ",
-      "current": "茸ᴹᴺ"
+      "old": "茸ᴹᴺ",
+      "current": "茸ᴹ"
     },
     "kriptomeri": {
       "old": "木ᴷᴿᴵ",
@@ -2382,8 +2382,8 @@
       "current": "禾ᴬᴸ"
     },
     "mirmekofag": {
-      "old": "兽ᴹ",
-      "current": "蚁吞"
+      "old": "蚁吞",
+      "current": "蚁吞ᶠᴳ"
     },
     "haliker": {
       "old": "兽ᴴᴸ",
@@ -2534,8 +2534,8 @@
       "current": "无ᴬ气生ᴮ"
     },
     "arkiteu^t": {
-      "old": "贝ᴬᴿ",
-      "current": "鱼ᴬᴿᴷ"
+      "old": "鱼ᴬᴿᴷ",
+      "current": "鱼ᴬᴷ"
     },
     "kokotrau^st": {
       "old": "鸟ᴷᴷ",
@@ -3604,10 +3604,94 @@
     "neornit": {
       "old": "新鸟ᴼ",
       "current": "新ᴺᴱ鸟ᴼ"
+    },
+    "bakteriofag": {
+      "old": "菌ᴮ吞",
+      "current": "菌ᴮ吞ᶠᴳ"
+    },
+    "fagocit": {
+      "old": "吞胞ᶜᴵ",
+      "current": "吞ᶠᴳ胞ᶜᴵ"
+    },
+    "antropofag": {
+      "old": "人ᴬ吞",
+      "current": "人ᴬ吞ᶠᴳ"
+    },
+    "makrofag": {
+      "old": "宏ᴹ吞",
+      "current": "宏ᴹ吞ᶠᴳ"
+    },
+    "fototipi": {
+      "old": "拍型ᶠᴵ",
+      "current": "拍型i"
+    },
+    "elektrotipi": {
+      "old": "电型ᴱᴵ",
+      "current": "电型i"
+    },
+    "anuri": {
+      "old": "无ᴬ尿",
+      "current": "无ᴬ尿ᵁᴿ"
+    },
+    "albuminuri": {
+      "old": "白蛋白尿",
+      "current": "白蛋白尿ᵁᴿ"
+    },
+    "azoturi": {
+      "old": "氮ᴬ尿",
+      "current": "氮ᴬ尿ᵁᴿ"
+    },
+    "fosfaturi": {
+      "old": "磷盐ᴬ尿",
+      "current": "磷盐ᴬ尿ᵁᴿ"
+    },
+    "glukuri": {
+      "old": "糖ᴳᴸ尿",
+      "current": "糖ᴳᴸ尿ᵁᴿ"
+    },
+    "glukozuri": {
+      "old": "糖ᴳ尿",
+      "current": "糖ᴳ尿ᵁᴿ"
+    },
+    "anatomi": {
+      "old": "剖ᴬᴵ",
+      "current": "剖i"
+    },
+    "demagogi": {
+      "old": "煽动ᴰᴵ",
+      "current": "煽动i"
+    },
+    "difeomorfi": {
+      "old": "微分同胚ᴰᴵ",
+      "current": "微分同胚i"
+    },
+    "filozofi": {
+      "old": "哲ᶠᴵ",
+      "current": "哲i"
+    },
+    "homoteti": {
+      "old": "位似ᴴᴵ",
+      "current": "位似i"
+    },
+    "homotopi": {
+      "old": "同伦ᴴᴵ",
+      "current": "同伦i"
+    },
+    "kirurgi": {
+      "old": "外科ᴷᴵ",
+      "current": "外科i"
+    },
+    "pedagogi": {
+      "old": "教ᴾᴵ",
+      "current": "教ᴾi"
+    },
+    "neu^rokirurgi": {
+      "old": "神经ᴺᵁ̆外科",
+      "current": "神经ᴺᵁ̆外科i"
     }
   },
-  "current_csv_sha256": "a836ab4e0df7716ab934e8182eb772fc223ca2255de2d3095f01344ac0c8aafb",
-  "current_snippet_csv_sha256": "4e5199f5f5d257db0f7bc83e141921a14ea84c49a8403ba25f488ad27ba5ddfb",
+  "current_csv_sha256": "c2b8bc8671ace79c3ca597eca79cedc6514e64995235f04a6ab50533faa73372",
+  "current_snippet_csv_sha256": "13abbea6ff5da56a897028b5f59ef0d20b74014a25b52c044a8f85364c91a53d",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -3934,7 +4018,6 @@
     "鸟ᵀᴰ": "tadorn",
     "鸟ˢᴹ": "somateri",
     "鸟ᴹᴸ": "melopsitak",
-    "鱼ᴬᴷ": "akantias",
     "虫ᶠᴸ": "falen",
     "虫ᶻ": "zigen",
     "虫ᴷᴾ": "kopris",
@@ -4382,13 +4465,42 @@
     "三角ᵀᴿ": "trigon",
     "三角ᵀᴿ计ᴹᵀ": "trigonometri",
     "照ᴵ": "ilumin",
-    "新鸟ᴼ": "neornit"
+    "新鸟ᴼ": "neornit",
+    "鱼ᴬᴿᴷ": "arkiteu^t",
+    "茸ᴹᴺ": "micen",
+    "茸ᶠᴸ": "foliot",
+    "茸ᴱᴺ": "entolom",
+    "茸ˢᵀ": "strofari",
+    "茸ⱽᴸ": "volvariel",
+    "菌ᴮ吞": "bakteriofag",
+    "吞胞ᶜᴵ": "fagocit",
+    "人ᴬ吞": "antropofag",
+    "宏ᴹ吞": "makrofag",
+    "拍型ᶠᴵ": "fototipi",
+    "电型ᴱᴵ": "elektrotipi",
+    "百亩": "hektar",
+    "无ᴬ尿": "anuri",
+    "白蛋白尿": "albuminuri",
+    "氮ᴬ尿": "azoturi",
+    "磷盐ᴬ尿": "fosfaturi",
+    "糖ᴳᴸ尿": "glukuri",
+    "糖ᴳ尿": "glukozuri",
+    "蚁吞": "mirmekofag",
+    "剖ᴬᴵ": "anatomi",
+    "煽动ᴰᴵ": "demagogi",
+    "微分同胚ᴰᴵ": "difeomorfi",
+    "哲ᶠᴵ": "filozofi",
+    "位似ᴴᴵ": "homoteti",
+    "同伦ᴴᴵ": "homotopi",
+    "外科ᴷᴵ": "kirurgi",
+    "教ᴾᴵ": "pedagogi",
+    "神经ᴺᵁ̆外科": "neu^rokirurgi"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11433,
+  "current_csv_count": 11468,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -4645,7 +4757,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "96bd13c9d801bd0007f5eff2172afd5f566a5b42",
+  "canonical_source_commit": "02be2d7941456f2bdf68c01fe7ad87879fa36c3d",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -5167,6 +5279,11 @@
       "current": "ilumin",
       "legacy": "fotograf",
       "previous": "fotograf"
+    },
+    "鱼ᴬᴷ": {
+      "current": "arkiteŭt",
+      "legacy": "akantias",
+      "previous": "akantias"
     }
   },
   "ortografi_seven_manifest": "data/ortografi_seven_20261220.json",
@@ -5216,5 +5333,7 @@
   "hipo9_manifest": "data/hipo9_20261229.json",
   "hipo9_manifest_sha256": "8356a4e09f82ba8780ba9097bf17c02c99f0275309cd3ed4cb47ca0a0834ba63",
   "photo3_manifest": "data/photo3_20261229.json",
-  "photo3_manifest_sha256": "1a090dfd328d64cea94acfaf1f3064ccd8431aa8978648d0255a9d4d59df3dab"
+  "photo3_manifest_sha256": "1a090dfd328d64cea94acfaf1f3064ccd8431aa8978648d0255a9d4d59df3dab",
+  "fag29_manifest": "data/fag29_20261229.json",
+  "fag29_manifest_sha256": "fd699992d4cc1fae539a141360c13fdb9c40d2dadf7fc6b500afff1b84e61e7c"
 }

@@ -80,8 +80,45 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # Add them only when the input contains the corresponding current assignment;
     # historical/custom sources keep their own mapping. They never become Monaco
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
-    reassigned = {"菌ᴬ": "arke", '草ᴷᴬᴹ': 'kampanul', '草ᴾᶜ': 'patienc', '猴ᴳ': 'galag', '鱼ˢⱽ': 'salvelen', '木ᴷˢ': 'kvasi', '鸟ᴱ': 'emu', '草ᴴᴼ': 'hidrokarit', '虫ᴰ': 'demodeks', '草ᴹᴸ': 'mirabil', '兽ᴰ': 'dazipod', '木ᴷᴬˢ': 'kaskaril', '木ˢ': 'simarub', '木ᴾᴿ': 'pilokarp', '木ᴹᴵ': 'miroksil', '草ᴱᴵ': 'eki', '草ᶠᴵ': 'filant', '鸟ᴷᴿ': 'kuruk', '虫ᵀ': 'tipul', '草ᴴᴷ': 'helikoni', '草ᶠᴷ': 'fikari', '虫ᴳ': 'gordi', '草ᶻ': 'zigofil', '木ᴷᴬ': 'kalam', '木ᶠ': 'foradendr', '鸟ᴾᴺ': 'ptilonorink', '草ᴬᴿ': 'arum', '药ᴬ': 'anter', '草ˢˢ': 'sansevier', '草ᴹᴵ': 'miozot', '鱼ˢᴸ': 'sterled', '木ᴹᴱ': 'meli', '草ᶠ': 'floks', '兽ᴹ': 'marmoz', '鸟ᴷᵁ': 'kurl', '草ᴴᴱᴸ': 'helode', '草ᴾᴬ': 'paroniki', '鹿ᴮ': 'blastocer', '木ᴷᴱ': 'kenomel', '鱼ˢᴱ': 'seriol', '菌ᴸ': 'lecide', '木ᴬᴱ': 'aleu^rit', '菌ᴷ': 'kandid', '木ᴾᴬ': 'palisandr', '音ᶠ': 'fonet', '千ᴷ': 'kilo', '木ᴷᴸᴱ': 'klerodendr', '木ᴾᴷ': 'pirakant', '木ᴰ': 'duri', '虫ᶜ': 'cerkari', '木ᴴ': 'hikori', '草ᵀ': 'tam', '草ᴬᴹ': 'armeri', '女ᶠ': 'femin', '木ᴬᴺ': 'antiar', '草ᴴᴱ': 'hiperik', '悲ᵀ': 'tragik', '木ᴷᴬᴿ': 'karpen', '草ᴴᴬ': 'heliantem', '兽ᴼ': 'okapi', '声ᶠ': 'foni', '木ᴷᴾ': 'katalp', '菌ᴾ': 'parmeli', '兽ᴷ': 'koendu', '鸟ᴾᴿ': 'pronel', '兽ᴳ': 'genot', '代ᴾ': 'prokur', '兽ᴱ': 'ekidn', '木ᴬᵀ': 'alatern', '草ᴾᴵ': 'pulsatil', '生ᴮ': 'bi', '虫ᴼ': 'oksiur', '草ᴬᴱ': 'arenari', '心ᴾ': 'psik', '报ᵀ': 'telegram', '虫ᴹ': 'mant', '菌ᴿ': 'rokcel', '木ᴹᵀ': 'miristik', '草ᴸᴸ': 'lobeli', '兽ᴾ': 'procion'}
+    reassigned = {"鱼ᴬᴷ": "arkiteu^t", "菌ᴬ": "arke", '草ᴷᴬᴹ': 'kampanul', '草ᴾᶜ': 'patienc', '猴ᴳ': 'galag', '鱼ˢⱽ': 'salvelen', '木ᴷˢ': 'kvasi', '鸟ᴱ': 'emu', '草ᴴᴼ': 'hidrokarit', '虫ᴰ': 'demodeks', '草ᴹᴸ': 'mirabil', '兽ᴰ': 'dazipod', '木ᴷᴬˢ': 'kaskaril', '木ˢ': 'simarub', '木ᴾᴿ': 'pilokarp', '木ᴹᴵ': 'miroksil', '草ᴱᴵ': 'eki', '草ᶠᴵ': 'filant', '鸟ᴷᴿ': 'kuruk', '虫ᵀ': 'tipul', '草ᴴᴷ': 'helikoni', '草ᶠᴷ': 'fikari', '虫ᴳ': 'gordi', '草ᶻ': 'zigofil', '木ᴷᴬ': 'kalam', '木ᶠ': 'foradendr', '鸟ᴾᴺ': 'ptilonorink', '草ᴬᴿ': 'arum', '药ᴬ': 'anter', '草ˢˢ': 'sansevier', '草ᴹᴵ': 'miozot', '鱼ˢᴸ': 'sterled', '木ᴹᴱ': 'meli', '草ᶠ': 'floks', '兽ᴹ': 'marmoz', '鸟ᴷᵁ': 'kurl', '草ᴴᴱᴸ': 'helode', '草ᴾᴬ': 'paroniki', '鹿ᴮ': 'blastocer', '木ᴷᴱ': 'kenomel', '鱼ˢᴱ': 'seriol', '菌ᴸ': 'lecide', '木ᴬᴱ': 'aleu^rit', '菌ᴷ': 'kandid', '木ᴾᴬ': 'palisandr', '音ᶠ': 'fonet', '千ᴷ': 'kilo', '木ᴷᴸᴱ': 'klerodendr', '木ᴾᴷ': 'pirakant', '木ᴰ': 'duri', '虫ᶜ': 'cerkari', '木ᴴ': 'hikori', '草ᵀ': 'tam', '草ᴬᴹ': 'armeri', '女ᶠ': 'femin', '木ᴬᴺ': 'antiar', '草ᴴᴱ': 'hiperik', '悲ᵀ': 'tragik', '木ᴷᴬᴿ': 'karpen', '草ᴴᴬ': 'heliantem', '兽ᴼ': 'okapi', '声ᶠ': 'foni', '木ᴷᴾ': 'katalp', '菌ᴾ': 'parmeli', '兽ᴷ': 'koendu', '鸟ᴾᴿ': 'pronel', '兽ᴳ': 'genot', '代ᴾ': 'prokur', '兽ᴱ': 'ekidn', '木ᴬᵀ': 'alatern', '草ᴾᴵ': 'pulsatil', '生ᴮ': 'bi', '虫ᴼ': 'oksiur', '草ᴬᴱ': 'arenari', '心ᴾ': 'psik', '报ᵀ': 'telegram', '虫ᴹ': 'mant', '菌ᴿ': 'rokcel', '木ᴹᵀ': 'miristik', '草ᴸᴸ': 'lobeli', '兽ᴾ': 'procion'}
     aliases = (
+        ("arkiteu^t", "鱼ᴬᴷ", "贝ᴬᴿ", "20261229"),
+        ("micen", "茸ᴹ", "菌ᴹᴺ", "20261229"),
+        ("foliot", "茸ᶠ", "菌ᶠᴸ", "20261229"),
+        ("entolom", "茸ᴱ", "菌ᴱᴺ", "20261229"),
+        ("strofari", "茸ˢ", "菌ˢᵀ", "20261229"),
+        ("volvariel", "茸ⱽ", "菌ⱽᴸ", "20261229"),
+        ("hektar", "百ᴴ亩", "公顷", "20261229"),
+        ("hektar", "百ᴴ亩", "百亩ᴴ", "20261229"),
+        ("arkiteu^t", "鱼ᴬᴷ", "鱼ᴬᴿᴷ", "20261229"),
+        ("micen", "茸ᴹ", "茸ᴹᴺ", "20261229"),
+        ("foliot", "茸ᶠ", "茸ᶠᴸ", "20261229"),
+        ("entolom", "茸ᴱ", "茸ᴱᴺ", "20261229"),
+        ("strofari", "茸ˢ", "茸ˢᵀ", "20261229"),
+        ("volvariel", "茸ⱽ", "茸ⱽᴸ", "20261229"),
+        ("bakteriofag", "菌ᴮ吞ᶠᴳ", "菌ᴮ吞", "20261229"),
+        ("fagocit", "吞ᶠᴳ胞ᶜᴵ", "吞胞ᶜᴵ", "20261229"),
+        ("antropofag", "人ᴬ吞ᶠᴳ", "人ᴬ吞", "20261229"),
+        ("makrofag", "宏ᴹ吞ᶠᴳ", "宏ᴹ吞", "20261229"),
+        ("fototipi", "拍型i", "拍型ᶠᴵ", "20261229"),
+        ("elektrotipi", "电型i", "电型ᴱᴵ", "20261229"),
+        ("hektar", "百ᴴ亩", "百亩", "20261229"),
+        ("anuri", "无ᴬ尿ᵁᴿ", "无ᴬ尿", "20261229"),
+        ("albuminuri", "白蛋白尿ᵁᴿ", "白蛋白尿", "20261229"),
+        ("azoturi", "氮ᴬ尿ᵁᴿ", "氮ᴬ尿", "20261229"),
+        ("fosfaturi", "磷盐ᴬ尿ᵁᴿ", "磷盐ᴬ尿", "20261229"),
+        ("glukuri", "糖ᴳᴸ尿ᵁᴿ", "糖ᴳᴸ尿", "20261229"),
+        ("glukozuri", "糖ᴳ尿ᵁᴿ", "糖ᴳ尿", "20261229"),
+        ("mirmekofag", "蚁吞ᶠᴳ", "蚁吞", "20261229"),
+        ("anatomi", "剖i", "剖ᴬᴵ", "20261229"),
+        ("demagogi", "煽动i", "煽动ᴰᴵ", "20261229"),
+        ("difeomorfi", "微分同胚i", "微分同胚ᴰᴵ", "20261229"),
+        ("filozofi", "哲i", "哲ᶠᴵ", "20261229"),
+        ("homoteti", "位似i", "位似ᴴᴵ", "20261229"),
+        ("homotopi", "同伦i", "同伦ᴴᴵ", "20261229"),
+        ("kirurgi", "外科i", "外科ᴷᴵ", "20261229"),
+        ("pedagogi", "教ᴾi", "教ᴾᴵ", "20261229"),
+        ("neu^rokirurgi", "神经ᴺᵁ̆外科i", "神经ᴺᵁ̆外科", "20261229"),
         ("ilumin", "照", "照ᴵ", "20261229"),
         ("neornit", "新ᴺᴱ鸟ᴼ", "新鸟ᴼ", "20261229"),
         ("ditionat", "二ᴰᴵ硫ᵀ", "二硫", "20261229"),
@@ -1057,6 +1094,20 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
         raise ValueError("Unexpected owner of the trigonometry spelling")
     rows.append({"kanji": "三角o计ᴹᵀ", "esperanto": "trigonometri", "priority": 0,
                  "source_root": "trigonometri", "source_line": "learner-form:20261229"})
+    # Restore complete learner forms only. Single characters keep their normal readings.
+    for key, reading, anchor, required in (
+        ("菌ᴮo吞", "bakteriofag", "菌ᴮ吞ᶠᴳ", "bakteriofag"),
+        ("吞o胞ᶜᴵ", "fagocit", "吞ᶠᴳ胞ᶜᴵ", "fagocit"),
+        ("人ᴬo吞", "antropofag", "人ᴬ吞ᶠᴳ", "antropofag"),
+        ("aceton尿", "acetonuri", "尿ᵁᴿ", "ur"),
+        ("aceton尿ᵁᴿ", "acetonuri", "尿ᵁᴿ", "ur"),
+        ("hemoglobin尿", "hemoglobinuri", "尿ᵁᴿ", "ur"),
+        ("hemoglobin尿ᵁᴿ", "hemoglobinuri", "尿ᵁᴿ", "ur"),
+    ):
+        if owners.get(anchor, {}).get("esperanto") != required or key in owners:
+            raise ValueError(f"Unexpected owner of {key} or its component {anchor}")
+        rows.append({"kanji": key, "esperanto": reading, "priority": 0,
+                     "source_root": reading, "source_line": "learner-form:20261229-fag"})
     # Chemical in is word-specific. Never expose 碱ᴵ as a standalone suffix.
     for key, owner in (("麻黄", "efedr"), ("麻黄碱", "efedrin"), ("伪ᴾ", "pseŭdo"), ("女", "in")):
         if key not in owners or owners[key]["esperanto"] != owner:
