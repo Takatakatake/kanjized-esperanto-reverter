@@ -71,8 +71,17 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
     assert len(current) == source['current_csv_count']
     ordinary_keys = {row['kanji'] for row in ordinary}
     extra = [row for row in current if row['kanji'] not in ordinary_keys]
-    assert len(ordinary) + len(extra) == len(current)
-    extra = without_learner_rows(extra)
+    # The independent root is listed in Monaco. Only the bundled reverse
+    # dictionary leaves 三角 to the productive tri + angul reading.
+    current_keys = {row['kanji'] for row in current}
+    omitted = [row for row in ordinary if row['kanji'] not in current_keys]
+    assert [(row['kanji'], row['source_root'], row['esperanto']) for row in omitted] == [
+        ('三角', 'trigon', 'trigon')
+    ]
+    assert len(ordinary) - len(omitted) + len(extra) == len(current)
+    linked = [row for row in extra if row['source_line'] == 'learner-form:20261229']
+    assert [(row['kanji'], row['esperanto']) for row in linked] == [('三角o计ᴹᵀ', 'trigonometri')]
+    extra = without_learner_rows([row for row in extra if row not in linked])
     assert len(extra) == 11
     chemical_forms = [row for row in extra if row['source_line'] == 'learner-form:20261216']
     assert len(chemical_forms) == 2
