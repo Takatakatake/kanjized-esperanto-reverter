@@ -20,7 +20,7 @@ granulocitemi,粒ᴳᴺ胞ᶜᴵ血ᴱ,0,granulocitemi,10402
 otoskopi,耳ᴼᵀ镜ˢᴷᴼᴵ,0,otoskopi,reverse-alias:20261228
 kromolitografi,色ᴷᴹ石ᴸᵀ志ᴳ,0,kromolitografi,9527
 trigonometri,三角ᵀᴿ测ᴹᵀ,0,trigonometri,reverse-alias:20261216
-trigonometri,三角ᵀᴿ计ᴹᵀ,0,trigonometri,7354
+trigonometri,三角ᵀᴿ计ᴹᵀ,0,trigonometri,reverse-alias:20261229
 diazotat,二ᴰᴵ氮ᴬ盐ᴬ,0,diazotat,9002
 diklorid,二ᴰᴵ氯化ᴵᴰ,0,diklorid,9005
 dimetoksi,二ᴰᴵ甲ᴹᴱ氧,0,dimetoksi,10427
@@ -92,6 +92,7 @@ ezofagoskopi,食管镜ˢᴷᴱᴵ,0,ezofagoskopi,reverse-alias:20261228
 medolopati,髓ᴹᴰ病ᴾᴹᴼ,0,medolopati,9600
 iĥtiopterig,鱼ᴵᴴ̂翅ᴾᴳ,0,ih^tiopterig,10434
 butilhidroksi,丁基ᴵ水ᴴ氧,0,butilhidroksi,10423
+trigonometri,三角o计ᴹᵀ,0,trigonometri,learner-form:20261229
 mezolitik,中o石ᴸᵀ纪,0,mezolitik,reverse-alias:20261214
 mezolitik,中石ᴸᵀ学ᴵ,0,mezolitik,reverse-alias:20261214
 bimetalism,二ᴮ金ᴹ主义,0,bimetalism,8901
@@ -279,6 +280,7 @@ iktiopterig,鱼ᴵᴷ翅ᴾᴳ,0,iktiopterig,10435
 kuriterapi,kuri疗,0,kuriterapi,9544
 butilhidroksi,丁基水ᴴ氧,0,butilhidroksi,reverse-alias:20261228
 deltoid,三角洲似ᴼ,0,deltoid,reverse-alias:20261218
+trigonometri,三角计ᴹᵀ,0,trigonometri,7354
 superpozici,上ˢᴾ位ᴾ,0,superpozici,10077
 agnostikism,不可知主义,0,agnostikism,10376
 sterilizator,不育化具ᴬ,0,sterilizator,10055
@@ -300,6 +302,7 @@ dimorf,二ᴰᴵ形ᴹ,0,dimorf,10242
 diod,二ᴰᴵ极管,0,diod,8160
 dioksid,二ᴰᴵ氧化,0,dioksid,10243
 diazot,二ᴰᴵ氮ᴬ,0,diazot,9001
+ditionat,二ᴰᴵ硫ᵀ,0,ditionat,9022
 dipterokarp,二ᴰᴵ翅果,0,dipterokarp,614
 disakarid,二ᴰᴵ蔗子,0,disakarid,9017
 dimer,二ᴰᴵ链节,0,dimer,9010
@@ -408,6 +411,7 @@ laringoskopi,喉ᴸ镜ˢᴷ,0,laringoskopi,9550
 askomikot,囊ᴬ菌ᴹᴵ,0,askomikot,8850
 askomicet,囊ᴬ菌ᴹᶜ,0,askomicet,8849
 divertikulektomi,囊室除ᴱᴷ,0,divertikulektomi,9024
+tetrationat,四ᵀᴬ硫ᵀ,0,tetrationat,10132
 tetramer,四ᵀᴬ链节,0,tetramer,10131
 etiologi,因ᴱ学ᴸᴳ,0,etiologi,9115
 perikard,围ᴾ心ᴷᴬ,0,perikard,9831
@@ -895,7 +899,7 @@ trisom,三体ˢᴹ,0,trisom,10164
 trilobit,三叶ᴸ受,0,trilobit,reverse-alias:20261213
 trilobit,三叶ᴸ虫,0,trilobit,10161
 trikromi,三色ᴷᴵ,0,trikromi,6500
-trigon,三角ᵀᴿ,0,trigon,7355
+trigon,三角ᵀᴿ,0,trigon,reverse-alias:20261229
 deltoid,三角似ᴼ,0,deltoid,8977
 aŭtokrati,专制ᴬᴵ,0,au^tokrati,7143
 orientalist,东ᴼᴸ家,0,orientalist,9751
@@ -1874,6 +1878,9 @@ reŭmatism,风湿主义,0,reu^matism,10338
 reŭmatolog,风湿学家,0,reu^matolog,9958
 ezofagit,食管炎ᵀ,0,ezofagit,9122
 cimbopogon,香茅ᶜᴹ,0,cimbopogon,2539
+hipopotam,马ᴴ河ᴾ,0,hipopotam,9351
+hipogrif,马ᴴ狮鹰,0,hipogrif,9347
+hipodrom,马ᴴ道ᴰ,0,hipodrom,9343
 faeton,马车ᶠᵀ,0,faeton,7479
 ekzorciz,驱魔ᴱᶻ,0,ekzorciz,7080
 empirist,验ᴱᴾ家,0,empirist,9067
@@ -2666,6 +2673,7 @@ anuri,无ᴬ尿,0,anuri,8815
 atoni,无ᴬ张,0,atoni,8862
 apati,无ᴬ情,0,apati,10229
 anoksi,无ᴬ氧,0,anoksi,8790
+aneroid,无ᴬ液,0,aneroid,8179
 nihil,无ᴺᴴ,0,nihil,78
 senestez,无感ᴱ,0,senestez,10224
 anarkist,无政家,0,anarkist,8780
@@ -4532,9 +4540,10 @@ paĉul,香草ᴾ,0,pac^ul,7631
 rosmaren,香草ᴿ,0,rosmaren,7634
 latir,香豌豆,0,latir,reverse-alias:20261213
 ekvizet,马ᴱ尾,0,ekvizet,7610
-hipopotam,马河ᴾ,0,hipopotam,9351
-hipogrif,马狮鹰,0,hipogrif,9347
-hipodrom,马道ᴰ,0,hipodrom,9343
+hipokaŝtan,马ᴴ栗,0,hipokas^tan,9348
+hipopotam,马河ᴾ,0,hipopotam,reverse-alias:20261229
+hipogrif,马狮鹰,0,hipogrif,reverse-alias:20261229
+hipodrom,马道ᴰ,0,hipodrom,reverse-alias:20261229
 boac,驯鹿ᴮ,0,boac,4978
 karibu,驯鹿ᴷ,0,karibu,1480
 replik,驳ᴿᴾ,0,replik,5180
@@ -4982,7 +4991,7 @@ event,事ᴱ,0,event,691
 fakt,事ᶠ,0,fakt,690
 dut,二度,0,dut,7174
 februar,二月,0,februar,643
-ditionat,二硫,0,ditionat,9022
+ditionat,二硫,0,ditionat,reverse-alias:20261229
 dikro,二色,0,dikro,reverse-alias:20261228
 binar,二进,0,binar,8189
 duet,二重,0,duet,7811
@@ -5741,7 +5750,7 @@ folikl,囊ᶠ,0,folikl,5976
 divertikul,囊室,0,divertikul,8196
 kist,囊肿,0,kist,7297
 april,四月,0,april,284
-tetrationat,四硫,0,tetrationat,10132
+tetrationat,四硫,0,tetrationat,reverse-alias:20261229
 kvartet,四重,0,kvartet,8056
 raŭnd,回合,0,rau^nd,8671
 askarid,回虫,0,askarid,7473
@@ -6578,7 +6587,7 @@ aplanat,无差,0,aplanat,7122
 anark,无政,0,anark,6738
 neniam,无时,0,neniam,6
 neniel,无样,0,neniel,10
-aneroid,无液,0,aneroid,8179
+aneroid,无液,0,aneroid,reverse-alias:20261229
 azo,无生,0,azo,8194
 impertinent,无礼,0,impertinent,6534
 inocent,无罪,0,inocent,8279
@@ -9016,7 +9025,7 @@ kulan,马ᴷ,0,kulan,reverse-alias:20261206
 mul,马ᴹ,0,mul,1975
 onagr,马ᴼ,0,onagr,1977
 karaben,马枪,0,karaben,7889
-hipokaŝtan,马栗,0,hipokas^tan,9348
+hipokaŝtan,马栗,0,hipokas^tan,reverse-alias:20261229
 polo,马球,0,polo,8115
 fiakr,马车,0,fiakr,7478
 maneĝ,驯马,0,maneg^,8283

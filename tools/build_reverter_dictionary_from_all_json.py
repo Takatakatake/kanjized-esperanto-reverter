@@ -82,6 +82,15 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     reassigned = {"菌ᴬ": "arke", '草ᴷᴬᴹ': 'kampanul', '草ᴾᶜ': 'patienc', '猴ᴳ': 'galag', '鱼ˢⱽ': 'salvelen', '木ᴷˢ': 'kvasi', '鸟ᴱ': 'emu', '草ᴴᴼ': 'hidrokarit', '虫ᴰ': 'demodeks', '草ᴹᴸ': 'mirabil', '兽ᴰ': 'dazipod', '木ᴷᴬˢ': 'kaskaril', '木ˢ': 'simarub', '木ᴾᴿ': 'pilokarp', '木ᴹᴵ': 'miroksil', '草ᴱᴵ': 'eki', '草ᶠᴵ': 'filant', '鸟ᴷᴿ': 'kuruk', '虫ᵀ': 'tipul', '草ᴴᴷ': 'helikoni', '草ᶠᴷ': 'fikari', '虫ᴳ': 'gordi', '草ᶻ': 'zigofil', '木ᴷᴬ': 'kalam', '木ᶠ': 'foradendr', '鸟ᴾᴺ': 'ptilonorink', '草ᴬᴿ': 'arum', '药ᴬ': 'anter', '草ˢˢ': 'sansevier', '草ᴹᴵ': 'miozot', '鱼ˢᴸ': 'sterled', '木ᴹᴱ': 'meli', '草ᶠ': 'floks', '兽ᴹ': 'marmoz', '鸟ᴷᵁ': 'kurl', '草ᴴᴱᴸ': 'helode', '草ᴾᴬ': 'paroniki', '鹿ᴮ': 'blastocer', '木ᴷᴱ': 'kenomel', '鱼ˢᴱ': 'seriol', '菌ᴸ': 'lecide', '木ᴬᴱ': 'aleu^rit', '菌ᴷ': 'kandid', '木ᴾᴬ': 'palisandr', '音ᶠ': 'fonet', '千ᴷ': 'kilo', '木ᴷᴸᴱ': 'klerodendr', '木ᴾᴷ': 'pirakant', '木ᴰ': 'duri', '虫ᶜ': 'cerkari', '木ᴴ': 'hikori', '草ᵀ': 'tam', '草ᴬᴹ': 'armeri', '女ᶠ': 'femin', '木ᴬᴺ': 'antiar', '草ᴴᴱ': 'hiperik', '悲ᵀ': 'tragik', '木ᴷᴬᴿ': 'karpen', '草ᴴᴬ': 'heliantem', '兽ᴼ': 'okapi', '声ᶠ': 'foni', '木ᴷᴾ': 'katalp', '菌ᴾ': 'parmeli', '兽ᴷ': 'koendu', '鸟ᴾᴿ': 'pronel', '兽ᴳ': 'genot', '代ᴾ': 'prokur', '兽ᴱ': 'ekidn', '木ᴬᵀ': 'alatern', '草ᴾᴵ': 'pulsatil', '生ᴮ': 'bi', '虫ᴼ': 'oksiur', '草ᴬᴱ': 'arenari', '心ᴾ': 'psik', '报ᵀ': 'telegram', '虫ᴹ': 'mant', '菌ᴿ': 'rokcel', '木ᴹᵀ': 'miristik', '草ᴸᴸ': 'lobeli', '兽ᴾ': 'procion'}
     aliases = (
+        ("ditionat", "二ᴰᴵ硫ᵀ", "二硫", "20261229"),
+        ("tetrationat", "四ᵀᴬ硫ᵀ", "四硫", "20261229"),
+        ("aneroid", "无ᴬ液", "无液", "20261229"),
+        ("hipodrom", "马ᴴ道ᴰ", "马道ᴰ", "20261229"),
+        ("hipogrif", "马ᴴ狮鹰", "马狮鹰", "20261229"),
+        ("hipokas^tan", "马ᴴ栗", "马栗", "20261229"),
+        ("hipopotam", "马ᴴ河ᴾ", "马河ᴾ", "20261229"),
+        ("trigon", "三角", "三角ᵀᴿ", "20261229"),
+        ("trigonometri", "三角计ᴹᵀ", "三角ᵀᴿ计ᴹᵀ", "20261229"),
         ("heliograf", "日ᴴ记ᴳ", "日光镜", "20261229"),
         ("heliografi", "日ᴴ志ᴳ", "日光信", "20261229"),
         ("mizantrop", "厌人ᴬ", "厌人", "20261229"),
@@ -798,6 +807,7 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
         ("metrologi", "计ᴹ学ᴸᴳ", "米学ᴸᴳ", "20261216"),
         ("izometr", "等ᴵ计ᴹ", "等ᴵ米", "20261216"),
         ("metri", "计ᴹᵀ", "测ᴹᵀ", "20261216"),
+        ("trigonometri", "三角计ᴹᵀ", "三角ᵀᴿ测ᴹᵀ", "20261216"),
         ("trigonometri", "三角ᵀᴿ计ᴹᵀ", "三角ᵀᴿ测ᴹᵀ", "20261216"),
         ("adaptometri", "适ᴬ计ᴹᵀ", "适ᴬ测ᴹᵀ", "20261216"),
         ("aerometri", "气计ᴹᵀ", "气测ᴹᵀ", "20261216"),
@@ -958,6 +968,8 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
     if senses.get("schema_version") != 1:
         raise ValueError("Unsupported explicit-sense assignment data")
     rows = rows_from_all_json(data)
+    # Keep the productive tri + angul reading of 三角 in the bundled inverse.
+    rows = [row for row in rows if not (row["kanji"] == "三角" and row["source_root"] == "trigon")]
     # Some normal learner forms retain a literal linking i from their decomposition.
     # Record only the spellings produced by the reviewed forward data in the bundled edition.
     owners = {row["kanji"]: row for row in rows}
@@ -1038,6 +1050,11 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
         raise ValueError("Unexpected owner of the acclimatization spelling")
     rows.append({"kanji": "a气候化", "esperanto": "aklimatiz", "priority": 0,
                  "source_root": "aklimatiz", "source_line": "learner-form:20261220"})
+    # Only the full learner spelling takes precedence over tri + angul.
+    if owners.get("三角计ᴹᵀ", {}).get("esperanto") != "trigonometri" or "三角o计ᴹᵀ" in owners:
+        raise ValueError("Unexpected owner of the trigonometry spelling")
+    rows.append({"kanji": "三角o计ᴹᵀ", "esperanto": "trigonometri", "priority": 0,
+                 "source_root": "trigonometri", "source_line": "learner-form:20261229"})
     # Chemical in is word-specific. Never expose 碱ᴵ as a standalone suffix.
     for key, owner in (("麻黄", "efedr"), ("麻黄碱", "efedrin"), ("伪ᴾ", "pseŭdo"), ("女", "in")):
         if key not in owners or owners[key]["esperanto"] != owner:

@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_hipo9 import before_hipo9
 import esperanto_converter as app
 
 PRIOR = {'日光信': {'esperanto': 'heliografi', 'kanji': '日光信', 'priority': '0', 'source_root': 'heliografi', 'source_line': '9280'}, '日光镜': {'esperanto': 'heliograf', 'kanji': '日光镜', 'priority': '0', 'source_root': 'heliograf', 'source_line': '9279'}, '黄昏鸟': {'esperanto': 'hesperornit', 'kanji': '黄昏鸟', 'priority': '0', 'source_root': 'hesperornit', 'source_line': '7863'}, '菌ᴬᴷ': {'esperanto': 'arke', 'kanji': '菌ᴬᴷ', 'priority': '1', 'source_root': 'arke', 'source_line': '175'}, '厌人': {'esperanto': 'mizantrop', 'kanji': '厌人', 'priority': '0', 'source_root': 'mizantrop', 'source_line': '8083'}, '异形': {'esperanto': 'alotrop', 'kanji': '异形', 'priority': '0', 'source_root': 'alotrop', 'source_line': '7402'}, '恐鸟': {'esperanto': 'dinornit', 'kanji': '恐鸟', 'priority': '0', 'source_root': 'dinornit', 'source_line': '8391'}, '菌ᴬ': {'esperanto': 'astre', 'kanji': '菌ᴬ', 'priority': '0', 'source_root': 'astre', 'source_line': 'reverse-alias:20261201'}, '隆鸟': {'esperanto': 'epiornit', 'kanji': '隆鸟', 'priority': '0', 'source_root': 'epiornit', 'source_line': '7988'}}
 NEW_KEYS = set(['厌人ᴬ', '异ᴬᴸ形', '恐鸟ᴼ', '日ᴴ志ᴳ', '日ᴴ记ᴳ', '隆鸟ᴼ', '黄昏鸟ᴼ'])
 
 def before_arke8(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_hipo9(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("u^", "ŭ") for r,x in reviewed["changes"].items()}
     owners["菌ᴬ"] = "arke"
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners
+    rows = before_hipo9(rows)
     assert len(rows) == len(expected) == 11422
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 
