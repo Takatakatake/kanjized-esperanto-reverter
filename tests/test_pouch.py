@@ -39,7 +39,7 @@ def before_pouch(rows):
 
 def test_complete_dictionary_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf8"))))
-    assert len(rows) == 11415
+    assert len(rows) == 11422
     prior = before_pouch(before_anti_bio(before_logi_eight(rows)))
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")

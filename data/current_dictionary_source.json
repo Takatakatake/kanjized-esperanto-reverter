@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "free114-20261229",
+  "revision": "arke8-20261229",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "3231a61b8c485e69d129e285e00ae3f229b865dd9197d55855d831ea27de8de5",
+  "monaco_all_sha256": "2b5542588339dcc7f5fb24e0f9a824fbe45f8f7e8bdb11741c7da708c81930a2",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "3089dedf490e76c82dd7ea91cf420155c6397feee4824e6626bc62711ec37428",
+  "canonical_sidecar_sha256": "3c8ee23ec827ef2593fa7690d9623887fe8434c24d436babecc68b344ac95684",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -3532,10 +3532,38 @@
     "piore": {
       "old": "脓漏",
       "current": "脓ᴾᴵ漏"
+    },
+    "heliograf": {
+      "old": "日光镜",
+      "current": "日ᴴ记ᴳ"
+    },
+    "heliografi": {
+      "old": "日光信",
+      "current": "日ᴴ志ᴳ"
+    },
+    "mizantrop": {
+      "old": "厌人",
+      "current": "厌人ᴬ"
+    },
+    "dinornit": {
+      "old": "恐鸟",
+      "current": "恐鸟ᴼ"
+    },
+    "epiornit": {
+      "old": "隆鸟",
+      "current": "隆鸟ᴼ"
+    },
+    "hesperornit": {
+      "old": "黄昏鸟",
+      "current": "黄昏鸟ᴼ"
+    },
+    "alotrop": {
+      "old": "异形",
+      "current": "异ᴬᴸ形"
     }
   },
-  "current_csv_sha256": "e64f181035a7d82e43cb1618f86636d71a0f6a38d31599732441b403d52e6835",
-  "current_snippet_csv_sha256": "a451c36164399bd757129ceff677642f47166d9f29f637e7e06969dbf8c459a0",
+  "current_csv_sha256": "98858ad918ec40bc6c764d0f080df2153813702dc342fe155976a18ecac67879",
+  "current_snippet_csv_sha256": "8888d7aa216928f06eb461e68f40d5a765564cc3df63fe056fcac7b2b0cfd1e5",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -3731,7 +3759,6 @@
     "菌ᴹᴸ": "meruli",
     "菌ᴷᴿ": "kortici",
     "菌ᴬᴿ": "armilari",
-    "菌ᴬ": "astre",
     "菌ᴮⱽ": "boviste",
     "菌ᴱᴺ": "entolom",
     "菌ᶠᵀ": "fistulin",
@@ -4292,13 +4319,21 @@
     "厚皮": "pakiderm",
     "腔肠": "celenter",
     "脓漏": "piore",
-    "软玉ᴺ": "nefrit"
+    "软玉ᴺ": "nefrit",
+    "日光镜": "heliograf",
+    "日光信": "heliografi",
+    "厌人": "mizantrop",
+    "恐鸟": "dinornit",
+    "隆鸟": "epiornit",
+    "黄昏鸟": "hesperornit",
+    "异形": "alotrop",
+    "菌ᴬᴷ": "arke"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11415,
+  "current_csv_count": 11422,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -4555,7 +4590,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "5bd34092092348cce35cd315e858886f3dfc660f",
+  "canonical_source_commit": "1a736fcd3a99f2d7c93691da584b60b2323240b9",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -5067,6 +5102,11 @@
       "current": "procion",
       "legacy": "pudu",
       "previous": "pudu"
+    },
+    "菌ᴬ": {
+      "current": "arke",
+      "legacy": "astre",
+      "previous": "astre"
     }
   },
   "ortografi_seven_manifest": "data/ortografi_seven_20261220.json",
@@ -5110,5 +5150,7 @@
   "lens17_manifest": "data/lens17_20261228.json",
   "lens17_manifest_sha256": "ce58fbca0120d80ea261aeb7dcb63691d0a847cab4edc145551198cad8ac8062",
   "free114_manifest": "data/free114_20261229.json",
-  "free114_manifest_sha256": "cfb3113e625494e2018d4aa64bc55695e181eef91f71ea6b2c1e2bb6e5b95db2"
+  "free114_manifest_sha256": "cfb3113e625494e2018d4aa64bc55695e181eef91f71ea6b2c1e2bb6e5b95db2",
+  "arke8_manifest": "data/arke8_20261229.json",
+  "arke8_manifest_sha256": "89ed4f70229187f181854a54759e9b7c2351e90162b106df1bcca0c40c0faa98"
 }

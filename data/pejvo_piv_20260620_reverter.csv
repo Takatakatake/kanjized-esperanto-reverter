@@ -1152,6 +1152,7 @@ aneksit,并ᴬ炎ᵀ,0,aneksit,8781
 paralelogram,并图ᴳᴹ,0,paralelogram,9811
 arkitektur,建筑ᴬᴿ,0,arkitektur,6876
 arĥitektur,建筑ᴬᵀ,0,arh^itektur,6878
+alotrop,异ᴬᴸ形,0,alotrop,7402
 heterozigot,异ᴴ合子,0,heterozigot,9300
 heterogen,异ᴴ生ᴳ,0,heterogen,10269
 heterogamet,异ᴴ配子,0,heterogamet,9297
@@ -1242,6 +1243,8 @@ anarki,无政ᴬᴵ,0,anarki,6739
 anarkism,无政主义,0,anarkism,8779
 heliogravur,日ᴴ刻ᴳ,0,heliogravur,9281
 heliotrop,日ᴴ向ᵀ,0,heliotrop,10267
+heliografi,日ᴴ志ᴳ,0,heliografi,9280
+heliograf,日ᴴ记ᴳ,0,heliograf,9279
 kronometr,时ᴷ计ᴹ,0,kronometr,10298
 kronograf,时ᴷ记ᴳ,0,kronograf,9529
 astronomi,星ᴬ学ᴺ,0,astronomi,4480
@@ -1904,6 +1907,7 @@ ptilonorink,鸟ᴾᵀᴵ,0,ptilonorink,reverse-alias:20261229
 kasuar,鹤鸵ᴷˢ,0,kasuar,8492
 maltoz,麦芽糖ᴼ,0,maltoz,10385
 efedrin,麻黄碱ᴵ,0,efedrin,learner-form:20261216
+hesperornit,黄昏鸟ᴼ,0,hesperornit,7863
 buterometr,黄油计ᴹ,0,buterometr,8933
 melanemi,黑ᴹ血ᴱ,0,melanemi,9610
 timpanit,鼓室炎ᵀ,0,timpanit,10134
@@ -2235,6 +2239,7 @@ ovol,卵ᴼᴸ,0,ovol,2749
 ovogenez,卵源ᴳ,0,ovogenez,9793
 presuriz,压ᴾˢ,0,presuriz,1310
 preg,压ᴾᴳ,0,preg,1309
+mizantrop,厌人ᴬ,0,mizantrop,8083
 centimetr,厘ᶜᴹ,0,centimetr,reverse-alias:20261129
 semperviv,厚叶ˢ,0,semperviv,8447
 pakiderm,厚皮ᴰ,0,pakiderm,1451
@@ -2557,6 +2562,7 @@ kolerik,怒ᴷᴷ,0,kolerik,1741
 fob,怕ᶠᴼ,0,fob,1359
 impotent,性无能,0,impotent,8180
 ĝeneral,总ᴳ̂,0,ĝeneral,2831
+dinornit,恐鸟ᴼ,0,dinornit,8391
 spirator,息具ᴬ,0,spirator,10397
 spirometr,息计ᴹ,0,spirometr,10040
 malign,恶ᴹᴳ,0,malign,5756
@@ -2670,9 +2676,9 @@ dimanĉ,日ᴰᴹ,0,dimanĉ,360
 heliocentr,日ᴴ央,0,heliocentr,9278
 heliostat,日ᴴ态,0,heliostat,9283
 helioterapi,日ᴴ疗,0,helioterapi,9284
-heliografi,日光信,0,heliografi,9280
+heliografi,日光信,0,heliografi,reverse-alias:20261229
 koron,日光环,0,koron,7923
-heliograf,日光镜,0,heliograf,9279
+heliograf,日光镜,0,heliograf,reverse-alias:20261229
 preskript,时效ᴾ,0,preskript,7371
 stupor,昏ˢᵀ,0,stupor,4410
 komat,昏ᴷᴹ,0,komat,4409
@@ -4465,6 +4471,7 @@ prior,院长ᴾ,0,prior,6792
 ektomi,除ᴱᴷ,0,ektomi,3659
 elimin,除ᴱᴸ,0,elimin,3660
 meteorism,陨主义,0,meteorism,reverse-alias:20261219
+epiornit,隆鸟ᴼ,0,epiornit,7988
 segregaci,隔ˢᴳ,0,segregaci,5699
 separ,隔ˢᴿ,0,separ,5695
 separat,隔ˢᵀ,0,separat,5698
@@ -4774,7 +4781,7 @@ narkotik,麻ᴺᴷ,0,narkotik,6519
 narkoz,麻ᴺᶻ,0,narkoz,6520
 efedrin,麻黄碱,0,efedrin,7890
 flavin,黄ᶠᴺ,0,flavin,2170
-hesperornit,黄昏鸟,0,hesperornit,7863
+hesperornit,黄昏鸟,0,hesperornit,reverse-alias:20261229
 buterat,黄油被,0,buterat,8932
 pirit,黄铁矿,0,pirit,7955
 tombak,黄铜ᵀ,0,tombak,5863
@@ -4870,7 +4877,7 @@ er,纪ᴱᴿ,1,er,182
 ot,耳ᴼᵀ,1,ot,69
 cit,胞ᶜᴵ,1,cit,45
 kromi,色ᴷᴵ,1,kromi,94
-arke,菌ᴬᴷ,1,arke,175
+arke,菌ᴬᴷ,1,arke,reverse-alias:20261229
 kok,菌ᴷᴷ,1,kok,39
 leandr,虾ᴸᴱ,1,Leandr,5832
 skiz,裂ˢᶻ,1,skiz,89
@@ -5540,7 +5547,7 @@ gofr,压花,0,gofr,7839
 manometr,压计,0,manometr,reverse-alias:20261219
 abomen,厌ᴬ,0,abomen,3937
 hat,厌ᴴ,0,hat,3938
-mizantrop,厌人,0,mizantrop,8083
+mizantrop,厌人,0,mizantrop,reverse-alias:20261229
 mizogin,厌女,0,mizogin,7602
 klozet,厕ᴷ,0,klozet,8200
 centiar,厘亩,0,centiar,6055
@@ -6180,7 +6187,7 @@ hetero,异ᴴ,0,hetero,1680
 pagan,异ᴾ,0,pagan,1681
 izopropil,异丙,0,izopropil,reverse-alias:20261206
 ektopi,异位,0,ektopi,7356
-alotrop,异形,0,alotrop,7402
+alotrop,异形,0,alotrop,reverse-alias:20261229
 izomer,异构,0,izomer,7056
 herez,异端,0,herez,6599
 kontest,异议,0,kontest,5850
@@ -6281,7 +6288,7 @@ poltron,怯ᴾ,0,poltron,7949
 total,总ᵀ,0,total,2832
 involukr,总苞,0,involukr,7974
 partitur,总谱,0,partitur,8665
-dinornit,恐鸟,0,dinornit,8391
+dinornit,恐鸟,0,dinornit,reverse-alias:20261229
 dinosaŭr,恐龙,0,dinosau^r,7975
 permanent,恒ᴾ,0,permanent,3071
 polip,息肉,0,polip,7617
@@ -8153,7 +8160,6 @@ verbesin,菊ⱽ,0,verbesin,5104
 amonit,菊石,0,amonit,8112
 topinambur,菊芋,0,topinambur,5108
 serpul,菌ˢ,0,serpul,5528
-astre,菌ᴬ,0,astre,reverse-alias:20261201
 bakteri,菌ᴮ,0,bakteri,5485
 eci,菌ᴱ,0,eci,5495
 geastr,菌ᴳ,0,geastr,reverse-alias:20261201
@@ -8863,7 +8869,7 @@ bolid,陨ᴮ,0,bolid,6235
 fajenc,陶土,0,fajenc,5762
 ostrak,陶片,0,ostrak,8315
 protuberanc,隆ᴾ,0,protuberanc,5397
-epiornit,隆鸟,0,epiornit,7988
+epiornit,隆鸟,0,epiornit,reverse-alias:20261229
 ataŝe,随员,0,atas^e,7859
 stokast,随机,0,stokast,7375
 anakoret,隐ᴬ,0,anakoret,6623
@@ -9294,6 +9300,7 @@ glos,舌ᴳ,1,glos,80
 tang,舞ᵀ,1,tang,179
 spat,苞ˢ,1,spat,162
 sakr,荐ˢ,1,sakr,145
+arke,菌ᴬ,1,arke,175
 metr,计ᴹ,1,metr,109
 log,诱ᴸ,1,log,13
 piĉ,调ᴾ,1,pic^,173
