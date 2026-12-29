@@ -7,6 +7,7 @@ from test_but_simpati import before_but_simpati
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
+from test_free114 import reviewed
 import esperanto_converter as app
 
 
@@ -48,14 +49,14 @@ def before_pod_optics(rows):
 
 def test_fourteen_changes_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11379
+    assert len(rows) == 11415
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_pod_optics(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "015bdcb84d1ed548902eef22903263927d34cc6fb2b932cf6fb28fba359f01d3"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "lens17-20261228"
+    assert meta["revision"] == "free114-20261229"
     raw = (app.ROOT / meta["pod_optics_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["pod_optics_manifest_sha256"]
     manifest = json.loads(raw)
@@ -75,15 +76,15 @@ def test_editions_and_all_exported_dictionary_formats():
             for ending in ("", "o", "oj", "on", "ojn", "a", "aj", "an", "ajn", "e", "i", "as", "is", "os", "us", "u", "ita"):
                 for root, old, new in POD_OPTICS_CASES:
                     reading = to_unicode_esperanto_root(root) + ending
-                    assert convert(old + ending, mapping) == reading
+                    assert convert(old + ending, mapping) == reviewed(sid, old + ending, reading)
                     if sid == CURRENT:
-                        assert convert(new + ending, mapping) == reading
+                        assert convert(new + ending, mapping) == reviewed(sid, new + ending, reading)
 
 
             for ending in ("o", "on", "oj", "ojn"):
                 assert convert("木ᴰᵀ科ᴬ" + ending, mapping) == "dipterokarpac" + ending
-                assert convert("草ᵀa 胶ᴳᴹ" + ending, mapping) == "traganta gum" + ending
-                assert convert("木ᴷᴾ" + ending, mapping) == "kopaiv" + ending
+                assert convert("草ᵀa 胶ᴳᴹ" + ending, mapping) == ("tama gum" if sid == CURRENT else "traganta gum") + ending
+                assert convert("木ᴷᴾ" + ending, mapping) == ("katalp" if sid == CURRENT else "kopaiv") + ending
                 if sid == CURRENT:
                     assert convert("二ᴰᴵ翅果科ᴬ" + ending, mapping) == "dipterokarpac" + ending
                     assert convert("胶ᵀa 胶ᴳᴹ" + ending, mapping) == "traganta gum" + ending
@@ -92,7 +93,7 @@ def test_editions_and_all_exported_dictionary_formats():
                                           ("翅果", "pterfrukt"), ("二ᴰᴵ翅果", "dipterfrukt")):
                         assert convert(body + ending, mapping) == reading + ending
             if sid == CURRENT:
-                assert convert("木ᴷᴾo 木ᴷᴼᴾo 豆ᴷᴾo 脂ᴷⱽo", mapping) == "kopaivo kopaifero kopaifero kopaivo"
+                assert convert("木ᴷᴾo 木ᴷᴼᴾo 豆ᴷᴾo 脂ᴷⱽo", mapping) == "katalpo kopaifero kopaifero kopaivo"
                 assert convert("豆ᴷᴾᴶo 胶ᵀᵀo", mapping) == "豆ᴷᴾᴶo 胶ᵀᵀo"
 
 

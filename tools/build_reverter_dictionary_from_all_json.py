@@ -80,7 +80,109 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # Add them only when the input contains the corresponding current assignment;
     # historical/custom sources keep their own mapping. They never become Monaco
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
+    reassigned = {'草ᴷᴬᴹ': 'kampanul', '草ᴾᶜ': 'patienc', '猴ᴳ': 'galag', '鱼ˢⱽ': 'salvelen', '木ᴷˢ': 'kvasi', '鸟ᴱ': 'emu', '草ᴴᴼ': 'hidrokarit', '虫ᴰ': 'demodeks', '草ᴹᴸ': 'mirabil', '兽ᴰ': 'dazipod', '木ᴷᴬˢ': 'kaskaril', '木ˢ': 'simarub', '木ᴾᴿ': 'pilokarp', '木ᴹᴵ': 'miroksil', '草ᴱᴵ': 'eki', '草ᶠᴵ': 'filant', '鸟ᴷᴿ': 'kuruk', '虫ᵀ': 'tipul', '草ᴴᴷ': 'helikoni', '草ᶠᴷ': 'fikari', '虫ᴳ': 'gordi', '草ᶻ': 'zigofil', '木ᴷᴬ': 'kalam', '木ᶠ': 'foradendr', '鸟ᴾᴺ': 'ptilonorink', '草ᴬᴿ': 'arum', '药ᴬ': 'anter', '草ˢˢ': 'sansevier', '草ᴹᴵ': 'miozot', '鱼ˢᴸ': 'sterled', '木ᴹᴱ': 'meli', '草ᶠ': 'floks', '兽ᴹ': 'marmoz', '鸟ᴷᵁ': 'kurl', '草ᴴᴱᴸ': 'helode', '草ᴾᴬ': 'paroniki', '鹿ᴮ': 'blastocer', '木ᴷᴱ': 'kenomel', '鱼ˢᴱ': 'seriol', '菌ᴸ': 'lecide', '木ᴬᴱ': 'aleu^rit', '菌ᴷ': 'kandid', '木ᴾᴬ': 'palisandr', '音ᶠ': 'fonet', '千ᴷ': 'kilo', '木ᴷᴸᴱ': 'klerodendr', '木ᴾᴷ': 'pirakant', '木ᴰ': 'duri', '虫ᶜ': 'cerkari', '木ᴴ': 'hikori', '草ᵀ': 'tam', '草ᴬᴹ': 'armeri', '女ᶠ': 'femin', '木ᴬᴺ': 'antiar', '草ᴴᴱ': 'hiperik', '悲ᵀ': 'tragik', '木ᴷᴬᴿ': 'karpen', '草ᴴᴬ': 'heliantem', '兽ᴼ': 'okapi', '声ᶠ': 'foni', '木ᴷᴾ': 'katalp', '菌ᴾ': 'parmeli', '兽ᴷ': 'koendu', '鸟ᴾᴿ': 'pronel', '兽ᴳ': 'genot', '代ᴾ': 'prokur', '兽ᴱ': 'ekidn', '木ᴬᵀ': 'alatern', '草ᴾᴵ': 'pulsatil', '生ᴮ': 'bi', '虫ᴼ': 'oksiur', '草ᴬᴱ': 'arenari', '心ᴾ': 'psik', '报ᵀ': 'telegram', '虫ᴹ': 'mant', '菌ᴿ': 'rokcel', '木ᴹᵀ': 'miristik', '草ᴸᴸ': 'lobeli', '兽ᴾ': 'procion'}
     aliases = (
+        ("kampanul", "草ᴷᴬᴹ", "草ᴷᴬᴹᴾ", "20261229"),
+        ("galag", "猴ᴳ", "猴ᴳᴸ", "20261229"),
+        ("emu", "鸟ᴱ", "鸟ᴱᴹ", "20261229"),
+        ("demodeks", "虫ᴰ", "虫ᴰᴹ", "20261229"),
+        ("dazipod", "兽ᴰ", "兽ᴰᶻ", "20261229"),
+        ("kaskaril", "木ᴷᴬˢ", "木ᴷᴬˢᴷ", "20261229"),
+        ("simarub", "木ˢ", "木ˢᴹ", "20261229"),
+        ("miroksil", "木ᴹᴵ", "木ᴹᴵᴿ", "20261229"),
+        ("eki", "草ᴱᴵ", "草ᴱᴷᴵ", "20261229"),
+        ("filant", "草ᶠᴵ", "草ᶠᴵᴸ", "20261229"),
+        ("tipul", "虫ᵀ", "虫ᵀᴾ", "20261229"),
+        ("gordi", "虫ᴳ", "虫ᴳᴿ", "20261229"),
+        ("zigofil", "草ᶻ", "草ᶻᴳ", "20261229"),
+        ("kalam", "木ᴷᴬ", "木ᴷᴬᴸᴬ", "20261229"),
+        ("foradendr", "木ᶠ", "木ᶠᴰ", "20261229"),
+        ("ptilonorink", "鸟ᴾᴺ", "鸟ᴾᵀᴵ", "20261229"),
+        ("anter", "药ᴬ", "药ᴬᴺ", "20261229"),
+        ("sansevier", "草ˢˢ", "草ˢᴬᴺ", "20261229"),
+        ("miozot", "草ᴹᴵ", "草ᴹᴵᴼ", "20261229"),
+        ("meli", "木ᴹᴱ", "木ᴹᴱᴸ", "20261229"),
+        ("marmoz", "兽ᴹ", "兽ᴹᴿ", "20261229"),
+        ("kurl", "鸟ᴷᵁ", "鸟ᴷᵁᴿ", "20261229"),
+        ("helode", "草ᴴᴱᴸ", "草ᴴᴱᴸᴼ", "20261229"),
+        ("blastocer", "鹿ᴮ", "鹿ᴮᴸ", "20261229"),
+        ("kenomel", "木ᴷᴱ", "木ᴷᴱᴺ", "20261229"),
+        ("seriol", "鱼ˢᴱ", "鱼ˢᴱᴿ", "20261229"),
+        ("lecide", "菌ᴸ", "菌ᴸᶜ", "20261229"),
+        ("aleu^rit", "木ᴬᴱ", "木ᴬᴸᴱ", "20261229"),
+        ("kandid", "菌ᴷ", "菌ᴷᴺ", "20261229"),
+        ("palisandr", "木ᴾᴬ", "木ᴾᴬᴸ", "20261229"),
+        ("fonet", "音ᶠ", "音ᶠᴼ", "20261229"),
+        ("kilo", "千ᴷ", "千ᴷᴵ", "20261229"),
+        ("klerodendr", "木ᴷᴸᴱ", "木ᴷᴸᴱᴿ", "20261229"),
+        ("duri", "木ᴰ", "木ᴰᵁ", "20261229"),
+        ("cerkari", "虫ᶜ", "虫ᶜᴿ", "20261229"),
+        ("hikori", "木ᴴ", "木ᴴᴷ", "20261229"),
+        ("tam", "草ᵀ", "草ᵀᴹ", "20261229"),
+        ("femin", "女ᶠ", "女ᶠᴱ", "20261229"),
+        ("hiperik", "草ᴴᴱ", "草ᴴᴵᴾ", "20261229"),
+        ("tragik", "悲ᵀ", "悲ᵀᴷ", "20261229"),
+        ("karpen", "木ᴷᴬᴿ", "木ᴷᴬᴿᴾ", "20261229"),
+        ("okapi", "兽ᴼ", "兽ᴼᴷ", "20261229"),
+        ("foni", "声ᶠ", "声ᶠᴵ", "20261229"),
+        ("katalp", "木ᴷᴾ", "木ᴷᴬᵀ", "20261229"),
+        ("parmeli", "菌ᴾ", "菌ᴾᴿ", "20261229"),
+        ("koendu", "兽ᴷ", "兽ᴷᴰ", "20261229"),
+        ("genot", "兽ᴳ", "兽ᴳᴺ", "20261229"),
+        ("prokur", "代ᴾ", "代ᴾᴷ", "20261229"),
+        ("ekidn", "兽ᴱ", "兽ᴱᴰ", "20261229"),
+        ("pulsatil", "草ᴾᴵ", "草ᴾᵁᴸ", "20261229"),
+        ("bi", "生ᴮ", "生ᴮᴵ", "20261229"),
+        ("oksiur", "虫ᴼ", "虫ᴼᴷ", "20261229"),
+        ("arenari", "草ᴬᴱ", "草ᴬᴿᴱ", "20261229"),
+        ("psik", "心ᴾ", "心ᴾˢ", "20261229"),
+        ("telegram", "报ᵀ", "报ᵀᴹ", "20261229"),
+        ("mant", "虫ᴹ", "虫ᴹᴺ", "20261229"),
+        ("rokcel", "菌ᴿ", "菌ᴿᴷ", "20261229"),
+        ("lobeli", "草ᴸᴸ", "草ᴸᴼᴮ", "20261229"),
+        ("procion", "兽ᴾ", "兽ᴾᴿ", "20261229"),
+        ("kilometr", "千ᴷ米", "千ᴷᴵ米", "20261229"),
+        ("kilobajt", "千ᴷ字节", "千ᴷᴵ字节", "20261229"),
+        ("kilobit", "千ᴷ位ᴮ", "千ᴷᴵ位ᴮ", "20261229"),
+        ("kilocikl", "千ᴷ环ᶜ", "千ᴷᴵ环ᶜ", "20261229"),
+        ("kilolitr", "千ᴷ升", "千ᴷᴵ升", "20261229"),
+        ("kilopod", "千ᴷ足ᴾᴼ", "千ᴷᴵ足ᴾᴼ", "20261229"),
+        ("kilogram", "千ᴷ克", "千ᴷᴵ克", "20261229"),
+        ("kilovat", "千ᴷ瓦ⱽ", "千ᴷᴵ瓦ⱽ", "20261229"),
+        ("feminism", "女ᶠ主义", "女ᶠᴱ主义", "20261229"),
+        ("feminist", "女ᶠ家", "女ᶠᴱ家", "20261229"),
+        ("psikologi", "心ᴾ学ᴸᴳ", "心ᴾˢ学ᴸᴳ", "20261229"),
+        ("psikiatr", "心ᴾ医", "心ᴾˢ医", "20261229"),
+        ("psikiatri", "心ᴾ医i", "心ᴾˢ医i", "20261229"),
+        ("psikolog", "心ᴾ学家", "心ᴾˢ学家", "20261229"),
+        ("psikopat", "心ᴾ病ᴾᴬ", "心ᴾˢ病ᴾᴬ", "20261229"),
+        ("psikopati", "心ᴾ病ᴾ", "心ᴾˢ病ᴾ", "20261229"),
+        ("metapsiki", "超ᴹ心ᴾ", "超ᴹ心ᴾˢ", "20261229"),
+        ("psikoz", "心ᴾ症ᴼ", "心ᴾˢ症ᴼ", "20261229"),
+        ("fonetik", "音ᶠ学ᴵ", "音ᶠᴼ学ᴵ", "20261229"),
+        ("fonetism", "音ᶠ主义", "音ᶠᴼ主义", "20261229"),
+        ("fonetist", "音ᶠ家", "音ᶠᴼ家", "20261229"),
+        ("anaerobi", "无ᴬ气生ᴮ", "无ᴬ气生ᴮᴵ", "20261229"),
+        ("biont", "生ᴮ在ᴼ", "生ᴮᴵ在ᴼ", "20261229"),
+        ("biontologi", "生ᴮ在ᴼ学ᴸᴳ", "生ᴮᴵ在ᴼ学ᴸᴳ", "20261229"),
+        ("aerobi", "气生ᴮ", "气生ᴮᴵ", "20261229"),
+        ("oksiuricid", "虫ᴼ杀", "虫ᴼᴷ杀", "20261229"),
+        ("fenikopter", "火烈鸟ᶠᴺ", "火烈鸟ᶠᴱ", "20261229"),
+        ("endokrin", "内ᴱᴰ分泌", "内分泌", "20261229"),
+        ("endokrinolog", "内ᴱᴰ分泌学家", "内分泌学家", "20261229"),
+        ("endokrinologi", "内ᴱᴰ分泌学ᴸᴳ", "内分泌学ᴸᴳ", "20261229"),
+        ("pakiderm", "厚皮ᴰ", "厚皮", "20261229"),
+        ("celenter", "腔肠ᴱ", "腔肠", "20261229"),
+        ("piore", "脓ᴾᴵ漏", "脓漏", "20261229"),
+        ("blastocer", "鹿ᴮ", "兽ᴮˢ", "20261229"),
+        ("pakiderm", "厚皮ᴰ", "兽ᴾᴷ", "20261229"),
+        ("pakiderm", "厚皮ᴰ", "厚皮ᴾᴷ", "20261229"),
+        ("psikiatr", "心ᴾ医", "心医", "20261229"),
+        ("psikiatri", "心ᴾ医i", "心医ᴾᴵ", "20261229"),
+        ("anaerobi", "无ᴬ气生ᴮ", "无气生", "20261229"),
+        ("biont", "生ᴮ在ᴼ", "生ᴮᴵ将", "20261229"),
+        ("metapsiki", "超ᴹ心ᴾ", "超ᴹ心ᴾˢᴹ", "20261229"),
+        ("fenikopter", "火烈鸟ᶠᴺ", "鸟ᶠᴾ", "20261229"),
         ("radiofoni", "射ᴿ声ᶠᴼi", "射ᴿ声ᶠᴼᴿᴵ", "20261228"),
         ("stereofoni", "立体声ᶠᴼi", "立体声ᶠᴼˢᴵ", "20261228"),
         ("endoskopi", "内ᴱᴰ镜ˢᴷi", "内ᴱᴰ镜ˢᴷᴱᴵ", "20261228"),
@@ -812,6 +914,8 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
         if len(current) != 1:
             raise ValueError(f"Expected one current reverse mapping for {root}")
         existing = [row for row in rows if row["kanji"] == old_body]
+        if old_body in reassigned and len(existing) == 1 and existing[0]["source_root"] == reassigned[old_body]:
+            continue
         if any(row["esperanto"] != to_unicode_esperanto_root(root) for row in existing):
             raise ValueError(f"Historical alias {old_body} conflicts with another root")
         if not existing:
@@ -838,7 +942,7 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
         raise ValueError("Current source bytes do not match the approved manifest")
     if data != json.loads(bundled):
         raise ValueError("Current sense assignments require the exact approved source")
-    sense_path = root / "data/explicit_sense_assignments_20261111.json"
+    sense_path = root / "data/explicit_sense_assignments_20261229.json"
     raw = sense_path.read_bytes()
     if hashlib.sha256(raw).hexdigest() != manifest["explicit_sense_assignments_sha256"]:
         raise ValueError("Current sense assignments do not match the approved manifest")
@@ -850,6 +954,7 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # Record only the spellings produced by the reviewed forward data in the bundled edition.
     owners = {row["kanji"]: row for row in rows}
     for root_name, body, retained_vowels in (
+        ("metapsiki", "超ᴹ心ᴾ", ("i",)),
         ("metapsiki", "超ᴹ心ᴾˢ", ("i",)),
         ("polipodi", "多ᴾ足ᴾᴼ", ("i",)),
         ("kseroftalmi", "干ᴷ目ᴼᶠ", ("io",)),
@@ -958,8 +1063,10 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
             raise ValueError("Explicit sense's established base owner has changed")
         if any(row["kanji"] == body for row in rows):
             raise ValueError("Explicit sense key conflicts with an existing key")
+        if sense["sense_key"] == "nefrit.mineral" and body == "软玉":
+            rows.append({**base[0], "kanji": "软玉ᴺ", "source_line": "explicit-sense:nefrit.mineral:20261111"})
         rows.append({**base[0], "kanji": body,
-                     "source_line": "explicit-sense:" + sense["sense_key"] + ":20261111"})
+                     "source_line": "explicit-sense:" + sense["sense_key"] + ":20261229"})
     rows.sort(key=lambda row: (-len(row["kanji"]), row["priority"], row["kanji"], row["esperanto"]))
     return rows
 

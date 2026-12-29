@@ -23,7 +23,7 @@ def index(edition):
 @pytest.mark.parametrize('suffix', SUFFIXES)
 def test_new_invitation_and_both_nefrit_senses_restore_same_spelling(suffix):
     idx=index(CURRENT)
-    for key,root in [('招','invit'),('邀','invit'),(MINERAL,'nefrit'),(MEDICAL,'nefrit'),('软玉','molgem'),('招魂','nekromanci')]:
+    for key,root in [('招','invit'),('邀','invit'),(MINERAL,'nefrit'),(MEDICAL,'nefrit'),('软玉','nefrit'),('招魂','nekromanci')]:
         assert app.convert_kanji_esperanto_to_alphabet(key+suffix,idx)==root+suffix
 
 @pytest.mark.parametrize('suffix', SUFFIXES)
@@ -62,8 +62,8 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
     from test_biont_four import without_learner_rows
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     data=json.loads((app.ROOT/'data/monaco_source_20261017.json').read_bytes())
-    senses=json.loads((app.ROOT/'data/explicit_sense_assignments_20261111.json').read_bytes())
-    assert source['revision']=='lens17-20261228'
+    senses=json.loads((app.ROOT/'data/explicit_sense_assignments_20261229.json').read_bytes())
+    assert source['revision']=='free114-20261229'
     assert len(data['items'])==source['current_item_count']==10639
     assert [x['body'] for x in data['items'] if x['sourceRoot']=='nefrit']==[MEDICAL]
     ordinary=rows_from_all_json(data)
@@ -73,7 +73,7 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
     extra = [row for row in current if row['kanji'] not in ordinary_keys]
     assert len(ordinary) + len(extra) == len(current)
     extra = without_learner_rows(extra)
-    assert len(extra) == 9
+    assert len(extra) == 11
     chemical_forms = [row for row in extra if row['source_line'] == 'learner-form:20261216']
     assert len(chemical_forms) == 2
     assert {(row['kanji'], row['esperanto'], row['source_root'], row['priority'])
@@ -82,20 +82,22 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
         ('伪ᴾ麻黄碱ᴵ', 'pseŭdoefedrin', 'pseŭdoefedrin', 0),
     }
     extra = [row for row in extra if row['source_line'] != 'learner-form:20261216']
-    assert len(extra) == 7
+    assert len(extra) == 9
     learner_forms = {(row['kanji'], row['esperanto']) for row in extra
                      if row['source_line'] == 'learner-form:20261123'}
     assert learner_forms == {
         ('多ᴾ声ᶠᴼia', 'polifonia'), ('多ᴾ声ᶠᴼio', 'polifonio'),
         ('多ᴾ足ᴾᴼi', 'polipodi'), ('干ᴷ目ᴼᶠio', 'kseroftalmio'),
-        ('童ᴾ爱ᶠio', 'pedofilio'), ('超ᴹ心ᴾˢi', 'metapsiki'),
+        ('童ᴾ爱ᶠio', 'pedofilio'), ('超ᴹ心ᴾˢi', 'metapsiki'), ('超ᴹ心ᴾi', 'metapsiki'),
     }
     assert [row for row in extra if row['source_line'] != 'learner-form:20261123'] == [
         dict(next(x for x in ordinary if x['source_root']=='nefrit'),kanji=MINERAL,
-             source_line='explicit-sense:nefrit.mineral:20261111')]
-    assert senses['senses'][0]['reserved_bare']=='软玉'
+             source_line='explicit-sense:nefrit.mineral:20261111'),
+        dict(next(x for x in ordinary if x['source_root']=='nefrit'),kanji='软玉',
+             source_line='explicit-sense:nefrit.mineral:20261229')]
+    assert senses['senses'][0]['reserved_bare']=='' and senses['senses'][0]['display']=='软玉'
     assert source['reverse_only_aliases']['邀']=='invit'
-    assert hashlib.sha256((app.ROOT/'data/explicit_sense_assignments_20261111.json').read_bytes()).hexdigest()==source['explicit_sense_assignments_sha256']
+    assert hashlib.sha256((app.ROOT/'data/explicit_sense_assignments_20261229.json').read_bytes()).hexdigest()==source['explicit_sense_assignments_sha256']
     full,two=app.edition_download_data(CURRENT)
     assert hashlib.sha256(full).hexdigest()==source['current_csv_sha256']
     assert app.build_mapping_index(app.read_assignment_csv(io.BytesIO(full)))==app.build_mapping_index(app.read_assignment_csv(io.BytesIO(two)))

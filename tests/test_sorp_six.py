@@ -3,6 +3,7 @@ import io
 
 import pytest
 
+from test_free114 import reviewed
 import esperanto_converter as app
 from tools.build_reverter_dictionary_from_all_json import rows_from_all_json, to_unicode_esperanto_root
 
@@ -46,7 +47,7 @@ def test_sorp_six_readings_and_downloads(edition):
     for name, index in zip(('app', 'full', 'two-column', 'effective'), indexes, strict=True):
         expected = dict(CONTROL_READINGS)
         expected.update({
-            "木ˢ器o": "sorpujo", "刑ᴸ行o": "linĉado",
+            "木ˢ器o": "simarubujo" if edition == CURRENT else "sorpujo", "刑ᴸ行o": "linĉado",
             "果ˢᴿ器o": "sorpujo" if edition == CURRENT else "果ˢᴿujo",
             "私刑行o": "linĉado" if edition == CURRENT else "privatkriminalado",
         })
@@ -58,7 +59,7 @@ def test_sorp_six_readings_and_downloads(edition):
                 expected[earlier + ending] = earlier_reading + ending
                 expected[current + ending] = current_reading + ending
         for body, result in expected.items():
-            assert app.convert_kanji_esperanto_to_alphabet(body, index) == result, (edition, name, body)
+            assert app.convert_kanji_esperanto_to_alphabet(body, index) == reviewed(edition, body, result), (edition, name, body)
 
 
 @pytest.mark.parametrize('root,earlier,current,legacy_reading', CASES)

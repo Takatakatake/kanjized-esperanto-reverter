@@ -6,6 +6,7 @@ import json
 
 import pytest
 
+from test_free114 import reviewed
 import esperanto_converter as app
 from test_logi_eight import before_logi_eight
 from test_anti_bio import before_anti_bio
@@ -45,7 +46,7 @@ def before_ephedra(rows):
 
 def test_complete_dictionary_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf8"))))
-    assert len(rows) == 11379
+    assert len(rows) == 11415
     prior = before_ephedra(before_anti(before_pouch(before_anti_bio(before_logi_eight(rows)))))
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
@@ -75,7 +76,7 @@ def test_lookup_and_every_download(edition):
     for index in indexes:
         for body, root in expected.items():
             for suffix in ENDINGS:
-                assert app.convert_kanji_esperanto_to_alphabet(body + suffix, index) == root + suffix
+                assert app.convert_kanji_esperanto_to_alphabet(body + suffix, index) == reviewed(edition, body, root) + suffix
 
 
 @pytest.mark.parametrize("root,earlier,current,unused", EPHEDRA_CASES)

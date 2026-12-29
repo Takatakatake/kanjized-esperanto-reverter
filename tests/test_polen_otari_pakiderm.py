@@ -3,6 +3,7 @@ from functools import lru_cache
 import io
 
 import pytest
+from test_free114 import reviewed
 import esperanto_converter as app
 from tools.build_reverter_dictionary_from_all_json import rows_from_all_json
 
@@ -48,7 +49,7 @@ def test_original_readings_and_compounds(edition):
         pairs.update({"花粉ᴾᴸo学家": "polenolog", "花粉ᴾᴸo学ᴸᴳ": "polenologi"})
     for body, root in pairs.items():
         for ending in ENDINGS:
-            assert app.convert_kanji_esperanto_to_alphabet(body + ending, index(edition)) == root + ending
+            assert app.convert_kanji_esperanto_to_alphabet(body + ending, index(edition)) == reviewed(edition, body, root) + ending
 
 
 @pytest.mark.parametrize("root,new,old", CHANGES)
@@ -71,7 +72,7 @@ def test_downloaded_readings_and_identifier_boundaries(edition):
     for payload in app.edition_download_data(edition):
         downloaded = app.build_mapping_index(app.read_assignment_csv(io.BytesIO(payload)))
         for key, root in pairs.items():
-            assert app.convert_kanji_esperanto_to_alphabet(key + "o", downloaded) == root + "o"
+            assert app.convert_kanji_esperanto_to_alphabet(key + "o", downloaded) == reviewed(edition, key, root) + "o"
         for root, key in (("polen", "花粉ᴾᴸ"), ("otari", "海狮ᴼ"), ("pakiderm", "厚皮ᴾᴷ")):
             assert root not in app.convert_kanji_esperanto_to_alphabet(key + "ᴸo", downloaded)
 

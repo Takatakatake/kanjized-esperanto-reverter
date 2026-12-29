@@ -7,6 +7,7 @@ from test_condor import before_condor
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
+from test_free114 import reviewed
 import esperanto_converter as app
 
 
@@ -46,14 +47,14 @@ def before_formi_nine(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11379
+    assert len(rows) == 11415
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_formi_nine(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "e6ea70de39130b3f1a5469015b2cc24b17c6bec8304f276d3189b265dea5cbad"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "lens17-20261228"
+    assert meta["revision"] == "free114-20261229"
     raw = (app.ROOT / meta["formi_nine_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["formi_nine_manifest_sha256"]
     manifest = json.loads(raw)
@@ -62,7 +63,11 @@ def test_assignment_change_and_original_snapshot():
         root: {"old": prior, "current": new} for root, prior, new in FORMI_NINE_CASES}
     assert manifest["linked_reverse_forms"] == {"蚁i盐ᴬ": "formiat", "蚁i基ᴵ": "formiil", "形i盐ᴬ": "formiat"}
     for root, old_form, new_form in FORMI_NINE_CASES:
-        assert meta["reverse_only_aliases"][old_form] == root
+        if reviewed(CURRENT, old_form, root) != root:
+            assert old_form not in meta["reverse_only_aliases"]
+            assert meta["reassigned_historical_readings"][old_form]["previous"] == root
+        else:
+            assert meta["reverse_only_aliases"][old_form] == root
         assert new_form not in meta["reverse_only_aliases"]
 
 
@@ -77,8 +82,8 @@ def test_editions_and_all_exported_dictionary_formats():
                 for root, old, new in FORMI_NINE_CASES:
                     reading = to_unicode_esperanto_root(root) + ending
                     if sid == CURRENT:
-                        assert convert(old + ending, mapping) == reading
-                        assert convert(new + ending, mapping) == reading
+                        assert convert(old + ending, mapping) == reviewed(sid, old + ending, reading)
+                        assert convert(new + ending, mapping) == reviewed(sid, new + ending, reading)
                     else:
                         # The fixed release predates the marked chemical suffixes.
                         prior = {"formiat": "form盐ᴬ" if position in (1, 2) else "format", "formiil": "formil"}

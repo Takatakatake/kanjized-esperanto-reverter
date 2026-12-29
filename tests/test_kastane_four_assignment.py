@@ -3,6 +3,7 @@ import io
 
 import pytest
 
+from test_free114 import reviewed
 import esperanto_converter as app
 from tools.build_reverter_dictionary_from_all_json import rows_from_all_json
 
@@ -63,7 +64,7 @@ def test_approved_four_in_edition_and_downloads(edition):
             expected[current + ending] = (root if edition == CURRENT else legacy_reading) + ending
     for index in indexes:
         for body, result in expected.items():
-            assert app.convert_kanji_esperanto_to_alphabet(body, index) == result, (edition, body)
+            assert app.convert_kanji_esperanto_to_alphabet(body, index) == reviewed(edition, body, result), (edition, body)
 
 
 @pytest.mark.parametrize('root,earlier,current,legacy_reading', CASES)

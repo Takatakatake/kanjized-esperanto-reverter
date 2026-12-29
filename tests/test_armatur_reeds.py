@@ -57,7 +57,7 @@ def test_no_intermediate_profile_or_ambiguous_old_spelling_aliases():
 def test_current_manifest_downloads_and_group_descriptions():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     path=app.ROOT/source['armatur_reeds_manifest'];manifest=json.loads(path.read_bytes())
-    assert source['revision']=='lens17-20261228'
+    assert source['revision']=='free114-20261229'
     assert manifest['revision']=='2026-10-25-armatur-reeds'
     assert manifest['changes']=={r:list(v) for r,v in CHANGES.items()}
     assert manifest['safe_reverse_aliases']=={}
@@ -193,6 +193,11 @@ def test_current_manifest_downloads_and_group_descriptions():
     assert set(manifest['documentation_only_changes']) & particles_poaceae['changes'].keys() == poaceae_ids.keys()
     assert particles_poaceae['group_counts']['草'] == [361, 340]
     assert particles_poaceae['group_counts']['禾'] == [9, 30]
+    free114_path = app.ROOT / source['free114_manifest']
+    assert hashlib.sha256(free114_path.read_bytes()).hexdigest() == source['free114_manifest_sha256']
+    free114 = json.loads(free114_path.read_bytes())
+    revised_ids = {'eki': 'ei', 'filant': 'fi', 'lobeli': 'll', 'miozot': 'mi', 'hiperik': 'he', 'kampanul': 'kam', 'heliantem': 'ha', 'tam': 't', 'arum': 'ar', 'floks': 'f', 'armeri': 'am', 'fikari': 'fk', 'arenari': 'ae', 'mirabil': 'ml', 'zigofil': 'z', 'patienc': 'pc', 'helikoni': 'hk', 'paroniki': 'pa', 'pulsatil': 'pi', 'sansevier': 'ss', 'hidrokarit': 'ho', 'helode': 'hel'}
+    assert set(manifest['documentation_only_changes']) & free114['changes'].keys() == revised_ids.keys()
     lens17_path = app.ROOT / source['lens17_manifest']
     assert hashlib.sha256(lens17_path.read_bytes()).hexdigest() == source['lens17_manifest_sha256']
     lens17 = json.loads(lens17_path.read_bytes())
@@ -349,10 +354,17 @@ def test_current_manifest_downloads_and_group_descriptions():
                 count_line = f'\nグループ数: {before}\n'
                 assert count_line in expected_doc
                 expected_doc = expected_doc.replace(count_line, f'\nグループ数: {after}\n')
+        if root in revised_ids:
+            assert body == free114['changes'][root]['old']
+            body = free114['changes'][root]['current']
+            fields = dict(line.split(': ', 1) for line in expected_doc.splitlines())
+            assert fields['漢字'] == '草'
+            fields.update({'最終形': body, '識別子': revised_ids[root]})
+            expected_doc = '\n'.join(f'{name}: {value}' for name, value in fields.items())
         row = next(row for row in monaco['items'] if row['sourceRoot']==root and row['body']==body)
         assert row['documentation'] == expected_doc
     for body,root in CONTROLS.items():assert items[root]['body']==body
-    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11379
+    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11415
     for root,(_,new) in CHANGES.items():assert [r['kanji'] for r in rows if r['source_root']==root]==[new]
     full,two=app.edition_download_data(CURRENT)
     assert hashlib.sha256(full).hexdigest()==source['current_csv_sha256']

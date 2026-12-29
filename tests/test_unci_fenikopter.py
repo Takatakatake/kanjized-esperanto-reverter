@@ -32,6 +32,7 @@ def test_historical_and_current_spellings(edition):
     pairs = {**PROTECTED, **{old: root for root, _, old in CHANGES}}
     if edition == CURRENT:
         pairs.update({new: root for root, new, _ in CHANGES})
+        pairs["火烈鸟ᶠᴺ"] = "fenikopter"
     for body, root in pairs.items():
         for ending in ("", "o", "ojn", "a", "ajn", "e", "i", "as", "is", "os", "us", "u", "ante", "ito"):
             assert app.convert_kanji_esperanto_to_alphabet(body + ending, index(edition)) == root + ending
@@ -53,7 +54,7 @@ def test_downloaded_dictionaries_and_longer_identifiers(edition):
     keys = {"兽ᵁᶜo": "uncio", "鸟ᶠᴾo": "fenikoptero", "火烈鸟o": "flamengo",
             "雪豹o": "neĝpantero", "雪豹ᴸo": "neĝleopardo"}
     if edition == CURRENT:
-        keys.update({"豹ᵁo": "uncio", "火烈鸟ᶠᴱo": "fenikoptero"})
+        keys.update({"火烈鸟ᶠᴺo": "fenikoptero", "豹ᵁo": "uncio", "火烈鸟ᶠᴱo": "fenikoptero"})
     for payload in app.edition_download_data(edition):
         downloaded = app.build_mapping_index(app.read_assignment_csv(io.BytesIO(payload)))
         assert app.convert_kanji_esperanto_to_alphabet(" ".join(keys), downloaded) == " ".join(keys.values())

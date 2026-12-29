@@ -7,6 +7,7 @@ from test_trap_basho import before_trap_basho
 
 from tools.build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
+from test_free114 import reviewed
 import esperanto_converter as app
 
 
@@ -42,14 +43,14 @@ def before_kokolit_four(rows):
 
 def test_four_changes_and_old_learner_form():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11379
+    assert len(rows) == 11415
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_kokolit_four(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "4bae174941d8e28e87536f61c4272d5317eebbef60451e7b5e8bdf427dc87d4f"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "lens17-20261228"
+    assert meta["revision"] == "free114-20261229"
     raw = (app.ROOT / meta["kokolit_four_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["kokolit_four_manifest_sha256"]
     manifest = json.loads(raw)
@@ -69,9 +70,9 @@ def test_editions_and_all_exported_dictionary_formats():
             for ending in ("", "o", "oj", "on", "ojn", "a", "aj", "an", "ajn", "e", "i", "as", "is", "os", "us", "u", "ita"):
                 for root, old, new in KOKOLIT_FOUR_CASES:
                     reading = to_unicode_esperanto_root(root) + ending
-                    assert convert(old + ending, mapping) == reading
+                    assert convert(old + ending, mapping) == reviewed(sid, old + ending, reading)
                     if sid == CURRENT:
-                        assert convert(new + ending, mapping) == reading
+                        assert convert(new + ending, mapping) == reviewed(sid, new + ending, reading)
                 assert convert("气候化" + ending, mapping) == "aklimatiz" + ending
                 assert convert("调ᴷ" + ending, mapping) == "klimatiz" + ending
                 owner = "aklimatiz" if sid == CURRENT else "aaklimatiz"

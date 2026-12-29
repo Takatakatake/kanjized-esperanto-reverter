@@ -75,6 +75,7 @@ import json
 from pathlib import Path
 import pytest
 from streamlit.testing.v1 import AppTest
+from test_free114 import before_free114
 import esperanto_converter as app
 from build_reverter_dictionary_from_all_json import to_unicode_esperanto_root
 
@@ -104,15 +105,15 @@ def test_legacy_bytes_and_exact_reviewed_scope():
     # All 10,933 prior inverse keys keep the same Esperanto owner. This digest
     # is from the preceding public edition, with ordering independent of CSV priorities.
     added_keys = set(approved_rows) | {"蚁i盐ᴬ", "蚁i基ᴵ", "形i盐ᴬ", "a气候化", "鼻ᴿo角", "耳猫头鹰"} | {row[2] for row in LENS17_CASES} | {row[2] for row in SHORT16_CASES} | {row[2] for row in INHERIT9_CASES} | {row[2] for row in HEIR_CASES} | {row[2] for row in LOGI_SEVEN_CASES} | {row[2] for row in DAFN_CASES} | {row[2] for row in NINE_CASES} | {row[2] for row in NAFT_CASES} | {row[2] for row in RAFLEZI_FIVE_CASES} | {row[2] for row in CONDOR_CASES} | {row[2] for row in FORMI_NINE_CASES} | {new for root, _, new in SEED_TWELVE_CASES if root not in RESTORED_TREES} | {row[2] for row in BUT_SIMPATI_CASES} | {row[2] for row in POD_OPTICS_CASES} | {row[2] for row in RESIN_IZ_CASES} | {row[2] for row in TRAP_BASHO_CASES} | {row[2] for row in KOKOLIT_FOUR_CASES} | {row[2] for row in RHINO_SIX_CASES} | {row[2] for row in ANTLION_FOUR_CASES} | {row[2] for row in ORTOGRAFI_SEVEN_CASES} | {row[2] for row in CHEMISTRY_TEN_CASES} | {row[2] for row in BONVOL_FIVE_CASES} | set(ANAEROBI_LINKED) | {row[2] for row in ANAEROBI_NINE_CASES} | {row[2] for row in PARTICLES_POACEAE_CASES} | set(ANTI_SERIES_LINKED) | {row[2] for row in ANTI_SERIES_CASES} | {row[2] for row in GRASS_NINE_CASES} | set(AVIATION_LINKED) | {row[2] for row in AVIATION_SIX_CASES} | {row[2] for row in WINGS_EIGHT_CASES} | {row[2] for row in ELEVEN_ROOTS_CASES} | {row[2] for row in INDICATION_NAUTICS_CASES} | {row[2] for row in GAZELLE_SEVEN_CASES} | {row[2] for row in LOGI_EIGHT_CASES} | {row[2] for row in ANTI_BIO_CASES} | {row[2] for row in POUCH_CASES} | {row[2] for row in ANTI_CASES} | {'麻黄碱ᴵ', '伪ᴾ麻黄碱ᴵ'} | {row[2] for row in EPHEDRA_CASES} | {row[2] for row in METER_CASES} | {row[2] for row in GROUSE_CASES} | {'中o石ᴸᵀ纪'} | {row[2] for row in SEQUOIA_CASES} | {row[2] for row in GLACIER_CASES} | {row[2] for row in VENADO_CASES} | {row[2] for row in REGUL_CASES} | {row[2] for row in TERMOMETR_CASES} | {row[2] for row in LATIR_CASES} | {row[2] for row in MEGATERI_CASES} | {row[2] for row in AUDIO_CASES} | {row[2] for row in KREDIT_CASES} | {row[2] for row in TANG_CASES} | {'反ᴬ中ᴺᴱ子ᴼ', '反ᴬ中子ᴺ', '反ᴬ质ᴹ','技师','蔗子','鹿ᴹ','鹿ᴳ','鹿ᴮᴸ','蔓ᴮ','二ᴰᴷ切ᵀᴼ','赤贝','全ᴴ骨','丝虫ᴼ','古学ᴾ','古学家ᴾ','丝虫ⱽ','古ᴾ在ᴼ','古ᴾ在ᴼ学家','古ᴾ在ᴼ学ᴸᴳ','锹', '蝇ᶜ', '蝇ᴳ', '猫ˢ', '鹿ᴾ', '蝇ᴼ', '阳ᴬ', '睡鼠ᴹ', '蚌ᴬ', '蟹ᴰ', '三角龙', '甲ᴳ', '等丙基', '异ᴵ丙基', '等ᴵ丙基', '异丙基'}
-    prior_owners = {r['kanji']: r['esperanto'] for r in new if r['kanji'] not in added_keys}
+    prior_owners = {r['kanji']: r['esperanto'] for r in before_free114(new) if r['kanji'] not in added_keys}
     assert {r['kanji']: r['esperanto'] for r in new if r['kanji'] in {'三角', '野鸡'}} == {'野鸡': 'bonazi'}
     # Reconstruct the previous owners solely for the unchanged historical digest.
     prior_owners.update({'拼': 'ortografi', '三角': 'trigonometri', '野鸡': 'tetra'})
     assert len(prior_owners) == 10933
     packed = json.dumps(prior_owners, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
     assert hashlib.sha256(packed).hexdigest() == '51f280e434283e6caef3d529c63f35ceab8558521a2badb50e24c09f72443691'
-    assert len(old)==10642 and len(new)==MANIFEST['current_csv_count']+735
-    assert [r for r in old if r['source_root'] not in targets]==[r for r in without_learner_rows(new) if r['source_root'] not in targets]
+    assert len(old)==10642 and len(new)==MANIFEST['current_csv_count']+771
+    assert [r for r in old if r['source_root'] not in targets]==[r for r in without_learner_rows(before_free114(new)) if r['source_root'] not in targets]
     assert index('legacy-minimal')==index('pejvo-piv-20260620')
     byroot={}
     for r in new:byroot.setdefault(r['source_root'],set()).add(r['kanji'])
