@@ -1,3 +1,7 @@
+## 2026-12-29 · 撮影、照明、新鳥類の表記と旧文の読み方
+
+新版では「拍记ᴳi」と「拍o记ᴳi」が fotografi、「照i」と「照ᴵi」が ilumini に戻ります。以前の「照i」を fotografi に戻すときは固定旧版を選びます。「新ᴺᴱ鸟ᴼoj」と「新鸟ᴼoj」は新版で neornitoj になります。
+
 ## 2026-12-29 · 三角の読みと識別子の継承
 
 新しい三角形の表記で「三角o」は従来どおり triangulo と読みます。語根 trigon の旧表記「三角ᵀᴿo」は trigono、新しい「三角计ᴹᵀo」は trigonometrio に戻ります。馬に由来する4語根と ditionat、tetrationat、aneroid は新旧の表記を読めます。

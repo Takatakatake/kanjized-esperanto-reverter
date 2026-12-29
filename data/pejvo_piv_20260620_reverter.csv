@@ -521,6 +521,7 @@ antagonism,敌ᴬᴺ主义,0,antagonism,8791
 pietism,敬ᴾᵀ主义,0,pietism,9849
 strabotomi,斜ˢ切ᵀᴹ,0,strabotomi,10062
 neolog,新ᴺᴱ话ᴸ,0,neolog,9704
+neornit,新ᴺᴱ鸟ᴼ,0,neornit,10448
 neologismem,新话主义倾,0,neologismem,reverse-alias:20261221
 etnologi,族ᴱ学ᴸᴳ,0,etnologi,9119
 veksilologi,旗ⱽ学ᴸᴳ,0,veksilologi,10195
@@ -2619,6 +2620,7 @@ trakci,拉ᵀᴷ,0,trakci,1362
 fotogravur,拍刻ᴳ,0,fotogravur,9167
 fotografi,拍志ᴳ,0,fotografi,9166
 fotogliptik,拍玉雕,0,fotogliptik,9165
+fotograf,拍记ᴳ,0,fotograf,3754
 traktor,拖ᵀᴷ,0,traktor,3732
 tordometr,拧计ᴹ,0,tordometr,10149
 ŝvabr,拭ˢ̂,0,s^vabr,3292
@@ -2662,7 +2664,7 @@ kursiv,斜ᴷᴿ,0,kursiv,2691
 klinometr,斜计ᴹ,0,klinometr,9469
 neo,新ᴺᴱ,0,neo,901
 neologism,新ᴺᴸ,0,neologism,reverse-alias:20261221
-neornit,新鸟ᴼ,0,neornit,10448
+neornit,新鸟ᴼ,0,neornit,reverse-alias:20261229
 kvadrat,方ᴷⱽ,0,kvadrat,1533
 metodologi,方法学,0,metodologi,reverse-alias:20261227
 galen,方铅矿,0,galen,8454
@@ -7222,7 +7224,7 @@ gudr,焦油,0,gudr,5797
 fokus,焦点,0,fokus,6160
 eskar,焦疤,0,eskar,7773
 karamel,焦糖,0,karamel,6974
-ilumin,照ᴵ,0,ilumin,3755
+ilumin,照ᴵ,0,ilumin,reverse-alias:20261229
 stuf,煮ˢ,0,stuf,6605
 brez,煮ᴮ,0,brez,6607
 frikas,煮ᶠ,0,frikas,6606
@@ -10479,7 +10481,7 @@ koaks,焦,0,koaks,8488
 flam,焰,0,flam,3387
 natur,然,0,natur,1792
 dekokt,煎,0,dekokt,7989
-fotograf,照,0,fotograf,3754
+ilumin,照,0,ilumin,3755
 poĉ,煮,0,poc^,6604
 urs,熊,0,urs,4434
 bukan,熏,0,bukan,8558

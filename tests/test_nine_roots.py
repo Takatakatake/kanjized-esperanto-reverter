@@ -44,14 +44,14 @@ def before_nine(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11431
+    assert len(rows) == 11433
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_nine(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "1e3846d49bcfaed7e37b7c681ae74637b18152940d4fb17e026c29b145ba9686"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "hipo9-20261229"
+    assert meta["revision"] == "photo3-20261229"
     raw = (app.ROOT / meta["nine_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["nine_manifest_sha256"]
     manifest = json.loads(raw)

@@ -112,7 +112,7 @@ def test_legacy_bytes_and_exact_reviewed_scope():
     assert len(prior_owners) == 10933
     packed = json.dumps(prior_owners, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
     assert hashlib.sha256(packed).hexdigest() == '51f280e434283e6caef3d529c63f35ceab8558521a2badb50e24c09f72443691'
-    assert len(old)==10642 and len(new)==MANIFEST['current_csv_count']+787
+    assert len(old)==10642 and len(new)==MANIFEST['current_csv_count']+789
     assert [r for r in old if r['source_root'] not in targets]==[r for r in without_learner_rows(before_free114(new)) if r['source_root'] not in targets]
     assert index('legacy-minimal')==index('pejvo-piv-20260620')
     byroot={}
