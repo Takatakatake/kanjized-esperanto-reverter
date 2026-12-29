@@ -80,8 +80,16 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # Add them only when the input contains the corresponding current assignment;
     # historical/custom sources keep their own mapping. They never become Monaco
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
-    reassigned = {'草ᴷᴬᴹ': 'kampanul', '草ᴾᶜ': 'patienc', '猴ᴳ': 'galag', '鱼ˢⱽ': 'salvelen', '木ᴷˢ': 'kvasi', '鸟ᴱ': 'emu', '草ᴴᴼ': 'hidrokarit', '虫ᴰ': 'demodeks', '草ᴹᴸ': 'mirabil', '兽ᴰ': 'dazipod', '木ᴷᴬˢ': 'kaskaril', '木ˢ': 'simarub', '木ᴾᴿ': 'pilokarp', '木ᴹᴵ': 'miroksil', '草ᴱᴵ': 'eki', '草ᶠᴵ': 'filant', '鸟ᴷᴿ': 'kuruk', '虫ᵀ': 'tipul', '草ᴴᴷ': 'helikoni', '草ᶠᴷ': 'fikari', '虫ᴳ': 'gordi', '草ᶻ': 'zigofil', '木ᴷᴬ': 'kalam', '木ᶠ': 'foradendr', '鸟ᴾᴺ': 'ptilonorink', '草ᴬᴿ': 'arum', '药ᴬ': 'anter', '草ˢˢ': 'sansevier', '草ᴹᴵ': 'miozot', '鱼ˢᴸ': 'sterled', '木ᴹᴱ': 'meli', '草ᶠ': 'floks', '兽ᴹ': 'marmoz', '鸟ᴷᵁ': 'kurl', '草ᴴᴱᴸ': 'helode', '草ᴾᴬ': 'paroniki', '鹿ᴮ': 'blastocer', '木ᴷᴱ': 'kenomel', '鱼ˢᴱ': 'seriol', '菌ᴸ': 'lecide', '木ᴬᴱ': 'aleu^rit', '菌ᴷ': 'kandid', '木ᴾᴬ': 'palisandr', '音ᶠ': 'fonet', '千ᴷ': 'kilo', '木ᴷᴸᴱ': 'klerodendr', '木ᴾᴷ': 'pirakant', '木ᴰ': 'duri', '虫ᶜ': 'cerkari', '木ᴴ': 'hikori', '草ᵀ': 'tam', '草ᴬᴹ': 'armeri', '女ᶠ': 'femin', '木ᴬᴺ': 'antiar', '草ᴴᴱ': 'hiperik', '悲ᵀ': 'tragik', '木ᴷᴬᴿ': 'karpen', '草ᴴᴬ': 'heliantem', '兽ᴼ': 'okapi', '声ᶠ': 'foni', '木ᴷᴾ': 'katalp', '菌ᴾ': 'parmeli', '兽ᴷ': 'koendu', '鸟ᴾᴿ': 'pronel', '兽ᴳ': 'genot', '代ᴾ': 'prokur', '兽ᴱ': 'ekidn', '木ᴬᵀ': 'alatern', '草ᴾᴵ': 'pulsatil', '生ᴮ': 'bi', '虫ᴼ': 'oksiur', '草ᴬᴱ': 'arenari', '心ᴾ': 'psik', '报ᵀ': 'telegram', '虫ᴹ': 'mant', '菌ᴿ': 'rokcel', '木ᴹᵀ': 'miristik', '草ᴸᴸ': 'lobeli', '兽ᴾ': 'procion'}
+    reassigned = {"菌ᴬ": "arke", '草ᴷᴬᴹ': 'kampanul', '草ᴾᶜ': 'patienc', '猴ᴳ': 'galag', '鱼ˢⱽ': 'salvelen', '木ᴷˢ': 'kvasi', '鸟ᴱ': 'emu', '草ᴴᴼ': 'hidrokarit', '虫ᴰ': 'demodeks', '草ᴹᴸ': 'mirabil', '兽ᴰ': 'dazipod', '木ᴷᴬˢ': 'kaskaril', '木ˢ': 'simarub', '木ᴾᴿ': 'pilokarp', '木ᴹᴵ': 'miroksil', '草ᴱᴵ': 'eki', '草ᶠᴵ': 'filant', '鸟ᴷᴿ': 'kuruk', '虫ᵀ': 'tipul', '草ᴴᴷ': 'helikoni', '草ᶠᴷ': 'fikari', '虫ᴳ': 'gordi', '草ᶻ': 'zigofil', '木ᴷᴬ': 'kalam', '木ᶠ': 'foradendr', '鸟ᴾᴺ': 'ptilonorink', '草ᴬᴿ': 'arum', '药ᴬ': 'anter', '草ˢˢ': 'sansevier', '草ᴹᴵ': 'miozot', '鱼ˢᴸ': 'sterled', '木ᴹᴱ': 'meli', '草ᶠ': 'floks', '兽ᴹ': 'marmoz', '鸟ᴷᵁ': 'kurl', '草ᴴᴱᴸ': 'helode', '草ᴾᴬ': 'paroniki', '鹿ᴮ': 'blastocer', '木ᴷᴱ': 'kenomel', '鱼ˢᴱ': 'seriol', '菌ᴸ': 'lecide', '木ᴬᴱ': 'aleu^rit', '菌ᴷ': 'kandid', '木ᴾᴬ': 'palisandr', '音ᶠ': 'fonet', '千ᴷ': 'kilo', '木ᴷᴸᴱ': 'klerodendr', '木ᴾᴷ': 'pirakant', '木ᴰ': 'duri', '虫ᶜ': 'cerkari', '木ᴴ': 'hikori', '草ᵀ': 'tam', '草ᴬᴹ': 'armeri', '女ᶠ': 'femin', '木ᴬᴺ': 'antiar', '草ᴴᴱ': 'hiperik', '悲ᵀ': 'tragik', '木ᴷᴬᴿ': 'karpen', '草ᴴᴬ': 'heliantem', '兽ᴼ': 'okapi', '声ᶠ': 'foni', '木ᴷᴾ': 'katalp', '菌ᴾ': 'parmeli', '兽ᴷ': 'koendu', '鸟ᴾᴿ': 'pronel', '兽ᴳ': 'genot', '代ᴾ': 'prokur', '兽ᴱ': 'ekidn', '木ᴬᵀ': 'alatern', '草ᴾᴵ': 'pulsatil', '生ᴮ': 'bi', '虫ᴼ': 'oksiur', '草ᴬᴱ': 'arenari', '心ᴾ': 'psik', '报ᵀ': 'telegram', '虫ᴹ': 'mant', '菌ᴿ': 'rokcel', '木ᴹᵀ': 'miristik', '草ᴸᴸ': 'lobeli', '兽ᴾ': 'procion'}
     aliases = (
+        ("heliograf", "日ᴴ记ᴳ", "日光镜", "20261229"),
+        ("heliografi", "日ᴴ志ᴳ", "日光信", "20261229"),
+        ("mizantrop", "厌人ᴬ", "厌人", "20261229"),
+        ("dinornit", "恐鸟ᴼ", "恐鸟", "20261229"),
+        ("epiornit", "隆鸟ᴼ", "隆鸟", "20261229"),
+        ("hesperornit", "黄昏鸟ᴼ", "黄昏鸟", "20261229"),
+        ("alotrop", "异ᴬᴸ形", "异形", "20261229"),
+        ("arke", "菌ᴬ", "菌ᴬᴷ", "20261229"),
         ("kampanul", "草ᴷᴬᴹ", "草ᴷᴬᴹᴾ", "20261229"),
         ("galag", "猴ᴳ", "猴ᴳᴸ", "20261229"),
         ("emu", "鸟ᴱ", "鸟ᴱᴹ", "20261229"),

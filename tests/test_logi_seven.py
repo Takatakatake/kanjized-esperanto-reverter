@@ -42,14 +42,14 @@ def before_logi_seven(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11415
+    assert len(rows) == 11422
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_logi_seven(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "ef211336b6ca990a0822b6ef870236eed4a77b5cfef491860e38126736b8444a"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "free114-20261229"
+    assert meta["revision"] == "arke8-20261229"
     raw = (app.ROOT / meta["logi_seven_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["logi_seven_manifest_sha256"]
     manifest = json.loads(raw)

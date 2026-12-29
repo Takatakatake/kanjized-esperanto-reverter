@@ -45,7 +45,7 @@ def before_bonvol_five(rows):
 
 def test_complete_dictionary_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf8"))))
-    assert len(rows) == 11415
+    assert len(rows) == 11422
     prior = before_bonvol_five(rows)
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
