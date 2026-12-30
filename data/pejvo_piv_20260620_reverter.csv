@@ -230,6 +230,7 @@ rektumoskopi,直肠镜ˢᴷi,0,rektumoskopi,9952
 amfibraĥ,短长短ᴬᴴ̂,0,amfibrah^,8234
 litotomi,石ᴸᵀ切ᵀᴹ,0,litotomi,9570
 litologi,石ᴸᵀ学ᴸᴳ,0,litologi,9567
+litosperm,石ᴸᵀ种ˢᴿ,0,litosperm,2521
 litoskop,石ᴸᵀ镜ˢᴷ,0,litoskop,9569
 mineralogi,矿ᴹᴵ学ᴸᴳ,0,mineralogi,9656
 siliciid,硅ˢᴵ化ᴵᴰ,0,siliciid,10006
@@ -1295,6 +1296,7 @@ astrolog,星ᴬ学家,0,astrolog,8853
 enantiotrop,映ᴱ向ᵀ,0,enantiotrop,10250
 enantiomorf,映ᴱ形ᴹ,0,enantiomorf,10249
 kinoskop,映镜ˢᴷ,0,kinoskop,9465
+menisperm,月种ˢᴿ,0,menisperm,2522
 santal,木ˢᴬᴺ,0,santal,623
 sekvoj,木ˢᴱᴷ,0,sekvoj,reverse-alias:20261218
 aŝok,木ᴬˢ̂,0,as^ok,474
@@ -1775,7 +1777,7 @@ pontederi,草ᴾᴼᴺ,0,pontederi,2530
 pulsatil,草ᴾᵁᴸ,0,pulsatil,reverse-alias:20261229
 raŭvolfi,草ᴿᵁ̆,0,rau^volfi,2493
 teŭkri,草ᵀᵁ̆,0,teu^kri,2399
-centaŭri,草ᶜᵁ̆,0,centau^ri,2458
+centaŭri,草ᶜᵁ̆,0,centau^ri,reverse-alias:20261230
 filant,草ᶠᴵᴸ,0,filant,reverse-alias:20261229
 vagotomi,荡切ᵀᴹ,0,vagotomi,10188
 farmakolog,药ᶠ学家,0,farmakolog,9128
@@ -3454,8 +3456,8 @@ procedur,程ᴾᴰ,0,procedur,4706
 proces,程ᴾᶜ,0,proces,4704
 procez,程ᴾᶻ,0,procez,4705
 vaku,空ⱽᵁ,0,vaku,3549
-permeabl,穿ᴾᴿ,0,permeabl,56
-perfor,穿ᴾᶠ,0,perfor,57
+perfor,穿ᴾᴿ,0,perfor,57
+perfor,穿ᴾᶠ,0,perfor,reverse-alias:20261230
 tred,穿ᵀᴰ,0,tred,55
 manis,穿山甲,0,manis,8201
 sturm,突ˢᵀ,0,sturm,3268
@@ -3840,7 +3842,7 @@ litrum,草ᴸᴹ,0,litrum,2379
 linari,草ᴸᴺ,0,linari,2377
 limoni,草ᴸᴼ,0,limoni,2376
 lepidi,草ᴸᴾ,0,lepidi,2374
-litosperm,草ᴸᴿ,0,litosperm,2521
+litosperm,草ᴸᴿ,0,litosperm,reverse-alias:20261230
 latre,草ᴸᵀ,0,latre,2322
 luzul,草ᴸᶻ,0,luzul,2323
 lavandul,草ᴸⱽ,0,lavandul,2480
@@ -3853,10 +3855,10 @@ manihot,草ᴹᴴ,0,manihot,reverse-alias:20261214
 miozot,草ᴹᴵ,0,miozot,2235
 miskant,草ᴹᴷ,0,miskant,reverse-alias:20261219
 mirabil,草ᴹᴸ,0,mirabil,2432
-melampir,草ᴹᴹ,0,melampir,2256
+melampir,草ᴹᴹ,0,melampir,reverse-alias:20261230
 monard,草ᴹᴺ,0,monard,2385
 monster,草ᴹᴼ,0,monster,2434
-menisperm,草ᴹᴾ,0,menisperm,2522
+melampir,草ᴹᴾ,0,melampir,2256
 marant,草ᴹᴿ,0,marant,2381
 matiol,草ᴹᵀ,0,matiol,2383
 merkurial,草ᴹᵁ,0,merkurial,2263
@@ -3928,7 +3930,7 @@ cinodont,草ᶜᴰ,0,cinodont,reverse-alias:20261219
 centrant,草ᶜᴱ,0,centrant,2459
 cinoglos,草ᶜᴳ,0,cinoglos,2461
 cimbalari,草ᶜᴹ,0,cimbalari,2511
-cinar,草ᶜᴺ,0,cinar,reverse-alias:20261230
+centaŭri,草ᶜᴺ,0,centau^ri,2458
 ciper,草ᶜᴾ,0,ciper,2302
 circe,草ᶜᴿ,0,circe,2308
 citin,草ᶜᵀ,0,citin,2309
@@ -8771,6 +8773,7 @@ selekt,选ˢ,0,selekt,1545
 antologi,选ᴬ,0,antologi,1544
 opci,选ᴼ,0,opci,1546
 atlet,选手,0,atlet,8222
+permeabl,透ᴾ,0,permeabl,56
 dializ,透析,0,dializ,6950
 diafanoskopi,透照,0,diafanoskopi,8993
 aĵur,透空,0,aj^ur,6964
