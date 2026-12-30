@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_mem6 import before_mem6
 import esperanto_converter as app
 
 PRIOR = {'草ˢᵀᴿᴱ': {'esperanto': 'strelici', 'kanji': '草ˢᵀᴿᴱ', 'priority': '0', 'source_root': 'strelici', 'source_line': '2503'}, '草ˢᵀᴿ': {'esperanto': 'stratiot', 'kanji': '草ˢᵀᴿ', 'priority': '0', 'source_root': 'stratiot', 'source_line': '2502'}, '木ˢᴰ': {'esperanto': 'sapind', 'kanji': '木ˢᴰ', 'priority': '0', 'source_root': 'sapind', 'source_line': '529'}, '草ˢᴼ': {'esperanto': 'saponari', 'kanji': '草ˢᴼ', 'priority': '0', 'source_root': 'saponari', 'source_line': 'reverse-alias:20261230'}, '鱼ᴷˢ': {'esperanto': 'ksifi', 'kanji': '鱼ᴷˢ', 'priority': '0', 'source_root': 'ksifi', 'source_line': '1581'}}
 NEW_KEYS = set(['剑鱼', '皂树'])
 
 def before_sap4(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_mem6(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("u^", "ŭ") for r,x in reviewed["changes"].items()}
     assert owners == {'皂树': 'sapind', '剑鱼': 'ksifi', '草ˢᴼ': 'stratiot', '草ˢᵀᴿ': 'strelici'}
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners | reviewed["linked_reverse_forms"]
+    rows = before_mem6(rows)
     assert len(rows) == len(expected) == 11520
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 

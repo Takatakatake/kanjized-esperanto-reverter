@@ -50,6 +50,8 @@ def test_both_editions_and_exported_readings():
             wanted.update({'瘤': 'veruk', '瘤ᴼ': 'onk', '瘤ᵀ': 'tumor', '瘤ᴼᴹ': 'om', '马ᴴ尾': 'hipurid', '禾ᴴᴿ': 'hordelim', '草ˢᴼ': 'saponari', '草ˢᵀᴿ': 'stratiot', '草ˢᵀᴿᴱ': 'strelici', '菊': 'krizantem', '菊ᶜ': 'centaŭre', '菊ᶜᴺ': 'cinerari', '菊ᶜᴿ': 'cirsi'})
             assert wanted['草ˢᴼ'] == 'saponari' and wanted['草ˢᵀᴿ'] == 'stratiot'
             wanted.update({'草ˢᴼ': 'stratiot', '草ˢᵀᴿ': 'strelici'})
+            assert wanted['草ᶜᴺ'] == 'cinar'
+            wanted.update({'草ᶜᴺ':'centaŭri'})
         else:
             wanted = {'皂草':'sapherb','草ˢᴼ':'saponari','草ᴴᴾ': 'hipurid', '草ᴴᴰ': 'hesperid', '草ᴴᴵ': 'hidrastid', '草ᴴᴼ': 'hordelim', '草ᴴᴼᴿ':'hormin', '肉瘤':'sarkom','黄瘤':'ksantom','草ᶜᴺ':'cinar'}
         for ix in [active] + [app.build_mapping_index(app.read_assignment_csv(io.BytesIO(data)))

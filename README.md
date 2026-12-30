@@ -1,3 +1,7 @@
+## 2026-12-30 · 透と穿の区別、植物4語の改訂
+
+新版の 穿ᴾᴿo・草ᶜᴺo・草ᴹᴾo は perforo・centaŭrio・melampiro です。固定旧版では permeablo・cinaro・menispermo に戻ります。新版では 透ᴾ・石ᴸᵀ种ˢᴿ・月种ˢᴿ に加え、再利用していない旧表記 穿ᴾᶠ・草ᶜᵁ̆・草ᴸᴿ・草ᴹᴹ も読めます。
+
 ## 2026-12-30 · 皂树・剑鱼と草の識別子
 
 新版では 皂树o・剑鱼o を sapindo・ksifio、固定旧版では saparbo・glavfiŝo と読みます。新版の 草ˢᴼo・草ˢᵀᴿo は stratioto・strelicio、固定旧版では saponario・stratioto です。旧表記の 木ˢᴰ・鱼ᴷˢ・草ˢᵀᴿᴱ も読み取れます。元の綴りをそのまま復元するには、ルビ付き標準 HTML を使います。
