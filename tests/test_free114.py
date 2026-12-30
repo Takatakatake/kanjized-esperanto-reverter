@@ -39,6 +39,9 @@ REASSIGNED = {'木ᴴᵀ':'hortensi','木ᴱᴷ':'eŭkalipt','木ᴾᴰ':'palisa
 REASSIGNED.update({'草ᴴᴾ': 'hesperid', '草ᴴᴰ': 'hidrastid', '草ᴴᴵ': 'hidrokarit'})
 
 
+REASSIGNED.update({'草ˢᴼ':'stratiot','草ˢᵀᴿ':'strelici'})
+
+
 def reviewed(edition, body, previous):
     if edition == app.CURRENT_INVERSE_SOURCE_ID:
         key = body.rstrip("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ")

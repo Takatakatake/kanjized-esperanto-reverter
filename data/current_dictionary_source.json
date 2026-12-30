@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "om8-20261230",
+  "revision": "sap4-20261230",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "98a3f661efbd0565e076196f83b705a5010f34918a315c0881a0067687f20c26",
+  "monaco_all_sha256": "d27bc72919b114325895b95c0e0db8e8278c8721a7b3967e0bb2e96e78d08d3e",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "f93ed3812abdc83e45650ffa07f24d500a46f35779a7fd7562b5f8cc6c42621c",
+  "canonical_sidecar_sha256": "e8eaca9aefc243a38de9bf9cecb5f35fcc4e9ff287e2900a4f2a9d520234d355",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -3836,10 +3836,26 @@
     "saponari": {
       "old": "草ˢᴼ",
       "current": "皂草"
+    },
+    "sapind": {
+      "old": "木ˢᴰ",
+      "current": "皂树"
+    },
+    "ksifi": {
+      "old": "鱼ᴷˢ",
+      "current": "剑鱼"
+    },
+    "stratiot": {
+      "old": "草ˢᵀᴿ",
+      "current": "草ˢᴼ"
+    },
+    "strelici": {
+      "old": "草ˢᵀᴿᴱ",
+      "current": "草ˢᵀᴿ"
     }
   },
-  "current_csv_sha256": "fc39bca154c4152ec08adaa65288cca39ba73547fa70d3824a01f420fbe819ce",
-  "current_snippet_csv_sha256": "503729d752b5f34dafcad6a0150b59c37c15caf941a37a684b070e2e1bcd1ae9",
+  "current_csv_sha256": "54e13ccffa867c73143dbbc8164dcb7b8bc83cde720ca1a1b630bfa989068272",
+  "current_snippet_csv_sha256": "f4f04b48fe2f18d1c353fea225e7003895b483c646ba461b3a35d72dd457aec9",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -4678,13 +4694,15 @@
     "黄瘤": "ksantom",
     "草ᴴᴼᴿ": "hormin",
     "草ᶜᴺ": "cinar",
-    "草ˢᴼ": "saponari"
+    "木ˢᴰ": "sapind",
+    "鱼ᴷˢ": "ksifi",
+    "草ˢᵀᴿᴱ": "strelici"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11518,
+  "current_csv_count": 11520,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -4941,7 +4959,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "a0526ce9863f1f4926713bec1cf480ced40f03ee",
+  "canonical_source_commit": "ea38a6b779a0f03d3eec0cc48faf335817c2c09a",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -5498,6 +5516,16 @@
       "current": "hidrokarit",
       "legacy": "hidrastid",
       "previous": "hidrastid"
+    },
+    "草ˢᴼ": {
+      "current": "stratiot",
+      "legacy": "saponari",
+      "previous": "saponari"
+    },
+    "草ˢᵀᴿ": {
+      "current": "strelici",
+      "legacy": "stratiot",
+      "previous": "stratiot"
     }
   },
   "ortografi_seven_manifest": "data/ortografi_seven_20261220.json",
@@ -5557,5 +5585,7 @@
   "om19_manifest": "data/om19_20261230.json",
   "om19_manifest_sha256": "b5115bacfdb2b9d89f7e4f6d594cf479d0031a5de73fc209e2cd7097f5181ffa",
   "om8_manifest": "data/om8_20261230.json",
-  "om8_manifest_sha256": "a825435fd59d8cb8d623f375be98350a1bb803b0b566f2a0ad608884874add41"
+  "om8_manifest_sha256": "a825435fd59d8cb8d623f375be98350a1bb803b0b566f2a0ad608884874add41",
+  "sap4_manifest": "data/sap4_20261230.json",
+  "sap4_manifest_sha256": "3144113c3a7b58356279a16b26f2149720f4074d86585735bcb5a200d381fbb9"
 }

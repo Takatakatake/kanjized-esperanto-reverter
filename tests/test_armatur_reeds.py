@@ -57,7 +57,7 @@ def test_no_intermediate_profile_or_ambiguous_old_spelling_aliases():
 def test_current_manifest_downloads_and_group_descriptions():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     path=app.ROOT/source['armatur_reeds_manifest'];manifest=json.loads(path.read_bytes())
-    assert source['revision']=='om8-20261230'
+    assert source['revision']=='sap4-20261230'
     assert manifest['revision']=='2026-10-25-armatur-reeds'
     assert manifest['changes']=={r:list(v) for r,v in CHANGES.items()}
     assert manifest['safe_reverse_aliases']=={}
@@ -250,7 +250,13 @@ def test_current_manifest_downloads_and_group_descriptions():
     assert set(manifest['documentation_only_changes']) & set(om8['changes']) == set(om8_ids)
     assert om8['group_counts']['草'] == [331, 329]
     assert om8['group_counts']['菊'] == [69, 70]
-    for group, (_, count) in {**naut30['group_counts'], **lip8['group_counts'], **om19['group_counts'], **om8['group_counts']}.items():
+    sap4_path = app.ROOT / source['sap4_manifest']
+    assert hashlib.sha256(sap4_path.read_bytes()).hexdigest() == source['sap4_manifest_sha256']
+    sap4 = json.loads(sap4_path.read_bytes())
+    sap4_ids = {'stratiot': 'so', 'strelici': 'str'}
+    assert set(manifest['documentation_only_changes']) & set(sap4['changes']) == set(sap4_ids)
+    assert sap4['group_counts'] == {'剑鱼': [0, 1], '木': [214, 213], '皂树': [0, 1], '鱼': [103, 102]}
+    for group, (_, count) in {**naut30['group_counts'], **lip8['group_counts'], **om19['group_counts'], **om8['group_counts'], **sap4['group_counts']}.items():
         members = [r for r in monaco['items'] if r['kanji'] == group]
         alternatives = {r['sourceRoot'] for r in members if r['type'] in ('amb', 'sep')}
         assert alternatives == {'学': {'nom'}, '草': {'line', 'mung', 'po', 'sed'}}.get(group, set())
@@ -411,10 +417,22 @@ def test_current_manifest_downloads_and_group_descriptions():
             mark = f'\nグループ数: {before}\n'
             assert mark in expected_doc
             expected_doc = expected_doc.replace(mark, f'\nグループ数: {after}\n')
+        if root in sap4_ids:
+            assert body == sap4['changes'][root]['old']
+            body = sap4['changes'][root]['current']
+            fields = dict(line.split(': ', 1) for line in expected_doc.splitlines())
+            assert fields['漢字'] == '草' and fields['グループ数'] == '329'
+            fields.update({'最終形': body, '識別子': sap4_ids[root]})
+            expected_doc = '\n'.join(f'{name}: {value}' for name, value in fields.items())
+        elif before_kanji in sap4['group_counts']:
+            before, after = sap4['group_counts'][before_kanji]
+            mark = f'\nグループ数: {before}\n'
+            assert mark in expected_doc, root
+            expected_doc = expected_doc.replace(mark, f'\nグループ数: {after}\n')
         row = next(row for row in monaco['items'] if row['sourceRoot']==root and row['body']==body)
         assert row['documentation'] == expected_doc
     for body,root in CONTROLS.items():assert items[root]['body']==body
-    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11518
+    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11520
     for root,(_,new) in CHANGES.items():assert [r['kanji'] for r in rows if r['source_root']==root]==[new]
     full,two=app.edition_download_data(CURRENT)
     assert hashlib.sha256(full).hexdigest()==source['current_csv_sha256']
