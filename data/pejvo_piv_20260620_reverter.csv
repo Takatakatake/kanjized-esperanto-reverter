@@ -1614,6 +1614,7 @@ pteropod,翅足ᴾᴼ,0,pteropod,9931
 pteraspidmorf,翼甲形ᴹ,0,pteraspidmorf,reverse-alias:20261216
 orelstrig,耳猫头鹰,0,orelstrig,learner-form:20261221
 pubi,耻骨ᴾᴵ,0,pubi,6431
+sarkom,肉瘤ᴼᴹ,0,sarkom,7330
 miom,肌瘤ᴼᴹ,0,miom,8044
 enterit,肠ᴱ炎ᵀ,0,enterit,9385
 enteralgi,肠ᴱ痛ᴬ,0,enteralgi,9084
@@ -1741,7 +1742,7 @@ helode,草ᴴᴱᴸ,0,helode,2563
 hemerokal,草ᴴᴱᴹ,0,hemerokal,2262
 hidrast,草ᴴᴵᴰ,0,hidrast,2567
 hiperik,草ᴴᴵᴾ,0,hiperik,reverse-alias:20261229
-hormin,草ᴴᴼᴿ,0,hormin,2231
+hormin,草ᴴᴼᴿ,0,hormin,reverse-alias:20261230
 ksantosom,草ᴷˢᴬ,0,ksantosom,2520
 kalamint,草ᴷᴬᴸ,0,kalamint,2473
 kampanul,草ᴷᴬᴹ,0,kampanul,2252
@@ -1972,6 +1973,7 @@ maltoz,麦芽糖ᴼ,0,maltoz,10385
 efedrin,麻黄碱ᴵ,0,efedrin,learner-form:20261216
 hesperornit,黄昏鸟ᴼ,0,hesperornit,7863
 buterometr,黄油计ᴹ,0,buterometr,8933
+ksantom,黄瘤ᴼᴹ,0,ksantom,7987
 melanemi,黑ᴹ血ᴱ,0,melanemi,9610
 timpanit,鼓室炎ᵀ,0,timpanit,10134
 miringit,鼓膜炎ᵀ,0,miringit,9661
@@ -3701,7 +3703,7 @@ smilak,草ˢᴷ,0,smilak,2398
 salsol,草ˢᴸ,0,salsol,2394
 samol,草ˢᴹ,0,samol,2331
 sanpaŭli,草ˢᴺ,0,sanpau^li,2494
-saponari,草ˢᴼ,0,saponari,2495
+saponari,草ˢᴼ,0,saponari,reverse-alias:20261230
 spergul,草ˢᴾ,0,spergul,2442
 sklare,草ˢᴿ,0,sklare,2397
 sature,草ˢᵀ,0,sature,2395
@@ -3784,17 +3786,17 @@ geum,草ᴳᵁ,0,geum,2214
 glorioz,草ᴳᶻ,0,glorioz,2421
 holost,草ᴴˢ,0,holost,2361
 heliantem,草ᴴᴬ,0,heliantem,2261
-hesperid,草ᴴᴰ,0,hesperid,2469
+hidrastid,草ᴴᴰ,0,hidrastid,2518
 hiperik,草ᴴᴱ,0,hiperik,2244
 harpagofit,草ᴴᴳ,0,harpagofit,2541
-hidrastid,草ᴴᴵ,0,hidrastid,2518
+hidrokarit,草ᴴᴵ,0,hidrokarit,2542
 hotujni,草ᴴᴶ,0,hotujni,2245
 helikoni,草ᴴᴷ,0,helikoni,2467
 helebor,草ᴴᴸ,0,helebor,2205
 humul,草ᴴᴹ,0,humul,2319
 hemant,草ᴴᴺ,0,hemant,2360
-hidrokarit,草ᴴᴼ,0,hidrokarit,2542
-hipurid,草ᴴᴾ,0,hipurid,reverse-alias:20261230
+hormin,草ᴴᴼ,0,hormin,2231
+hesperid,草ᴴᴾ,0,hesperid,2469
 herniari,草ᴴᴿ,0,herniari,2468
 hipeastr,草ᴴᵀ,0,hipeastr,2470
 halofit,草ᴴᶠ,0,halofit,reverse-alias:20261120
@@ -3926,7 +3928,7 @@ cinodont,草ᶜᴰ,0,cinodont,reverse-alias:20261219
 centrant,草ᶜᴱ,0,centrant,2459
 cinoglos,草ᶜᴳ,0,cinoglos,2461
 cimbalari,草ᶜᴹ,0,cimbalari,2511
-cinar,草ᶜᴺ,0,cinar,2307
+cinar,草ᶜᴺ,0,cinar,reverse-alias:20261230
 ciper,草ᶜᴾ,0,ciper,2302
 circe,草ᶜᴿ,0,circe,2308
 citin,草ᶜᵀ,0,citin,2309
@@ -4009,6 +4011,7 @@ taget,菊ᵀᴳ,0,taget,5074
 topinambur,菊ᵀᴺ,0,topinambur,reverse-alias:20261217
 tragopog,菊ᵀᴾ,0,tragopog,5103
 taraksak,菊ᵀᴿ,0,taraksak,5102
+cinar,菊ᶜᴵ,0,cinar,2307
 cinerari,菊ᶜᴺ,0,cinerari,5098
 cirsi,菊ᶜᴿ,0,cirsi,5069
 verbezen,菊ⱽᶻ,0,verbezen,2505
@@ -7543,6 +7546,7 @@ hektar,百亩,0,hektar,reverse-alias:20261229
 centifoli,百叶,0,centifoli,8942
 lili,百合,0,lili,5748
 centuri,百队,0,centuri,8060
+saponari,皂草,0,saponari,2495
 rota,皇院,0,rota,7769
 bast,皮ᴮ,0,bast,3027
 derm,皮ᴰ,0,derm,3025
@@ -7966,7 +7970,7 @@ cum,聚伞,0,cum,8460
 fuzi,聚变,0,fuzi,8502
 karn,肉ᴷ,0,karn,3290
 stek,肉排,0,stek,7397
-sarkom,肉瘤,0,sarkom,7330
+sarkom,肉瘤,0,sarkom,reverse-alias:20261230
 varang,肋板,0,varang,8690
 miom,肌瘤,0,miom,reverse-alias:20261230
 sozi,肖ˢ,0,sozi,8579
@@ -9269,7 +9273,7 @@ lepr,麻风,0,lepr,7406
 efedr,麻黄,0,efedr,423
 buks,黄杨,0,buks,7477
 buter,黄油,0,buter,2147
-ksantom,黄瘤,0,ksantom,7987
+ksantom,黄瘤,0,ksantom,reverse-alias:20261230
 fav,黄癣,0,fav,6756
 mile,黄米,0,mile,7527
 zodiak,黄道,0,zodiak,6684

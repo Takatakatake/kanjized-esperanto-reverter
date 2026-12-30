@@ -57,7 +57,7 @@ def test_no_intermediate_profile_or_ambiguous_old_spelling_aliases():
 def test_current_manifest_downloads_and_group_descriptions():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     path=app.ROOT/source['armatur_reeds_manifest'];manifest=json.loads(path.read_bytes())
-    assert source['revision']=='om19-20261230'
+    assert source['revision']=='om8-20261230'
     assert manifest['revision']=='2026-10-25-armatur-reeds'
     assert manifest['changes']=={r:list(v) for r,v in CHANGES.items()}
     assert manifest['safe_reverse_aliases']=={}
@@ -243,7 +243,14 @@ def test_current_manifest_downloads_and_group_descriptions():
     assert om19['group_counts']['脂ᴸᴵ瘤'] == [1, 0]
     assert om19['group_counts']['脂ᴸᴵ瘤ᴼᴹ'] == [0, 1]
     assert len(om19['group_counts']) == 38
-    for group, (_, count) in {**naut30['group_counts'], **lip8['group_counts'], **om19['group_counts']}.items():
+    om8_path = app.ROOT / source['om8_manifest']
+    assert hashlib.sha256(om8_path.read_bytes()).hexdigest() == source['om8_manifest_sha256']
+    om8 = json.loads(om8_path.read_bytes())
+    om8_ids = {'saponari': ('皂草', 'なし'), 'cinar': ('菊', 'ci'), 'hesperid': ('草', 'hp'), 'hidrastid': ('草', 'hd'), 'hidrokarit': ('草', 'hi'), 'hormin': ('草', 'ho')}
+    assert set(manifest['documentation_only_changes']) & set(om8['changes']) == set(om8_ids)
+    assert om8['group_counts']['草'] == [331, 329]
+    assert om8['group_counts']['菊'] == [69, 70]
+    for group, (_, count) in {**naut30['group_counts'], **lip8['group_counts'], **om19['group_counts'], **om8['group_counts']}.items():
         members = [r for r in monaco['items'] if r['kanji'] == group]
         alternatives = {r['sourceRoot'] for r in members if r['type'] in ('amb', 'sep')}
         assert alternatives == {'学': {'nom'}, '草': {'line', 'mung', 'po', 'sed'}}.get(group, set())
@@ -388,10 +395,26 @@ def test_current_manifest_downloads_and_group_descriptions():
             assert fields['漢字'] == '草'
             fields.update({'最終形': body, '識別子': revised_ids[root]})
             expected_doc = '\n'.join(f'{name}: {value}' for name, value in fields.items())
+        if root in om8_ids:
+            assert body == om8['changes'][root]['old']
+            body = om8['changes'][root]['current']
+            kanji, identifier = om8_ids[root]
+            fields = dict(line.split(': ', 1) for line in expected_doc.splitlines())
+            assert fields['漢字'] == '草' and fields['グループ数'] == '331'
+            if root == 'saponari':
+                assert fields['基本形'] == 'no'
+                fields['基本形'] = 'yes'
+            fields.update({'最終形': body, '漢字': kanji, '識別子': identifier, 'グループ数': str(om8['group_counts'][kanji][1])})
+            expected_doc = '\n'.join(f'{name}: {value}' for name, value in fields.items())
+        elif before_kanji in om8['group_counts']:
+            before, after = om8['group_counts'][before_kanji]
+            mark = f'\nグループ数: {before}\n'
+            assert mark in expected_doc
+            expected_doc = expected_doc.replace(mark, f'\nグループ数: {after}\n')
         row = next(row for row in monaco['items'] if row['sourceRoot']==root and row['body']==body)
         assert row['documentation'] == expected_doc
     for body,root in CONTROLS.items():assert items[root]['body']==body
-    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11514
+    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11518
     for root,(_,new) in CHANGES.items():assert [r['kanji'] for r in rows if r['source_root']==root]==[new]
     full,two=app.edition_download_data(CURRENT)
     assert hashlib.sha256(full).hexdigest()==source['current_csv_sha256']

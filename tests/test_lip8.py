@@ -45,6 +45,8 @@ def test_both_editions_and_exported_readings():
         if current:
             wanted = {body: root.replace("u^", "ŭ") for body, root in approved["safe_reverse_aliases"].items()}
             wanted.update({v["current"]: r.replace("u^", "ŭ") for r, v in approved["changes"].items()})
+            assert wanted["草ᴴᴾ"] == "hipurid"
+            wanted["草ᴴᴾ"] = "hesperid"
             wanted.update(approved["linked_reverse_forms"])
             wanted.update({v: r.replace("u^", "ŭ") for v, r in approved["previous_aliases"].items()})
             wanted.update({'脂ᴸᴵo解ᴸ':'lipoliz','脂ᴸᴵo蛋白':'lipoprotein','脂ᴸᴵaz':'lipaz','磷ᶠᴼ脂ᴸᴵaz':'fosfolipaz','心ᴷᴰo记ᴳi':'kardiografi','脂':'gras','脂ᴸ':'lard','脂ᴸᴾ':'lipid','唇':'lip','心ᴷᴰ记ᴳ':'kardiograf'})
