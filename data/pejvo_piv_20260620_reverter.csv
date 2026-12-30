@@ -176,6 +176,7 @@ kardiotomi,心ᴷᴰ切ᵀᴹ,0,kardiotomi,9450
 kardiogram,心ᴷᴰ图ᴳᴹ,0,kardiogram,10285
 kardiologi,心ᴷᴰ学ᴸᴳ,0,kardiologi,9446
 kardimiopati,心ᴷᴰ肌病ᴾ,0,kardimiopati,9442
+kardiografi,心ᴷᴰ记ᴳi,0,kardiografi,10284
 psikologi,心ᴾˢ学ᴸᴳ,0,psikologi,reverse-alias:20261229
 psikopat,心ᴾˢ病ᴾᴬ,0,psikopat,reverse-alias:20261229
 sensometri,感ˢˢ测ᴹᵀ,0,sensometri,reverse-alias:20261216
@@ -766,6 +767,8 @@ citoskelet,胞ᶜᵀ骨ˢ,0,citoskelet,8957
 sporogoni,胞子源ᴳᴼ,0,sporogoni,10043
 sporangi,胞子脉ᴬᴺ,0,sporangi,10346
 stetoskop,胸ˢ镜ˢᴷ,0,stetoskop,10056
+lipoprotein,脂ᴸᴵ蛋白,0,lipoprotein,9565
+lipoliz,脂ᴸᴵ解ᴸ,0,lipoliz,9563
 angiit,脉ᴬᴺ炎ᵀ,0,angiit,8838
 arteriektomi,脉ᴬ除ᴱᴷ,0,arteriektomi,8835
 flebotomi,脉ᶠ切ᵀᴹ,0,flebotomi,9146
@@ -1407,6 +1410,7 @@ gveril,游击ᴳⱽ,0,gveril,6882
 etimolog,源ᴱ学家,0,etimolog,9112
 greb,潜鸟ᴳᴿ,0,greb,7263
 arbed,灌木ᴬᴰ,0,arbed,6045
+pirakant,火ᴾ刺ᴬ,0,pirakant,584
 pirogajl,火ᴾ树瘤,0,pirogajl,9857
 piroz,火ᴾ症ᴼ,0,piroz,6275
 piroliz,火ᴾ解ᴸ,0,piroliz,9858
@@ -1621,7 +1625,10 @@ sporofit,胞子植ᶠ,0,sporofit,10042
 insulinoterapi,胰岛素疗,0,insulinoterapi,9396
 pankreatektomi,胰除ᴱᴷ,0,pankreatektomi,9804
 pleŭrit,胸膜炎ᵀ,0,pleu^rit,9872
+lipoprotein,脂o蛋白,0,lipoprotein,learner-form:20261230-lip8
+lipoliz,脂o解ᴸ,0,lipoliz,learner-form:20261230-lip8
 adipogenez,脂ᴬ源ᴳ,0,adipogenez,8712
+lipom,脂ᴸᴵ瘤,0,lipom,9564
 paniklit,脂ᴾ炎ᵀ,0,paniklit,9803
 sfigmografi,脉ˢ志ᴳ,0,sfigmografi,10003
 sfigmograf,脉ˢ记ᴳ,0,sfigmograf,10002
@@ -1877,7 +1884,8 @@ horoskop,钟镜ˢᴷ,0,horoskop,9373
 feromagnet,铁ᶠᴼ磁,0,feromagnet,7433
 akrocianoz,锐青症ᴼ,0,akrocianoz,8744
 interfon,间声ᶠᴼ,0,interfon,9400
-interlingvistik,间学ᴸᴺ,0,interlingvistik,9402
+interlingvistik,间学ᴸᴺ,0,interlingvistik,reverse-alias:20261230
+interlingvistik,间语学ᴵ,0,interlingvistik,9402
 taĉment,队ᵀᶜ̂,0,tac^ment,4802
 penisit,阴茎炎ᵀ,0,penisit,9824
 vaginism,阴道主义,0,vaginism,10185
@@ -2462,7 +2470,7 @@ ekzistencial,存ᴱᴺ,0,ekzistencial,1868
 konservativ,存ᴷᵀ,0,konservativ,1867
 ontologi,存在学,0,ontologi,reverse-alias:20261227
 logi,学ᴸᴳ,0,logi,850
-lingvistik,学ᴸᴺ,0,lingvistik,853
+lingvistik,学ᴸᴺ,0,lingvistik,reverse-alias:20261230
 kosmolog,宇学家,0,kosmolog,9507
 kosmografi,宇志ᴳ,0,kosmografi,9506
 kosmograf,宇记ᴳ,0,kosmograf,9505
@@ -2895,7 +2903,7 @@ palisandr,木ᴾᴰ,0,palisandr,630
 pterokarp,木ᴾᴱ,0,pterokarp,reverse-alias:20261220
 pirus,木ᴾᴵ,0,pirus,reverse-alias:20261128
 pajen,木ᴾᴶ,0,pajen,499
-pirakant,木ᴾᴷ,0,pirakant,584
+pirakant,木ᴾᴷ,0,pirakant,reverse-alias:20261230
 palakvi,木ᴾᴸ,0,palakvi,549
 pumili,木ᴾᴹ,0,pumili,reverse-alias:20261128
 pandan,木ᴾᴺ,0,pandan,524
@@ -3550,12 +3558,14 @@ gum,胶ᴳᴹ,0,gum,3758
 koloid,胶ᴷᴸ,0,koloid,3760
 bust,胸ᴮˢ,0,bust,2144
 kompetent,能ᴷᴹ,0,kompetent,926
+lipaz,脂az,0,lipaz,learner-form:20261230-lip8
 ŝmalc,脂ˢ̂,0,s^malc,8555
 steat,脂ˢᵀ,0,steat,3019
 kopaiv,脂ᴷⱽ,0,kopaiv,426
+lip,脂ᴸᴵ,0,lip,learner-form:20261230-lip8
 lipid,脂ᴸᴾ,0,lipid,3018
-lipoprotein,脂蛋白,0,lipoprotein,9565
-lipoliz,脂解ᴸ,0,lipoliz,9563
+lipoprotein,脂蛋白,0,lipoprotein,reverse-alias:20261230
+lipoliz,脂解ᴸ,0,lipoliz,reverse-alias:20261230
 angi,脉ᴬᴺ,0,angi,5475
 vaskul,脉ⱽˢ,0,vaskul,5478
 vejnit,脉炎ᵀ,0,vejnit,8837
@@ -3756,7 +3766,7 @@ helebor,草ᴴᴸ,0,helebor,2205
 humul,草ᴴᴹ,0,humul,2319
 hemant,草ᴴᴺ,0,hemant,2360
 hidrokarit,草ᴴᴼ,0,hidrokarit,2542
-hipurid,草ᴴᴾ,0,hipurid,2424
+hipurid,草ᴴᴾ,0,hipurid,reverse-alias:20261230
 herniari,草ᴴᴿ,0,herniari,2468
 hipeastr,草ᴴᵀ,0,hipeastr,2470
 halofit,草ᴴᶠ,0,halofit,reverse-alias:20261120
@@ -4267,6 +4277,7 @@ koment,评ᴷᴹ,0,koment,3581
 apel,诉ᴬᴾ,0,apel,2062
 poet,诗ᴾᵀ,0,poet,3682
 poezi,诗ᴾᶻ,0,poezi,3683
+lingvistik,语学ᴵ,0,lingvistik,853
 indukci,诱ᴵᶜ,0,indukci,4075
 modul,调ᴹᴰ,0,modul,3727
 tonal,调ᵀᴸ,0,tonal,3728
@@ -4575,6 +4586,7 @@ paĉul,香草ᴾ,0,pac^ul,7631
 rosmaren,香草ᴿ,0,rosmaren,7634
 latir,香豌豆,0,latir,reverse-alias:20261213
 ekvizet,马ᴱ尾,0,ekvizet,7610
+hipurid,马ᴴ尾,0,hipurid,2424
 hipokaŝtan,马ᴴ栗,0,hipokas^tan,9348
 hipopotam,马河ᴾ,0,hipopotam,reverse-alias:20261229
 hipogrif,马狮鹰,0,hipogrif,reverse-alias:20261229
@@ -6304,7 +6316,7 @@ mens,心ᴹ,0,mens,832
 psik,心ᴾ,0,psik,834
 psikiatr,心医,0,psikiatr,reverse-alias:20261229
 karpel,心皮,0,karpel,7505
-kardiografi,心记,0,kardiografi,10284
+kardiografi,心记,0,kardiografi,reverse-alias:20261230
 stoik,忍ˢ,0,stoik,3137
 pacienc,忍ᴾ,0,pacienc,3136
 kaprifoli,忍冬,0,kaprifoli,8441
@@ -7984,7 +7996,7 @@ bedeli,脂ᴮ,0,bedeli,3016
 kopal,脂ᴷ,0,kopal,3020
 lard,脂ᴸ,0,lard,3013
 rezin,脂ᴿ,0,rezin,3015
-lipom,脂瘤,0,lipom,9564
+lipom,脂瘤,0,lipom,reverse-alias:20261230
 bigarel,脆樱,0,bigarel,7611
 sfigm,脉ˢ,0,sfigm,5477
 arteri,脉ᴬ,0,arteri,5473

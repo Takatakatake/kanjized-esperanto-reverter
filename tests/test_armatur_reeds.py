@@ -57,7 +57,7 @@ def test_no_intermediate_profile_or_ambiguous_old_spelling_aliases():
 def test_current_manifest_downloads_and_group_descriptions():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     path=app.ROOT/source['armatur_reeds_manifest'];manifest=json.loads(path.read_bytes())
-    assert source['revision']=='naut30-20261230'
+    assert source['revision']=='lip8-20261230'
     assert manifest['revision']=='2026-10-25-armatur-reeds'
     assert manifest['changes']=={r:list(v) for r,v in CHANGES.items()}
     assert manifest['safe_reverse_aliases']=={}
@@ -231,8 +231,17 @@ def test_current_manifest_downloads_and_group_descriptions():
         '木': [219, 215], '鱼': [104, 103], '矛尾鱼': [1, 2],
         '红ᴱ木ᴷ': [0, 1], '血ᴴᵀ木ᴷ': [0, 1], '足ᴾᴼ果': [0, 1], '面包果': [0, 1],
     }
-    for group, (_, count) in naut30['group_counts'].items():
+    lip8_path = app.ROOT / source['lip8_manifest']
+    assert hashlib.sha256(lip8_path.read_bytes()).hexdigest() == source['lip8_manifest_sha256']
+    lip8 = json.loads(lip8_path.read_bytes())
+    assert set(manifest['documentation_only_changes']) & set(lip8['changes']) == {'hipurid'}
+    assert lip8['group_counts'] == {'学': [6, 5], '心ᴷᴰ记ᴳi': [0, 1], '心记': [1, 0], '木': [215, 214], '火ᴾ刺ᴬ': [0, 1], '脂ᴸᴵ瘤': [0, 1], '脂ᴸᴵ蛋白': [0, 1], '脂ᴸᴵ解ᴸ': [0, 1], '脂瘤': [1, 0], '脂蛋白': [1, 0], '脂解ᴸ': [1, 0], '草': [332, 331], '语学ᴵ': [0, 1], '间学ᴸᴺ': [1, 0], '间语学ᴵ': [0, 1], '马ᴴ尾': [0, 1]}
+    assert naut30['group_counts']['木'][1] == lip8['group_counts']['木'][0]
+    for group, (_, count) in {**naut30['group_counts'], **lip8['group_counts']}.items():
         members = [r for r in monaco['items'] if r['kanji'] == group]
+        alternatives = {r['sourceRoot'] for r in members if r['type'] in ('amb', 'sep')}
+        assert alternatives == {'学': {'nom'}, '草': {'line', 'mung', 'po', 'sed'}}.get(group, set())
+        members = [r for r in members if r['type'] not in ('amb', 'sep')]
         assert len(members) == count
         assert all(f'\nグループ数: {count}\n' in r['documentation'] for r in members)
     dafn_path = app.ROOT / source['dafn_manifest']
@@ -340,7 +349,7 @@ def test_current_manifest_downloads_and_group_descriptions():
         before_kanji = expected['kanji']
         for update, identifiers in ((reviewed, new_plant_ids), (later, {'tazet': ('水仙', 't')}),
                                    (newest, {'pecaj': ('白菜', 'なし')}), (eleven, {}), (three, {}), (eight, {'eglanteri': ('玫', 'e')}), (moth, {'martagon': ('百合', 'm'), 'dioskore': ('薯', 'd')}), (mushroom, {}), (weather, {}), (weather_now, {}), (beetle_grass_espalier, {'cimbopogon': ('香茅', 'cm')}), (reviewed_invertebrates, {}), (reviewed_nine, {}), (smilodont_parlament, {}), (taksodi, {}), (ksestobi, {}), (sorp_six, {'pulmonari': ('肺草', 'なし')}), (biont_four, {'verbezen': ('菊', 'vz')}), (grouse, {'manihot': ('薯', 'mh')}), (anti_bio, {}), (grass_nine, grass_ids), (particles_poaceae, poaceae_ids),
-                                   (antlion, antlion_ids), (rhino, {}), (kokolit, {}), (trap_basho, trap_ids), (resin_iz, {}), (pod, pod_ids), (simpati, {}), (seed, {}), (formi, {}), (condor, {}), (raflezi, raflezi_ids), (naft, {}), (nine, nine_ids), (dafn, {}), (logi, {}), (heir, {}), (inherit, {}), (short16, {}), (lens17, {}), (naut30, {})):
+                                   (antlion, antlion_ids), (rhino, {}), (kokolit, {}), (trap_basho, trap_ids), (resin_iz, {}), (pod, pod_ids), (simpati, {}), (seed, {}), (formi, {}), (condor, {}), (raflezi, raflezi_ids), (naft, {}), (nine, nine_ids), (dafn, {}), (logi, {}), (heir, {}), (inherit, {}), (short16, {}), (lens17, {}), (naut30, {}), (lip8, {'hipurid': ('马ᴴ尾', 'なし')})):
             if root in identifiers:
                 assert body == update['changes'][root]['old']
                 body = update['changes'][root]['current']
@@ -376,7 +385,7 @@ def test_current_manifest_downloads_and_group_descriptions():
         row = next(row for row in monaco['items'] if row['sourceRoot']==root and row['body']==body)
         assert row['documentation'] == expected_doc
     for body,root in CONTROLS.items():assert items[root]['body']==body
-    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11473
+    rows=list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding='utf-8'))));assert len(rows)==11485
     for root,(_,new) in CHANGES.items():assert [r['kanji'] for r in rows if r['source_root']==root]==[new]
     full,two=app.edition_download_data(CURRENT)
     assert hashlib.sha256(full).hexdigest()==source['current_csv_sha256']

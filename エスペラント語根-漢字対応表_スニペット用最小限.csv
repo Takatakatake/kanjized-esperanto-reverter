@@ -175,6 +175,7 @@ kardiotomi,心ᴷᴰ切ᵀᴹ
 kardiogram,心ᴷᴰ图ᴳᴹ
 kardiologi,心ᴷᴰ学ᴸᴳ
 kardimiopati,心ᴷᴰ肌病ᴾ
+kardiografi,心ᴷᴰ记ᴳi
 psikologi,心ᴾˢ学ᴸᴳ
 psikopat,心ᴾˢ病ᴾᴬ
 sensometri,感ˢˢ测ᴹᵀ
@@ -765,6 +766,8 @@ citoskelet,胞ᶜᵀ骨ˢ
 sporogoni,胞子源ᴳᴼ
 sporangi,胞子脉ᴬᴺ
 stetoskop,胸ˢ镜ˢᴷ
+lipoprotein,脂ᴸᴵ蛋白
+lipoliz,脂ᴸᴵ解ᴸ
 angiit,脉ᴬᴺ炎ᵀ
 arteriektomi,脉ᴬ除ᴱᴷ
 flebotomi,脉ᶠ切ᵀᴹ
@@ -1406,6 +1409,7 @@ gveril,游击ᴳⱽ
 etimolog,源ᴱ学家
 greb,潜鸟ᴳᴿ
 arbed,灌木ᴬᴰ
+pirakant,火ᴾ刺ᴬ
 pirogajl,火ᴾ树瘤
 piroz,火ᴾ症ᴼ
 piroliz,火ᴾ解ᴸ
@@ -1620,7 +1624,10 @@ sporofit,胞子植ᶠ
 insulinoterapi,胰岛素疗
 pankreatektomi,胰除ᴱᴷ
 pleŭrit,胸膜炎ᵀ
+lipoprotein,脂o蛋白
+lipoliz,脂o解ᴸ
 adipogenez,脂ᴬ源ᴳ
+lipom,脂ᴸᴵ瘤
 paniklit,脂ᴾ炎ᵀ
 sfigmografi,脉ˢ志ᴳ
 sfigmograf,脉ˢ记ᴳ
@@ -1877,6 +1884,7 @@ feromagnet,铁ᶠᴼ磁
 akrocianoz,锐青症ᴼ
 interfon,间声ᶠᴼ
 interlingvistik,间学ᴸᴺ
+interlingvistik,间语学ᴵ
 taĉment,队ᵀᶜ̂
 penisit,阴茎炎ᵀ
 vaginism,阴道主义
@@ -3549,9 +3557,11 @@ gum,胶ᴳᴹ
 koloid,胶ᴷᴸ
 bust,胸ᴮˢ
 kompetent,能ᴷᴹ
+lipaz,脂az
 ŝmalc,脂ˢ̂
 steat,脂ˢᵀ
 kopaiv,脂ᴷⱽ
+lip,脂ᴸᴵ
 lipid,脂ᴸᴾ
 lipoprotein,脂蛋白
 lipoliz,脂解ᴸ
@@ -4266,6 +4276,7 @@ koment,评ᴷᴹ
 apel,诉ᴬᴾ
 poet,诗ᴾᵀ
 poezi,诗ᴾᶻ
+lingvistik,语学ᴵ
 indukci,诱ᴵᶜ
 modul,调ᴹᴰ
 tonal,调ᵀᴸ
@@ -4574,6 +4585,7 @@ paĉul,香草ᴾ
 rosmaren,香草ᴿ
 latir,香豌豆
 ekvizet,马ᴱ尾
+hipurid,马ᴴ尾
 hipokaŝtan,马ᴴ栗
 hipopotam,马河ᴾ
 hipogrif,马狮鹰

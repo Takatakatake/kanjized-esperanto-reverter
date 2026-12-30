@@ -1,3 +1,7 @@
+## 2026-12-30 · 8語根の見直しと脂質の読み
+
+新版は语学ᴵo を lingvistiko、间语学ᴵo を interlingvistiko と読みます。lingviko と interlingviko は同じ字面になり、漢字だけでは区別できません。元の綴りを保存したい場合はルビ付きの標準HTMLをお使いください。脂ᴸᴵ は脂質を表す結合形、唇は通常の lip、脂は gras です。
+
 ## 2026-12-30 · 5語根の改訂と木の識別子3件の読み分け
 
 新版で「木ᴴᵀ、木ᴱᴷ、木ᴾᴰ」は hortensi、eŭkalipt、palisandr と読みます。旧文の hematoksil、eritroksil、podokarp には固定旧版をお使いください。新版の表記は血ᴴᵀ木ᴷ、红ᴱ木ᴷ、足ᴾᴼ果です。latimeri は矛尾鱼ᴸ、artokarp は面包果になりました。

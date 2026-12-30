@@ -82,6 +82,14 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     reassigned = {"木ᴴᵀ": "hortensi", "木ᴱᴷ": "eŭkalipt", "木ᴾᴰ": "palisandr", "鱼ᴬᴷ": "arkiteu^t", "菌ᴬ": "arke", '草ᴷᴬᴹ': 'kampanul', '草ᴾᶜ': 'patienc', '猴ᴳ': 'galag', '鱼ˢⱽ': 'salvelen', '木ᴷˢ': 'kvasi', '鸟ᴱ': 'emu', '草ᴴᴼ': 'hidrokarit', '虫ᴰ': 'demodeks', '草ᴹᴸ': 'mirabil', '兽ᴰ': 'dazipod', '木ᴷᴬˢ': 'kaskaril', '木ˢ': 'simarub', '木ᴾᴿ': 'pilokarp', '木ᴹᴵ': 'miroksil', '草ᴱᴵ': 'eki', '草ᶠᴵ': 'filant', '鸟ᴷᴿ': 'kuruk', '虫ᵀ': 'tipul', '草ᴴᴷ': 'helikoni', '草ᶠᴷ': 'fikari', '虫ᴳ': 'gordi', '草ᶻ': 'zigofil', '木ᴷᴬ': 'kalam', '木ᶠ': 'foradendr', '鸟ᴾᴺ': 'ptilonorink', '草ᴬᴿ': 'arum', '药ᴬ': 'anter', '草ˢˢ': 'sansevier', '草ᴹᴵ': 'miozot', '鱼ˢᴸ': 'sterled', '木ᴹᴱ': 'meli', '草ᶠ': 'floks', '兽ᴹ': 'marmoz', '鸟ᴷᵁ': 'kurl', '草ᴴᴱᴸ': 'helode', '草ᴾᴬ': 'paroniki', '鹿ᴮ': 'blastocer', '木ᴷᴱ': 'kenomel', '鱼ˢᴱ': 'seriol', '菌ᴸ': 'lecide', '木ᴬᴱ': 'aleu^rit', '菌ᴷ': 'kandid', '木ᴾᴬ': 'palisandr', '音ᶠ': 'fonet', '千ᴷ': 'kilo', '木ᴷᴸᴱ': 'klerodendr', '木ᴾᴷ': 'pirakant', '木ᴰ': 'duri', '虫ᶜ': 'cerkari', '木ᴴ': 'hikori', '草ᵀ': 'tam', '草ᴬᴹ': 'armeri', '女ᶠ': 'femin', '木ᴬᴺ': 'antiar', '草ᴴᴱ': 'hiperik', '悲ᵀ': 'tragik', '木ᴷᴬᴿ': 'karpen', '草ᴴᴬ': 'heliantem', '兽ᴼ': 'okapi', '声ᶠ': 'foni', '木ᴷᴾ': 'katalp', '菌ᴾ': 'parmeli', '兽ᴷ': 'koendu', '鸟ᴾᴿ': 'pronel', '兽ᴳ': 'genot', '代ᴾ': 'prokur', '兽ᴱ': 'ekidn', '木ᴬᵀ': 'alatern', '草ᴾᴵ': 'pulsatil', '生ᴮ': 'bi', '虫ᴼ': 'oksiur', '草ᴬᴱ': 'arenari', '心ᴾ': 'psik', '报ᵀ': 'telegram', '虫ᴹ': 'mant', '菌ᴿ': 'rokcel', '木ᴹᵀ': 'miristik', '草ᴸᴸ': 'lobeli', '兽ᴾ': 'procion'}
     aliases = (
+        ("hipurid", "马ᴴ尾", "草ᴴᴾ", "20261230"),
+        ("pirakant", "火ᴾ刺ᴬ", "木ᴾᴷ", "20261230"),
+        ("lipoliz", "脂ᴸᴵ解ᴸ", "脂解ᴸ", "20261230"),
+        ("lipoprotein", "脂ᴸᴵ蛋白", "脂蛋白", "20261230"),
+        ("lipom", "脂ᴸᴵ瘤", "脂瘤", "20261230"),
+        ("kardiografi", "心ᴷᴰ记ᴳi", "心记", "20261230"),
+        ("lingvistik", "语学ᴵ", "学ᴸᴺ", "20261230"),
+        ("interlingvistik", "间语学ᴵ", "间学ᴸᴺ", "20261230"),
         ("palisandr", "木ᴾᴰ", "木ᴾᴬᴸ", "20261230"),
         ("latimeri", "矛尾鱼ᴸ", "鱼ᴸᵀ", "20261230"),
         ("artokarp", "面包果", "木ᴬᴾ", "20261230"),
@@ -1075,6 +1083,18 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
             raise ValueError(f"Unexpected owner of {canonical} or {body}")
         rows.append({"kanji": body, "esperanto": root, "priority": 0,
                      "source_root": root, "source_line": "learner-form:20261221-formi"})
+    # The lipid joining form and former learner spellings are read-only.
+    # Keep gras for unmarked 脂 and the normal 唇 spelling for lip.
+    if owners.get("脂ᴸᴵ解ᴸ", {}).get("esperanto") != "lipoliz":
+        raise ValueError("Missing current spelling for lipoliz")
+    for key, reading in (
+        ("脂ᴸᴵ", "lip"), ("脂o解ᴸ", "lipoliz"),
+        ("脂o蛋白", "lipoprotein"), ("脂az", "lipaz"),
+    ):
+        if key in owners:
+            raise ValueError(f"Conflicting learner form {key}")
+        rows.append({"kanji": key, "esperanto": reading, "priority": 0,
+                     "source_root": reading, "source_line": "learner-form:20261230-lip8"})
     # In the previous learner form of orelstrig, 耳猫 would match
     # karakal before the reader reached the owl. Preserve the complete
     # spelling in the current edition while leaving 耳猫 intact on its own.
