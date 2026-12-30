@@ -82,6 +82,28 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     reassigned = {"木ᴴᵀ": "hortensi", "木ᴱᴷ": "eŭkalipt", "木ᴾᴰ": "palisandr", "鱼ᴬᴷ": "arkiteu^t", "菌ᴬ": "arke", '草ᴷᴬᴹ': 'kampanul', '草ᴾᶜ': 'patienc', '猴ᴳ': 'galag', '鱼ˢⱽ': 'salvelen', '木ᴷˢ': 'kvasi', '鸟ᴱ': 'emu', '草ᴴᴼ': 'hidrokarit', '虫ᴰ': 'demodeks', '草ᴹᴸ': 'mirabil', '兽ᴰ': 'dazipod', '木ᴷᴬˢ': 'kaskaril', '木ˢ': 'simarub', '木ᴾᴿ': 'pilokarp', '木ᴹᴵ': 'miroksil', '草ᴱᴵ': 'eki', '草ᶠᴵ': 'filant', '鸟ᴷᴿ': 'kuruk', '虫ᵀ': 'tipul', '草ᴴᴷ': 'helikoni', '草ᶠᴷ': 'fikari', '虫ᴳ': 'gordi', '草ᶻ': 'zigofil', '木ᴷᴬ': 'kalam', '木ᶠ': 'foradendr', '鸟ᴾᴺ': 'ptilonorink', '草ᴬᴿ': 'arum', '药ᴬ': 'anter', '草ˢˢ': 'sansevier', '草ᴹᴵ': 'miozot', '鱼ˢᴸ': 'sterled', '木ᴹᴱ': 'meli', '草ᶠ': 'floks', '兽ᴹ': 'marmoz', '鸟ᴷᵁ': 'kurl', '草ᴴᴱᴸ': 'helode', '草ᴾᴬ': 'paroniki', '鹿ᴮ': 'blastocer', '木ᴷᴱ': 'kenomel', '鱼ˢᴱ': 'seriol', '菌ᴸ': 'lecide', '木ᴬᴱ': 'aleu^rit', '菌ᴷ': 'kandid', '木ᴾᴬ': 'palisandr', '音ᶠ': 'fonet', '千ᴷ': 'kilo', '木ᴷᴸᴱ': 'klerodendr', '木ᴾᴷ': 'pirakant', '木ᴰ': 'duri', '虫ᶜ': 'cerkari', '木ᴴ': 'hikori', '草ᵀ': 'tam', '草ᴬᴹ': 'armeri', '女ᶠ': 'femin', '木ᴬᴺ': 'antiar', '草ᴴᴱ': 'hiperik', '悲ᵀ': 'tragik', '木ᴷᴬᴿ': 'karpen', '草ᴴᴬ': 'heliantem', '兽ᴼ': 'okapi', '声ᶠ': 'foni', '木ᴷᴾ': 'katalp', '菌ᴾ': 'parmeli', '兽ᴷ': 'koendu', '鸟ᴾᴿ': 'pronel', '兽ᴳ': 'genot', '代ᴾ': 'prokur', '兽ᴱ': 'ekidn', '木ᴬᵀ': 'alatern', '草ᴾᴵ': 'pulsatil', '生ᴮ': 'bi', '虫ᴼ': 'oksiur', '草ᴬᴱ': 'arenari', '心ᴾ': 'psik', '报ᵀ': 'telegram', '虫ᴹ': 'mant', '菌ᴿ': 'rokcel', '木ᴹᵀ': 'miristik', '草ᴸᴸ': 'lobeli', '兽ᴾ': 'procion'}
     aliases = (
+        ("angiom", "脉ᴬᴺ瘤ᴼᴹ", "血管瘤", "20261230"),
+        ("granulom", "粒ᴳᴺ瘤ᴼᴹ", "粒瘤", "20261230"),
+        ("lipom", "脂ᴸᴵ瘤ᴼᴹ", "脂瘤", "20261230"),
+        ("ornitorink", "鸟ᴼ嘴ᴿ", "鸟ᴼ嘴", "20261230"),
+        ("sialogen", "唾ˢᴵ生ᴳ", "唾生ᴳ", "20261230"),
+        ("endosmoz", "内ᴱᴰ渗", "内渗", "20261230"),
+        ("citrat", "柑ᶜᴵ盐ᴬ", "柑盐ᴬ", "20261230"),
+        ("eu^roparlament", "欧议会", "欧议", "20261230"),
+        ("adenom", "腺ᴬ瘤ᴼᴹ", "腺ᴬ瘤", "20261230"),
+        ("angiom", "脉ᴬᴺ瘤ᴼᴹ", "脉ᴬᴺ瘤", "20261230"),
+        ("epiteliom", "上皮瘤ᴼᴹ", "上皮瘤", "20261230"),
+        ("fibrom", "纤瘤ᴼᴹ", "纤瘤", "20261230"),
+        ("granulom", "粒ᴳᴺ瘤ᴼᴹ", "粒ᴳᴺ瘤", "20261230"),
+        ("kondrom", "软骨ᴷᴺ瘤ᴼᴹ", "软骨ᴷᴺ瘤", "20261230"),
+        ("lipom", "脂ᴸᴵ瘤ᴼᴹ", "脂ᴸᴵ瘤", "20261230"),
+        ("melanom", "黑ᴹ瘤ᴼᴹ", "黑ᴹ瘤", "20261230"),
+        ("miom", "肌瘤ᴼᴹ", "肌瘤", "20261230"),
+        ("neu^rom", "神经ᴺᵁ̆瘤ᴼᴹ", "神经ᴺᵁ̆瘤", "20261230"),
+        ("ostom", "骨瘤ᴼᴹ", "骨瘤", "20261230"),
+        ("papilom", "乳头瘤ᴼᴹ", "乳头瘤", "20261230"),
+        ("teratom", "畸瘤ᴼᴹ", "畸瘤", "20261230"),
+        ("provincialism", "省ᴾ主义", "省主义", "20261230"),
         ("hipurid", "马ᴴ尾", "草ᴴᴾ", "20261230"),
         ("pirakant", "火ᴾ刺ᴬ", "木ᴾᴷ", "20261230"),
         ("lipoliz", "脂ᴸᴵ解ᴸ", "脂解ᴸ", "20261230"),
@@ -1095,6 +1117,25 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
             raise ValueError(f"Conflicting learner form {key}")
         rows.append({"kanji": key, "esperanto": reading, "priority": 0,
                      "source_root": reading, "source_line": "learner-form:20261230-lip8"})
+    # Only the combining forms have these readings. Preserve 嘴, 唾, 柑 and 瘤.
+    if owners.get("柑ᶜᴵ盐ᴬ", {}).get("esperanto") != "citrat":
+        raise ValueError("Missing current spelling for citrat")
+    for key, reading in (
+        ("嘴ᴿ", "rink"),
+        ("唾ˢᴵ", "sial"),
+        ("柑ᶜᴵ", "citr"),
+        ("瘤ᴼᴹ", "om"),
+        ("鸟ᴼo嘴", "ornitorink"),
+        ("唾o生ᴳ", "sialogen"),
+        ("嘴o头ᶜ", "rinkocefal"),
+        ("唾ore", "sialore"),
+        ("柑al", "citral"),
+        ("papil瘤", "papilom"),
+    ):
+        if key in owners:
+            raise ValueError(f"Conflicting combining form {key}")
+        rows.append({"kanji": key, "esperanto": reading, "priority": 0,
+                     "source_root": reading, "source_line": "learner-form:20261230-om19"})
     # In the previous learner form of orelstrig, 耳猫 would match
     # karakal before the reader reached the owl. Preserve the complete
     # spelling in the current edition while leaving 耳猫 intact on its own.

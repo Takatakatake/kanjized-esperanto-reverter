@@ -20,6 +20,7 @@ biontologi,生ᴮᴵ在ᴼ学ᴸᴳ,0,biontologi,reverse-alias:20261229
 oftalmoskopi,目ᴼᶠ镜ˢᴷᴼᴵ,0,oftalmoskopi,reverse-alias:20261228
 neŭrokirurgi,神经ᴺᵁ̆外科i,0,neu^rokirurgi,9711
 neŭrologi,神经ᴺᵁ̆学ᴸᴳ,0,neu^rologi,9708
+neŭrom,神经ᴺᵁ̆瘤ᴼᴹ,0,neu^rom,9713
 granulocitemi,粒ᴳᴺ胞ᶜᴵ血ᴱ,0,granulocitemi,10402
 otoskopi,耳ᴼᵀ镜ˢᴷᴼᴵ,0,otoskopi,reverse-alias:20261228
 kromolitografi,色ᴷᴹ石ᴸᵀ志ᴳ,0,kromolitografi,9527
@@ -90,12 +91,14 @@ artritism,节ᴬᴿ炎ᵀ主义,0,artritism,8844
 polenologi,花粉ᴾᴸ学ᴸᴳ,0,polenologi,reverse-alias:20261123
 bangiofic,藻ᴮ藻ᶠᶜᴮᴼ,0,bangiofic,10374
 epidiaskop,表ᴱ通ᴰ镜ˢᴷ,0,epidiaskop,9092
+kondrom,软骨ᴷᴺ瘤ᴼᴹ,0,kondrom,9494
 kondrektomi,软骨ᴷᴺ除ᴱᴷ,0,kondrektomi,9492
 permanganat,过ᴾᴱᴿ锰盐ᴬ,0,permanganat,9840
 stroboskopi,闪ˢ镜ˢᴷˢᴵ,0,stroboskopi,reverse-alias:20261228
 ezofagoskopi,食管镜ˢᴷᴱᴵ,0,ezofagoskopi,reverse-alias:20261228
 medolopati,髓ᴹᴰ病ᴾᴹᴼ,0,medolopati,9600
 iĥtiopterig,鱼ᴵᴴ̂翅ᴾᴳ,0,ih^tiopterig,10434
+papilom,papil瘤,0,papilom,learner-form:20261230-om19
 butilhidroksi,丁基ᴵ水ᴴ氧,0,butilhidroksi,10423
 trigonometri,三角o计ᴹᵀ,0,trigonometri,learner-form:20261229
 mezolitik,中o石ᴸᵀ纪,0,mezolitik,reverse-alias:20261214
@@ -231,13 +234,14 @@ litoskop,石ᴸᵀ镜ˢᴷ,0,litoskop,9569
 mineralogi,矿ᴹᴵ学ᴸᴳ,0,mineralogi,9656
 siliciid,硅ˢᴵ化ᴵᴰ,0,siliciid,10006
 fosfaturi,磷盐ᴬ尿ᵁᴿ,0,fosfaturi,9162
-neŭrom,神经ᴺᵁ̆瘤,0,neu^rom,9713
+neŭrom,神经ᴺᵁ̆瘤,0,neu^rom,reverse-alias:20261230
 neŭropter,神经ᴺᵁ̆翅,0,neu^ropter,9715
 stereofoni,立体声ᶠᴼi,0,stereofoni,10048
 stereoskopi,立体镜ˢᴷi,0,stereoskopi,10053
 pedofilio,童ᴾ爱ᶠio,0,pedofili,learner-form:20261123
 semiologi,符ˢᴱ学ᴸᴳ,0,semiologi,9995
 polenologi,粉ᴾᴺ学ᴸᴳ,0,polenologi,reverse-alias:20261123
+granulom,粒ᴳᴺ瘤ᴼᴹ,0,granulom,8152
 granulocit,粒ᴳᴺ胞ᶜᴵ,0,granulocit,9256
 glukuri,糖ᴳᴸ尿ᵁᴿ,0,glukuri,6616
 papirolog,纸草ᴾᴬ学家,0,papirolog,9809
@@ -253,7 +257,9 @@ gastroskopi,胃ᴳ镜ˢᴷi,0,gastroskopi,9205
 kolecistit,胆ᴷ囊ᶜ炎ᵀ,0,kolecistit,9481
 embriotomi,胚切ᵀᴹᴱᴼ,0,embriotomi,9065
 citologi,胞ᶜᵀ学ᴸᴳ,0,citologi,8935
+lipom,脂ᴸᴵ瘤ᴼᴹ,0,lipom,9564
 angiologi,脉ᴬᴺ学ᴸᴳ,0,angiologi,8785
+angiom,脉ᴬᴺ瘤ᴼᴹ,0,angiom,8506
 angiosperm,脉ᴬᴺ种ˢᴿ,0,angiosperm,8786
 adenoidit,腺ᴬ似ᴼ炎ᵀ,0,adenoidit,8708
 adenopati,腺ᴬ病ᴾᴬᴼ,0,adenopati,8711
@@ -292,6 +298,7 @@ butilhidroksi,丁基水ᴴ氧,0,butilhidroksi,reverse-alias:20261228
 deltoid,三角洲似ᴼ,0,deltoid,reverse-alias:20261218
 trigonometri,三角计ᴹᵀ,0,trigonometri,7354
 superpozici,上ˢᴾ位ᴾ,0,superpozici,10077
+epiteliom,上皮瘤ᴼᴹ,0,epiteliom,9102
 agnostikism,不可知主义,0,agnostikism,10376
 sterilizator,不育化具ᴬ,0,sterilizator,10055
 orientalism,东ᴼᴸ主义,0,orientalism,9750
@@ -305,6 +312,7 @@ orkidektomi,丸ᴼ除ᴱᴷ,0,orkidektomi,9754
 deontologi,义ᴰ学ᴸᴳ,0,deontologi,8984
 optimism,乐ᴼᴾ主义,0,optimism,9268
 mamektomi,乳ᴹ除ᴱᴷ,0,mamektomi,9590
+papilom,乳头瘤ᴼᴹ,0,papilom,7726
 divalent,二ᴰᴵ价ⱽ,0,divalent,9023
 diploid,二ᴰᴵ倍ᴾ,0,diploid,9012
 dikotiledon,二ᴰᴵ子叶,0,dikotiledon,9006
@@ -417,6 +425,7 @@ monarĥ,君主ᴹᴴ̂,0,monarh^,7017
 fagocit,吞o胞ᶜᴵ,0,fagocit,learner-form:20261229-fag
 pacifism,和ᴾᶠ主义,0,pacifism,9796
 faringoskopi,咽镜ˢᴷi,0,faringoskopi,9127
+sialogen,唾ˢᴵ生ᴳ,0,sialogen,10005
 laringotomi,喉ᴸ切ᵀᴹ,0,laringotomi,9551
 laringologi,喉ᴸ学ᴸᴳ,0,laringologi,9549
 laringoskopi,喉ᴸ镜ˢᴷ,0,laringoskopi,9550
@@ -572,6 +581,7 @@ paroksism,极ᴾᴷ主义,0,paroksism,9814
 polarografi,极ᴾᴿ志ᴳ,0,polarografi,9884
 polarimetr,极ᴾᴿ计ᴹ,0,polarimetr,9882
 polarograf,极ᴾᴿ记ᴳ,0,polarograf,9883
+citrat,柑ᶜᴵ盐ᴬ,0,citrat,8960
 salikilat,柳基ᴵ盐ᴬ,0,salikilat,10459
 dendrologi,树ᴰ学ᴸᴳ,0,dendrologi,8822
 trombocit,栓ᵀ胞ᶜᴵ,0,trombocit,10166
@@ -781,6 +791,7 @@ saprozo,腐ˢᴿ兽ᶻ,0,saprozo,9977
 saprofit,腐ˢᴿ植ᶠ,0,saprofit,9976
 laparotomi,腹ᴸ切ᵀᴹ,0,laparotomi,9546
 laparoskopi,腹ᴸ镜ˢᴷ,0,laparoskopi,9545
+adenom,腺ᴬ瘤ᴼᴹ,0,adenom,8709
 aŭtomorfi,自ᴬ形ᴹᴵ,0,au^tomorfi,10218
 glosektomi,舌ᴳ除ᴱᴷ,0,glosektomi,9244
 naŭtik,航ᴺᴬ学ᴵ,0,nau^tik,4487
@@ -855,7 +866,7 @@ metapsiki,超ᴹ心ᴾˢ,0,metapsiki,reverse-alias:20261229
 metastaz,超ᴹ滞ˢᶻ,0,metastaz,9621
 hiperestezi,超感ᴱᴴᴵ,0,hiperestezi,reverse-alias:20261228
 taksimetr,车ᵀᴷ计ᴹ,0,taksimetr,10080
-kondrom,软骨ᴷᴺ瘤,0,kondrom,9494
+kondrom,软骨ᴷᴺ瘤,0,kondrom,reverse-alias:20261230
 telefoni,远声ᶠᴼi,0,telefoni,10355
 teleaŭtograf,远自ᴬ记ᴳ,0,teleau^tograf,10466
 diktafon,述ᴰ声ᶠᴼ,0,diktafon,9008
@@ -911,6 +922,7 @@ iktiolog,鱼ᴵᴷ学家,0,iktiolog,9378
 iĥtiosaŭr,鱼龙ᴵᴴ̂,0,ih^tiosau^r,reverse-alias:20261228
 ornitologi,鸟ᴼ学ᴸᴳ,0,ornitologi,9759
 ornitopod,鸟ᴼ足ᴾᴼ,0,ornitopod,9760
+melanom,黑ᴹ瘤ᴼᴹ,0,melanom,9611
 miringotomi,鼓膜切ᵀᴹ,0,miringotomi,9662
 rinoplasti,鼻ᴿ塑ᴾᴸ,0,rinoplasti,9962
 rinologi,鼻ᴿ学ᴸᴳ,0,rinologi,9961
@@ -987,6 +999,7 @@ zoolog,兽ᶻ学家,0,zoolog,10213
 zoomorf,兽ᶻ形ᴹ,0,zoomorf,10214
 zoofit,兽ᶻ植ᶠ,0,zoofit,10211
 endoplasm,内ᴱᴰ浆,0,endoplasm,9079
+endosmoz,内ᴱᴰ渗,0,endosmoz,9081
 resonator,再声具ᴬ,0,resonator,6277
 militarism,军ᴹ主义,0,militarism,10307
 agronom,农学ᴺᴼ,0,agronom,8738
@@ -1077,8 +1090,11 @@ monarĥi,君主ᴹᴼ,0,monarh^i,7018
 fagocit,吞胞ᶜᴵ,0,fagocit,reverse-alias:20261229
 pacifist,和ᴾᶠ家,0,pacifist,9797
 faringoskop,咽镜ˢᴷ,0,faringoskop,9126
+sialore,唾ore,0,sialore,learner-form:20261230-om19
+sialogen,唾o生ᴳ,0,sialogen,learner-form:20261230-om19
 laringolog,喉ᴸ学家,0,laringolog,9548
 laringit,喉ᴸ炎ᵀ,0,laringit,9547
+rinkocefal,嘴o头ᶜ,0,rinkocefal,learner-form:20261230-om19
 organism,器ᴼ主义,0,organism,9749
 bursit,囊ᴮ炎ᵀ,0,bursit,8930
 foliklit,囊ᶠ炎ᵀ,0,foliklit,8931
@@ -1463,6 +1479,7 @@ elektrofon,电声ᶠᴼ,0,elektrofon,9046
 elektrolit,电解ᴸᵀ,0,elektrolit,9047
 elektroskop,电镜ˢᴷ,0,elektroskop,9051
 teratologi,畸学ᴸᴳ,0,teratologi,10103
+teratom,畸瘤ᴼᴹ,0,teratom,10104
 terapeŭtik,疗ᵀᵁ̆,0,terapeu^tik,5986
 malariologi,疟学ᴸᴳ,0,malariologi,9587
 epidemiologi,疫学ᴸᴳ,0,epidemiologi,9090
@@ -1490,6 +1507,7 @@ ortografi,直ᴼ志ᴳ,0,ortografi,5259
 ortogenez,直ᴼ源ᴳ,0,ortogenez,9762
 ciklogir,直升机ᶜ,0,ciklogir,5655
 korelativ,相关ᴷᵀ,0,korelativ,7232
+provincialism,省ᴾ主义,0,provincialism,9922
 aŭtent,真ᴬᵁ̆,0,au^tent,1398
 tarzit,眼板炎ᵀ,0,tarzit,10084
 aspid,眼镜蛇ᴬ,0,aspid,8307
@@ -1540,7 +1558,7 @@ izoglos,等ᴵ语ᴳ,0,izoglos,9411
 tendenit,筋ᵀ炎ᵀ,0,tendenit,10094
 uzurpator,篡员ᴬᵀ,0,uzurpator,10182
 metrologi,米学ᴸᴳ,0,metrologi,reverse-alias:20261216
-granulom,粒ᴳᴺ瘤,0,granulom,8152
+granulom,粒ᴳᴺ瘤,0,granulom,reverse-alias:20261230
 kokolit,粒石ᴸᵀ,0,kokolit,8379
 viskozometr,粘ⱽ计ᴹ,0,viskozometr,10202
 spermatofit,精ˢ植ᶠ,0,spermatofit,reverse-alias:20261018
@@ -1562,6 +1580,7 @@ genealog,系ᴳ学家,0,genealog,9209
 eritroksil,红ᴱ木ᴷ,0,eritroksil,610
 eritropoez,红ᴱ生ᴾ,0,eritropoez,9104
 eritroblast,红ᴱ胚ᴮ,0,eritroblast,9103
+fibrom,纤瘤ᴼᴹ,0,fibrom,9136
 fibrinogen,纤蛋白生,0,fibrinogen,reverse-alias:20261228
 fibroskop,纤镜ˢᴷ,0,fibroskop,9137
 hierarĥi,级ᴴᴴ̂,0,hierarh^i,1898
@@ -1595,6 +1614,7 @@ pteropod,翅足ᴾᴼ,0,pteropod,9931
 pteraspidmorf,翼甲形ᴹ,0,pteraspidmorf,reverse-alias:20261216
 orelstrig,耳猫头鹰,0,orelstrig,learner-form:20261221
 pubi,耻骨ᴾᴵ,0,pubi,6431
+miom,肌瘤ᴼᴹ,0,miom,8044
 enterit,肠ᴱ炎ᵀ,0,enterit,9385
 enteralgi,肠ᴱ痛ᴬ,0,enteralgi,9084
 skapolalgi,肩ˢ痛ᴬ,0,skapolalgi,10017
@@ -1628,11 +1648,11 @@ pleŭrit,胸膜炎ᵀ,0,pleu^rit,9872
 lipoprotein,脂o蛋白,0,lipoprotein,learner-form:20261230-lip8
 lipoliz,脂o解ᴸ,0,lipoliz,learner-form:20261230-lip8
 adipogenez,脂ᴬ源ᴳ,0,adipogenez,8712
-lipom,脂ᴸᴵ瘤,0,lipom,9564
+lipom,脂ᴸᴵ瘤,0,lipom,reverse-alias:20261230
 paniklit,脂ᴾ炎ᵀ,0,paniklit,9803
 sfigmografi,脉ˢ志ᴳ,0,sfigmografi,10003
 sfigmograf,脉ˢ记ᴳ,0,sfigmograf,10002
-angiom,脉ᴬᴺ瘤,0,angiom,8506
+angiom,脉ᴬᴺ瘤,0,angiom,reverse-alias:20261230
 arteriit,脉ᴬ炎ᵀ,0,arteriit,8839
 flebit,脉ᶠ炎ᵀ,0,flebit,8836
 koroidit,脉膜炎ᵀ,0,koroidit,10297
@@ -1919,6 +1939,7 @@ ekzorciz,驱魔ᴱᶻ,0,ekzorciz,7080
 empirist,验ᴱᴾ家,0,empirist,9067
 ostotomi,骨切ᵀᴹ,0,ostotomi,9781
 ostologi,骨学ᴸᴳ,0,ostologi,9779
+ostom,骨瘤ᴼᴹ,0,ostom,9780
 epifizit,骨端炎ᵀ,0,epifizit,9095
 ostektomi,骨除ᴱᴷ,0,ostektomi,9773
 hipsometr,高ᴴ计ᴹ,0,hipsometr,8770
@@ -1939,6 +1960,8 @@ aŭk,鸟ᴬᵁ̆,0,au^k,1047
 koturn,鸟ᴷᴼᵀ,0,koturn,reverse-alias:20261221
 krakt,鸟ᴷᴿᴬ,0,krakt,reverse-alias:20261220
 kurl,鸟ᴷᵁᴿ,0,kurl,reverse-alias:20261229
+ornitorink,鸟ᴼo嘴,0,ornitorink,learner-form:20261230-om19
+ornitorink,鸟ᴼ嘴ᴿ,0,ornitorink,9761
 ornitiski,鸟ᴼ坐骨,0,ornitiski,10453
 ornitolog,鸟ᴼ学家,0,ornitolog,9758
 poliplektr,鸟ᴾᴼᴸ,0,poliplektr,reverse-alias:20261214
@@ -1975,7 +1998,7 @@ delt,三角洲,0,delt,6893
 triceratop,三角龙,0,triceratop,6256
 trimer,三链节,0,trimer,10162
 super,上ˢᴾ,0,super,93
-epiteliom,上皮瘤,0,epiteliom,9102
+epiteliom,上皮瘤,0,epiteliom,reverse-alias:20261230
 subaltern,下ˢᴸ,0,subaltern,81
 sob,下ˢᴼ,0,sob,82
 agnostik,不可知,0,agnostik,7167
@@ -2010,7 +2033,7 @@ levator,举具ᴬ,0,levator,9558
 hedonist,乐ᴴ家,0,hedonist,9271
 optim,乐ᴼᴾ,0,optim,2067
 perpleks,乱ᴾᴿ,0,perpleks,4533
-papilom,乳头瘤,0,papilom,7726
+papilom,乳头瘤,0,papilom,reverse-alias:20261230
 laktoz,乳糖ᴼ,0,laktoz,10384
 bikonkav,二ᴮ凹,0,bikonkav,6052
 biplan,二ᴮ划,0,biplan,reverse-alias:20261218
@@ -2353,7 +2376,8 @@ filozofi,哲ᶠᴵ,0,filozofi,reverse-alias:20261229
 labi,唇ᴸᴮ,0,labi,3096
 labial,唇ᴸᴸ,0,labial,3097
 solo,唯ˢᴼ,0,solo,1351
-sialogen,唾生ᴳ,0,sialogen,10005
+sial,唾ˢᴵ,0,sial,learner-form:20261230-om19
+sialogen,唾生ᴳ,0,sialogen,reverse-alias:20261230
 ronĝ,啃ᴿᴺ,0,rong^,6985
 kvocient,商ᴷⱽ,0,kvocient,1745
 knal,啪ᴷᴺ,0,knal,6047
@@ -3001,7 +3025,9 @@ nikte,枭ᴺᴷ,0,nikte,1077
 skafald,架ˢᴷ,0,skafald,6370
 ĉarpent,架ᶜ̂,0,c^arpent,6369
 kameciparis,柏ᴷᴹ,0,kameciparis,616
-citrat,柑盐ᴬ,0,citrat,8960
+citral,柑al,0,citral,learner-form:20261230-om19
+citr,柑ᶜᴵ,0,citr,learner-form:20261230-om19
+citrat,柑盐ᴬ,0,citrat,reverse-alias:20261230
 kromosom,染色体,0,kromosom,6775
 kromatin,染色质,0,kromatin,8260
 limonad,柠檬水,0,limonad,reverse-alias:20261017
@@ -3039,6 +3065,7 @@ elips,椭圆ᴱ,0,elips,5890
 kompendi,概ᴷᴹ,0,kompendi,4702
 ŝablon,模ˢ̂,0,s^ablon,4586
 deficit,欠ᴰᶠ,0,deficit,3571
+eŭroparlament,欧议会,0,eu^roparlament,7677
 vodevil,歌舞剧,0,vodevil,8459
 promen,步ᴾᴿ,0,promen,2049
 kripl,残ᴷᴾ,0,kripl,4554
@@ -3301,6 +3328,7 @@ langvor,疲ᴸᴺ,0,langvor,7615
 ekzem,疹ᴱᴹ,0,ekzem,7067
 tifoid,疹似ᴼ,0,tifoid,10133
 sindrom,症ˢᴺ,0,sindrom,6398
+om,瘤ᴼᴹ,0,om,learner-form:20261230-om19
 varik,瘤ⱽᴬ,0,varik,5972
 plegi,瘫ᴾᴸ,0,plegi,5266
 paraliz,瘫ᴾᴿ,0,paraliz,5265
@@ -3331,7 +3359,7 @@ helikopter,直升机,0,helikopter,5654
 ortoromb,直角菱,0,ortoromb,9765
 fizionomi,相ᶠᴺ,0,fizionomi,5327
 provincial,省ᴾᴸ,0,provincial,3556
-provincialism,省主义,0,provincialism,9922
+provincialism,省主义,0,provincialism,reverse-alias:20261230
 kobr,眼镜蛇,0,kobr,8306
 muskarden,睡鼠ᴹ,0,muskarden,4622
 vokt,督ⱽᴷ,0,vokt,6509
@@ -3577,7 +3605,7 @@ lienit,脾炎ᵀ,0,lienit,9560
 kasi,腊肠树,0,kasi,8353
 sapr,腐ˢᴿ,0,sapr,4717
 celenter,腔肠ᴱ,0,celenter,8468
-adenom,腺ᴬ瘤,0,adenom,8709
+adenom,腺ᴬ瘤,0,adenom,reverse-alias:20261230
 plastr,膏ᴾᴸ,0,plastr,5607
 dilatator,膨具ᴬ,0,dilatator,9009
 aŭtokataliz,自ᴬ催,0,au^tokataliz,10217
@@ -4230,7 +4258,7 @@ helic,螺ᴴᶜ,0,helic,4391
 spiroket,螺旋体,0,spiroket,7567
 karcin,蟹ᴷᶜ,0,karcin,5834
 hemat,血ᴴᵀ,0,hemat,2087
-angiom,血管瘤,0,angiom,reverse-alias:20261219
+angiom,血管瘤,0,angiom,reverse-alias:20261230
 skistosom,血虫ˢ,0,skistosom,8069
 andant,行ᴬᴺ,0,andant,176
 komplement,补ᴷᴸ,0,komplement,5636
@@ -4776,7 +4804,7 @@ nucifrag,鸟ᴺᶜ,0,nucifrag,reverse-alias:20261220
 neofron,鸟ᴺᶠ,0,neofron,reverse-alias:20261218
 oriol,鸟ᴼᴸ,0,oriol,1025
 otid,鸟ᴼᵀ,0,otid,1033
-ornitorink,鸟ᴼ嘴,0,ornitorink,9761
+ornitorink,鸟ᴼ嘴,0,ornitorink,reverse-alias:20261230
 perisore,鸟ᴾˢ,0,perisore,reverse-alias:20261220
 platale,鸟ᴾᴬ,0,platale,1117
 perdrik,鸟ᴾᴰ,0,perdrik,reverse-alias:20261217
@@ -4841,7 +4869,7 @@ hesperornit,黄昏鸟,0,hesperornit,reverse-alias:20261229
 buterat,黄油被,0,buterat,8932
 pirit,黄铁矿,0,pirit,7955
 tombak,黄铜ᵀ,0,tombak,5863
-melanom,黑ᴹ瘤,0,melanom,9611
+melanom,黑ᴹ瘤,0,melanom,reverse-alias:20261230
 negr,黑ᴺᴱ,0,negr,1271
 smut,黑穗病,0,smut,7845
 timbal,鼓ᵀᴸ,0,timbal,4896
@@ -5335,7 +5363,7 @@ faŭn,兽相,0,fau^n,7906
 intern,内ᴵ,0,intern,112
 introvertit,内向,0,introvertit,8073
 pale,内壳,0,pale,6298
-endosmoz,内渗,0,endosmoz,9081
+endosmoz,内渗,0,endosmoz,reverse-alias:20261230
 introspekt,内省,0,introspekt,7283
 konkub,内缘,0,konkub,7109
 kalson,内裤,0,kalson,3139
@@ -5783,6 +5811,7 @@ metafor,喻ᴹ,0,metafor,6036
 snuf,嗅ˢ,0,snuf,4302
 olfakt,嗅ᴼ,0,olfakt,4303
 kodicil,嘱ᴷ,0,kodicil,4899
+rink,嘴ᴿ,0,rink,learner-form:20261230-om19
 sibl,嘶ˢ,0,sibl,7060
 aparat,器ᴬ,0,aparat,220
 instrument,器ᴵ,0,instrument,221
@@ -6964,7 +6993,7 @@ osced,欠ᴼ,0,osced,3570
 sekundar,次ˢ,0,sekundar,782
 jovial,欢ᴶ,0,jovial,1689
 aklam,欢呼,0,aklam,7414
-eŭroparlament,欧议,0,eu^roparlament,7677
+eŭroparlament,欧议,0,eu^roparlament,reverse-alias:20261230
 apetit,欲ᴬ,0,apetit,770
 klaŭz,款ᴷ,0,klau^z,4354
 regal,款ᴿ,0,regal,4353
@@ -7471,7 +7500,7 @@ gimnot,电鱼,0,gimnot,8080
 horizont,界ᴴ,0,horizont,871
 mond,界ᴹ,0,mond,870
 stal,畜棚,0,stal,4065
-teratom,畸瘤,0,teratom,10104
+teratom,畸瘤,0,teratom,reverse-alias:20261230
 evaku,疏散,0,evaku,6782
 suspekt,疑ˢ,0,suspekt,1541
 hipokondri,疑病,0,hipokondri,8546
@@ -7754,7 +7783,7 @@ silt,粉砂,0,silt,8026
 grajn,粒ᴳ,0,grajn,210
 korpuskl,粒ᴷ,0,korpuskl,213
 partikl,粒ᴾ,0,partikl,212
-granulom,粒瘤,0,granulom,reverse-alias:20261219
+granulom,粒瘤,0,granulom,reverse-alias:20261230
 aspr,粗ᴬ,0,aspr,3447
 rasp,粗ᴿ,0,rasp,3446
 ŝrot,粗粉,0,s^rot,7245
@@ -7807,7 +7836,7 @@ hemati,红胞,0,hemati,7230
 koĉ,红虫,0,koc^,7512
 gracil,纤ᴳ,0,gracil,6015
 cili,纤毛,0,cili,7982
-fibrom,纤瘤,0,fibrom,9136
+fibrom,纤瘤,0,fibrom,reverse-alias:20261230
 celuloz,纤素,0,celuloz,8029
 pakt,约ᴾ,0,pakt,4540
 rendevu,约ᴿ,0,rendevu,4538
@@ -7939,7 +7968,7 @@ karn,肉ᴷ,0,karn,3290
 stek,肉排,0,stek,7397
 sarkom,肉瘤,0,sarkom,7330
 varang,肋板,0,varang,8690
-miom,肌瘤,0,miom,8044
+miom,肌瘤,0,miom,reverse-alias:20261230
 sozi,肖ˢ,0,sozi,8579
 fotel,肘椅,0,fotel,5776
 anduj,肚肠,0,anduj,7952
@@ -9103,7 +9132,7 @@ fripon,骗ᶠ,0,fripon,3278
 skelet,骨ˢ,0,skelet,3134
 armatur,骨架,0,armatur,6983
 domen,骨牌,0,domen,8384
-ostom,骨瘤,0,ostom,9780
+ostom,骨瘤,0,ostom,reverse-alias:20261230
 epifiz,骨端,0,epifiz,8532
 hips,高ᴴ,0,hips,753
 uzur,高利,0,uzur,6687

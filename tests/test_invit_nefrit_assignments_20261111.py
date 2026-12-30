@@ -63,7 +63,7 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     data=json.loads((app.ROOT/'data/monaco_source_20261017.json').read_bytes())
     senses=json.loads((app.ROOT/'data/explicit_sense_assignments_20261229.json').read_bytes())
-    assert source['revision']=='lip8-20261230'
+    assert source['revision']=='om19-20261230'
     assert len(data['items'])==source['current_item_count']==10639
     assert [x['body'] for x in data['items'] if x['sourceRoot']=='nefrit']==[MEDICAL]
     ordinary=rows_from_all_json(data)
@@ -79,6 +79,13 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
         ('三角', 'trigon', 'trigon')
     ]
     assert len(ordinary) - len(omitted) + len(extra) == len(current)
+    om19 = [row for row in extra if row['source_line'] == 'learner-form:20261230-om19']
+    assert len(om19) == 10 and {r['kanji']: r['esperanto'] for r in om19} == {
+        '嘴ᴿ': 'rink', '唾ˢᴵ': 'sial', '柑ᶜᴵ': 'citr', '瘤ᴼᴹ': 'om',
+        '鸟ᴼo嘴': 'ornitorink', '唾o生ᴳ': 'sialogen', '嘴o头ᶜ': 'rinkocefal',
+        '唾ore': 'sialore', '柑al': 'citral', 'papil瘤': 'papilom',
+    }
+    extra = [row for row in extra if row not in om19]
     lip8 = [row for row in extra if row['source_line'] == 'learner-form:20261230-lip8']
     assert len(lip8) == 4 and {r['kanji']: r['esperanto'] for r in lip8} == {
         '脂ᴸᴵ': 'lip', '脂o解ᴸ': 'lipoliz', '脂o蛋白': 'lipoprotein', '脂az': 'lipaz',

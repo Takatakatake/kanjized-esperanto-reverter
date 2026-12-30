@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "lip8-20261230",
+  "revision": "om19-20261230",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "104228faa86cde05c7776a8b565853adfb640d8d9615ac706b419fc512cbde72",
+  "monaco_all_sha256": "19144b5cd68ef91c99dd78f6fc9600ff23faf96bc65316d3511ca0dddaa3d015",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "c2c56582bd86b8a9829ce43f4b2c1f19a9ffbc714e4b49df76df4c4aa5b14127",
+  "canonical_sidecar_sha256": "465336aa8ecbced764f3e0f004d48bb6a13d81fb8cf7254b761f80b3864addd7",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -2586,12 +2586,12 @@
       "current": "鹰ᶜ"
     },
     "angiom": {
-      "old": "血管瘤",
-      "current": "脉ᴬᴺ瘤"
+      "old": "脉ᴬᴺ瘤",
+      "current": "脉ᴬᴺ瘤ᴼᴹ"
     },
     "granulom": {
-      "old": "粒瘤",
-      "current": "粒ᴳᴺ瘤"
+      "old": "粒ᴳᴺ瘤",
+      "current": "粒ᴳᴺ瘤ᴼᴹ"
     },
     "ikneu^mon": {
       "old": "虫ᴵᴷ",
@@ -3730,8 +3730,8 @@
       "current": "脂ᴸᴵ蛋白"
     },
     "lipom": {
-      "old": "脂瘤",
-      "current": "脂ᴸᴵ瘤"
+      "old": "脂ᴸᴵ瘤",
+      "current": "脂ᴸᴵ瘤ᴼᴹ"
     },
     "kardiografi": {
       "old": "心记",
@@ -3744,10 +3744,74 @@
     "interlingvistik": {
       "old": "间学ᴸᴺ",
       "current": "间语学ᴵ"
+    },
+    "ornitorink": {
+      "old": "鸟ᴼ嘴",
+      "current": "鸟ᴼ嘴ᴿ"
+    },
+    "sialogen": {
+      "old": "唾生ᴳ",
+      "current": "唾ˢᴵ生ᴳ"
+    },
+    "endosmoz": {
+      "old": "内渗",
+      "current": "内ᴱᴰ渗"
+    },
+    "citrat": {
+      "old": "柑盐ᴬ",
+      "current": "柑ᶜᴵ盐ᴬ"
+    },
+    "eu^roparlament": {
+      "old": "欧议",
+      "current": "欧议会"
+    },
+    "adenom": {
+      "old": "腺ᴬ瘤",
+      "current": "腺ᴬ瘤ᴼᴹ"
+    },
+    "epiteliom": {
+      "old": "上皮瘤",
+      "current": "上皮瘤ᴼᴹ"
+    },
+    "fibrom": {
+      "old": "纤瘤",
+      "current": "纤瘤ᴼᴹ"
+    },
+    "kondrom": {
+      "old": "软骨ᴷᴺ瘤",
+      "current": "软骨ᴷᴺ瘤ᴼᴹ"
+    },
+    "melanom": {
+      "old": "黑ᴹ瘤",
+      "current": "黑ᴹ瘤ᴼᴹ"
+    },
+    "miom": {
+      "old": "肌瘤",
+      "current": "肌瘤ᴼᴹ"
+    },
+    "neu^rom": {
+      "old": "神经ᴺᵁ̆瘤",
+      "current": "神经ᴺᵁ̆瘤ᴼᴹ"
+    },
+    "ostom": {
+      "old": "骨瘤",
+      "current": "骨瘤ᴼᴹ"
+    },
+    "papilom": {
+      "old": "乳头瘤",
+      "current": "乳头瘤ᴼᴹ"
+    },
+    "teratom": {
+      "old": "畸瘤",
+      "current": "畸瘤ᴼᴹ"
+    },
+    "provincialism": {
+      "old": "省主义",
+      "current": "省ᴾ主义"
     }
   },
-  "current_csv_sha256": "718cfc4b0ee9bf1fc44599e3db86f83c6823cf1581f1bfe415ce06a046a2a78b",
-  "current_snippet_csv_sha256": "0d5c27f7338b546c0f99edf45f0ccfe048f18404fe72eea67f79dd06d43b7315",
+  "current_csv_sha256": "2964b9e4c2402b8a1aa9a726196b28f90b66f50f03ab5b2c9b17d714a4268e65",
+  "current_snippet_csv_sha256": "6ac30372e9a9f304dec61b4c06bdf9d7d5d91e9430a52c2dbcd0590f66538778",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -4563,13 +4627,32 @@
     "脂瘤": "lipom",
     "心记": "kardiografi",
     "学ᴸᴺ": "lingvistik",
-    "间学ᴸᴺ": "interlingvistik"
+    "间学ᴸᴺ": "interlingvistik",
+    "鸟ᴼ嘴": "ornitorink",
+    "唾生ᴳ": "sialogen",
+    "内渗": "endosmoz",
+    "柑盐ᴬ": "citrat",
+    "欧议": "eu^roparlament",
+    "腺ᴬ瘤": "adenom",
+    "脉ᴬᴺ瘤": "angiom",
+    "上皮瘤": "epiteliom",
+    "纤瘤": "fibrom",
+    "粒ᴳᴺ瘤": "granulom",
+    "软骨ᴷᴺ瘤": "kondrom",
+    "脂ᴸᴵ瘤": "lipom",
+    "黑ᴹ瘤": "melanom",
+    "肌瘤": "miom",
+    "神经ᴺᵁ̆瘤": "neu^rom",
+    "骨瘤": "ostom",
+    "乳头瘤": "papilom",
+    "畸瘤": "teratom",
+    "省主义": "provincialism"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11485,
+  "current_csv_count": 11514,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -4826,7 +4909,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "c94413a2946490831f38b0d6fc8326c193695fb4",
+  "canonical_source_commit": "a569dba75dad6d90cd5fb682432839edeeab5481",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -5423,5 +5506,7 @@
   "naut30_manifest": "data/naut30_20261230.json",
   "naut30_manifest_sha256": "b36215e5dcfda1a57a1c26980577014604fa10f92b661f6e68d4ee85134fa44a",
   "lip8_manifest": "data/lip8_20261230.json",
-  "lip8_manifest_sha256": "4cc6475ed111ccbfa53fe14decc697914826e696d1fb0d59d15659a607bd0b9b"
+  "lip8_manifest_sha256": "4cc6475ed111ccbfa53fe14decc697914826e696d1fb0d59d15659a607bd0b9b",
+  "om19_manifest": "data/om19_20261230.json",
+  "om19_manifest_sha256": "b5115bacfdb2b9d89f7e4f6d594cf479d0031a5de73fc209e2cd7097f5181ffa"
 }

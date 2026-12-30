@@ -1,3 +1,7 @@
+## 2026-12-30 · 19語根と医学の om
+
+新版では 省ᴾ主义o を provincialismo、欧议会o を eŭroparlamento と読みます。provincismo や eŭroparlamentkongreso など、同じ字面になる別の綴りを残すにはルビ付きの標準 HTML をご利用ください。瘤ᴼᴹ は医学の om です。無印の瘤は veruk、瘤ᴼ は onk の読みを保ちます。
+
 ## 2026-12-30 · 8語根の見直しと脂質の読み
 
 新版は语学ᴵo を lingvistiko、间语学ᴵo を interlingvistiko と読みます。lingviko と interlingviko は同じ字面になり、漢字だけでは区別できません。元の綴りを保存したい場合はルビ付きの標準HTMLをお使いください。脂ᴸᴵ は脂質を表す結合形、唇は通常の lip、脂は gras です。

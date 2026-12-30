@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_om19 import before_om19
 import esperanto_converter as app
 
 PRIOR = {'间学ᴸᴺ': {'esperanto': 'interlingvistik', 'kanji': '间学ᴸᴺ', 'priority': '0', 'source_root': 'interlingvistik', 'source_line': '9402'}, '学ᴸᴺ': {'esperanto': 'lingvistik', 'kanji': '学ᴸᴺ', 'priority': '0', 'source_root': 'lingvistik', 'source_line': '853'}, '木ᴾᴷ': {'esperanto': 'pirakant', 'kanji': '木ᴾᴷ', 'priority': '0', 'source_root': 'pirakant', 'source_line': '584'}, '脂蛋白': {'esperanto': 'lipoprotein', 'kanji': '脂蛋白', 'priority': '0', 'source_root': 'lipoprotein', 'source_line': '9565'}, '脂解ᴸ': {'esperanto': 'lipoliz', 'kanji': '脂解ᴸ', 'priority': '0', 'source_root': 'lipoliz', 'source_line': '9563'}, '草ᴴᴾ': {'esperanto': 'hipurid', 'kanji': '草ᴴᴾ', 'priority': '0', 'source_root': 'hipurid', 'source_line': '2424'}, '心记': {'esperanto': 'kardiografi', 'kanji': '心记', 'priority': '0', 'source_root': 'kardiografi', 'source_line': '10284'}, '脂瘤': {'esperanto': 'lipom', 'kanji': '脂瘤', 'priority': '0', 'source_root': 'lipom', 'source_line': '9564'}}
 NEW_KEYS = set(['心ᴷᴰ记ᴳi', '火ᴾ刺ᴬ', '脂az', '脂o蛋白', '脂o解ᴸ', '脂ᴸᴵ', '脂ᴸᴵ瘤', '脂ᴸᴵ蛋白', '脂ᴸᴵ解ᴸ', '语学ᴵ', '间语学ᴵ', '马ᴴ尾'])
 
 def before_lip8(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_om19(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("u^", "ŭ") for r,x in reviewed["changes"].items()}
     assert owners == {'马ᴴ尾': 'hipurid', '火ᴾ刺ᴬ': 'pirakant', '脂ᴸᴵ解ᴸ': 'lipoliz', '脂ᴸᴵ蛋白': 'lipoprotein', '脂ᴸᴵ瘤': 'lipom', '心ᴷᴰ记ᴳi': 'kardiografi', '语学ᴵ': 'lingvistik', '间语学ᴵ': 'interlingvistik'}
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners | reviewed["linked_reverse_forms"]
+    rows = before_om19(rows)
     assert len(rows) == len(expected) == 11485
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 
