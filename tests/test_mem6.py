@@ -47,7 +47,7 @@ def test_both_editions_and_exported_readings():
             wanted.update({v["current"]: r.replace("u^", "ŭ") for r, v in approved["changes"].items()})
             wanted.update(approved["linked_reverse_forms"])
             wanted.update({v: r.replace("u^", "ŭ") for v, r in approved["previous_aliases"].items()})
-            wanted.update({'皂草':'saponari', '穿':'tra', '穿ᴾ':'penetr', '透':'diafan', '菊ᶜᴵ':'cinar', '月种':'lunsem', '迷':'superstiĉ', '鸟ᶠᴺ':'fenikur'})
+            wanted.update({'皂草':'saponari', '穿':'tra', '穿ᴾ':'penetr', '透':'diafan', '菊ᶜᴵ':'cinar', '月种':'lunsem', '迷':'zelot', '鸟ᶠᴺ':'fenikur'})
         else:
             wanted = {'穿ᴾᴿ':'permeabl', '穿ᴾᶠ':'perfor', '草ᶜᴺ':'cinar', '草ᶜᵁ̆':'centaŭri', '草ᴹᴾ':'menisperm', '草ᴸᴿ':'litosperm', '草ᴹᴹ':'melampir', '月种':'lunsem'}
         for ix in [active] + [app.build_mapping_index(app.read_assignment_csv(io.BytesIO(data)))

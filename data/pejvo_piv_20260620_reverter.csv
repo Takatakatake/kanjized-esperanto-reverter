@@ -8755,7 +8755,8 @@ kupl,连ᴷ,0,kupl,667
 kompuls,迫ᴷ,0,kompuls,7664
 opres,迫ᴼ,0,opres,4044
 dikt,述ᴰ,0,dikt,1322
-zelot,迷ᶻ,0,zelot,5226
+zelot,迷ᶻ,0,zelot,reverse-alias:20261230
+superstiĉ,迷信,0,superstiĉ,5225
 labirint,迷宫,0,labirint,6955
 psikedel,迷幻,0,psikedel,8541
 degener,退ᴰ,0,degener,5003
@@ -11269,7 +11270,7 @@ eĉ,连,0,eĉ,666
 tard,迟,0,tard,8034
 persekut,迫,0,persekut,4043
 rakont,述,0,rakont,1321
-superstiĉ,迷,0,superstiĉ,5225
+zelot,迷,0,zelot,5226
 spur,迹,0,spur,5365
 emerit,退,0,emerit,5001
 send,送,0,send,955
