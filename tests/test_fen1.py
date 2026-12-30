@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_mei2 import before_mei2
 import esperanto_converter as app
 
 PRIOR = {'鸟ᶠᴺ': {'esperanto': 'fenikur', 'kanji': '鸟ᶠᴺ', 'priority': '0', 'source_root': 'fenikur', 'source_line': '1110'}}
 NEW_KEYS = set(['红尾', '红尾者'])
 
 def before_fen1(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_mei2(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("u^", "ŭ") for r,x in reviewed["changes"].items()}
     assert owners == {'红尾': 'fenikur'}
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners | reviewed["linked_reverse_forms"]
+    rows = before_mei2(rows)
     assert len(rows) == len(expected) == 11525
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 

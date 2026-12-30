@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "fen1-20261230",
+  "revision": "mei2-20261230",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "50e107eec6e3ab34d4de44c0640cd6493b77e4018e97c66a5461496454285543",
+  "monaco_all_sha256": "54db01d8fbeaf1fd8aca44d6df5aa83bdeae944a9977846018a9bd1b15ab5983",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "6a02b31ad3966d6b6ee31a7b47e0a2c7da3f7026243b9cfa805933464258a126",
+  "canonical_sidecar_sha256": "f0333d030ac7374896686b079289712bcd6d5955ea1be0fd565e554cfb0145df",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -3880,10 +3880,18 @@
     "fenikur": {
       "old": "鸟ᶠᴺ",
       "current": "红尾"
+    },
+    "superstiĉ": {
+      "old": "迷",
+      "current": "迷信"
+    },
+    "zelot": {
+      "old": "迷ᶻ",
+      "current": "迷"
     }
   },
-  "current_csv_sha256": "b5a318adb6aedb6e7d8bb7a86afe256c5a2f1fcdfa63a507679e86b664e9efc2",
-  "current_snippet_csv_sha256": "1ccfb30a0b3d0e72dd6950539ed112523dcd42c902084bb5575b73cc5ffa6427",
+  "current_csv_sha256": "c3f35eaf2e2bab0ce5dd9ba74e84195086e922982561c81c8b1bdd77039a0b02",
+  "current_snippet_csv_sha256": "e3a78142664f3cb5f84400fc2e8b656aca6bbbc6b1fc8a98899584e7365398e7",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -4728,13 +4736,14 @@
     "草ᶜᵁ̆": "centau^ri",
     "草ᴸᴿ": "litosperm",
     "草ᴹᴹ": "melampir",
-    "鸟ᶠᴺ": "fenikur"
+    "鸟ᶠᴺ": "fenikur",
+    "迷ᶻ": "zelot"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11525,
+  "current_csv_count": 11526,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -4991,7 +5000,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "ab05161893f33ac5441bf95758a1d0c2dadc03dd",
+  "canonical_source_commit": "21fe9dc428d6f8186a3605057ac813e4905d7193",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -5573,6 +5582,11 @@
       "current": "melampir",
       "legacy": "menisperm",
       "previous": "menisperm"
+    },
+    "迷": {
+      "current": "zelot",
+      "legacy": "superstiĉ",
+      "previous": "superstiĉ"
     }
   },
   "ortografi_seven_manifest": "data/ortografi_seven_20261220.json",
@@ -5638,5 +5652,7 @@
   "mem6_manifest": "data/mem6_20261230.json",
   "mem6_manifest_sha256": "11b40f28df9ee280d84006680b017a52c0292ddc5c2b24fafbdd6169fbfb493e",
   "fen1_manifest": "data/fen1_20261230.json",
-  "fen1_manifest_sha256": "a9feeb5bdcb277d2b8e5da08bd87c801520c14c76c05bea6859933d7e0af0a8e"
+  "fen1_manifest_sha256": "a9feeb5bdcb277d2b8e5da08bd87c801520c14c76c05bea6859933d7e0af0a8e",
+  "mei2_manifest": "data/mei2_20261230.json",
+  "mei2_manifest_sha256": "df674163a9bf29ffc92f6e8cb90efcb7baeccfae7ab25d6ab8533de7ab5372bf"
 }

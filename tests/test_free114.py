@@ -45,6 +45,8 @@ REASSIGNED.update({'草ˢᴼ':'stratiot','草ˢᵀᴿ':'strelici'})
 REASSIGNED.update({'穿ᴾᴿ':'perfor','草ᶜᴺ':'centaŭri','草ᴹᴾ':'melampir'})
 
 
+REASSIGNED.update({'迷':'zelot'})
+
 def reviewed(edition, body, previous):
     if edition == app.CURRENT_INVERSE_SOURCE_ID:
         key = body.rstrip("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ")
