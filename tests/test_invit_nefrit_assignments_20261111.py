@@ -63,7 +63,7 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
     data=json.loads((app.ROOT/'data/monaco_source_20261017.json').read_bytes())
     senses=json.loads((app.ROOT/'data/explicit_sense_assignments_20261229.json').read_bytes())
-    assert source['revision']=='naut30-20261230'
+    assert source['revision']=='lip8-20261230'
     assert len(data['items'])==source['current_item_count']==10639
     assert [x['body'] for x in data['items'] if x['sourceRoot']=='nefrit']==[MEDICAL]
     ordinary=rows_from_all_json(data)
@@ -79,6 +79,11 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
         ('三角', 'trigon', 'trigon')
     ]
     assert len(ordinary) - len(omitted) + len(extra) == len(current)
+    lip8 = [row for row in extra if row['source_line'] == 'learner-form:20261230-lip8']
+    assert len(lip8) == 4 and {r['kanji']: r['esperanto'] for r in lip8} == {
+        '脂ᴸᴵ': 'lip', '脂o解ᴸ': 'lipoliz', '脂o蛋白': 'lipoprotein', '脂az': 'lipaz',
+    }
+    extra = [row for row in extra if row not in lip8]
     fag29 = [row for row in extra if row['source_line'] == 'learner-form:20261229-fag']
     assert len(fag29) == 7 and {r['kanji']: r['esperanto'] for r in fag29} == {'菌ᴮo吞': 'bakteriofag', '吞o胞ᶜᴵ': 'fagocit', '人ᴬo吞': 'antropofag', 'aceton尿ᵁᴿ': 'acetonuri', 'hemoglobin尿ᵁᴿ': 'hemoglobinuri', 'aceton尿': 'acetonuri', 'hemoglobin尿': 'hemoglobinuri'}
     extra = [row for row in extra if row not in fag29]
