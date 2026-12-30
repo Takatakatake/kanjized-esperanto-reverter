@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_fen1 import before_fen1
 import esperanto_converter as app
 
 PRIOR = {'草ᶜᵁ̆': {'esperanto': 'centaŭri', 'kanji': '草ᶜᵁ̆', 'priority': '0', 'source_root': 'centau^ri', 'source_line': '2458'}, '穿ᴾᴿ': {'esperanto': 'permeabl', 'kanji': '穿ᴾᴿ', 'priority': '0', 'source_root': 'permeabl', 'source_line': '56'}, '穿ᴾᶠ': {'esperanto': 'perfor', 'kanji': '穿ᴾᶠ', 'priority': '0', 'source_root': 'perfor', 'source_line': '57'}, '草ᴸᴿ': {'esperanto': 'litosperm', 'kanji': '草ᴸᴿ', 'priority': '0', 'source_root': 'litosperm', 'source_line': '2521'}, '草ᴹᴹ': {'esperanto': 'melampir', 'kanji': '草ᴹᴹ', 'priority': '0', 'source_root': 'melampir', 'source_line': '2256'}, '草ᴹᴾ': {'esperanto': 'menisperm', 'kanji': '草ᴹᴾ', 'priority': '0', 'source_root': 'menisperm', 'source_line': '2522'}, '草ᶜᴺ': {'esperanto': 'cinar', 'kanji': '草ᶜᴺ', 'priority': '0', 'source_root': 'cinar', 'source_line': 'reverse-alias:20261230'}}
 NEW_KEYS = set(['月种ˢᴿ', '石ᴸᵀ种ˢᴿ', '透ᴾ'])
 
 def before_mem6(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_fen1(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("u^", "ŭ") for r,x in reviewed["changes"].items()}
     assert owners == {'透ᴾ': 'permeabl', '穿ᴾᴿ': 'perfor', '草ᶜᴺ': 'centaŭri', '石ᴸᵀ种ˢᴿ': 'litosperm', '月种ˢᴿ': 'menisperm', '草ᴹᴾ': 'melampir'}
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners | reviewed["linked_reverse_forms"]
+    rows = before_fen1(rows)
     assert len(rows) == len(expected) == 11523
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 

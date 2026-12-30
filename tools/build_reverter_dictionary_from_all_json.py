@@ -82,6 +82,7 @@ def rows_from_all_json(data: dict) -> list[dict[str, object]]:
     # forward-completion entries. Longest matching handles 菠萝蜜 before 菠萝/菠.
     reassigned = {"木ᴴᵀ": "hortensi", "木ᴱᴷ": "eŭkalipt", "木ᴾᴰ": "palisandr", "鱼ᴬᴷ": "arkiteu^t", "菌ᴬ": "arke", "草ᴷᴬᴹ": "kampanul", "草ᴾᶜ": "patienc", "猴ᴳ": "galag", "鱼ˢⱽ": "salvelen", "木ᴷˢ": "kvasi", "鸟ᴱ": "emu", "草ᴴᴼ": "hormin", "虫ᴰ": "demodeks", "草ᴹᴸ": "mirabil", "兽ᴰ": "dazipod", "木ᴷᴬˢ": "kaskaril", "木ˢ": "simarub", "木ᴾᴿ": "pilokarp", "木ᴹᴵ": "miroksil", "草ᴱᴵ": "eki", "草ᶠᴵ": "filant", "鸟ᴷᴿ": "kuruk", "虫ᵀ": "tipul", "草ᴴᴷ": "helikoni", "草ᶠᴷ": "fikari", "虫ᴳ": "gordi", "草ᶻ": "zigofil", "木ᴷᴬ": "kalam", "木ᶠ": "foradendr", "鸟ᴾᴺ": "ptilonorink", "草ᴬᴿ": "arum", "药ᴬ": "anter", "草ˢˢ": "sansevier", "草ᴹᴵ": "miozot", "鱼ˢᴸ": "sterled", "木ᴹᴱ": "meli", "草ᶠ": "floks", "兽ᴹ": "marmoz", "鸟ᴷᵁ": "kurl", "草ᴴᴱᴸ": "helode", "草ᴾᴬ": "paroniki", "鹿ᴮ": "blastocer", "木ᴷᴱ": "kenomel", "鱼ˢᴱ": "seriol", "菌ᴸ": "lecide", "木ᴬᴱ": "aleu^rit", "菌ᴷ": "kandid", "木ᴾᴬ": "palisandr", "音ᶠ": "fonet", "千ᴷ": "kilo", "木ᴷᴸᴱ": "klerodendr", "木ᴾᴷ": "pirakant", "木ᴰ": "duri", "虫ᶜ": "cerkari", "木ᴴ": "hikori", "草ᵀ": "tam", "草ᴬᴹ": "armeri", "女ᶠ": "femin", "木ᴬᴺ": "antiar", "草ᴴᴱ": "hiperik", "悲ᵀ": "tragik", "木ᴷᴬᴿ": "karpen", "草ᴴᴬ": "heliantem", "兽ᴼ": "okapi", "声ᶠ": "foni", "木ᴷᴾ": "katalp", "菌ᴾ": "parmeli", "兽ᴷ": "koendu", "鸟ᴾᴿ": "pronel", "兽ᴳ": "genot", "代ᴾ": "prokur", "兽ᴱ": "ekidn", "木ᴬᵀ": "alatern", "草ᴾᴵ": "pulsatil", "生ᴮ": "bi", "虫ᴼ": "oksiur", "草ᴬᴱ": "arenari", "心ᴾ": "psik", "报ᵀ": "telegram", "虫ᴹ": "mant", "菌ᴿ": "rokcel", "木ᴹᵀ": "miristik", "草ᴸᴸ": "lobeli", "兽ᴾ": "procion", "草ᴴᴾ": "hesperid", "草ᴴᴰ": "hidrastid", "草ᴴᴵ": "hidrokarit", "草ˢᴼ": "stratiot", "草ˢᵀᴿ": "strelici", "穿ᴾᴿ": "perfor", "草ᶜᴺ": "centau^ri", "草ᴹᴾ": "melampir"}
     aliases = (
+        ("fenikur", "红尾", "鸟ᶠᴺ", "20261230"),
         ("perfor", "穿ᴾᴿ", "穿ᴾᶠ", "20261230"),
         ("centau^ri", "草ᶜᴺ", "草ᶜᵁ̆", "20261230"),
         ("litosperm", "石ᴸᵀ种ˢᴿ", "草ᴸᴿ", "20261230"),
@@ -1187,6 +1188,15 @@ def current_rows_from_all_json(data: dict) -> list[dict[str, object]]:
             raise ValueError(f"Unexpected owner of {key} or its component {anchor}")
         rows.append({"kanji": key, "esperanto": reading, "priority": 0,
                      "source_root": reading, "source_line": "learner-form:20261229-fag"})
+    # Retain ruĝ + vost + ul when the shorter redstart name is present.
+    if owners.get("红尾", {}).get("esperanto") == "fenikur":
+        if "红尾者" in owners:
+            raise ValueError("Conflicting compound 红尾者")
+        for body, root in (("红", "ruĝ"), ("尾", "vost"), ("者", "ul")):
+            if owners.get(body, {}).get("esperanto") != root:
+                raise ValueError(f"Unexpected owner for {body}")
+        rows.append({"kanji": "红尾者", "esperanto": "ruĝvostul", "priority": 0,
+                     "source_root": "ruĝvostul", "source_line": "learner-form:20261230-fen"})
     # Chemical in is word-specific. Never expose 碱ᴵ as a standalone suffix.
     for key, owner in (("麻黄", "efedr"), ("麻黄碱", "efedrin"), ("伪ᴾ", "pseŭdo"), ("女", "in")):
         if key not in owners or owners[key]["esperanto"] != owner:

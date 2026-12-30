@@ -35,14 +35,14 @@ def before_naft(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11523
+    assert len(rows) == 11525
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_naft(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "b251e3624264ed25494fe8598f57758eff05ef046925c56d5d71304b9d43357e"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "mem6-20261230"
+    assert meta["revision"] == "fen1-20261230"
     raw = (app.ROOT / meta["naft_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["naft_manifest_sha256"]
     manifest = json.loads(raw)
