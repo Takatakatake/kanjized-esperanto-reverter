@@ -31,6 +31,7 @@ def index(edition):
 def test_readings(edition, ending):
     pairs = {**NEIGHBORS, **{old: root for root, _, old in ASSIGNMENTS}}
     if edition == CURRENT:
+        pairs["草ᴷᶻ"] = "krokiz"
         pairs.update({new: root for root, new, _ in ASSIGNMENTS})
         pairs.update({"狐ᴵ": "izatis", "虎鲸": "ork", "醋栗": "rib", "醋栗ᴳ": "gros"})
     for key, root in pairs.items():
@@ -66,7 +67,7 @@ def test_downloaded_dictionary_recovers_historical_compound(edition):
     for data in (full, snippet):
         uploaded = app.build_mapping_index(app.read_assignment_csv(io.BytesIO(data)))
         text = "木ᴳˢ科ᴬoj 草ᴷᶻo 草ᴷᴼᴸo 兽ᴼᴿo"
-        assert app.convert_kanji_esperanto_to_alphabet(text, uploaded) == "grosulariacoj kolokazio kolokasio orcino"
+        assert app.convert_kanji_esperanto_to_alphabet(text, uploaded) == ("grosulariacoj krokizo kolokasio orcino" if edition == CURRENT else "grosulariacoj kolokazio kolokasio orcino")
         if edition == CURRENT:
             assert app.convert_kanji_esperanto_to_alphabet("芋o 芋ᴷˢo 醋栗ᴳᴸ科ᴬoj", uploaded) == "kolokazio kolokasio grosulariacoj"
 

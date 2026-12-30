@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_tet6 import before_tet6
 import esperanto_converter as app
 
 PRIOR = {'迷ᶻ': {'esperanto': 'zelot', 'kanji': '迷ᶻ', 'priority': '0', 'source_root': 'zelot', 'source_line': '5226'}, '迷': {'esperanto': 'superstiĉ', 'kanji': '迷', 'priority': '0', 'source_root': 'superstiĉ', 'source_line': '5225'}}
 NEW_KEYS = set(['迷信'])
 
 def before_mei2(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_tet6(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("u^", "ŭ") for r,x in reviewed["changes"].items()}
     assert owners == {'迷信': 'superstiĉ', '迷': 'zelot'}
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners | reviewed["linked_reverse_forms"]
+    rows = before_tet6(rows)
     assert len(rows) == len(expected) == 11526
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 

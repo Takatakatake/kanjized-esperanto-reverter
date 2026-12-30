@@ -1,3 +1,7 @@
+## 2026-12-30 · 木と草の読み分け
+
+新版は 木ᴹˢo、木ˢᵀo、草ᴷᴷo、草ᴷᶻo を順に mangostano、santalo、kalitriko、krokizo と読み、四ᵀᴬ角ᴳo と 黄木ᴷo を tetragonio と zantoksilo に戻します。固定旧版は最初の4語を maluso、strobo、krokizo、kolokazio と読みます。
+
 ## 2026-12-30 · 迷信と迷の読み分け
 
 新版は 迷信o を superstiĉo、迷o を zeloto と読みます。固定旧版は 迷o を superstiĉo と読みます。両版とも 迷ᶻo は zeloto です。迷宫、乐迷、迷幻 の読みは従来どおりです。
