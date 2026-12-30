@@ -1,3 +1,7 @@
+## 2026-12-30 · 8語根と草の旧表記
+
+新版では 草ᴴᴾ・草ᴴᴰ・草ᴴᴵ・草ᴴᴼ を順に hesperid・hidrastid・hidrokarit・hormin と読みます。固定旧版では hipurid・hesperid・hidrastid・hordelim です。直前の版で 草ᴴᴼ と書いた hidrokarit は、ルビ付き標準 HTML で原綴を復元できます。肉瘤ᴼᴹ と 黄瘤ᴼᴹ は医学の om を継承し、菊ᶜᴵ は cinar です。皂草o は新版で saponario、固定旧版で sapherbo と読みます。
+
 ## 2026-12-30 · 19語根と医学の om
 
 新版では 省ᴾ主义o を provincialismo、欧议会o を eŭroparlamento と読みます。provincismo や eŭroparlamentkongreso など、同じ字面になる別の綴りを残すにはルビ付きの標準 HTML をご利用ください。瘤ᴼᴹ は医学の om です。無印の瘤は veruk、瘤ᴼ は onk の読みを保ちます。

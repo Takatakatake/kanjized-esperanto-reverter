@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "om19-20261230",
+  "revision": "om8-20261230",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "19144b5cd68ef91c99dd78f6fc9600ff23faf96bc65316d3511ca0dddaa3d015",
+  "monaco_all_sha256": "98a3f661efbd0565e076196f83b705a5010f34918a315c0881a0067687f20c26",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "465336aa8ecbced764f3e0f004d48bb6a13d81fb8cf7254b761f80b3864addd7",
+  "canonical_sidecar_sha256": "f93ed3812abdc83e45650ffa07f24d500a46f35779a7fd7562b5f8cc6c42621c",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -3154,8 +3154,8 @@
       "current": "鸟ᴱ"
     },
     "hidrokarit": {
-      "old": "草ᴴᴬ",
-      "current": "草ᴴᴼ"
+      "old": "草ᴴᴼ",
+      "current": "草ᴴᴵ"
     },
     "demodeks": {
       "old": "虫ᴰᴹ",
@@ -3808,10 +3808,38 @@
     "provincialism": {
       "old": "省主义",
       "current": "省ᴾ主义"
+    },
+    "sarkom": {
+      "old": "肉瘤",
+      "current": "肉瘤ᴼᴹ"
+    },
+    "ksantom": {
+      "old": "黄瘤",
+      "current": "黄瘤ᴼᴹ"
+    },
+    "hesperid": {
+      "old": "草ᴴᴰ",
+      "current": "草ᴴᴾ"
+    },
+    "hidrastid": {
+      "old": "草ᴴᴵ",
+      "current": "草ᴴᴰ"
+    },
+    "hormin": {
+      "old": "草ᴴᴼᴿ",
+      "current": "草ᴴᴼ"
+    },
+    "cinar": {
+      "old": "草ᶜᴺ",
+      "current": "菊ᶜᴵ"
+    },
+    "saponari": {
+      "old": "草ˢᴼ",
+      "current": "皂草"
     }
   },
-  "current_csv_sha256": "2964b9e4c2402b8a1aa9a726196b28f90b66f50f03ab5b2c9b17d714a4268e65",
-  "current_snippet_csv_sha256": "6ac30372e9a9f304dec61b4c06bdf9d7d5d91e9430a52c2dbcd0590f66538778",
+  "current_csv_sha256": "fc39bca154c4152ec08adaa65288cca39ba73547fa70d3824a01f420fbe819ce",
+  "current_snippet_csv_sha256": "503729d752b5f34dafcad6a0150b59c37c15caf941a37a684b070e2e1bcd1ae9",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -4620,7 +4648,6 @@
     "木ᴴᴼ": "hortensi",
     "木ᴱᵀ": "eŭkalipt",
     "木ᴾᴬ": "palisandr",
-    "草ᴴᴾ": "hipurid",
     "木ᴾᴷ": "pirakant",
     "脂解ᴸ": "lipoliz",
     "脂蛋白": "lipoprotein",
@@ -4646,13 +4673,18 @@
     "骨瘤": "ostom",
     "乳头瘤": "papilom",
     "畸瘤": "teratom",
-    "省主义": "provincialism"
+    "省主义": "provincialism",
+    "肉瘤": "sarkom",
+    "黄瘤": "ksantom",
+    "草ᴴᴼᴿ": "hormin",
+    "草ᶜᴺ": "cinar",
+    "草ˢᴼ": "saponari"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11514,
+  "current_csv_count": 11518,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -4909,7 +4941,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "a569dba75dad6d90cd5fb682432839edeeab5481",
+  "canonical_source_commit": "a0526ce9863f1f4926713bec1cf480ced40f03ee",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -5058,9 +5090,9 @@
       "previous": "elani"
     },
     "草ᴴᴼ": {
-      "current": "hidrokarit",
+      "current": "hormin",
       "legacy": "hordelim",
-      "previous": "hordelim"
+      "previous": "hidrokarit"
     },
     "虫ᴰ": {
       "current": "demodeks",
@@ -5451,6 +5483,21 @@
       "current": "palisandr",
       "legacy": "podokarp",
       "previous": "podokarp"
+    },
+    "草ᴴᴾ": {
+      "current": "hesperid",
+      "legacy": "hipurid",
+      "previous": "hipurid"
+    },
+    "草ᴴᴰ": {
+      "current": "hidrastid",
+      "legacy": "hesperid",
+      "previous": "hesperid"
+    },
+    "草ᴴᴵ": {
+      "current": "hidrokarit",
+      "legacy": "hidrastid",
+      "previous": "hidrastid"
     }
   },
   "ortografi_seven_manifest": "data/ortografi_seven_20261220.json",
@@ -5508,5 +5555,7 @@
   "lip8_manifest": "data/lip8_20261230.json",
   "lip8_manifest_sha256": "4cc6475ed111ccbfa53fe14decc697914826e696d1fb0d59d15659a607bd0b9b",
   "om19_manifest": "data/om19_20261230.json",
-  "om19_manifest_sha256": "b5115bacfdb2b9d89f7e4f6d594cf479d0031a5de73fc209e2cd7097f5181ffa"
+  "om19_manifest_sha256": "b5115bacfdb2b9d89f7e4f6d594cf479d0031a5de73fc209e2cd7097f5181ffa",
+  "om8_manifest": "data/om8_20261230.json",
+  "om8_manifest_sha256": "a825435fd59d8cb8d623f375be98350a1bb803b0b566f2a0ad608884874add41"
 }
