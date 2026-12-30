@@ -1,3 +1,7 @@
+## 2026-12-30 · 皂树・剑鱼と草の識別子
+
+新版では 皂树o・剑鱼o を sapindo・ksifio、固定旧版では saparbo・glavfiŝo と読みます。新版の 草ˢᴼo・草ˢᵀᴿo は stratioto・strelicio、固定旧版では saponario・stratioto です。旧表記の 木ˢᴰ・鱼ᴷˢ・草ˢᵀᴿᴱ も読み取れます。元の綴りをそのまま復元するには、ルビ付き標準 HTML を使います。
+
 ## 2026-12-30 · 8語根と草の旧表記
 
 新版では 草ᴴᴾ・草ᴴᴰ・草ᴴᴵ・草ᴴᴼ を順に hesperid・hidrastid・hidrokarit・hormin と読みます。固定旧版では hipurid・hesperid・hidrastid・hordelim です。直前の版で 草ᴴᴼ と書いた hidrokarit は、ルビ付き標準 HTML で原綴を復元できます。肉瘤ᴼᴹ と 黄瘤ᴼᴹ は医学の om を継承し、菊ᶜᴵ は cinar です。皂草o は新版で saponario、固定旧版で sapherbo と読みます。

@@ -40,14 +40,14 @@ def before_raflezi_five(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11518
+    assert len(rows) == 11520
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_raflezi_five(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "a27a42089e988724e85135f5155831aea552ebf10b0842511c893282d1e6f9bb"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "om8-20261230"
+    assert meta["revision"] == "sap4-20261230"
     raw = (app.ROOT / meta["raflezi_five_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["raflezi_five_manifest_sha256"]
     manifest = json.loads(raw)

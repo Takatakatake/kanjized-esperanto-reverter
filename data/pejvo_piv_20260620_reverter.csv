@@ -808,7 +808,7 @@ polenologi,花粉学ᴸᴳ,0,polenologi,9888
 kormofit,茎叶体植ᶠ,0,kormofit,9499
 salikari,草ˢᴬᴸᴵ,0,salikari,2257
 spekulari,草ˢᴾᴱᴷ,0,spekulari,2572
-strelici,草ˢᵀᴿᴱ,0,strelici,2503
+strelici,草ˢᵀᴿᴱ,0,strelici,reverse-alias:20261230
 asperul,草ᴬˢᴾᴱ,0,asperul,2240
 alopekur,草ᴬᴸᴼᴾ,0,alopekur,reverse-alias:20261219
 antoksant,草ᴬᴺᵀᴼ,0,antoksant,reverse-alias:20261219
@@ -1711,7 +1711,7 @@ skrofulari,草ˢᴷᴿ,0,skrofulari,2548
 spargani,草ˢᴾᴬ,0,spargani,2501
 spergulari,草ˢᴾᴱ,0,spergulari,2549
 stakis,草ˢᵀᴬ,0,stakis,reverse-alias:20261128
-stratiot,草ˢᵀᴿ,0,stratiot,2502
+strelici,草ˢᵀᴿ,0,strelici,2503
 staŭd,草ˢᵁ̆,0,stau^d,2221
 aspidistr,草ᴬˢᴾ,0,aspidistr,2509
 astilb,草ᴬˢᵀ,0,astilb,2346
@@ -2775,7 +2775,7 @@ dum,期ᴰᴹ,0,dum,123
 sasafras,木ˢˢ,0,sasafras,587
 sparti,木ˢᴬ,0,sparti,531
 sorbus,木ˢᴮ,0,sorbus,530
-sapind,木ˢᴰ,0,sapind,529
+sapind,木ˢᴰ,0,sapind,reverse-alias:20261230
 semekarp,木ˢᴱ,0,semekarp,588
 stirak,木ˢᴵ,0,stirak,389
 sekvojadendr,木ˢᴶ,0,sekvojadendr,reverse-alias:20261213
@@ -3703,7 +3703,7 @@ smilak,草ˢᴷ,0,smilak,2398
 salsol,草ˢᴸ,0,salsol,2394
 samol,草ˢᴹ,0,samol,2331
 sanpaŭli,草ˢᴺ,0,sanpau^li,2494
-saponari,草ˢᴼ,0,saponari,reverse-alias:20261230
+stratiot,草ˢᴼ,0,stratiot,2502
 spergul,草ˢᴾ,0,spergul,2442
 sklare,草ˢᴿ,0,sklare,2397
 sature,草ˢᵀ,0,sature,2395
@@ -4683,7 +4683,7 @@ gurnard,鱼ᴳᴿ,0,gurnard,1590
 ĥondrostom,鱼ᴴ̂,0,h^ondrostom,1655
 huz,鱼ᴴᶻ,0,huz,1573
 iktio,鱼ᴵᴷ,0,iktio,1602
-ksifi,鱼ᴷˢ,0,ksifi,1581
+ksifi,鱼ᴷˢ,0,ksifi,reverse-alias:20261230
 kobitid,鱼ᴷᴮ,0,kobitid,1570
 kondrostom,鱼ᴷᴰ,0,kondrostom,1644
 koregon,鱼ᴷᴱ,0,koregon,1591
@@ -5509,6 +5509,7 @@ prelud,前奏,0,prelud,8317
 premis,前提,0,premis,7153
 spad,剑ˢ,0,spad,5642
 rapir,剑ᴿ,0,rapir,5643
+ksifi,剑鱼,0,ksifi,1581
 anatomi,剖i,0,anatomi,6919
 skeĉ,剧ˢ,0,skeĉ,3714
 dram,剧ᴰ,0,dram,3712
@@ -7546,6 +7547,7 @@ hektar,百亩,0,hektar,reverse-alias:20261229
 centifoli,百叶,0,centifoli,8942
 lili,百合,0,lili,5748
 centuri,百队,0,centuri,8060
+sapind,皂树,0,sapind,529
 saponari,皂草,0,saponari,2495
 rota,皇院,0,rota,7769
 bast,皮ᴮ,0,bast,3027
