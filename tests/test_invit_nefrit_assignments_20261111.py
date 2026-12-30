@@ -79,6 +79,11 @@ def test_current_downloads_include_only_the_distinct_mineral_key():
         ('三角', 'trigon', 'trigon')
     ]
     assert len(ordinary) - len(omitted) + len(extra) == len(current)
+    lip8 = [row for row in extra if row['source_line'] == 'learner-form:20261230-lip8']
+    assert len(lip8) == 4 and {r['kanji']: r['esperanto'] for r in lip8} == {
+        '脂ᴸᴵ': 'lip', '脂o解ᴸ': 'lipoliz', '脂o蛋白': 'lipoprotein', '脂az': 'lipaz',
+    }
+    extra = [row for row in extra if row not in lip8]
     fag29 = [row for row in extra if row['source_line'] == 'learner-form:20261229-fag']
     assert len(fag29) == 7 and {r['kanji']: r['esperanto'] for r in fag29} == {'菌ᴮo吞': 'bakteriofag', '吞o胞ᶜᴵ': 'fagocit', '人ᴬo吞': 'antropofag', 'aceton尿ᵁᴿ': 'acetonuri', 'hemoglobin尿ᵁᴿ': 'hemoglobinuri', 'aceton尿': 'acetonuri', 'hemoglobin尿': 'hemoglobinuri'}
     extra = [row for row in extra if row not in fag29]
