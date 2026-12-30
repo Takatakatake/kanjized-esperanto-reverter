@@ -313,6 +313,7 @@ CURRENT_INVERSE_ALIAS_PAIRS = {
     **_WHOLE_WORD_READINGS,
     **_AKINEZI_NOUNS,
     **_PRE_DIIL_CHEMICAL_NOUNS,
+    '直ognat': 'ortognat',  # Learner form ort/o/gnat. Keep 直 alone as rekt.
 }
 
 

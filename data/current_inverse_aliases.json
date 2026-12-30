@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "current-compound-inverse-20261230-v16",
+  "revision": "current-compound-inverse-20261230-v17",
   "source_id": "pejvo-piv-20260620",
   "dictionary_revision": "om19-20261230",
   "current_csv_sha256": "2964b9e4c2402b8a1aa9a726196b28f90b66f50f03ab5b2c9b17d714a4268e65",
@@ -360,6 +360,10 @@
     {
       "kanji": "多ᴾ氯二ᴮfen基ojn",
       "esperanto": "poliklorbifenilojn"
+    },
+    {
+      "kanji": "直ognat",
+      "esperanto": "ortognat"
     }
   ],
   "reason": "Restore the approved observed compound renderings with a unique active original spelling, without changing forward output, assignments, identifiers, canonical CSV bytes, or existing full-key ownership. Keep the independently approved earlier supplements.",
@@ -482,5 +486,11 @@
       "多ᴾ氯二ᴮfen基": "poliklorbifenil"
     },
     "scope": "Restore only standalone historical chemical nouns ending in o, oj, on or ojn. Preserve baz for unmarked 基, other endings, attachments, unreviewed words and all fixed legacy readings."
+  },
+  "ortognat_review": {
+    "previous_revision": "current-compound-inverse-20261230-v16",
+    "previous_manifest_sha256": "003a6526af7a53d1792ed3f8fda248b14095e8bf9de44945fa786fa34dca82e7",
+    "learner_form": "ort/o/gnat/a⟦直/o/gnat/a⟧",
+    "scope": "Restore the attested learner stem 直ognat as ortognat in the current edition only. Retain 直 for rekt, 直ᴼ for orto, 直角 for ort, and the previous readings in the fixed edition."
   }
 }
