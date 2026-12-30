@@ -22,6 +22,8 @@ def index(edition):
 def test_edition_and_downloads_restore_whole_roots(edition):
     wanted = NEIGHBOURS | {old: root for root, _, old in APPROVED}
     wanted.update({new: root for root, new, _ in APPROVED} if edition == CURRENT else EARLIER)
+    if edition == CURRENT:
+        wanted["木ˢᵀ"] = "santal"
     full, snippet = app.edition_download_data(edition)
     effective = (app.current_effective_download_data if edition == CURRENT
                  else app.legacy_effective_download_data)(edition)

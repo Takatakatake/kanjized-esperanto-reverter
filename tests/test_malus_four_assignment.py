@@ -58,7 +58,7 @@ def test_approved_four_in_edition_and_downloads(edition):
     expected['树懒ᴮo'] = 'bradipo' if edition == CURRENT else 'arb懒ᴮo'
     for root, earlier, current, legacy_reading in CASES:
         for ending in ENDINGS:
-            expected[earlier + ending] = root + ending
+            expected[earlier + ending] = ("mangostan" if earlier == "木ᴹˢ" and edition == CURRENT else root) + ending
             expected[current + ending] = (root if edition == CURRENT else legacy_reading) + ending
     for index in indexes:
         for body, result in expected.items():

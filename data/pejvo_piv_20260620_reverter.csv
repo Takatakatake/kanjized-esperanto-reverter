@@ -434,6 +434,7 @@ askomikot,囊ᴬ菌ᴹᴵ,0,askomikot,8850
 askomicet,囊ᴬ菌ᴹᶜ,0,askomicet,8849
 divertikulektomi,囊室除ᴱᴷ,0,divertikulektomi,9024
 tetrationat,四ᵀᴬ硫ᵀ,0,tetrationat,10132
+tetragoni,四ᵀᴬ角ᴳ,0,tetragoni,2536
 tetramer,四ᵀᴬ链节,0,tetramer,10131
 etiologi,因ᴱ学ᴸᴳ,0,etiologi,9115
 perikard,围ᴾ心ᴷᴬ,0,perikard,9831
@@ -817,7 +818,7 @@ arabidops,草ᴬᴿᴬᴮ,0,arabidops,2508
 helode,草ᴴᴱᴸᴼ,0,helode,reverse-alias:20261229
 hemerokalid,草ᴴᴱᴹᴱ,0,hemerokalid,2268
 hidrokarid,草ᴴᴵᴰᴿ,0,hidrokarid,2573
-kalitrik,草ᴷᴬᴸᴵ,0,kalitrik,2474
+kalitrik,草ᴷᴬᴸᴵ,0,kalitrik,reverse-alias:20261230
 kampanul,草ᴷᴬᴹᴾ,0,kampanul,reverse-alias:20261229
 klemat,草ᴷᴸᴱᴹ,0,klemat,2233
 partenocis,草ᴾᴬᴿᵀ,0,partenocis,reverse-alias:20261220
@@ -1297,7 +1298,7 @@ enantiotrop,映ᴱ向ᵀ,0,enantiotrop,10250
 enantiomorf,映ᴱ形ᴹ,0,enantiomorf,10249
 kinoskop,映镜ˢᴷ,0,kinoskop,9465
 menisperm,月种ˢᴿ,0,menisperm,2522
-santal,木ˢᴬᴺ,0,santal,623
+santal,木ˢᴬᴺ,0,santal,reverse-alias:20261230
 sekvoj,木ˢᴱᴷ,0,sekvoj,reverse-alias:20261218
 aŝok,木ᴬˢ̂,0,as^ok,474
 astrakant,木ᴬˢᵀ,0,astrakant,594
@@ -1331,7 +1332,7 @@ kebraĉ,木ᴷᶜ̂,0,kebrac^,514
 ksilografi,木ᴷ志ᴳ,0,ksilografi,9541
 ksiloz,木ᴷ糖ᴼ,0,ksiloz,10389
 ksilograf,木ᴷ记ᴳ,0,ksilograf,9540
-mangostan,木ᴹᴬᴺ,0,mangostan,602
+mangostan,木ᴹᴬᴺ,0,mangostan,reverse-alias:20261230
 meli,木ᴹᴱᴸ,0,meli,reverse-alias:20261229
 miroksil,木ᴹᴵᴿ,0,miroksil,reverse-alias:20261229
 melaleŭk,木ᴹᵁ̆,0,melaleu^k,579
@@ -2788,7 +2789,7 @@ strikn,木ˢᴺ,0,strikn,532
 strofant,木ˢᴼ,0,strofant,590
 spire,木ˢᴾ,0,spire,506
 sarak,木ˢᴿ,0,sarak,reverse-alias:20261221
-strob,木ˢᵀ,0,strob,reverse-alias:20261125
+santal,木ˢᵀ,0,santal,623
 sumak,木ˢᵁ,0,sumak,508
 sofor,木ˢᶠ,0,sofor,reverse-alias:20261220
 sviteni,木ˢⱽ,0,sviteni,554
@@ -2901,7 +2902,7 @@ larici,木ᴸᴿ,0,larici,reverse-alias:20261129
 lorant,木ᴸᵀ,0,lorant,519
 lecitid,木ᴸᶜ,0,lecitid,545
 lavsoni,木ᴸⱽ,0,lavsoni,544
-malus,木ᴹˢ,0,malus,reverse-alias:20261128
+mangostan,木ᴹˢ,0,mangostan,602
 manilkar,木ᴹᴬ,0,manilkar,578
 maduk,木ᴹᴰ,0,maduk,495
 meli,木ᴹᴱ,0,meli,378
@@ -2976,7 +2977,7 @@ fenik,木ᶠᴺ,0,fenik,reverse-alias:20261213
 forsiti,木ᶠᴼ,0,forsiti,626
 fortunel,木ᶠᴿ,0,fortunel,reverse-alias:20261214
 fatsi,木ᶠᵀ,0,fatsi,380
-zantoksil,木ᶻᴺ,0,zantoksil,397
+zantoksil,木ᶻᴺ,0,zantoksil,reverse-alias:20261230
 vikstremi,木ⱽᴷ,0,vikstremi,607
 bombak,木棉ᴮ,0,bombak,6905
 karik,木瓜ᴷ,0,karik,6567
@@ -3818,7 +3819,7 @@ kaladi,草ᴷᴰ,0,kaladi,2365
 kalate,草ᴷᴱ,0,kalate,2366
 kalamagrostid,草ᴷᴳ,0,kalamagrostid,reverse-alias:20261219
 keir,草ᴷᴵ,0,keir,2290
-krokiz,草ᴷᴷ,0,krokiz,2201
+kalitrik,草ᴷᴷ,0,kalitrik,2474
 kokleari,草ᴷᴸ,0,kokleari,2208
 kleom,草ᴷᴹ,0,kleom,2321
 kenopodi,草ᴷᴺ,0,kenopodi,2207
@@ -3829,7 +3830,7 @@ kalt,草ᴷᵀ,0,kalt,2289
 krinum,草ᴷᵁ,0,krinum,2370
 kalceolari,草ᴷᶜ,0,kalceolari,2543
 krozofor,草ᴷᶠ,0,krozofor,2479
-kolokazi,草ᴷᶻ,0,kolokazi,reverse-alias:20261121
+krokiz,草ᴷᶻ,0,krokiz,2201
 kvino,草ᴷⱽ,0,kvino,2218
 litops,草ᴸˢ,0,litops,reverse-alias:20261220
 logani,草ᴸᴬ,0,logani,2380
@@ -3912,7 +3913,7 @@ rezed,草ᴿᶻ,0,rezed,2220
 taps,草ᵀˢ,0,taps,2300
 tradeskanti,草ᵀᴰ,0,tradeskanti,2555
 tormentil,草ᵀᴱ,0,tormentil,2537
-tetragoni,草ᵀᴳ,0,tetragoni,2536
+tetragoni,草ᵀᴳ,0,tetragoni,reverse-alias:20261230
 timele,草ᵀᴵ,0,timele,2400
 trakeli,草ᵀᴷ,0,trakeli,2446
 tlasp,草ᵀᴸ,0,tlasp,2334
@@ -4872,6 +4873,7 @@ narkoz,麻ᴺᶻ,0,narkoz,6520
 efedrin,麻黄碱,0,efedrin,7890
 flavin,黄ᶠᴺ,0,flavin,2170
 hesperornit,黄昏鸟,0,hesperornit,reverse-alias:20261229
+zantoksil,黄木ᴷ,0,zantoksil,397
 buterat,黄油被,0,buterat,8932
 pirit,黄铁矿,0,pirit,7955
 tombak,黄铜ᵀ,0,tombak,5863
