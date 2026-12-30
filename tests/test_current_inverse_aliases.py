@@ -116,7 +116,7 @@ def test_fixed_exports_and_effective_custom_csv_all_key_equivalence():
     raw = app.current_effective_download_data(CURRENT)
     assert raw.startswith(b'esperanto,kanji,priority\r\n')
     custom = app.read_assignment_csv(io.BytesIO(raw))
-    assert len(custom) == 11601 and effective_index('custom', custom) == effective_index(CURRENT)
+    assert len(custom) == 11602 and effective_index('custom', custom) == effective_index(CURRENT)
     meta = app.source_provenance(CURRENT)
     assert meta['dictionary_filename'] == 'dictionary_new_om19-20261230_2964b9e4c240.csv'
     assert meta['snippet_filename'] == 'dictionary_new_om19-20261230_2964b9e4c240_2col.csv'
@@ -150,7 +150,7 @@ def test_ui_previous_current_result_is_not_relabelled_and_new_download_matches()
     with patch.object(app.st, 'download_button', side_effect=capture):
         at = AppTest.from_file(str(Path(app.__file__)), default_timeout=20).run()
         assert not at.exception and len(at.sidebar.selectbox[0].options) == 2
-        assert any('88件の復元補助' in item.value or '88条还原补充' in item.value for item in at.sidebar.caption)
+        assert any('89件の復元補助' in item.value or '89条还原补充' in item.value for item in at.sidebar.caption)
         assert len(at.get('download_button')) == 3
         text = '兰炎ᵀ 兰炎ᵀa 兰炎ᵀi 丸ᴼ炎ᵀo 兰o 炎o'
         at.text_area[0].set_value(text); at.button[0].click().run()
@@ -207,3 +207,18 @@ def test_current_effective_csv_custom_ui_conversion():
         assert not at.exception and at.text_area[1].value == 'orkidit orkidita orkiditi lasis'
         assert at.session_state[app.CONVERTED_PROVENANCE_KEY]['edition_id'] == 'custom'
         assert not result_save_control(at).proto.disabled
+
+
+def test_ortognat_learner_spelling_is_current_only():
+    current = effective_index(CURRENT)
+    fixed = effective_index(OLD)
+    base = app.build_mapping_index(app.load_dictionary_source(CURRENT))
+    convert = app.convert_kanji_esperanto_to_alphabet
+    for ending in ('a', 'aj', 'an', 'ajn', 'o', 'oj', 'on', 'ojn', 'e'):
+        text = '直ognat' + ending
+        assert convert(text, current) == 'ortognat' + ending
+        assert convert(text, base) == 'rektognat' + ending
+        assert convert(text, fixed) == 'rektognat' + ending
+    for text, expected in [('直a', 'rekta'), ('直ᴼ', 'orto'), ('直角o', 'orto'),
+                           ('直ᴼgn被a', 'ortognata'), ('凸ᴾᴳa', 'prognata')]:
+        assert convert(text, current) == expected
