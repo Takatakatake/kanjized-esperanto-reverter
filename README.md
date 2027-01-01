@@ -1,3 +1,7 @@
+## 2027-01-02 · 補間と博愛の3語根
+
+新版では 间插ᴾ、爱ᶠ人ᴬ、爱ᶠ人ᴬi を interpol、filantrop、filantropi に戻します。従来の 插ᴵᵀ、博爱者、博爱 も読み取れます。固定旧版は従来どおりです。
+
 ## 2027-01-01 · キスゲと6語根の識別子
 
 新版は 花ᴴ と 花ᴴᴰ を hemerokal と hemerokalid に戻します。果ᴳᴿ、菌ᴷᴸ、菌ᴾᴸ、虫ᴵᴷ、虫ᶠᴸ、木ᴱᴸ は順に graviol、kladoni、plasmopar、iksod、flebotom、eleagn に戻します。固定旧版での読みは順に grapfrukt、klitocib、plute、ikneŭmon、falen、ele です。

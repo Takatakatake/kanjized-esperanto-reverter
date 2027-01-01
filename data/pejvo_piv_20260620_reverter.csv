@@ -649,6 +649,7 @@ termoreguligil,热ᵀ规使具,0,termoreguligil,10123
 termometri,热ᵀ计ᴹᵀ,0,termometri,10119
 termorelajs,热ᵀ转ᴿᴸ,0,termorelajs,10124
 termoskop,热ᵀ镜ˢᴷ,0,termoskop,10126
+filantropi,爱ᶠ人ᴬi,0,filantropi,9139
 filologi,爱ᶠ学ᴸᴳ,0,filologi,10365
 panj,父ᴾᴬ女ᴺ,0,panj,10455
 fizioterapi,物理ᶠᴵ疗,0,fizioterapi,10257
@@ -1451,6 +1452,7 @@ termostatik,热ᵀ静ˢ,0,termostatik,10128
 termoreguligil,热规使具,0,termoreguligil,reverse-alias:20261213
 demagogi,煽动ᴰᴵ,0,demagogi,reverse-alias:20261229
 saŭriski,爬虫坐骨,0,sau^riski,10462
+filantrop,爱ᶠ人ᴬ,0,filantrop,9138
 filolog,爱ᶠ学家,0,filolog,9141
 patrologi,父学ᴸᴳ,0,patrologi,9819
 gingivit,牙肉炎ᵀ,0,gingivit,9234
@@ -2295,7 +2297,7 @@ monogami,单配ᴳ,0,monogami,9670
 monomer,单链节,0,monomer,9679
 dokt,博ᴰᴼ,0,dokt,2968
 erudit,博ᴱᵀ,0,erudit,2967
-filantrop,博爱者,0,filantrop,9138
+filantrop,博爱者,0,filantrop,reverse-alias:20270102
 orakol,占ᴼᴿ,0,orakol,1277
 kartografi,卡志ᴳ,0,kartografi,9454
 kartograf,卡记ᴳ,0,kartograf,9453
@@ -2703,7 +2705,7 @@ sambuk,接骨木,0,sambuk,7480
 ŝov,推ˢ̂,0,ŝov,1909
 propuls,推ᴾᴿ,0,propuls,1911
 piktur,描ᴾᴷ,0,piktur,reverse-alias:20261116
-interpol,插ᴵᵀ,0,interpol,7055
+interpol,插ᴵᵀ,0,interpol,reverse-alias:20270102
 ŝancel,摇ˢ̂,0,ŝancel,4234
 karambol,撞ᴷᴿ,0,karambol,5721
 gimnast,操ᴳᴵ,0,gimnast,4145
@@ -4549,6 +4551,7 @@ kanap,长椅ᴷ,0,kanap,8001
 portal,门ᴾᵀ,0,portal,1303
 scintil,闪ˢᶜ,0,scintil,3391
 flagr,闪ᶠᴳ,0,flagr,3389
+interpol,间插ᴾ,0,interpol,7055
 interlingvist,间语家,0,interlingvist,9401
 skadr,队ˢᴰ,0,skadr,4801
 skadron,队ˢᴺ,0,skadron,4803
@@ -5601,7 +5604,7 @@ monokl,单镜,0,monokl,3896
 antarkt,南ᴬ,0,antarkt,reverse-alias:20261125
 aŭstralopitek,南猿,0,au^stralopitek,7760
 erudici,博ᴱ,0,erudici,2966
-filantropi,博爱,0,filantropi,9139
+filantropi,博爱,0,filantropi,reverse-alias:20270102
 aŭgur,占ᴬ,0,au^gur,1276
 okupaci,占领,0,okupaci,8640
 slip,卡ˢ,0,slip,8604

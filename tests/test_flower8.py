@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_inter3 import before_inter3
 import esperanto_converter as app
 
 PRIOR = {'草ᴴᴱᴹᴱ': {'esperanto': 'hemerokalid', 'kanji': '草ᴴᴱᴹᴱ', 'priority': '0', 'source_root': 'hemerokalid', 'source_line': '2268'}, '草ᴴᴱᴹ': {'esperanto': 'hemerokal', 'kanji': '草ᴴᴱᴹ', 'priority': '0', 'source_root': 'hemerokal', 'source_line': '2262'}, '木ᴱᴬ': {'esperanto': 'eleagn', 'kanji': '木ᴱᴬ', 'priority': '0', 'source_root': 'eleagn', 'source_line': '384'}, '木ᴱᴸ': {'esperanto': 'ele', 'kanji': '木ᴱᴸ', 'priority': '0', 'source_root': 'ele', 'source_line': 'reverse-alias:20261202'}, '果ᴳᴸ': {'esperanto': 'graviol', 'kanji': '果ᴳᴸ', 'priority': '0', 'source_root': 'graviol', 'source_line': '1211'}, '果ᴳᴿ': {'esperanto': 'grapfrukt', 'kanji': '果ᴳᴿ', 'priority': '0', 'source_root': 'grapfrukt', 'source_line': 'reverse-alias:20261216'}, '菌ᴷᴰ': {'esperanto': 'kladoni', 'kanji': '菌ᴷᴰ', 'priority': '0', 'source_root': 'kladoni', 'source_line': '5492'}, '菌ᴷᴸ': {'esperanto': 'klitocib', 'kanji': '菌ᴷᴸ', 'priority': '0', 'source_root': 'klitocib', 'source_line': 'reverse-alias:20261201'}, '菌ᴾᴸ': {'esperanto': 'plute', 'kanji': '菌ᴾᴸ', 'priority': '0', 'source_root': 'plute', 'source_line': 'reverse-alias:20261201'}, '菌ᴾᴹ': {'esperanto': 'plasmopar', 'kanji': '菌ᴾᴹ', 'priority': '0', 'source_root': 'plasmopar', 'source_line': '5562'}, '虫ᴵᴰ': {'esperanto': 'iksod', 'kanji': '虫ᴵᴰ', 'priority': '0', 'source_root': 'iksod', 'source_line': '2595'}, '虫ᴵᴷ': {'esperanto': 'ikneŭmon', 'kanji': '虫ᴵᴷ', 'priority': '0', 'source_root': 'ikneu^mon', 'source_line': 'reverse-alias:20261219'}, '虫ᶠᴮ': {'esperanto': 'flebotom', 'kanji': '虫ᶠᴮ', 'priority': '0', 'source_root': 'flebotom', 'source_line': '2667'}, '虫ᶠᴸ': {'esperanto': 'falen', 'kanji': '虫ᶠᴸ', 'priority': '0', 'source_root': 'falen', 'source_line': 'reverse-alias:20261213'}}
 NEW_KEYS = set(['花ᴴ', '花ᴴᴰ'])
 
 def before_flower8(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_inter3(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("u^", "ŭ") for r,x in reviewed["changes"].items()}
     assert owners == {'果ᴳᴿ': 'graviol', '菌ᴷᴸ': 'kladoni', '菌ᴾᴸ': 'plasmopar', '虫ᴵᴷ': 'iksod', '虫ᶠᴸ': 'flebotom', '木ᴱᴸ': 'eleagn', '花ᴴ': 'hemerokal', '花ᴴᴰ': 'hemerokalid'}
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners | reviewed["linked_reverse_forms"]
+    rows = before_inter3(rows)
     assert len(rows) == len(expected) == 11530
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 
