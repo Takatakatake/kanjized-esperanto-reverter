@@ -2837,7 +2837,7 @@ dafn,木ᴰᶠ
 eskul,木ᴱˢ
 eleagn,木ᴱᴬ
 eŭkalipt,木ᴱᴷ
-ele,木ᴱᴸ
+eleagn,木ᴱᴸ
 empetr,木ᴱᴹ
 eritren,木ᴱᴺ
 epakrid,木ᴱᴾ
@@ -3012,7 +3012,7 @@ analitik,析ᴬᵀ
 sorp,果ˢᴿ
 aliz,果ᴬᴸ
 graviol,果ᴳᴸ
-grapfrukt,果ᴳᴿ
+graviol,果ᴳᴿ
 kamemor,果ᴷᴹ
 kurm,果ᴷᴿ
 loganber,果ᴸᴳ
@@ -3644,6 +3644,7 @@ antirin,花ᴬᴺ
 begoni,花ᴮᴳ
 epilobi,花ᴱᴾ
 gladiol,花ᴳᴸ
+hemerokalid,花ᴴᴰ
 pelargoni,花ᴾᴸ
 fuksi,花ᶠᴷ
 granit,花岗岩
@@ -4041,7 +4042,7 @@ higrofor,菌ᴴᴿ
 hifolom,菌ᴴᶠ
 kolibi,菌ᴷᴮ
 kladoni,菌ᴷᴰ
-klitocib,菌ᴷᴸ
+kladoni,菌ᴷᴸ
 kandid,菌ᴷᴺ
 kortinari,菌ᴷᴼ
 kopren,菌ᴷᴾ
@@ -4071,7 +4072,7 @@ mikoplasm,菌ᴹ浆
 peronospor,菌ᴾˢ
 penicili,菌ᴾᴵ
 paksil,菌ᴾᴷ
-plute,菌ᴾᴸ
+plasmopar,菌ᴾᴸ
 plasmopar,菌ᴾᴹ
 penicil,菌ᴾᴺ
 polipor,菌ᴾᴾ
@@ -4163,7 +4164,7 @@ goliat,虫ᴳᴸ
 glosin,虫ᴳᴺ
 gordi,虫ᴳᴿ
 iksod,虫ᴵᴰ
-ikneŭmon,虫ᴵᴷ
+iksod,虫ᴵᴷ
 ip,虫ᴵᴾ
 ksestobi,虫ᴷˢ
 karab,虫ᴷᴮ
@@ -4208,7 +4209,7 @@ cicindel,虫ᶜᶜ
 fasciol,虫ᶠˢ
 flebotom,虫ᶠᴮ
 filokser,虫ᶠᴷ
-falen,虫ᶠᴸ
+flebotom,虫ᶠᴸ
 frigan,虫ᶠᴿ
 fuzulin,虫ᶠᶻ
 vukeri,虫ⱽᴷ
@@ -8137,6 +8138,7 @@ amarilid,花ᴬ
 balzamin,花ᴮ
 enoter,花ᴱ
 gerani,花ᴳ
+hemerokal,花ᴴ
 irid,花ᴵ
 krokus,花ᴷ
 likorid,花ᴸ

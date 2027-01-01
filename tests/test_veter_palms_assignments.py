@@ -40,7 +40,7 @@ def test_veter_palms_readings_and_downloads(edition):
             earlier_reading = "etaĝnub" if edition == LEGACY and root == "stratus" else to_unicode_esperanto_root(root)
             current_reading = to_unicode_esperanto_root(root) if edition == CURRENT else legacy_reading
             for ending in ENDINGS:
-                expected[earlier + ending] = earlier_reading + ending
+                expected[earlier + ending] = ("eleagn" if earlier == "木ᴱᴸ" and edition == CURRENT else earlier_reading) + ending
                 expected[current + ending] = current_reading + ending
         for body, result in expected.items():
             assert app.convert_kanji_esperanto_to_alphabet(body, index) == result, (edition, name, body)

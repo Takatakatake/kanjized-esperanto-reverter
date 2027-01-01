@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_flower8 import before_flower8
 import esperanto_converter as app
 
 PRIOR = {'草ᴷᴬᴸᴵ': {'esperanto': 'kalitrik', 'kanji': '草ᴷᴬᴸᴵ', 'priority': '0', 'source_root': 'kalitrik', 'source_line': '2474'}, '木ˢᴬᴺ': {'esperanto': 'santal', 'kanji': '木ˢᴬᴺ', 'priority': '0', 'source_root': 'santal', 'source_line': '623'}, '木ᴹᴬᴺ': {'esperanto': 'mangostan', 'kanji': '木ᴹᴬᴺ', 'priority': '0', 'source_root': 'mangostan', 'source_line': '602'}, '木ˢᵀ': {'esperanto': 'strob', 'kanji': '木ˢᵀ', 'priority': '0', 'source_root': 'strob', 'source_line': 'reverse-alias:20261125'}, '木ᴹˢ': {'esperanto': 'malus', 'kanji': '木ᴹˢ', 'priority': '0', 'source_root': 'malus', 'source_line': 'reverse-alias:20261128'}, '木ᶻᴺ': {'esperanto': 'zantoksil', 'kanji': '木ᶻᴺ', 'priority': '0', 'source_root': 'zantoksil', 'source_line': '397'}, '草ᴷᴷ': {'esperanto': 'krokiz', 'kanji': '草ᴷᴷ', 'priority': '0', 'source_root': 'krokiz', 'source_line': '2201'}, '草ᴷᶻ': {'esperanto': 'kolokazi', 'kanji': '草ᴷᶻ', 'priority': '0', 'source_root': 'kolokazi', 'source_line': 'reverse-alias:20261121'}, '草ᵀᴳ': {'esperanto': 'tetragoni', 'kanji': '草ᵀᴳ', 'priority': '0', 'source_root': 'tetragoni', 'source_line': '2536'}}
 NEW_KEYS = set(['四ᵀᴬ角ᴳ', '黄木ᴷ'])
 
 def before_tet6(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_flower8(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("u^", "ŭ") for r,x in reviewed["changes"].items()}
     assert owners == {'四ᵀᴬ角ᴳ': 'tetragoni', '黄木ᴷ': 'zantoksil', '木ᴹˢ': 'mangostan', '木ˢᵀ': 'santal', '草ᴷᴷ': 'kalitrik', '草ᴷᶻ': 'krokiz'}
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners | reviewed["linked_reverse_forms"]
+    rows = before_flower8(rows)
     assert len(rows) == len(expected) == 11528
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 

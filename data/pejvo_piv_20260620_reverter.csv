@@ -816,7 +816,7 @@ alopekur,草ᴬᴸᴼᴾ,0,alopekur,reverse-alias:20261219
 antoksant,草ᴬᴺᵀᴼ,0,antoksant,reverse-alias:20261219
 arabidops,草ᴬᴿᴬᴮ,0,arabidops,2508
 helode,草ᴴᴱᴸᴼ,0,helode,reverse-alias:20261229
-hemerokalid,草ᴴᴱᴹᴱ,0,hemerokalid,2268
+hemerokalid,草ᴴᴱᴹᴱ,0,hemerokalid,reverse-alias:20270101
 hidrokarid,草ᴴᴵᴰᴿ,0,hidrokarid,2573
 kalitrik,草ᴷᴬᴸᴵ,0,kalitrik,reverse-alias:20261230
 kampanul,草ᴷᴬᴹᴾ,0,kampanul,reverse-alias:20261229
@@ -1742,7 +1742,7 @@ eŝolzi,草ᴱˢ̂,0,es^olzi,2356
 eki,草ᴱᴷᴵ,0,eki,reverse-alias:20261229
 glaŭci,草ᴳᵁ̆,0,glau^ci,2229
 helode,草ᴴᴱᴸ,0,helode,2563
-hemerokal,草ᴴᴱᴹ,0,hemerokal,2262
+hemerokal,草ᴴᴱᴹ,0,hemerokal,reverse-alias:20270101
 hidrast,草ᴴᴵᴰ,0,hidrast,2567
 hiperik,草ᴴᴵᴾ,0,hiperik,reverse-alias:20261229
 hormin,草ᴴᴼᴿ,0,hormin,reverse-alias:20261230
@@ -2836,9 +2836,9 @@ dipterokarp,木ᴰᵀ,0,dipterokarp,reverse-alias:20261220
 duri,木ᴰᵁ,0,duri,reverse-alias:20261229
 dafn,木ᴰᶠ,0,dafn,7814
 eskul,木ᴱˢ,0,eskul,425
-eleagn,木ᴱᴬ,0,eleagn,384
+eleagn,木ᴱᴬ,0,eleagn,reverse-alias:20270101
 eŭkalipt,木ᴱᴷ,0,eŭkalipt,628
-ele,木ᴱᴸ,0,ele,reverse-alias:20261202
+eleagn,木ᴱᴸ,0,eleagn,384
 empetr,木ᴱᴹ,0,empetr,445
 eritren,木ᴱᴺ,0,eritren,reverse-alias:20261220
 epakrid,木ᴱᴾ,0,epakrid,463
@@ -3012,8 +3012,8 @@ analitik,析ᴬᵀ,0,analitik,4465
 ĝangal,林ᴳ̂,0,g^angal,5439
 sorp,果ˢᴿ,0,sorp,366
 aliz,果ᴬᴸ,0,aliz,1199
-graviol,果ᴳᴸ,0,graviol,1211
-grapfrukt,果ᴳᴿ,0,grapfrukt,reverse-alias:20261216
+graviol,果ᴳᴸ,0,graviol,reverse-alias:20270101
+graviol,果ᴳᴿ,0,graviol,1211
 kamemor,果ᴷᴹ,0,kamemor,2426
 kurm,果ᴷᴿ,0,kurm,1210
 loganber,果ᴸᴳ,0,loganber,1213
@@ -3645,6 +3645,7 @@ antirin,花ᴬᴺ,0,antirin,1666
 begoni,花ᴮᴳ,0,begoni,1663
 epilobi,花ᴱᴾ,0,epilobi,1669
 gladiol,花ᴳᴸ,0,gladiol,1670
+hemerokalid,花ᴴᴰ,0,hemerokalid,2268
 pelargoni,花ᴾᴸ,0,pelargoni,1673
 fuksi,花ᶠᴷ,0,fuksi,1662
 granit,花岗岩,0,granit,7199
@@ -4041,8 +4042,8 @@ helvel,菌ᴴᴸ,0,helvel,reverse-alias:20261201
 higrofor,菌ᴴᴿ,0,higrofor,reverse-alias:20261201
 hifolom,菌ᴴᶠ,0,hifolom,reverse-alias:20261201
 kolibi,菌ᴷᴮ,0,kolibi,reverse-alias:20261201
-kladoni,菌ᴷᴰ,0,kladoni,5492
-klitocib,菌ᴷᴸ,0,klitocib,reverse-alias:20261201
+kladoni,菌ᴷᴰ,0,kladoni,reverse-alias:20270101
+kladoni,菌ᴷᴸ,0,kladoni,5492
 kandid,菌ᴷᴺ,0,kandid,reverse-alias:20261229
 kortinari,菌ᴷᴼ,0,kortinari,reverse-alias:20261201
 kopren,菌ᴷᴾ,0,kopren,reverse-alias:20261201
@@ -4072,8 +4073,8 @@ mikoplasm,菌ᴹ浆,0,mikoplasm,9631
 peronospor,菌ᴾˢ,0,peronospor,5566
 penicili,菌ᴾᴵ,0,penicili,5573
 paksil,菌ᴾᴷ,0,paksil,reverse-alias:20261201
-plute,菌ᴾᴸ,0,plute,reverse-alias:20261201
-plasmopar,菌ᴾᴹ,0,plasmopar,5562
+plasmopar,菌ᴾᴸ,0,plasmopar,5562
+plasmopar,菌ᴾᴹ,0,plasmopar,reverse-alias:20270101
 penicil,菌ᴾᴺ,0,penicil,5541
 polipor,菌ᴾᴾ,0,polipor,reverse-alias:20261201
 parmeli,菌ᴾᴿ,0,parmeli,reverse-alias:20261229
@@ -4163,8 +4164,8 @@ geris,虫ᴳˢ,0,geris,2619
 goliat,虫ᴳᴸ,0,goliat,reverse-alias:20261220
 glosin,虫ᴳᴺ,0,glosin,reverse-alias:20261211
 gordi,虫ᴳᴿ,0,gordi,reverse-alias:20261229
-iksod,虫ᴵᴰ,0,iksod,2595
-ikneŭmon,虫ᴵᴷ,0,ikneu^mon,reverse-alias:20261219
+iksod,虫ᴵᴰ,0,iksod,reverse-alias:20270101
+iksod,虫ᴵᴷ,0,iksod,2595
 ip,虫ᴵᴾ,0,ip,reverse-alias:20261217
 ksestobi,虫ᴷˢ,0,ksestobi,reverse-alias:20261206
 karab,虫ᴷᴮ,0,karab,reverse-alias:20261213
@@ -4207,9 +4208,9 @@ cerkari,虫ᶜᴿ,0,cerkari,reverse-alias:20261229
 cetoni,虫ᶜᵀ,0,cetoni,reverse-alias:20261205
 cicindel,虫ᶜᶜ,0,cicindel,reverse-alias:20261213
 fasciol,虫ᶠˢ,0,fasciol,2598
-flebotom,虫ᶠᴮ,0,flebotom,2667
+flebotom,虫ᶠᴮ,0,flebotom,reverse-alias:20270101
 filokser,虫ᶠᴷ,0,filokser,2601
-falen,虫ᶠᴸ,0,falen,reverse-alias:20261213
+flebotom,虫ᶠᴸ,0,flebotom,2667
 frigan,虫ᶠᴿ,0,frigan,2628
 fuzulin,虫ᶠᶻ,0,fuzulin,2644
 vukeri,虫ⱽᴷ,0,vukeri,reverse-alias:20261212
@@ -8138,6 +8139,7 @@ amarilid,花ᴬ,0,amarilid,1660
 balzamin,花ᴮ,0,balzamin,1661
 enoter,花ᴱ,0,enoter,1659
 gerani,花ᴳ,0,gerani,1658
+hemerokal,花ᴴ,0,hemerokal,2262
 irid,花ᴵ,0,irid,1657
 krokus,花ᴷ,0,krokus,1674
 likorid,花ᴸ,0,likorid,1671
