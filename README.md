@@ -1,3 +1,7 @@
+## 2027-01-01 · キスゲと6語根の識別子
+
+新版は 花ᴴ と 花ᴴᴰ を hemerokal と hemerokalid に戻します。果ᴳᴿ、菌ᴷᴸ、菌ᴾᴸ、虫ᴵᴷ、虫ᶠᴸ、木ᴱᴸ は順に graviol、kladoni、plasmopar、iksod、flebotom、eleagn に戻します。固定旧版での読みは順に grapfrukt、klitocib、plute、ikneŭmon、falen、ele です。
+
 ## 2026-12-30 · 木と草の読み分け
 
 新版は 木ᴹˢo、木ˢᵀo、草ᴷᴷo、草ᴷᶻo を順に mangostano、santalo、kalitriko、krokizo と読み、四ᵀᴬ角ᴳo と 黄木ᴷo を tetragonio と zantoksilo に戻します。固定旧版は最初の4語を maluso、strobo、krokizo、kolokazio と読みます。

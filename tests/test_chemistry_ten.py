@@ -42,7 +42,7 @@ def before_chemistry_ten(rows):
 
 def test_release_delta():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11528
+    assert len(rows) == 11530
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
@@ -51,7 +51,7 @@ def test_release_delta():
     assert hashlib.sha256(app.legacy_effective_download_data(LEGACY)).hexdigest() == (
         "7401d52cb1a1373d0a4fbc932f1d48dd3c0057eb811057c442e88c281c8f27a6")
     meta = json.loads((app.ROOT/"data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "tet6-20261230"
+    assert meta["revision"] == "flower8-20270101"
     raw = (app.ROOT / meta["chemistry_ten_20261219_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["chemistry_ten_20261219_manifest_sha256"]
     m = json.loads(raw)
@@ -71,7 +71,8 @@ def test_replacements_and_legacy_spellings():
                                          app.current_effective_download_data(CURRENT))]:
         for root, earlier, current, _ in CHEMISTRY_TEN_CASES:
             for e in ("", "o", "on", "oj", "ojn", "a", "aj", "e", "i"):
-                assert restored(earlier+e, mapping) == restored(current+e, mapping) == root.replace("u^", "ŭ")+e
+                assert restored(earlier+e, mapping) == ("iksod" if earlier == "虫ᴵᴷ" else root.replace("u^", "ŭ")) + e
+                assert restored(current+e, mapping) == root.replace("u^", "ŭ")+e
         assert restored("甲 乙 丙 己 蜂 瘤 脉ᴬᴺ 粒ᴳᴺ", mapping) == "kiras etil propil si abel veruk angi granul"
     assert restored("侧柏ono", old) == "tujanono"
     assert restored("血管瘤o 粒瘤o 虫ᴵᴷo", old) == "angiomo granulomo ikneŭmono"
