@@ -555,6 +555,7 @@ afoni,无ᴬ声ᶠᴼ,0,afoni,8734
 anuri,无ᴬ尿ᵁᴿ,0,anuri,8815
 anaerobi,无ᴬ气生ᴮ,0,anaerobi,8778
 ateist,无ᴬ神ᵀ家,0,ateist,8860
+apterig,无ᴬ翅ᴾᴳ,0,apterig,1104
 akromat,无ᴬ色ᴷᴿ,0,akromat,8745
 apod,无ᴬ足ᴾᴼ,0,apod,10230
 nihilism,无ᴺᴴ主义,0,nihilism,9718
@@ -1997,6 +1998,7 @@ line,草ᴸᴵᴺ,1,line,184
 mung,草ᴹᵁᴺ,1,mung,190
 po,草ᴾᴼ2,1,po,183
 per,过ᴾᴱᴿ,1,per,18
+narval,一角鲸,0,narval,4490
 kariofil,丁香ᴷ,0,kariofil,6582
 lilak,丁香ᴸ,0,lilak,6583
 kalejdoskop,万花镜,0,kalejdoskop,7542
@@ -4755,7 +4757,7 @@ alced,鸟ᴬᴰ,0,alced,1063
 agami,鸟ᴬᴳ,0,agami,1066
 alcion,鸟ᴬᴸ,0,alcion,8549
 antus,鸟ᴬᴺ,0,antus,1145
-apterig,鸟ᴬᴾ,0,apterig,1104
+apterig,鸟ᴬᴾ,0,apterig,reverse-alias:20270103
 alektor,鸟ᴬᴿ,0,alektor,reverse-alias:20261218
 avocet,鸟ᴬⱽ,0,avocet,1085
 bobolink,鸟ᴮᴮ,0,bobolink,1121
@@ -9196,7 +9198,7 @@ akantias,鲨ᴬ,0,akantias,1637
 lamn,鲨ᴸ,0,lamn,1600
 ŝagrin,鲨皮,0,s^agrin,7270
 kaĉalot,鲸ᴷ,0,kac^alot,4491
-narval,鲸ᴺ,0,narval,4490
+narval,鲸ᴺ,0,narval,reverse-alias:20270103
 cetac,鲸ᶜ,0,cetac,4489
 balenopter,鲸翅,0,balenopter,10234
 bart,鲸须,0,bart,8365

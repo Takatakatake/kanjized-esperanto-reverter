@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "prof4-20270102",
+  "revision": "wing2-20270103",
   "integrated_repository": "esperanto-kanji-project-revision-20261016",
   "monaco_all_path": "kanji-esperanto-monaco/all.json",
-  "monaco_all_sha256": "e12628a1712d2a18ee98dd8c1075e62e1930402fea1a8864a0138b89f03f0d38",
+  "monaco_all_sha256": "7b3bf6fd5606f7432ee7151b5fbc292a318b8dc41221f4f3b216fb490f02dfba",
   "canonical_sidecar_path": "エスペラント語根＿漢字割り当て＿20260630/_identifier_sidecar.tsv",
-  "canonical_sidecar_sha256": "3f5089b1341195ce2569d7c1144ff3d337b0cc2f282fbae93a4ddb90d5a54293",
+  "canonical_sidecar_sha256": "8c79a459c309f239b33be0686276189d436103be8fc8cc52725a23e60a0cff63",
   "old_upstream_commit": "151bf3c3fe3d4845738cf1f686676f6eb58ac114",
   "old_csv_sha256": "eed2a8bfc21a97b719e40b703ca356a6b9cd37e772811bd6d62203cfc00c4c14",
   "assignment_changes": {
@@ -3968,10 +3968,18 @@
     "generator": {
       "old": "发电ᴳ",
       "current": "生ᴳᴿ具ᴬ"
+    },
+    "narval": {
+      "old": "鲸ᴺ",
+      "current": "一角鲸"
+    },
+    "apterig": {
+      "old": "鸟ᴬᴾ",
+      "current": "无ᴬ翅ᴾᴳ"
     }
   },
-  "current_csv_sha256": "2d8a50ff848551adb5251cf5a5bde1b361b6d2ce5dd8126c7124a933efc461c3",
-  "current_snippet_csv_sha256": "96a59fd9999c7efb04ce2d4ade32ab05286b68701213ecf9ab6e652105be60f8",
+  "current_csv_sha256": "b24071a8d472cac08c3d6dc0b3dbf656469e0619a5cbfb5e93071f16fa3816b0",
+  "current_snippet_csv_sha256": "a406922381e8e1a08a0222f7784e829f8b35e4eab46c3e34b4befd5121e54856",
   "bundled_monaco_source": "data/monaco_source_20261017.json",
   "reverse_only_aliases": {
     "菠萝": "ananas",
@@ -4827,13 +4835,15 @@
     "博爱": "filantropi",
     "防ᴾᴿ": "profilakt",
     "教ᶜ": "civiliz",
-    "发电ᴳ": "generator"
+    "发电ᴳ": "generator",
+    "鲸ᴺ": "narval",
+    "鸟ᴬᴾ": "apterig"
   },
   "mirror_identifier_manifest": "data/mirror-identifiers-20261017.json",
   "mirror_identifier_manifest_sha256": "3c1b5b64f86a2223ac4c0253f34138303836156a59541e720668fb81d3a44f60",
   "pre_mirror_csv_sha256": "4e24c193334750b77bf5bae60b69fe3f06c413e63ff48c62bc5381168a651f7a",
   "current_item_count": 10639,
-  "current_csv_count": 11536,
+  "current_csv_count": 11538,
   "stafilokok_assignment_manifest": "data/stafilokok-assignment-20261017.json",
   "stafilokok_assignment_manifest_sha256": "186841dd9611294da99c00db43c8ec5185c423d97c5fb6c5c6f434950c60967a",
   "four_shared_assignment_manifest": "data/four-shared-assignments-20261017.json",
@@ -5090,7 +5100,7 @@
   "harpal_spatang_tortrik_20261205_manifest_sha256": "f1141934db6bd6c487b9f87e0852211505d5141ab1a9e7e14790717e92cd30e5",
   "beetles_orangutans_temperament_20261205_manifest": "data/beetles_orangutans_temperament_20261205.json",
   "beetles_orangutans_temperament_20261205_manifest_sha256": "f9a442c74ee8d10822cc6c627c53c93f74b4122aa5e661f62760376678ad4749",
-  "canonical_source_commit": "a85e881857e76333a8baf644e6033b92c6ab79b4",
+  "canonical_source_commit": "13eae827b0401dbfda3ee0679020ee1fd944ad7a",
   "smilodont_parlament_20261205_manifest": "data/smilodont_parlament_20261205.json",
   "smilodont_parlament_20261205_manifest_sha256": "a1880119a25f556865c68a43be5fede943b46be0f91a651d6b4555c0bf9123d7",
   "taksodi_20261205_manifest": "data/taksodi_20261205.json",
@@ -5807,5 +5817,7 @@
   "inter3_manifest": "data/inter3_20270102.json",
   "inter3_manifest_sha256": "5571c9ad3aef1a5cfbaa84aa5391633cebac0fd4d0732201feb92f57fb477a75",
   "prof4_manifest": "data/prof4_20270102.json",
-  "prof4_manifest_sha256": "6ed2d1fb9c027d46253dd1545111b75e0c454679fe223cd9c146d79dce3743f3"
+  "prof4_manifest_sha256": "6ed2d1fb9c027d46253dd1545111b75e0c454679fe223cd9c146d79dce3743f3",
+  "wing2_manifest": "data/wing2_20270103.json",
+  "wing2_manifest_sha256": "5144065252c8df6f0f384e086d01be39e2c27cc41087dd6a9d211e1948c5ecd7"
 }

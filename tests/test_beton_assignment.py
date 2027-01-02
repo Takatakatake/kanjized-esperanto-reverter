@@ -65,8 +65,8 @@ def test_html_preserves_root_source_spaces_and_protected_text(edition,mode):
 
 def test_revision_no_new_owner_transfer_or_third_edition():
     source=json.loads((app.ROOT/'data/current_dictionary_source.json').read_bytes())
-    assert source['revision']=='prof4-20270102'
-    assert source['current_item_count']==10639 and source['current_csv_count']==11536
+    assert source['revision']=='wing2-20270103'
+    assert source['current_item_count']==10639 and source['current_csv_count']==11538
     for root,new,old in CHANGES:
         assert source['reverse_only_aliases'][old]==root
         assert old not in source['ownership_transfers'] and new not in source['ownership_transfers']
