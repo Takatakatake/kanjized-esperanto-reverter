@@ -51,14 +51,14 @@ def before_lens17(rows):
 
 def test_assignment_change_and_original_snapshot():
     rows = list(csv.DictReader(io.StringIO(app.PEJVO_PIV_20260620_CSV.read_text(encoding="utf-8"))))
-    assert len(rows) == 11533
+    assert len(rows) == 11536
     old = io.StringIO()
     writer = csv.DictWriter(old, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(before_lens17(rows))
     assert hashlib.sha256(old.getvalue().encode()).hexdigest() == "47769c0b38a718acda5720c813abff52b8a6b80b4195a01c50ae274f0a757739"
     meta = json.loads((app.ROOT / "data/current_dictionary_source.json").read_bytes())
-    assert meta["revision"] == "inter3-20270102"
+    assert meta["revision"] == "prof4-20270102"
     raw = (app.ROOT / meta["lens17_manifest"]).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == meta["lens17_manifest_sha256"]
     manifest = json.loads(raw)

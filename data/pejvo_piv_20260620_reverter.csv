@@ -670,6 +670,7 @@ biogenez,生ᴮᴼ源ᴳ,0,biogenez,8903
 biofizik,生ᴮᴼ物理,0,biofizik,8902
 biosfer,生ᴮᴼ球ˢ,0,biosfer,8912
 biograf,生ᴮᴼ记ᴳ,0,biograf,8905
+generator,生ᴳᴿ具ᴬ,0,generator,6189
 fiziologi,生理学ᴸᴳ,0,fiziologi,10364
 tiroidektomi,甲状除ᴱᴷ,0,tiroidektomi,10140
 galvanoplastik,电ᴳ塑ᴾᴷ,0,galvanoplastik,9190
@@ -899,6 +900,7 @@ lensometr,镜ᴸᴺ计ᴹ,0,lensometr,9556
 scintilografi,闪ˢᶜ志ᴳ,0,scintilografi,9978
 scintilometr,闪ˢᶜ计ᴹ,0,scintilometr,9980
 stroboskop,闪ˢ镜ˢᴷ,0,stroboskop,10065
+profilaktik,防ᴾᶠ学ᴵ,0,profilaktik,2956
 klitorektomi,阴蒂除ᴱᴷ,0,klitorektomi,9471
 pluvometr,雨计ᴹᴾᴼ,0,pluvometr,9876
 seismolog,震ˢᴱ学家,0,seismolog,9986
@@ -2328,7 +2330,7 @@ anti,反ᴬᴺ,0,anti,3519
 antifraz,反ᴬ句,0,antifraz,reverse-alias:20261219
 antipati,反ᴬ情,0,antipati,reverse-alias:20261219
 reaktor,反应堆,0,reaktor,6456
-generator,发电ᴳ,0,generator,6189
+generator,发电ᴳ,0,generator,reverse-alias:20270102
 variant,变ⱽ在,0,variant,10191
 ameb,变形虫,0,ameb,6356
 kameleon,变色龙,0,kameleon,7842
@@ -3090,6 +3092,7 @@ trikofit,毛癣菌,0,trikofit,8341
 milimetr,毫ᴹᴹ,0,milimetr,reverse-alias:20261129
 demokrat,民ᴰᴱ,0,demokrat,1300
 pleb,民ᴾᴸ,0,pleb,1301
+civiliz,民ᶜ化,0,civiliz,1889
 aeroplan,气o翼,0,aeroplan,reverse-alias:20261218
 argon,气ᴬᴳ,0,argon,1419
 atmosfer,气ᴬᵀ,0,atmosfer,1413
@@ -4555,8 +4558,8 @@ interpol,间插ᴾ,0,interpol,7055
 interlingvist,间语家,0,interlingvist,9401
 skadr,队ˢᴰ,0,skadr,4801
 skadron,队ˢᴺ,0,skadron,4803
-profilakt,防ᴾᴿ,0,profilakt,2957
-profilaktik,防ᴾᶠ,0,profilaktik,2956
+profilakt,防ᴾᴿ,0,profilakt,reverse-alias:20270102
+profilakt,防ᴾᶠ,0,profilakt,2957
 falus,阳具ᶠ,0,falus,7113
 kolegi,院ᴷᴸ,0,kolegi,1984
 prior,院长ᴾ,0,prior,6792
@@ -6592,7 +6595,7 @@ mesi,救世,0,mesi,7024
 didaktik,教ᴰ,0,didaktik,1892
 eklezi,教ᴱ,0,eklezi,reverse-alias:20261128
 pedagog,教ᴾ,0,pedagog,1890
-civiliz,教ᶜ,0,civiliz,1889
+civiliz,教ᶜ,0,civiliz,reverse-alias:20270102
 doktrin,教义,0,doktrin,7089
 eklezi,教会,0,eklezi,1888
 guvern,教养,0,guvern,7498
