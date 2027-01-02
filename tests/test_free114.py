@@ -51,6 +51,8 @@ REASSIGNED.update({'木ᴹˢ':'mangostan','木ˢᵀ':'santal','草ᴷᴷ':'kalit
 
 REASSIGNED.update({'果ᴳᴿ': 'graviol', '菌ᴷᴸ': 'kladoni', '菌ᴾᴸ': 'plasmopar', '虫ᴵᴷ': 'iksod', '虫ᶠᴸ': 'flebotom', '木ᴱᴸ': 'eleagn'})
 
+REASSIGNED.update({'防ᴾᶠ': 'profilakt'})
+
 def reviewed(edition, body, previous):
     if edition == app.CURRENT_INVERSE_SOURCE_ID:
         key = body.rstrip("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ")

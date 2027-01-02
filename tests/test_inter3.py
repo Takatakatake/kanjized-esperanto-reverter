@@ -3,13 +3,14 @@ import csv
 import hashlib
 import io
 import json
+from test_prof4 import before_prof4
 import esperanto_converter as app
 
 PRIOR = {'博爱者': {'esperanto': 'filantrop', 'kanji': '博爱者', 'priority': '0', 'source_root': 'filantrop', 'source_line': '9138'}, '插ᴵᵀ': {'esperanto': 'interpol', 'kanji': '插ᴵᵀ', 'priority': '0', 'source_root': 'interpol', 'source_line': '7055'}, '博爱': {'esperanto': 'filantropi', 'kanji': '博爱', 'priority': '0', 'source_root': 'filantropi', 'source_line': '9139'}}
 NEW_KEYS = set(['爱ᶠ人ᴬ', '爱ᶠ人ᴬi', '间插ᴾ'])
 
 def before_inter3(rows):
-    old = [PRIOR.get(row["kanji"], row) for row in rows if row["kanji"] not in NEW_KEYS]
+    old = [PRIOR.get(row["kanji"], row) for row in before_prof4(rows) if row["kanji"] not in NEW_KEYS]
     return sorted(old, key=lambda x: (-len(x["kanji"]), int(x["priority"]), x["kanji"], x["esperanto"]))
 
 def test_reassignments_and_previous_snapshot():
@@ -28,6 +29,7 @@ def test_reassignments_and_previous_snapshot():
     owners = {x["current"]:r.replace("u^", "ŭ") for r,x in reviewed["changes"].items()}
     assert owners == {'间插ᴾ': 'interpol', '爱ᶠ人ᴬ': 'filantrop', '爱ᶠ人ᴬi': 'filantropi'}
     expected = {r["kanji"]:r["esperanto"] for r in before} | owners | reviewed["linked_reverse_forms"]
+    rows = before_prof4(rows)
     assert len(rows) == len(expected) == 11533
     assert {r["kanji"]:r["esperanto"] for r in rows} == expected
 
